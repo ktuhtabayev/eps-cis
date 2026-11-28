@@ -320,6 +320,62 @@ Reported, not "fixed" — the defaults follow the text:
 - The note of Step 2 says the negative r are assigned «на шаге 4»; the blocking is done in Step 5б.
 - The names of R and D (ADR-005): the article must state which set is the training sample.
 
+## ADR-018 — Configuration and run folders
+
+*Accepted, 2026-11-28.*
+
+- Typed, strict, immutable pydantic models; YAML, TOML or JSON; the SHA-256 of the canonical JSON
+  form identifies a configuration. Relative dataset paths are taken against the configuration
+  file. The `eps_cis` section holds the one parameter k and the readings A, B, C, T. A YAML or TOML
+  file starts with a header that names the preset and k and flags every non-literal reading (⚠).
+- `configs/default.yaml` (the workbook's experiment: the six objects, k = 10, literal) and
+  `configs/penguins-333.yaml` (the full version) are written by the package
+  (`eps-cis config init`); a test keeps them equal to what the package writes.
+- A run folder holds the configuration, the dataset as JSON (independent of the file it came
+  from, with its lab table), ε, Step 1 and the trace, R and D in the author's lab layout
+  (`selected.dat|csv`, `reduced.dat|csv`) and a manifest with the versions (package, Python,
+  numpy), the hashes of the configuration and the dataset, the metric chosen, the flagged readings
+  and the SHA-256 of every file. Paths are relative to the project. `load_run` refuses a folder
+  whose files changed and repeats the run to check that it gives the stored R and D.
+
+## ADR-019 — Analyses: the 16 readings and the k sweep
+
+*Accepted, 2026-11-28.*
+
+- `compare_readings` is *Readings (Switches)* extended to T: every reading on one sample, Step 0
+  once, ε and Step 1 once per reading A and T (the switches that change them), Steps 2–7 for every
+  B and C; it reports ε, the processing order, R, D, the iterations, D and R by the file's class
+  and the mean target of both sets — the lower table of *Full Dataset Run (333)*.
+- `k_sweep` is the upper table of *Full Dataset Run (333)*: |R|, |D|, the objects with g = 1 and
+  the iterations for k = 2 … 40 under both ε formulas, the other readings fixed. A k at which
+  ε ≤ 0 is reported as undefined, not skipped.
+- Every run of an analysis uses min–max over the objects run, as the workbook does.
+
+## ADR-028 — R and D as training samples: the evaluation
+
+*Accepted, 2026-11-28.*
+
+The problem statement does not say which of R and D is the training sample nor how it is judged;
+the article needs evidence. The evaluation is an option of the analysis, not of the configuration:
+
+- **The rule.** k-NN regression under the metric of the run: the mean target of the
+  `n_neighbours` nearest training objects (default 1), equal distances to the smaller index, as in
+  Step 2. Measures: MAE, RMSE and R² (R² is undefined, NaN, when the predicted targets are all
+  equal).
+- **In-sample.** ε-CIS on E₀; R predicts D and D predicts R; random subsets of E₀ of the size of R
+  (of D) predict their own complement, 100 draws; E₀ is predicted leave-one-out.
+- **Cross-validated.** K folds (default 10) from a seeded permutation, sizes differing by at most
+  one. For every fold V the other folds T are the sample: Step 0 fitted on T, ε from y of T,
+  ε-CIS on T, V unified with the constants of T. R_T, D_T, random subsets of T of their sizes, and
+  T predict V; predictions are pooled over the folds and the d-th draws of the folds are pooled
+  into one draw. A fold where ε ≤ 0 is reported and left out.
+- **Random ≥ R (D).** The number of draws whose MAE, RMSE or R² is at least as good as that of R
+  (of D).
+- **Randomness.** One seed (default 0); `SeedSequence([seed, stream, …])` gives the in-sample
+  draws (stream 0), the folds (1) and every fold's draws (2, fold), so the number of draws never
+  changes the folds. The exports record the numpy version.
+- **Baselines** (ADR-030) run on the same distances, with the same rule and the same folds.
+
 ## ADR-022 — Hyperspheres: the geometry of Steps 1–5
 
 *Accepted, 2026-11-28.*

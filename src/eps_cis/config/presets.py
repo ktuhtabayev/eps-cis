@@ -62,3 +62,35 @@ def reading_notes(config: ExperimentConfig) -> tuple[ReadingNote, ...]:
         for letter, digit in zip(LETTERS, code, strict=True)
         if digit != "1"
     )
+
+
+def project_configs() -> dict[str, ExperimentConfig]:
+    """The configurations of ``configs/``, written by the package (``eps-cis config init``).
+
+    ``default.yaml`` is the workbook's experiment — its six objects, k = 10, the literal reading;
+    ``penguins-333.yaml`` is the full version: all 333 objects of Penguins (333, 6, 3).
+    """
+    from eps_cis.config.models import DatasetConfig
+
+    literal = preset()
+    return {
+        "default.yaml": literal.model_copy(
+            update={
+                "name": "eps-cis-default",
+                "description": (
+                    "The ε-CIS workbook: Penguins (6, 6, 3), y = body mass, k = 10, the literal "
+                    "reading (reproduces every sheet)."
+                ),
+            }
+        ),
+        "penguins-333.yaml": literal.model_copy(
+            update={
+                "name": "eps-cis-penguins-333",
+                "description": (
+                    "The full version: all 333 objects of Penguins (333, 6, 3), y = body mass, "
+                    "k = 10, the literal reading."
+                ),
+                "dataset": DatasetConfig(path="penguins-333"),
+            }
+        ),
+    }

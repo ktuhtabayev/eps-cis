@@ -1,0 +1,49 @@
+# eps-cis experiment configuration (ε-Compactness Instance Selection, ε-CIS)
+# preset: literal  ·  k = 10
+
+schema_version: 1
+name: eps-cis-default
+description: 'The ε-CIS workbook: Penguins (6, 6, 3), y = body mass, k = 10, the literal
+  reading (reproduces every sheet).'
+dataset:
+  path: null
+  format: auto
+  target: null
+  class_as_feature: true
+  sheet: null
+  class_column: null
+  id_column: null
+  feature_types: null
+  missing_values: error
+preprocessing:
+  normalizer:
+    name: minmax
+    params: {}
+distance:
+  metric:
+    name: auto
+    params: {}
+  type_metrics:
+    quantitative:
+      name: euclidean
+      params: {}
+    nominal:
+      name: hamming
+      params: {}
+    heterogeneous:
+      name: zhuravlev
+      params: {}
+  features: auto
+  decimals: 10
+eps_cis:
+  k: 10
+  readings:
+    epsilon: sum
+    blocked_cover: dropped
+    boundary: strict
+    tie: lower-index
+output:
+  runs_dir: runs
+  dataset_formats:
+  - dat
+  - csv

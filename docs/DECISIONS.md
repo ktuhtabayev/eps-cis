@@ -376,6 +376,65 @@ the article needs evidence. The evaluation is an option of the analysis, not of 
   changes the folds. The exports record the numpy version.
 - **Baselines** (ADR-030) run on the same distances, with the same rule and the same folds.
 
+## ADR-020 — Exports: one table model, many formats
+
+*Accepted, 2026-11-28.*
+
+- Every export reads the same plain tables (`eps_cis.export.tables`) and figures
+  (`eps_cis.export.figures`), so CSV, JSON, Markdown, LaTeX, Excel, HTML and the GUI cannot
+  disagree. Every table mirrors a section of a sheet of the workbook and names that sheet; the
+  Excel export stacks the tables of one sheet on one sheet, in workbook order, with the
+  workbook's tab colours, header colours and cell tints.
+- CSV and JSON keep every value exactly (floats in their shortest round-trip form) and are
+  deterministic — the same run gives byte-identical files (a test checks it); Markdown, LaTeX and
+  HTML show up to 10 decimals. Text files are UTF-8 with LF; CSV files start with a byte-order
+  mark, so Excel shows S₁, ρ and ∅. LaTeX tables use booktabs rules, no vertical rules, a caption
+  and a label. Figures carry no creation date.
+- m × m tables are built up to 400 objects (CSV, JSON, Excel) and shown in the text reports up to
+  60; the per-iteration blocks of *ε-CIS Iterations* are built up to 60 objects. Larger samples
+  keep every per-object and per-iteration summary.
+- Formats are plug-ins (`eps_cis.exporters`); `export_result` writes `csv/`, `run.json`,
+  `report.md`, `latex/`, `workbook.xlsx`, `figures/` (PNG, SVG, the iterations as a GIF),
+  `report.html` and `datasets/` (R as `selected.dat|csv`, D as `reduced.dat|csv`, the author's
+  lab layout). A non-literal reading is flagged (⚠) in every report.
+
+## ADR-021 — One colour per meaning
+
+*Accepted, 2026-11-28.*
+
+- A table cell or column header carries a *mark* — what it means — and `eps_cis.export.theme`
+  gives it its colours: the workbook's own legend (*Overview*) for the kinds of columns and the
+  steps of the algorithm, so the Excel export, the HTML report, the GUI and the console look like
+  the workbook. Every export explains the marks it uses.
+- The figures use the Okabe–Ito colours in a fixed order, checked with the six-check palette
+  procedure (OKLab, Machado protan/deutan/tritan simulation): R blue `#0072B2` and D vermilion
+  `#D55E00` (ΔE 21.9 under colour-vision deficiency, 31.2 in normal vision), ε-close green
+  `#009E73`, ε-far purple `#CC79A7`, members of L gold `#E69F00`. Every adjacent pair passes
+  ΔE ≥ 8 except green–purple (7.6), which therefore always comes with a second encoding (circle
+  versus triangle). Orange and sky blue are below 3:1 contrast on white and always carry labels.
+  No meaning rests on colour alone: R is a square, D a circle, blocked spheres dotted.
+
+## ADR-029 — Material for the article
+
+*Accepted, 2026-11-28.*
+
+The results feed the Scopus article "Compactness-Radius Training Set Reduction for Regression";
+every number in it must be traceable to a command.
+
+- `eps-cis article` (and `scripts/article_assets.py`) regenerates `exports/article/` from fixed
+  configurations and seeds: the worked example of the six objects step by step (Step 1, the
+  queue, every iteration, R and D), the datasets, the results per dataset, the readings (six
+  objects and every dataset), the k sweep (all 333 penguins and every dataset) and the evaluation
+  (in-sample and cross-validated, with the random draws and the baselines).
+- Tables as LaTeX (booktabs, captions, labels), CSV and Markdown; figures as PDF, SVG and 300 dpi
+  PNG in one publication style (8–9 pt, colour-blind-safe palette, no titles — captions belong to
+  the article), each for a one-column (3.5 in) and a two-column (7.16 in) layout.
+- `numbers.json` holds every number the article quotes, named, with the configuration hashes, the
+  seed and the versions of the package and numpy; `README.md` lists every table and figure with
+  the command and configuration that produced it. Nothing records a date, so CSV, JSON and
+  Markdown are byte-identical from one run to the next (a test checks it). Generated files are
+  never edited by hand, and everything under `exports/article/` obeys ADR-016.
+
 ## ADR-022 — Hyperspheres: the geometry of Steps 1–5
 
 *Accepted, 2026-11-28.*

@@ -1,0 +1,312 @@
+# Architecture and method decisions (ADR log)
+
+Every decision that shapes the method, the numbers or the architecture is recorded here with its
+own reasons; anything that changes numerical results is asked of the author before it is changed
+(CLAUDE.md).
+
+Status values: *accepted*, *proposed* (waiting for the author), *superseded by ADR-n*.
+
+!!! warning "Four points of the problem statement are open"
+    The formula of ε (A), whether a blocked object keeps covering (B), the boundary of the sphere in
+    L (C) and the order of equal r (T) are switches. The default is the literal text, which
+    reproduces the workbook (ADR-003).
+
+---
+
+## ADR-001 — The ε-CIS workbook is the specification
+
+*Accepted, 2026-11-28.*
+
+- `resources/Experiments/ε-CIS algorithm Penguins (6, 6) - Opus 5.5.xlsx` (22 sheets, 10,792
+  formulas, cached values present) specifies every computation. Its cached cell values are
+  acceptance tests (tolerance 1e-9): `eps-cis validate` reads the workbook's inputs (the source rows
+  of *Dataset*, k and the readings on *Parameters*) and reproduces every computed sheet —
+  *Parameters*, *Dataset*, *Normalized Dataset*, *Zhuravlev Distances*, *Sorted Neighbors*,
+  *ε-CIS Characteristics*, *Hyperspheres (Step 1)*, *Priority Queue*, *ε-CIS Iterations*,
+  *Hyperspheres (Iterations)*, *ε-CIS Trace*, *Case Checklist*, *Output (R and D)*, *Charts*,
+  *Readings (Switches)*, *Full Dataset Run (333)*, *Validation* and *Hypersphere Data*.
+- Two sheets are compared only in part. *Object Selection* records a random search over the 333
+  objects; the search cannot be recomputed, so only its live table of the chosen objects is
+  checked. *Hypersphere Data* and columns J–M of *Charts* hold `#N/A` on purpose (it hides a chart
+  point); such a cell is compared as "point absent".
+- The workbook's *Overview* names provisional functions (`data.load_csv`, `core.run`, …); the
+  package keeps its own layout and `docs/architecture.md` maps every provisional name to the
+  function that does the work. The workbook itself is never edited.
+- There is no step-by-step guide yet (`resources/Interpretation/` is empty), so the workbook is the
+  only oracle. Hand-checked unit tests and property-based tests of the invariants (Sᵢ ∈ L; every
+  iteration removes or blocks Sᵢ; at most m iterations; every object of D with r > 0 has g ≥ 2;
+  R ∩ D = ∅ and R ∪ D = E₀) make up for it. `tests/golden/test_guide.py` is the place for the
+  guide's worked example; it is skipped with that reason until the guide exists.
+- `resources/` is never modified. The author copied the files from the manuscript folder
+  `02_Drafts/ε-CIS (SCOPUS-Journal, 2026)/zzz_Resources`; every one equals its source byte for byte
+  (SHA-256, checked 2026-11-28; the problem statement was renamed by the author, same content):
+
+  | File | SHA-256 |
+  |---|---|
+  | `Experiments/ε-CIS algorithm Penguins (6, 6) - Opus 5.5.xlsx` | `b407882cd54b4701e11b9f49d536f295f90706cd7ed7da39d2cfb5ee0593f52a` |
+  | `Problem Statement/Problem Statement (ε-CIS).pdf` | `b0e28ebae1f9bf76c1f5ddd613ef376374f75a563c016c984b09e2d98557e435` |
+  | `ε-CIS - Article Title and Code Name.txt` | `91f6901d3cbff0174782d1bc0d69088038eacab6b96547aa29686b04c6a0e333` |
+  | `AI Agent/Claude Code CLI build prompt (ε-CIS).md` | `72225c67daca583cd7401c2b00ed0c1051e6f9e688124900bf104dcc778f71e4` |
+
+  A test keeps the committed files at these hashes.
+
+## ADR-002 — Defaults are the workbook's settings
+
+*Accepted, 2026-11-28.*
+
+The default dataset is the workbook's sub-dataset Penguins (6, 6) — the six objects of the
+*Dataset* sheet (author: «use the workbook's small sub-datasets as the default, and run the full
+version as well»); the full version, all 333 objects of Penguins (333, 6, 3), is run beside it
+(`configs/penguins-333.yaml`, the *Full Dataset Run (333)* checks, the article material).
+k = 10, the literal reading A = B = C = T = 1 (ε = (min y + max y)/k), min–max scaling of the
+quantitative features over the objects run, the metric chosen by the dataset type (Zhuravlev on the
+workbook's heterogeneous data), distances rounded to 10 decimals. With these settings the package
+reproduces the workbook: ε = 925 g, R = {S₁, S₃, S₄}, D = {S₂, S₅, S₆}, 3 iterations, 18 of 18
+cases.
+
+## ADR-003 — The open points of the problem statement are typed switches
+
+*Accepted, 2026-11-28.*
+
+The text leaves four points open. Each is a typed switch; value 1 is the literal text and the
+default:
+
+- **A** `epsilon: sum | range` — ε = (min y + max y)/k as printed, or (max y − min y)/k. With "+"
+  ε follows the level of y, not its spread (ADR-017).
+- **B** `blocked_cover: dropped | kept` — Step 4 compares ρ(Sⱼ, Sᵢ) with the current, signed
+  r(Sⱼ): an object blocked in Step 5b (r ← −r) never covers again (`dropped`); or with |r(Sⱼ)|
+  (`kept`), so blocking only prevents re-selection, which is what Step 5b says it is for.
+- **C** `boundary: strict | closed` — ρ(Sⱼ, Sᵢ) < r(Sⱼ) as printed, or ρ(Sⱼ, Sᵢ) ≤ r(Sⱼ): the
+  farthest ε-neighbour, which lies on the sphere, counts.
+- **T** `tie: lower-index | higher-index` — the order of equal r in Step 2; the text has no rule.
+  Equal radii are not rare: two objects that are each other's farthest ε-neighbour have the same r
+  (S₂/S₆ and S₁/S₄ in the workbook).
+
+A reading is written as the code of A, B, C, T (`1211`), 16 readings in all. The workbook's
+*Readings (Switches)* sheet holds the 8 readings of A, B, C with T = 1. Every non-literal reading is
+flagged (⚠) in the configuration header, the CLI, the GUI and every export.
+
+## ADR-004 — One preset: *literal*
+
+*Accepted, 2026-11-28.*
+
+The problem statement gives no reference result that another reading would have to match, so the
+package ships one preset, `literal` (A = B = C = T = 1, k = 10). Any other reading is a
+configuration of the four switches and is flagged as such.
+
+## ADR-005 — Names of the sets
+
+*Accepted, 2026-11-28.*
+
+The text names the sets three ways: Step 1 calls R «множество удаляемых объектов» (removed), the
+goal and Step 7 call R the selected subset («сокращенное (селектированное) подмножество R»,
+«множество R — селектированных объектов»), and Step 7 calls D = E₀ \ R «результирующая сокращенная
+выборка» (the reduced sample). The project follows the workbook and keeps both:
+
+- in code `result.selected` — R, shown as "R · selected (removed)";
+- in code `result.reduced` — D = E₀ \ R, shown as "D = E₀ \ R · reduced sample".
+
+Both sets are shown in every table, report, figure and interface, and both are written as datasets.
+Which of them is the training sample is for the article to decide; the evaluation (ADR-028) measures
+both.
+
+## ADR-006 — Indexing and notation
+
+*Accepted, 2026-11-28.*
+
+Objects and features are shown 1-based with subscript digits (S₁, x₆); code is 0-based. The
+workbook's own text is the format: sets print as {S₁, S₃} (∅ when empty), orders as
+S₂ → S₆ → S₃, removals as `S₃ (5b), S₄ (5b)`, counter changes as `S₁: 4 → 3`; numbers in labels
+use the workbook's rounding (`TEXT(…, "0.00")`, halves up). The tests compare this text.
+
+## ADR-007 — The parameter k
+
+*Accepted, 2026-11-28.*
+
+ε-CIS has one parameter, k, the divisor of ε: an integer ≥ 2 (the problem statement), default 10
+(the workbook's: it gives ε = 925 g on the six objects, so that they split into ε-close and ε-far
+pairs). k lives in the configuration (`eps_cis.k`) and is passed down; no other module holds a
+value of it. ε is computed from y of the objects run (the six objects in the workbook; the training
+folds in cross-validation). ε must be > 0 — a non-positive ε (e.g. min y + max y ≤ 0 under A = 1,
+or a constant y under A = 2) is a usage error with a message that names the formula and the values.
+
+## ADR-008 — Regression data conventions
+
+*Accepted, 2026-11-28.*
+
+- **Target.** A dataset is a lab file plus a declared target: a quantitative feature of the file,
+  numbered 1-based as in its ReadMe (`target: 5` for body mass in Penguins). The target is taken out
+  of X: it is never a feature, never rescaled, never part of ρ; it enters ε-CIS only through ε, g
+  and r. A nominal or missing target is a usage error.
+- **The class column.** The file's class becomes an ordinary nominal feature, appended after the
+  remaining features (`class_as_feature: true`, the default: the workbook's x₆ = species);
+  `class_as_feature: false` drops it.
+- **Feature numbering.** After the set-up the features are renumbered x₁ … xₙ in file order (the
+  target removed, the class last), as the workbook's *Dataset* sheet does.
+- **Dataset type.** Quantitative, nominal or heterogeneous is decided from the features after the
+  target is taken out and the class added, so the metric (ADR-013) sees the features it measures. A
+  file of the `Quantitative/` folder with its class kept is therefore heterogeneous.
+
+## ADR-009 — Datasets: folder, default dataset, formats
+
+*Accepted, 2026-11-28 (author: «the 16 recommended plus the default»; «where a folder has several
+files, copy only the recommended pair»).*
+
+- **The default dataset.** `datasets/default.csv` and `default.dat` = objects 134, 135, 223, 242,
+  260, 322 of Penguins (333, 6, 3), copied line for line from the author's files; only the first
+  line becomes `6,6,3,,,,` / `6 6 3`. They equal the workbook's *Dataset* sheet; the target is
+  feature 5 (body_mass_g), the class (species) becomes x₆.
+- **The folder.** `datasets/<Type>/<Family>/` holds the datasets the author confirmed, the
+  recommended `.csv`/`.dat` pair of each family copied byte for byte (SHA-256 checked) with its
+  `ReadMe.txt`; `<Type>` is the author's folder (the file's own type flags).
+  `datasets/Datasets-Tree.txt` describes them in the author's style. The catalogue declares each
+  dataset's target; `EPS_CIS_DATASETS` overrides the folder.
+- **The choice.** Every `ReadMe.txt` of the author's folder was read and every candidate target
+  checked in its file (type flag 1, distinct values, range, derived columns). A dataset qualifies
+  when one quantitative feature is a measured outcome with many values, no feature is computed from
+  it or it from them, and the class (kept as a feature) was not derived from it or from a removed
+  column:
+
+  | Dataset | Target (1-based) |
+  |---|---|
+  | Heterogeneous/Penguins (333, 6, 3) — the default's source | 5 body_mass_g |
+  | Quantitative/Auto-MPG-Origin (392, 7, 3) | 1 mpg |
+  | Heterogeneous/Automobile (159, 24, 6) | 24 price |
+  | Quantitative/Cats (144, 2, 2) | 2 Hwt (heart weight) |
+  | Quantitative/College-Private (777, 17, 2) | 8 Outstate (out-of-state tuition) |
+  | Quantitative/Glass (214, 9, 6) | 1 RI (refractive index) |
+  | Heterogeneous/German (1000, 20, 2) | 5 credit amount |
+  | Heterogeneous/Hall-of-Fame (1320, 16, 3) | 4 Runs |
+  | Heterogeneous/Heart-Disease — Heart Disease (270, 13, 2) | 8 thalach (maximum heart rate) |
+  | Heterogeneous/Heart-Disease-Hungarian (261, 10, 2) | 8 thalach |
+  | Heterogeneous/Irish-Education (438, 5, 3) | 2 DVRT (test score) |
+  | Heterogeneous/Scat (91, 17, 3) | 11 Mass |
+  | Heterogeneous/South-African-Heart (462, 9, 2) | 1 sbp (systolic blood pressure) |
+  | Heterogeneous/Arrhythmia (420, 258, 12) | 7 Q-T interval |
+  | Heterogeneous/Credit-Data (4037, 13, 2) | 12 Amount |
+  | Heterogeneous/Contraceptive-Method (1425, 9, 3) | 4 children ever born |
+
+  Leakage excluded other columns of these files as targets: in Hall-of-Fame the batting average and
+  slugging are computed from hits, at-bats, doubles, triples and home runs; in Arrhythmia classes
+  are defined by the heart rate and the QRS duration; in College-Private Accept and Enroll are
+  sub-counts of Apps. Where a family has a version without duplicates (Credit-Data,
+  Contraceptive-Method) that version is used. Not chosen: datasets whose class was derived from a
+  removed numeric column (e.g. Birth-Weight), datasets whose features are computed from one another
+  (Hypertension, Telco-Customer-Churn, Page-Blocks, …), the Nominal folder (no quantitative
+  feature), files with undocumented columns, and weaker or very large candidates (Wine Quality,
+  Vertebral-Column, Lending-Club with m = 9,857, …).
+- **Formats.** Extended `.csv`/`.dat` (the author's lab format), CSV and Excel tables, the
+  workbook's *Dataset* sheet and Parquet. The writer reproduces the author's `.csv` (CRLF, padded
+  header, integral values without a point, trailing empty cell in the type row) and `.dat`
+  conventions byte for byte; a test rewrites every file of the folder.
+- **Built in.** The package carries copies of the folder's `.csv` files and the default dataset, so
+  the executable works without the project.
+
+## ADR-010 — Numerical conventions
+
+*Accepted, 2026-11-28 (the y comparison: author, «yes»).*
+
+- Distances are rounded to 10 decimals, the quantitative part first and then the sum, as on
+  *Zhuravlev Distances*; mathematically equal distances and radii then tie exactly.
+- r(Sᵢ) is the largest ρ over the ε-neighbours of Sᵢ (Sᵢ itself included, so r = 0 when g = 1);
+  the farthest ε-neighbour shown is the last ε-neighbour in the order (ρ, index).
+- The queue of Step 2 holds the objects of D with r > 0 by r ↑, equal r by reading T. An object
+  with r = 0 never enters it (its 1/r does not exist); a blocked object (r < 0) is ignored, as the
+  text says.
+- Step 5b lowers the members of L \ {Sᵢ} in ascending index; the order cannot change the result,
+  because every member is lowered once and a removal does not touch another counter.
+- A quantitative feature without spread maps to 0 (every normalizer), as the workbook's
+  `IF(MAX = MIN, 0, …)`.
+- The ε-closeness test |yᵢ − yⱼ| < ε compares both sides rounded to 10 decimals (author), so that
+  a difference mathematically equal to ε is never ε-close by a rounding error; ε itself is reported
+  unrounded. The workbook's integer body masses are not affected.
+
+## ADR-011 — Spelling of the metric: *Zhuravlev*
+
+*Accepted, 2026-11-28.*
+
+The workbook writes *Zhuravlev*; the registry name is `zhuravlev`, with `zhuravlyov` and `juravlev`
+as aliases.
+
+## ADR-012 — Metrics and normalizers as plug-ins
+
+*Accepted, 2026-11-28.*
+
+Normalizers and metrics live in registries with typed parameters; a metric declares the features
+it measures (quantitative, nominal or both), and `distance.features: auto` hands it that domain.
+Step 0 is fitted on the objects run and can be applied to objects outside E₀ (a held-out fold).
+No plug-in sees the target. External packages register plug-ins through the entry-point groups
+`eps_cis.<kind>`.
+
+## ADR-013 — The metric follows the dataset type
+
+*Accepted, 2026-11-28.*
+
+The problem statement: «используется метрика Журавлёва (для разнотипных данных) или евклидова
+метрика (для количественных признаков)». `distance.metric: auto` (the default) takes the metric
+from the dataset type (ADR-008): heterogeneous → `zhuravlev`, quantitative → `euclidean` on the
+rescaled features, nominal → `hamming` (the statement is silent; Hamming is the nominal part of the
+Zhuravlev metric). The choice is shown wherever the metric is (`euclidean (auto · quantitative
+dataset)`). The workbook's data are heterogeneous, so validation is not affected.
+
+## ADR-014 — Engineering conventions
+
+*Accepted, 2026-11-28.*
+
+Python ≥ 3.11, developed in a project-local `.venv` on Python 3.12; `src/` layout, setuptools,
+editable install with extras (`gui`, `release`, `docs`, `dev`). ruff (lint and format, line length
+100), mypy strict, pytest with hypothesis and pytest-qt, coverage ≥ 90 %, pre-commit, GitHub Actions
+on Windows, MkDocs Material, Conventional Commits, Keep a Changelog, Semantic Versioning, MIT.
+Names: distribution and repository `eps-cis`, package `eps_cis`, command `eps-cis`, GUI script
+`eps-cis-gui`, environment variable `EPS_CIS_DATASETS`, display name "ε-CIS". The repository is
+local until the author decides (planned: a private `ktuhtabayev/eps-cis`).
+
+## ADR-015 — The unpublished material stays local
+
+*Accepted, 2026-11-28.*
+
+The workbook, the title note and the datasets are committed. `resources/Problem Statement/` (the
+problem statement), `resources/Articles/` (for the article in preparation) and
+`resources/AI Agent/` (the build instructions) are listed in `.gitignore` and stay on disk
+unchanged. `resources/` and the datasets are stored byte for byte (`-text`); other text files use
+LF.
+
+## ADR-016 — Independence
+
+*Accepted, 2026-11-28.*
+
+ε-CIS is a project of its own about one problem. Nothing in it — code, comments, docstrings, tests,
+configurations, documentation, decisions, README, CLAUDE.md, CHANGELOG, generated exports, GUI and
+CLI texts, figure labels — nor any commit message names another project, its paths, the number of
+the problem or the source the problem comes from, or says that something was taken from elsewhere.
+The problem is "the problem statement" or «Алгоритм селекции обучающей выборки для задачи
+регрессии». Every decision here gives its own reasons.
+
+`tests/test_independence.py` enforces it: it keeps the forbidden terms encoded (so that the test
+file does not contain them), and searches, case-insensitively, the project's files (tracked and
+untracked, not ignored), the generated outputs (`exports/`, `runs/`, `site/`) and
+`git log --all --format=%B`. Numbers are matched as whole tokens (`327.2727` is not a problem
+number). Only the git-ignored problem statement and `resources/AI Agent/` — the author's material,
+never modified — are exempt. Generated files store paths relative to the project, never absolute
+ones. The check runs before every release; a hit in a commit message is fixed by rewriting the local
+history before the tag.
+
+## ADR-017 — Findings for the article
+
+*Accepted, 2026-11-28 (numbers on the dataset folder: to be added).*
+
+Reported, not "fixed" — the defaults follow the text:
+
+- ε with "+" depends on the level of y, not its spread: adding a constant to y changes ε although no
+  difference in y changes. On all 333 penguins k = 2 gives ε = 4,500 g, more than the whole range
+  (3,600 g), so every pair is ε-close.
+- Blocking by r ← −r also removes the object from every later L (ρ < a negative r never holds), so
+  blocked objects stay in D for good. On 333 objects at k = 10 this decides most of the result:
+  |R| = 95, |D| = 238 after 239 iterations literally; |R| = 252, |D| = 81 with |r| (B = 2).
+- The strict "<" always leaves the farthest ε-neighbour on its sphere and out of L.
+- L is geometric: it can hold objects far from Sᵢ in y.
+- The condition g(Sⱼ) > 1 never decides anything: every object of D with r > 0 has g ≥ 2 (an object
+  whose g falls to 1 leaves D at once), so «изначально» and the current counter give the same L.
+- |L| = 0 cannot happen: ρ(Sᵢ, Sᵢ) = 0 < r(Sᵢ) and g(Sᵢ) ≥ 2, so Sᵢ ∈ L.
+- The note of Step 2 says the negative r are assigned «на шаге 4»; the blocking is done in Step 5б.
+- The names of R and D (ADR-005): the article must state which set is the training sample.

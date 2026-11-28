@@ -1,0 +1,46 @@
+"""resources/ is never modified (ADR-001, ADR-015): every file keeps the hash of its source."""
+
+from __future__ import annotations
+
+import hashlib
+from pathlib import Path
+
+import pytest
+
+RESOURCES = Path(__file__).resolve().parents[1] / "resources"
+
+HASHES = {
+    "Experiments/ε-CIS algorithm Penguins (6, 6) - Opus 5.5.xlsx": (
+        "b407882cd54b4701e11b9f49d536f295f90706cd7ed7da39d2cfb5ee0593f52a"
+    ),
+    "ε-CIS - Article Title and Code Name.txt": (
+        "91f6901d3cbff0174782d1bc0d69088038eacab6b96547aa29686b04c6a0e333"
+    ),
+}
+"""The committed resources."""
+LOCAL = {
+    "Problem Statement/Problem Statement (ε-CIS).pdf": (
+        "b0e28ebae1f9bf76c1f5ddd613ef376374f75a563c016c984b09e2d98557e435"
+    ),
+    "AI Agent/Claude Code CLI build prompt (ε-CIS).md": (
+        "72225c67daca583cd7401c2b00ed0c1051e6f9e688124900bf104dcc778f71e4"
+    ),
+}
+"""The git-ignored resources: checked where they exist (the author's machine)."""
+
+
+def sha256(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+@pytest.mark.parametrize(("name", "digest"), HASHES.items())
+def test_committed_resources_are_unchanged(name: str, digest: str):
+    assert sha256(RESOURCES / name) == digest
+
+
+@pytest.mark.parametrize(("name", "digest"), LOCAL.items())
+def test_local_resources_are_unchanged(name: str, digest: str):
+    path = RESOURCES / name
+    if not path.exists():
+        pytest.skip("kept out of Git (ADR-015)")
+    assert sha256(path) == digest

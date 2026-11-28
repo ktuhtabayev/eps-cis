@@ -447,8 +447,11 @@ def test_task_runner(qtbot: QtBot):
         runner.start(job, results.append, failures.append)
     qtbot.waitUntil(lambda: len(results) + len(failures) == 3, timeout=5000)
     assert results == [42]
-    assert failures[0] == "a deliberate error"
-    assert "ZeroDivisionError" in failures[1]
+    # the jobs run concurrently: their failures arrive in the order they finish
+    deliberate = [text for text in failures if text == "a deliberate error"]
+    bugs = [text for text in failures if "ZeroDivisionError" in text]
+    assert len(deliberate) == 1
+    assert len(bugs) == 1
     assert runner.wait()
     assert not runner.busy()
 

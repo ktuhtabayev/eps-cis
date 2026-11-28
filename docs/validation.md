@@ -52,6 +52,14 @@ Workbook: ε-CIS algorithm Penguins (6, 6) - Opus 5.5.xlsx
 | *Validation* | the workbook's own 41 checks |
 
 The golden tests (`tests/golden/test_workbook.py`) assert every sheet; `test_full_dataset.py`
-repeats *Full Dataset Run (333)* from the dataset folder's own Penguins (333, 6, 3). There is no
-step-by-step guide yet: `tests/golden/test_guide.py` is the place for its worked example and is
-skipped until the guide exists. The continuous integration runs `eps-cis validate` after the tests.
+repeats *Full Dataset Run (333)* from the dataset folder's own Penguins (333, 6, 3).
+
+## The step-by-step guide
+
+The guide in `resources/Interpretation/` is the second oracle. Its worked example — seven
+penguins with bill and flipper length, island and sex, y = body mass, k = 10 — is reproduced
+exactly by `tests/golden/test_guide.py`: ε = 800 g, the rescaled features, every distance, g, r,
+1/r, the queue S₂ → S₃ → S₄ → S₅ → S₆ → S₇, the four rounds (5b, 5b, 5b with S₆ and S₇ to R, 5a),
+the counters after every round, R = {S₅, S₆, S₇} and D = {S₁, S₂, S₃, S₄}, and the results of the
+eight readings A B C and of T = 2. The continuous integration runs `eps-cis validate` after the
+tests.

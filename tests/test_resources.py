@@ -16,6 +16,9 @@ HASHES = {
     "ε-CIS - Article Title and Code Name.txt": (
         "91f6901d3cbff0174782d1bc0d69088038eacab6b96547aa29686b04c6a0e333"
     ),
+    "Interpretation/ε-CIS Algorithm – Step-by-Step Guide with a Worked Example - Opus 5.5.docx": (
+        "ff1a4afa454e1b3aa810f2c858eac728f99e957a8c26718e4ab3ff2409522016"
+    ),
 }
 """The committed resources."""
 LOCAL = {

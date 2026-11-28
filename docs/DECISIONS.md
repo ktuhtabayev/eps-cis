@@ -36,11 +36,16 @@ Status values: *accepted*, *proposed* (waiting for the author), *superseded by A
 - The workbook's *Overview* names provisional functions (`data.load_csv`, `core.run`, …); the
   package keeps its own layout and `docs/architecture.md` maps every provisional name to the
   function that does the work. The workbook itself is never edited.
-- There is no step-by-step guide yet (`resources/Interpretation/` is empty), so the workbook is the
-  only oracle. Hand-checked unit tests and property-based tests of the invariants (Sᵢ ∈ L; every
-  iteration removes or blocks Sᵢ; at most m iterations; every object of D with r > 0 has g ≥ 2;
-  R ∩ D = ∅ and R ∪ D = E₀) make up for it. `tests/golden/test_guide.py` is the place for the
-  guide's worked example; it is skipped with that reason until the guide exists.
+- The step-by-step guide `resources/Interpretation/ε-CIS Algorithm – Step-by-Step Guide with a
+  Worked Example - Opus 5.5.docx` (added by the author during the build) is the second oracle. Its
+  worked example — seven penguins, bill and flipper length (quantitative), island and sex
+  (nominal), y = body mass, k = 10, ε = 800 g — gives every intermediate number: the rescaled
+  features, the distances, g, r and 1/r, the queue, the four rounds with L and their step, the
+  counters after every round, R = {S₅, S₆, S₇} and D = {S₁, S₂, S₃, S₄}, the eight readings A B C
+  and the reading T = 2. `tests/golden/test_guide.py` asserts all of them; the package reproduces
+  the guide exactly. Property-based tests of the invariants (Sᵢ ∈ L; every iteration removes or
+  blocks Sᵢ; at most m iterations; every object of D with r > 0 has g ≥ 2; R ∩ D = ∅ and
+  R ∪ D = E₀) cover random samples.
 - `resources/` is never modified. The author copied the files from the manuscript folder
   `02_Drafts/ε-CIS (SCOPUS-Journal, 2026)/zzz_Resources`; every one equals its source byte for byte
   (SHA-256, checked 2026-11-28; the problem statement was renamed by the author, same content):
@@ -50,6 +55,7 @@ Status values: *accepted*, *proposed* (waiting for the author), *superseded by A
   | `Experiments/ε-CIS algorithm Penguins (6, 6) - Opus 5.5.xlsx` | `b407882cd54b4701e11b9f49d536f295f90706cd7ed7da39d2cfb5ee0593f52a` |
   | `Problem Statement/Problem Statement (ε-CIS).pdf` | `b0e28ebae1f9bf76c1f5ddd613ef376374f75a563c016c984b09e2d98557e435` |
   | `ε-CIS - Article Title and Code Name.txt` | `91f6901d3cbff0174782d1bc0d69088038eacab6b96547aa29686b04c6a0e333` |
+  | `Interpretation/ε-CIS Algorithm – Step-by-Step Guide with a Worked Example - Opus 5.5.docx` | `ff1a4afa454e1b3aa810f2c858eac728f99e957a8c26718e4ab3ff2409522016` |
   | `AI Agent/Claude Code CLI build prompt (ε-CIS).md` | `72225c67daca583cd7401c2b00ed0c1051e6f9e688124900bf104dcc778f71e4` |
 
   A test keeps the committed files at these hashes.

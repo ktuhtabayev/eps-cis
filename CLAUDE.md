@@ -22,8 +22,9 @@ Non-negotiables (details in docs/DECISIONS.md):
   (`eps-cis article` → `exports/article/`, with `numbers.json`); generated files are never edited
   by hand; anything that would change a published number is asked of the author first.
 - Specification = `resources/Experiments/ε-CIS algorithm Penguins (6, 6) - Opus 5.5.xlsx`;
-  `eps-cis validate` must reproduce every computed sheet (tolerance 1e-9). There is no
-  step-by-step guide yet: `tests/golden/test_guide.py` waits for it (skipped with a reason).
+  `eps-cis validate` must reproduce every computed sheet (tolerance 1e-9). The step-by-step guide
+  (`resources/Interpretation/…docx`) is the second oracle: its worked example (7 objects, the
+  literal reading, the eight readings A B C and T = 2) is `tests/golden/test_guide.py`.
 - Default = the literal reading (A = B = C = T = 1), k = 10, min–max over the objects run,
   `distance.metric: auto` — Zhuravlev on heterogeneous data, Euclidean on quantitative data (the
   statement's choice), Hamming on nominal data. The open points A, B, C, T are switches; every

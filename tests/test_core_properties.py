@@ -1,4 +1,4 @@
-"""Property-based tests of the invariants of ε-CIS (there is no step-by-step guide yet, ADR-001).
+"""Property-based tests of the invariants of ε-CIS on random samples (ADR-001).
 
 For random samples and every reading: Sᵢ ∈ L; every iteration removes or blocks Sᵢ; at most m
 iterations; every object of D with r > 0 has g ≥ 2 before every iteration; R ∩ D = ∅ and

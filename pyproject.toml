@@ -100,7 +100,7 @@ filterwarnings = [
 ]
 qt_api = "pyside6"
 markers = [
-  "golden: acceptance tests against the ε-CIS workbook (and the step-by-step guide, once it exists)",
+  "golden: acceptance tests against the ε-CIS workbook and the step-by-step guide",
   "slow: long-running tests (all 333 objects, the k sweep, every dataset of the folder)",
   "gui: tests that need a Qt application",
 ]

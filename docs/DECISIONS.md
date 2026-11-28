@@ -198,7 +198,11 @@ files, copy only the recommended pair»).*
 - **Formats.** Extended `.csv`/`.dat` (the author's lab format), CSV and Excel tables, the
   workbook's *Dataset* sheet and Parquet. The writer reproduces the author's `.csv` (CRLF, padded
   header, integral values without a point, trailing empty cell in the type row) and `.dat`
-  conventions byte for byte; a test rewrites every file of the folder.
+  conventions byte for byte; a test rewrites every file of the folder. The author's `.dat` files
+  come in two dialects: the current one (LF, every value as a decimal, `193.0`) and an earlier one
+  (CRLF, integral values without a point, `193`) used by German and Heart Disease. The reader
+  accepts both, the checks compare each file with its own dialect, and every file the package
+  writes (R, D, folds) uses the current one.
 - **Built in.** The package carries copies of the folder's `.csv` files and the default dataset, so
   the executable works without the project.
 

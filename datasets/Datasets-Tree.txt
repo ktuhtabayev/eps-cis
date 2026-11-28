@@ -1,0 +1,180 @@
+|
+|   * alomatlar soniga sinf ustuni kirmaydi (fayl nomidagi 2-son bilan bir xil).
+|   * yangilangan: 28.11.2026.
+|   * papkalar: Quantitative/ (faqat miqdoriy), Heterogeneous/ (aralash) - fayldagi alomat
+|     turlari bo'yicha; har bir oiladan faqat tavsiya etilgan .csv/.dat juftligi olingan.
+|   * regressiya: maqsadli alomat (target) - fayldagi miqdoriy alomat (1 dan boshlab
+|     raqamlangan); u alomat sifatida ishlatilmaydi va masshtablanmaydi; sinf ustuni
+|     nominal alomat sifatida qo'shiladi (class_as_feature: true).
+|   * metrika dataset turiga qarab tanlanadi (auto) - maqsadli alomat olib tashlanib, sinf
+|     qo'shilgandan keyin: miqdoriy - euclidean, nominal - hamming, aralash - zhuravlev.
+|   * default.csv/.dat: Penguins (6, 6, 3) - Penguins (333, 6, 3) faylining 134, 135, 223,
+|     242, 260, 322-obyektlari (qatorlari o'zgarishsiz); maqsadli alomat: 5 - body_mass_g.
+|
+###############################
+#                             #
+#       FAQAT MIQDORIY:       #
+#       (Quantitative/)       #
+#                             #
+###############################
+|
+|- auto_mpg_origin --|
+                     |- obyektlar soni: 392 ta
+                     |- alomatlar soni: 7 ta
+                        - miqdoriy: 7 ta
+                        - nominal : 0 ta
+                        - sinflar : 3 ta
+                     |- maqsadli alomat: 1 - mpg (yoqilg'i sarfi, mil/gallon)
+                     (Quantitative/Auto-MPG-Origin/Auto-MPG-Origin (392, 7, 3))
+|
+|---- cats ----------|
+                     |- obyektlar soni: 144 ta
+                     |- alomatlar soni: 2 ta
+                        - miqdoriy: 2 ta
+                        - nominal : 0 ta
+                        - sinflar : 2 ta
+                     |- maqsadli alomat: 2 - Hwt (yurak og'irligi, g)
+                     (takrorsiz versiyasi (133 ta) olinmadi)
+                     (Quantitative/Cats/Cats (144, 2, 2))
+|
+|- college_private --|
+                     |- obyektlar soni: 777 ta
+                     |- alomatlar soni: 17 ta
+                        - miqdoriy: 17 ta
+                        - nominal : 0 ta
+                        - sinflar : 2 ta
+                     |- maqsadli alomat: 8 - Outstate (shtatdan tashqari talabalar uchun o'qish narxi, $)
+                     (Quantitative/College-Private/College-Private (777, 17, 2))
+|
+|---- glass ---------|
+                     |- obyektlar soni: 214 ta
+                     |- alomatlar soni: 9 ta
+                        - miqdoriy: 9 ta
+                        - nominal : 0 ta
+                        - sinflar : 6 ta
+                     |- maqsadli alomat: 1 - RI (sindirish ko'rsatkichi)
+                     (takrorsiz versiyasi (213 ta) olinmadi)
+                     (Quantitative/Glass/Glass (214, 9, 6))
+|
+###############################
+#                             #
+#           ARALASH:          #
+#       (Heterogeneous/)      #
+#                             #
+###############################
+|
+|---- penguins ------|
+                     |- obyektlar soni: 333 ta
+                     |- alomatlar soni: 6 ta
+                        - miqdoriy: 4 ta
+                        - nominal : 2 ta
+                        - sinflar : 3 ta
+                     |- maqsadli alomat: 5 - body_mass_g (tana vazni, g)
+                     (default.csv/.dat shu fayldan olingan)
+                     (Heterogeneous/Penguins/Penguins (333, 6, 3))
+|
+|---- arrhythmia ----|
+                     |- obyektlar soni: 420 ta
+                     |- alomatlar soni: 258 ta
+                        - miqdoriy: 197 ta
+                        - nominal : 61 ta
+                        - sinflar : 12 ta
+                     |- maqsadli alomat: 7 - Q-T interval (ms)
+                     (Heterogeneous/Arrhythmia/Arrhythmia (420, 258, 12))
+|
+|---- automobile ----|
+                     |- obyektlar soni: 159 ta
+                     |- alomatlar soni: 24 ta
+                        - miqdoriy: 15 ta
+                        - nominal : 9 ta
+                        - sinflar : 6 ta
+                     |- maqsadli alomat: 24 - price (narx, $)
+                     (Heterogeneous/Automobile/Automobile (159, 24, 6))
+|
+|- contraceptive_method -|
+                         |- obyektlar soni: 1425 ta
+                         |- alomatlar soni: 9 ta
+                            - miqdoriy: 2 ta
+                            - nominal : 7 ta
+                            - sinflar : 3 ta
+                         |- maqsadli alomat: 4 - Number_of_children_ever_born (bolalar soni)
+                         (takrorsiz versiyasi; 1473 ta obyektli versiyasi olinmadi)
+                         (Heterogeneous/Contraceptive-Method/Contraceptive-Method (1425, 9, 3))
+|
+|---- credit_data ---|
+                     |- obyektlar soni: 4037 ta
+                     |- alomatlar soni: 13 ta
+                        - miqdoriy: 9 ta
+                        - nominal : 4 ta
+                        - sinflar : 2 ta
+                     |- maqsadli alomat: 12 - Amount (kredit miqdori)
+                     (takrorsiz versiyasi; 4039 ta obyektli versiyasi olinmadi)
+                     (Heterogeneous/Credit-Data/Credit-Data (4037, 13, 2))
+|
+|---- german --------|
+                     |- obyektlar soni: 1000 ta
+                     |- alomatlar soni: 20 ta
+                        - miqdoriy: 7 ta
+                        - nominal : 13 ta
+                        - sinflar : 2 ta
+                     |- maqsadli alomat: 5 - Kredit miqdori (DM)
+                     (Heterogeneous/German/German (1000, 20, 2))
+|
+|---- hall_of_fame --|
+                     |- obyektlar soni: 1320 ta
+                     |- alomatlar soni: 16 ta
+                        - miqdoriy: 15 ta
+                        - nominal : 1 ta
+                        - sinflar : 3 ta
+                     |- maqsadli alomat: 4 - Runs
+                     (Heterogeneous/Hall-of-Fame/Hall-of-Fame (1320, 16, 3))
+|
+|-- heart_disease ---|
+                     |- obyektlar soni: 270 ta
+                     |- alomatlar soni: 13 ta
+                        - miqdoriy: 6 ta
+                        - nominal : 7 ta
+                        - sinflar : 2 ta
+                     |- maqsadli alomat: 8 - thalach (maksimal yurak urish tezligi)
+                     (1025 va 10 ta obyektli versiyalari olinmadi)
+                     (Heterogeneous/Heart-Disease/Heart Disease (270, 13, 2))
+|
+|- heart_disease_hungarian -|
+                            |- obyektlar soni: 261 ta
+                            |- alomatlar soni: 10 ta
+                               - miqdoriy: 5 ta
+                               - nominal : 5 ta
+                               - sinflar : 2 ta
+                            |- maqsadli alomat: 8 - thalach (maksimal yurak urish tezligi)
+                            (Heterogeneous/Heart-Disease-Hungarian/Heart-Disease-Hungarian (261, 10, 2))
+|
+|- irish_education --|
+                     |- obyektlar soni: 438 ta
+                     |- alomatlar soni: 5 ta
+                        - miqdoriy: 2 ta
+                        - nominal : 3 ta
+                        - sinflar : 3 ta
+                     |- maqsadli alomat: 2 - DVRT (og'zaki fikrlash testi bali)
+                     (takrorsiz versiyasi; 468 ta obyektli versiyasi olinmadi)
+                     (Heterogeneous/Irish-Education/Irish-Education (438, 5, 3))
+|
+|---- scat ----------|
+                     |- obyektlar soni: 91 ta
+                     |- alomatlar soni: 17 ta
+                        - miqdoriy: 11 ta
+                        - nominal : 6 ta
+                        - sinflar : 3 ta
+                     |- maqsadli alomat: 11 - Mass (massa, g)
+                     (Heterogeneous/Scat/Scat (91, 17, 3))
+|
+|- south_african_heart -|
+                        |- obyektlar soni: 462 ta
+                        |- alomatlar soni: 9 ta
+                           - miqdoriy: 8 ta
+                           - nominal : 1 ta
+                           - sinflar : 2 ta
+                        |- maqsadli alomat: 1 - sbp (sistolik qon bosimi)
+                        (Heterogeneous/South-African-Heart/South-African-Heart (462, 9, 2))
+|
+|
+|

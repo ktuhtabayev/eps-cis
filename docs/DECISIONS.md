@@ -24,7 +24,11 @@ Status values: *accepted*, *proposed* (waiting for the author), *superseded by A
   *Parameters*, *Dataset*, *Normalized Dataset*, *Zhuravlev Distances*, *Sorted Neighbors*,
   *ε-CIS Characteristics*, *Hyperspheres (Step 1)*, *Priority Queue*, *ε-CIS Iterations*,
   *Hyperspheres (Iterations)*, *ε-CIS Trace*, *Case Checklist*, *Output (R and D)*, *Charts*,
-  *Readings (Switches)*, *Full Dataset Run (333)*, *Validation* and *Hypersphere Data*.
+  *Readings (Switches)*, *Full Dataset Run (333)*, *Validation* and *Hypersphere Data*. Every
+  sheet is rebuilt cell by cell at the workbook's own coordinates, with its own text and rounding,
+  and the comparison is complete: a formula cell the package does not rebuild is itself a failed
+  check. **11,474 checks on 20 sheets, all passing** (2026-11-28); with the reading 1211 instead
+  of the workbook's, hundreds of them fail, so the comparison is not lenient.
 - Two sheets are compared only in part. *Object Selection* records a random search over the 333
   objects; the search cannot be recomputed, so only its live table of the chosen objects is
   checked. *Hypersphere Data* and columns J–M of *Charts* hold `#N/A` on purpose (it hides a chart
@@ -315,6 +319,26 @@ Reported, not "fixed" — the defaults follow the text:
 - |L| = 0 cannot happen: ρ(Sᵢ, Sᵢ) = 0 < r(Sᵢ) and g(Sᵢ) ≥ 2, so Sᵢ ∈ L.
 - The note of Step 2 says the negative r are assigned «на шаге 4»; the blocking is done in Step 5б.
 - The names of R and D (ADR-005): the article must state which set is the training sample.
+
+## ADR-022 — Hyperspheres: the geometry of Steps 1–5
+
+*Accepted, 2026-11-28.*
+
+- `eps_cis.core.hyperspheres` computes the sheets *Hyperspheres (Step 1)*, *Hyperspheres
+  (Iterations)* and *Hypersphere Data* for any m: what every sphere (Sᵢ, r(Sᵢ)) holds (ε-neighbours
+  and ε-far objects strictly inside and on it), whose spheres hold Sⱼ (the potential L of its
+  turn), the radial diagram of every object, the neighbourhood strips in Step 2 order, the
+  ε-windows [y − ε, y + ε] and every iteration as the spheres of D around Sᵢ.
+- The radial diagrams place the neighbours at their true distance ρ/ρ_max, in the centre's
+  neighbour order clockwise from the top at equal angles 2π/(m − 1); only the distance to the
+  centre carries meaning. The iteration diagrams put Sᵢ at the origin and every Sⱼ at distance
+  ρ(Sⱼ, Sᵢ) at the angle of its index (2π/m), with a circle of radius |r(Sⱼ)|, scaled by the
+  largest ρ + |r| over D; a circle is drawn for r > 0 or a blocked r < 0, a point for every object.
+- The workbook's own rules are kept: the Step 1 column view and the count of ε-far objects use the
+  strict "<" whatever reading C is (they describe the spheres, not L); an ε-close object at ρ = r
+  carries the label "= r".
+- Everything is validated cell by cell: 120 + 331 + 7,525 checks, `#N/A` cells compared as
+  "point absent". Other readings or another k fail these sheets.
 
 ## ADR-023 — The 2-D map: classical MDS oriented by the target
 

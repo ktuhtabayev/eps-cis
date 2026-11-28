@@ -1,0 +1,64 @@
+"""The preset and the readings that differ from the literal text (ADR-004).
+
+``literal`` (the only preset)
+    The literal reading of the problem statement on the workbook's settings: k = 10,
+    A = B = C = T = 1; reproduces the ε-CIS workbook.
+"""
+
+from __future__ import annotations
+
+from dataclasses import dataclass
+from enum import StrEnum
+
+from eps_cis.config.models import EpsCISConfig, ExperimentConfig, ReadingsConfig
+from eps_cis.core.characteristics import DEFAULT_K
+from eps_cis.core.readings import LETTERS, LITERAL
+
+
+class PresetName(StrEnum):
+    """Names of the built-in presets."""
+
+    LITERAL = "literal"
+
+
+def preset(name: PresetName | str = PresetName.LITERAL) -> ExperimentConfig:
+    """The configuration of a named preset."""
+    chosen = PresetName(name)
+    return ExperimentConfig(
+        name=f"eps-cis-{chosen.value}",
+        eps_cis=EpsCISConfig(k=DEFAULT_K, readings=ReadingsConfig.from_readings(LITERAL)),
+    )
+
+
+def matching_preset(config: ExperimentConfig) -> PresetName | None:
+    """The preset whose readings ``config`` uses (``literal``), else ``None`` (custom)."""
+    return PresetName.LITERAL if config.readings == LITERAL else None
+
+
+@dataclass(frozen=True)
+class ReadingNote:
+    """A switch that departs from the literal text."""
+
+    switch: str
+    """``A``, ``B``, ``C`` or ``T``."""
+    statement: str
+    """What the configuration does instead."""
+
+
+STATEMENTS = {
+    "A": "ε = (max y − min y)/k instead of (min y + max y)/k (A = 2)",
+    "B": "blocked objects keep covering with |r| in Step 4 (B = 2)",
+    "C": "Step 4 uses ρ(Sⱼ, Sᵢ) ≤ r(Sⱼ): the sphere's boundary counts (C = 2)",
+    "T": "equal r in Step 2: the larger index first (T = 2)",
+}
+"""What every non-literal switch does."""
+
+
+def reading_notes(config: ExperimentConfig) -> tuple[ReadingNote, ...]:
+    """The switches of ``config`` that depart from the literal text (flagged ⚠ everywhere)."""
+    code = config.readings.code
+    return tuple(
+        ReadingNote(letter, STATEMENTS[letter])
+        for letter, digit in zip(LETTERS, code, strict=True)
+        if digit != "1"
+    )

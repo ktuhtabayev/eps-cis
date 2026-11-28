@@ -98,7 +98,7 @@ first occurs.
 
 ## Invariants
 
-There is no step-by-step guide yet, so property-based tests check, for random samples and every
-reading: Sᵢ ∈ L (|L| = 0 never happens); every iteration removes or blocks Sᵢ; at most m
+Beyond the two worked examples (the workbook's six objects and the guide's seven,
+[Validation](validation.md)), property-based tests check, for random samples and every reading: Sᵢ ∈ L (|L| = 0 never happens); every iteration removes or blocks Sᵢ; at most m
 iterations; every object of D with r > 0 has g ≥ 2 before each iteration (so the condition
 g(Sⱼ) > 1 never decides anything); R ∩ D = ∅ and R ∪ D = E₀.

@@ -27,7 +27,8 @@ portable executable.
   cross-validated, against random subsets and the baselines), dataset summaries (ADR-018, ADR-019,
   ADR-028).
 - **Validation**: `eps-cis validate` rebuilds every computed sheet of the workbook — 11,474 checks
-  on 20 sheets, all passing, complete coverage of the formula cells (ADR-001).
+  on 20 sheets, all passing, complete coverage of the formula cells — and the worked example of
+  the step-by-step guide is a golden test, reproduced exactly (ADR-001).
 - **Exports**: CSV, JSON, Markdown, LaTeX, Excel laid out like the workbook, figures (PNG, SVG,
   PDF, GIF), an HTML report, R and D as datasets (ADR-020, ADR-021).
 - **The article's material**: `eps-cis article` writes 12 tables, 8 figures and `numbers.json`

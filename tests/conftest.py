@@ -5,6 +5,12 @@ from __future__ import annotations
 import os
 from pathlib import Path
 
+import pytest
+
+from eps_cis.core.algorithm import EpsCISResult, run_eps_cis
+from eps_cis.core.distances import Distances, compute_distances
+from eps_cis.data import Dataset, load_builtin, resolve_dataset
+
 # GUI tests draw into memory: no window appears and no display is needed (set before Qt loads)
 os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
 
@@ -15,3 +21,27 @@ WORKBOOK = ROOT / "resources" / "Experiments" / "ε-CIS algorithm Penguins (6, 6
 """The ε-CIS workbook: the specification and its golden values."""
 SOURCE_ROWS = (134, 135, 223, 242, 260, 322)
 """The source rows (objects of Penguins (333, 6, 3)) of the workbook's S₁ … S₆."""
+
+
+@pytest.fixture(scope="session")
+def default_dataset() -> Dataset:
+    """Penguins (6, 6, 3) — ``datasets/default.dat``, the workbook's six objects."""
+    return resolve_dataset("default", start=ROOT)
+
+
+@pytest.fixture(scope="session")
+def default_distances(default_dataset: Dataset) -> Distances:
+    """Step 0 of the default dataset (min–max, the Zhuravlev metric)."""
+    return compute_distances(default_dataset.X, default_dataset.quantitative)
+
+
+@pytest.fixture(scope="session")
+def default_run(default_distances: Distances, default_dataset: Dataset) -> EpsCISResult:
+    """ε-CIS on the workbook's six objects: k = 10, the literal reading."""
+    return run_eps_cis(default_distances.matrix, default_dataset.y)
+
+
+@pytest.fixture(scope="session")
+def penguins333() -> Dataset:
+    """Penguins (333, 6, 3), the full version (built-in copy)."""
+    return load_builtin("penguins-333")

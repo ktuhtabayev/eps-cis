@@ -59,3 +59,26 @@ def test_logging(tmp_path: Path):
     assert record["m"] == 6
     assert record["message"] == "hello"
     assert len([h for h in logger.handlers if getattr(h, "_eps_cis_handler", False)]) == 1
+
+
+def test_the_core_performs_no_io():
+    import ast
+
+    allowed = {"__future__", "collections", "dataclasses", "decimal", "enum", "functools"}
+    allowed |= {"importlib", "itertools", "logging", "math", "numbers", "numpy", "pydantic"}
+    allowed |= {"types", "typing", "eps_cis"}
+    core = Path(eps_cis.__file__).parent / "core"
+    for path in core.glob("*.py"):
+        tree = ast.parse(path.read_text(encoding="utf-8"))
+        for node in ast.walk(tree):
+            if isinstance(node, ast.Import):
+                names = [alias.name for alias in node.names]
+            elif isinstance(node, ast.ImportFrom):
+                names = [node.module or ""]
+            else:
+                continue
+            for name in names:
+                assert name.split(".")[0] in allowed, (path.name, name)
+                assert name in ("eps_cis.errors", "eps_cis") or not name.startswith(
+                    ("eps_cis.data", "eps_cis.services", "eps_cis.gui", "eps_cis.export")
+                ), name

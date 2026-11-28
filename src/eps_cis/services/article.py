@@ -23,6 +23,7 @@ from __future__ import annotations
 
 import math
 import platform
+import shutil
 from collections.abc import Callable, Sequence
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -159,9 +160,12 @@ def _write_figure(
     caption: str,
     produced_by: str,
     make: Callable[[float], Figure],
+    *,
+    layouts: tuple[str, ...] = ("one-column", "two-column"),
 ) -> None:
     files = []
-    for folder, width in (("one-column", ONE_COLUMN), ("two-column", TWO_COLUMN)):
+    widths = {"one-column": ONE_COLUMN, "two-column": TWO_COLUMN}
+    for folder, width in ((name, widths[name]) for name in layouts):
         fig = make(width)
         for suffix in (".pdf", ".svg", ".png"):
             path = material.folder / "figures" / folder / f"{key}{suffix}"
@@ -404,6 +408,10 @@ class ArticleSettings:
     """Only these dataset ids (all of the folder when empty)."""
 
 
+GENERATED = ("tables", "figures", "numbers.json", "README.md")
+"""The files and folders of the article's folder that ``build_article`` owns and rewrites."""
+
+
 def build_article(
     folder: Path = ARTICLE_DIR,
     *,
@@ -416,6 +424,12 @@ def build_article(
     say = progress or (lambda _: None)
     material = Material(folder)
     folder.mkdir(parents=True, exist_ok=True)
+    for managed in GENERATED:  # what an earlier run wrote and this one may no longer write
+        target = folder / managed
+        if target.is_dir():
+            shutil.rmtree(target)
+        else:
+            target.unlink(missing_ok=True)
     configs = project_configs()
     base = configs["default.yaml"]
     material.add("config_hash.default", config_hash(base))
@@ -495,6 +509,8 @@ def build_article(
                     material.add(
                         f"evaluation.{entry.id}.{key}.{name}.{measure}", score.as_dict()[measure]
                     )
+            for name, size in part.sizes.items():  # the training sample (the folds' mean)
+                material.add(f"evaluation.{entry.id}.{key}.size.{name}", size)
             for name, comparison in part.random.items():
                 for measure in MEASURES:
                     material.add(
@@ -559,6 +575,7 @@ def build_article(
             "|R| / m against k on every dataset (both ε formulas)",
             "k_sweep on every dataset",
             lambda width: sweep_grid(sweeps, width=width),
+            layouts=("two-column",),  # sixteen panels need the full width (figure*)
         )
     if evaluations:
         tables = evaluation_tables(evaluations)
@@ -585,13 +602,14 @@ def build_article(
         _write_figure(
             material,
             "F08-evaluation",
-            "Cross-validated MAE of R, D, the baselines and random subsets relative to E₀",
+            "Cross-validated MAE of R, D, the baselines and random subsets relative to E₀"
+            " (log scale)",
             settings_text,
             lambda width: figure(
                 FigureSpec("f", lambda ax, k: draw_evaluation(ax, evaluations, k)),
                 "publication",
                 width=width,
-                height=max(2.5, 0.28 * len(evaluations) + 1.2),
+                height=max(2.5, 0.3 * len(evaluations) + 1.4),
             ),
         )
     material.add("seed", chosen.evaluation.seed)
@@ -622,6 +640,18 @@ def _write_numbers(material: Material) -> None:
     (material.folder / "numbers.json").write_text(dumps_json(data), encoding="utf-8", newline="\n")
 
 
+def _cell(text: str) -> str:
+    """Text for a Markdown table cell: its pipes escaped."""
+    return text.replace("|", "\\|")
+
+
+def _row(artefact: Artefact, files: str) -> str:
+    """An artefact's row of the README's tables."""
+    return (
+        f"| {artefact.key} | {_cell(artefact.caption)} | {_cell(artefact.produced_by)} | {files} |"
+    )
+
+
 def _write_readme(material: Material) -> None:
     lines = [
         "# The article's material",
@@ -635,21 +665,18 @@ def _write_readme(material: Material) -> None:
         "| Key | Caption | Produced by | Files |",
         "|---|---|---|---|",
     ]
-    for artefact in material.artefacts:
+    ordered = sorted(material.artefacts, key=lambda a: a.key)
+    for artefact in ordered:
         if artefact.kind == "table":
             files = ", ".join(f"`{f}`" for f in artefact.files)
-            lines.append(
-                f"| {artefact.key} | {artefact.caption} | {artefact.produced_by} | {files} |"
-            )
+            lines.append(_row(artefact, files))
     lines += ["", "## Figures", "", "| Key | Caption | Produced by | Files |", "|---|---|---|---|"]
-    for artefact in material.artefacts:
+    for artefact in ordered:
         if artefact.kind == "figure":
             stems = sorted({f.rsplit("/", 1)[0] for f in artefact.files})
             where = ", ".join(f"`{s}/`" for s in stems)
             files = f"PDF, SVG, PNG ({DPI} dpi) in {where}"
-            lines.append(
-                f"| {artefact.key} | {artefact.caption} | {artefact.produced_by} | {files} |"
-            )
+            lines.append(_row(artefact, files))
     (material.folder / "README.md").write_text(
         "\n".join(lines) + "\n", encoding="utf-8", newline="\n"
     )

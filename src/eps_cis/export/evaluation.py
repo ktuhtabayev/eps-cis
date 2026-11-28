@@ -9,9 +9,13 @@ one sheet.
 from __future__ import annotations
 
 from collections.abc import Sequence
+from pathlib import Path
 
 from eps_cis.core.regression import MEASURES
+from eps_cis.export.excel import write_workbook
+from eps_cis.export.figures import FigureSpec, draw_evaluation, figure, save
 from eps_cis.export.tables import Cell, Table
+from eps_cis.export.text import table_csv, table_latex, table_markdown
 from eps_cis.notation import DASH
 from eps_cis.services.evaluation import Evaluation
 
@@ -81,3 +85,41 @@ def evaluation_tables(evaluations: Sequence[Evaluation]) -> list[Table]:
     if any(evaluation.cross is not None for evaluation in evaluations):
         tables.append(evaluation_table(evaluations, "cross-validated"))
     return tables
+
+
+def evaluation_figure_spec(
+    evaluations: Sequence[Evaluation], part: str = "cross-validated", measure: str = "MAE"
+) -> FigureSpec:
+    """The figure of the evaluation: R, D, the baselines and the random subsets against E₀."""
+    return FigureSpec(
+        "evaluation",
+        lambda ax, kind: draw_evaluation(ax, evaluations, kind, part=part, measure=measure),
+        height=max(3.0, 0.4 * len(evaluations) + 1.5),
+    )
+
+
+def write_evaluation(evaluations: Sequence[Evaluation], folder: Path) -> list[Path]:
+    """Write the evaluation's tables (CSV, Markdown, LaTeX, Excel) and its figure into ``folder``.
+
+    What ``eps-cis evaluate -o`` and the desktop application's *Save tables…* write; the figure
+    shows the cross-validated part when there is one.
+    """
+    folder.mkdir(parents=True, exist_ok=True)
+    tables = evaluation_tables(evaluations)
+    written: list[Path] = []
+    for table in tables:
+        for suffix, text in (
+            ("csv", table_csv(table)),
+            ("md", table_markdown(table)),
+            ("tex", table_latex(table)),
+        ):
+            path = folder / f"{table.key}.{suffix}"
+            path.write_text(text, encoding="utf-8", newline="\n")
+            written.append(path)
+    written.append(
+        write_workbook(tables, folder / "evaluation.xlsx", title="R and D as training samples")
+    )
+    part = "cross-validated" if evaluations and evaluations[0].cross is not None else "in-sample"
+    spec = evaluation_figure_spec(evaluations, part)
+    written.append(save(figure(spec), folder / "evaluation.png"))
+    return written

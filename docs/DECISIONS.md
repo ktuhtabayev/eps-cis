@@ -351,6 +351,25 @@ Reported, not "fixed" — the defaults follow the text:
   ε ≤ 0 is reported as undefined, not skipped.
 - Every run of an analysis uses min–max over the objects run, as the workbook does.
 
+## ADR-024 — The command line
+
+*Accepted, 2026-11-28.*
+
+- `eps-cis` (typer; also `python -m eps_cis`) is a thin layer over the services: it parses
+  options, calls the same runner, analyses, validation and exporters as the desktop application
+  and prints the same tables (ADR-020), so the console, the exports and the GUI cannot disagree.
+- Commands follow the workbook and the article: `run` (ε, Step 1, the iterations, R and D, the
+  cases; `--save`, `--export`), `spheres` (Steps 1–5 as spheres), `readings` (the 16 readings),
+  `sweep` (the k sweep), `evaluate` (R and D as training samples, one dataset, several or
+  `--every-dataset`), `validate` (every computed sheet), `article` (ADR-029); `runs` and `export`
+  repeat saved run folders; `data`, `config` and `plugins` inspect the inputs; `gui` starts the
+  desktop application. A reading is the code of A, B, C, T (`-r 1211`); k is `-k`.
+- Exit codes: 0 success, 1 a failed check (validation, the dataset folder, a run folder that no
+  longer repeats), 2 a usage error (an unknown dataset, an invalid configuration, k < 2, ε ≤ 0).
+  Errors are one line on stderr.
+- Output is UTF-8 on every Windows code page (S₁, ρ, ε, ∅, ⚠); colours (ADR-021) only on a
+  terminal and never with `NO_COLOR`; every non-literal reading is flagged with ⚠.
+
 ## ADR-028 — R and D as training samples: the evaluation
 
 *Accepted, 2026-11-28.*

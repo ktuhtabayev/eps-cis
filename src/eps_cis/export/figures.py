@@ -25,8 +25,10 @@ import matplotlib.pyplot as plt
 import numpy as np
 from matplotlib.axes import Axes
 from matplotlib.figure import Figure
+from matplotlib.layout_engine import ConstrainedLayoutEngine
 from matplotlib.lines import Line2D
 from matplotlib.patches import Circle
+from matplotlib.ticker import FixedLocator, FuncFormatter, NullLocator
 
 from eps_cis.core.hyperspheres import (
     epsilon_windows,
@@ -398,6 +400,32 @@ def draw_sweep(ax: Axes, sweep: Sweep, kind: Style = "report", *, share: bool = 
     _title(ax, f"The k sweep · {sweep.dataset}", kind)
 
 
+RATIO_TICKS = (0.5, 0.67, 0.8, 1.0, 1.25, 1.5, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0)
+"""Tick values of a ratio axis (log scale)."""
+
+
+def _ratio_axis(ax: Axes, values: Sequence[float]) -> None:
+    """A log-scaled axis of ratios with plain ticks around the values."""
+    finite = [v for v in values if np.isfinite(v) and v > 0]
+    lo, hi = (min(finite), max(finite)) if finite else (1.0, 1.0)
+    lo, hi = min(lo, 1.0) / 1.08, max(hi, 1.0) * 1.08
+    ax.set_xscale("log")
+    ax.set_xlim(lo, hi)
+    gap = np.log(hi / lo) / 7  # at most about seven ticks, never crowded
+    ticks: list[float] = []
+    for value in sorted(RATIO_TICKS, key=lambda v: (v != 1.0, v)):  # 1 first: always shown
+        if lo <= value <= hi and all(abs(np.log(value / kept)) >= gap for kept in ticks):
+            ticks.append(value)
+    ax.xaxis.set_major_locator(FixedLocator(sorted(ticks)))
+    ax.xaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:g}"))
+    ax.xaxis.set_minor_locator(NullLocator())
+
+
+def _short(name: str) -> str:
+    """A dataset's name without its shape: 'Penguins (333, 6, 3)' → 'Penguins'."""
+    return name.split(" (", 1)[0]
+
+
 def draw_evaluation(
     ax: Axes,
     evaluations: Sequence[Evaluation],
@@ -406,16 +434,23 @@ def draw_evaluation(
     part: str = "cross-validated",
     measure: str = "MAE",
 ) -> None:
-    """Every dataset: the measure of R, D, the baselines and the random draws, relative to E₀."""
+    """Every dataset: the measure of R, D, the baselines and the random draws, relative to E₀.
+
+    One row per dataset on a log axis of the ratio to E₀ (1 = as good as all objects): R and D
+    with the 5–95 % band of random subsets of their sizes, and the baselines as one series — a
+    tick per method on the line of their range (their names are in the evaluation's tables).
+    """
     if measure not in MEASURES:
         raise ValueError(f"unknown measure {measure!r}")
-    names = [e.dataset for e in evaluations]
+    names = [_short(e.dataset) if kind == "publication" else e.dataset for e in evaluations]
+    shown: list[float] = []
+    baselines = bool(evaluations and evaluations[0].settings.baselines)
     for row, evaluation in enumerate(evaluations):
         found = dict(evaluation.parts).get(part)
         if found is None:
             continue
         base = found.samples["E₀"].as_dict()[measure]
-        for offset, name in ((-0.12, "R"), (0.12, "D")):
+        for offset, name in ((-0.18, "R"), (0.18, "D")):
             draws = found.random[name].values(measure) / base
             draws = draws[np.isfinite(draws)]
             if draws.size:
@@ -424,33 +459,55 @@ def draw_evaluation(
                     [lo, hi],
                     [row + offset, row + offset],
                     color=MUTED,
-                    linewidth=3,
+                    linewidth=3.5,
                     solid_capstyle="butt",
+                    zorder=1,
                 )
+                shown += [float(lo), float(hi)]
             value = found.samples[name].as_dict()[measure] / base
             spec = SET_STYLE[name]
             ax.scatter(
-                [value], [row + offset], color=spec["color"], marker=spec["marker"], s=22, zorder=3
+                [value],
+                [row + offset],
+                color=spec["color"],
+                marker=spec["marker"],
+                s=20,
+                zorder=3,
+                edgecolors=SURFACE,
+                linewidths=0.6,
             )
-        for position, name in enumerate(evaluation.settings.baselines):
-            value = found.samples[name].as_dict()[measure] / base
-            ax.scatter([value], [row], color=SERIES[3 + position % 4], marker="D", s=14, zorder=3)
-    ax.axvline(1.0, color=INK_SECONDARY, linewidth=0.8)
+            shown.append(value)
+        values = [
+            found.samples[name].as_dict()[measure] / base
+            for name in evaluation.settings.baselines
+            if name in found.samples
+        ]
+        if values:
+            ax.plot([min(values), max(values)], [row, row], color=INK, linewidth=0.7, zorder=2)
+            ax.scatter(values, [row] * len(values), color=INK, marker="|", s=30, linewidths=0.9)
+            shown += values
+    ax.axvline(1.0, color=INK_SECONDARY, linewidth=0.8, zorder=0)
+    _ratio_axis(ax, shown)
     ax.set_yticks(range(len(names)), names)
-    ax.invert_yaxis()
-    ax.set_xlabel(f"{measure} relative to E₀ ({part})")
+    ax.set_ylim(len(names) - 0.5, -0.5)
+    detail = f"{part}, log scale" if kind == "report" else "log scale"
+    ax.set_xlabel(f"{measure} relative to E₀ ({detail})")
     handles = [
         Line2D([], [], color=R_ACCENT, marker="s", linestyle="", label="R as training sample"),
         Line2D([], [], color=D_ACCENT, marker="o", linestyle="", label="D as training sample"),
-        Line2D([], [], color=MUTED, linewidth=3, label="random subsets, 5–95 %"),
+        Line2D([], [], color=MUTED, linewidth=3.5, label="random subsets of the size, 5–95 %"),
     ]
-    if evaluations and evaluations[0].settings.baselines:
-        handles += [
-            Line2D([], [], color=SERIES[3 + p % 4], marker="D", linestyle="", label=name)
-            for p, name in enumerate(evaluations[0].settings.baselines)
-        ]
-    ax.legend(handles=handles, loc="best", fontsize="small")
-    _title(ax, f"k-NN regression · {measure} relative to all objects", kind)
+    if baselines:
+        count = len(evaluations[0].settings.baselines)
+        handles.append(
+            Line2D([], [], color=INK, marker="|", linewidth=0.7, label=f"{count} baselines")
+        )
+    fig = ax.figure
+    if isinstance(fig, Figure) and isinstance(fig.get_layout_engine(), ConstrainedLayoutEngine):
+        fig.legend(handles=handles, loc="outside upper center", ncol=2, fontsize="small")
+    else:
+        ax.legend(handles=handles, loc="best", fontsize="small")
+    _title(ax, f"{measure} relative to all objects", kind)
 
 
 # ---------------------------------------------------------------------- figures and files
@@ -579,7 +636,8 @@ def sweep_grid(
                     markersize=1.8,
                     linewidth=1.0,
                 )
-            ax.set_title(sweep.dataset, fontsize="small", loc="left")
+            title = sweep.dataset.replace(" (", "\n(", 1)  # the shape on a second line
+            ax.set_title(title, fontsize="small", loc="left")
             ax.set_ylim(-0.02, 1.02)
         for ax in axes.flat[count:]:
             ax.set_visible(False)

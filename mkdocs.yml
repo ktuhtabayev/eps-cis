@@ -1,0 +1,62 @@
+site_name: ε-CIS — ε-Compactness Instance Selection
+site_description: Training-sample selection for regression by compactness radii in the target — library, CLI and desktop GUI
+site_url: https://ktuhtabayev.github.io/eps-cis/
+repo_url: https://github.com/ktuhtabayev/eps-cis
+repo_name: ktuhtabayev/eps-cis
+docs_dir: docs
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+    - search.highlight
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+nav:
+  - Home: index.md
+  - The algorithm: algorithm.md
+  - Visualizations: visualizations.md
+  - Architecture: architecture.md
+  - Configuration: configuration.md
+  - Datasets: datasets.md
+  - Command line: cli.md
+  - Desktop application: gui.md
+  - Validation: validation.md
+  - R and D as training samples: evaluation.md
+  - Exporting: exporting.md
+  - The article: article.md
+  - Extending: extending.md
+  - Decisions: DECISIONS.md
+  - Development: development.md
+  - Changelog: changelog.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.snippets:
+      base_path: ["."]
+      check_paths: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format

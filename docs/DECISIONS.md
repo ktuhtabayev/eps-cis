@@ -302,7 +302,7 @@ history before the tag.
 
 ## ADR-017 — Findings for the article
 
-*Accepted, 2026-11-28 (numbers on the dataset folder: to be added).*
+*Accepted, 2026-11-28. Numbers: `exports/article/numbers.json` (`eps-cis article`).*
 
 Reported, not "fixed" — the defaults follow the text:
 
@@ -319,6 +319,29 @@ Reported, not "fixed" — the defaults follow the text:
 - |L| = 0 cannot happen: ρ(Sᵢ, Sᵢ) = 0 < r(Sᵢ) and g(Sᵢ) ≥ 2, so Sᵢ ∈ L.
 - The note of Step 2 says the negative r are assigned «на шаге 4»; the blocking is done in Step 5б.
 - The names of R and D (ADR-005): the article must state which set is the training sample.
+- **On the dataset folder** (k = 10, literal reading; T06, T08, T12):
+  - |R|/m ranges from 0.009 (Glass) to 0.53 (College-Private);
+  - D ends as the blocked objects plus those with g = 1 — by construction, since Step 6 runs
+    until no object of D has r > 0;
+  - the 16 readings move |R| widely on every dataset, from 95 to 273 on Penguins (333, 6, 3) and
+    from 1,191 to 3,957 on Credit-Data;
+  - on Glass (y from 1.51115 to 1.53393) the literal ε = 0.3045 exceeds the range of y thirteen
+    times, every pair is ε-close and |R| = 2; reading 2111 gives |R| = 63.
+- **As training samples** (1-NN, 10 folds, 100 random draws, seed 0; ADR-028):
+  - cross-validated, R predicts worse than all objects on every dataset, and random subsets of
+    its size do at least as well in at least 99 of 100 draws: R is what ε-CIS removes, not a
+    training sample;
+  - D comes close to all objects (median MAE ratio 1.01; below 1 on 7 of 16 datasets); random
+    subsets of its size do at least as well in at most 10 of 100 draws on 7 datasets, and in at
+    least 93 on 6;
+  - in-sample, D predicts the objects of R worse than all objects predict themselves
+    leave-one-out (median MAE ratio 1.47), and random subsets of D's size predict their
+    complements at least as well in at least 99 of 100 draws on 15 datasets: the objects ε-CIS
+    removes are harder to predict from D than objects removed at random;
+  - the baselines are at least as good as D on most datasets (DiscENN best on 8, RegENN on 5 —
+    mostly by keeping every object).
+  - On Cats, ties at ρ = 0 combined with a file ordered by the target bias 1-NN (the threat to
+    validity in [The article](article.md#threats-to-validity)).
 
 ## ADR-018 — Configuration and run folders
 
@@ -350,50 +373,6 @@ Reported, not "fixed" — the defaults follow the text:
   the iterations for k = 2 … 40 under both ε formulas, the other readings fixed. A k at which
   ε ≤ 0 is reported as undefined, not skipped.
 - Every run of an analysis uses min–max over the objects run, as the workbook does.
-
-## ADR-024 — The command line
-
-*Accepted, 2026-11-28.*
-
-- `eps-cis` (typer; also `python -m eps_cis`) is a thin layer over the services: it parses
-  options, calls the same runner, analyses, validation and exporters as the desktop application
-  and prints the same tables (ADR-020), so the console, the exports and the GUI cannot disagree.
-- Commands follow the workbook and the article: `run` (ε, Step 1, the iterations, R and D, the
-  cases; `--save`, `--export`), `spheres` (Steps 1–5 as spheres), `readings` (the 16 readings),
-  `sweep` (the k sweep), `evaluate` (R and D as training samples, one dataset, several or
-  `--every-dataset`), `validate` (every computed sheet), `article` (ADR-029); `runs` and `export`
-  repeat saved run folders; `data`, `config` and `plugins` inspect the inputs; `gui` starts the
-  desktop application. A reading is the code of A, B, C, T (`-r 1211`); k is `-k`.
-- Exit codes: 0 success, 1 a failed check (validation, the dataset folder, a run folder that no
-  longer repeats), 2 a usage error (an unknown dataset, an invalid configuration, k < 2, ε ≤ 0).
-  Errors are one line on stderr.
-- Output is UTF-8 on every Windows code page (S₁, ρ, ε, ∅, ⚠); colours (ADR-021) only on a
-  terminal and never with `NO_COLOR`; every non-literal reading is flagged with ⚠.
-
-## ADR-028 — R and D as training samples: the evaluation
-
-*Accepted, 2026-11-28.*
-
-The problem statement does not say which of R and D is the training sample nor how it is judged;
-the article needs evidence. The evaluation is an option of the analysis, not of the configuration:
-
-- **The rule.** k-NN regression under the metric of the run: the mean target of the
-  `n_neighbours` nearest training objects (default 1), equal distances to the smaller index, as in
-  Step 2. Measures: MAE, RMSE and R² (R² is undefined, NaN, when the predicted targets are all
-  equal).
-- **In-sample.** ε-CIS on E₀; R predicts D and D predicts R; random subsets of E₀ of the size of R
-  (of D) predict their own complement, 100 draws; E₀ is predicted leave-one-out.
-- **Cross-validated.** K folds (default 10) from a seeded permutation, sizes differing by at most
-  one. For every fold V the other folds T are the sample: Step 0 fitted on T, ε from y of T,
-  ε-CIS on T, V unified with the constants of T. R_T, D_T, random subsets of T of their sizes, and
-  T predict V; predictions are pooled over the folds and the d-th draws of the folds are pooled
-  into one draw. A fold where ε ≤ 0 is reported and left out.
-- **Random ≥ R (D).** The number of draws whose MAE, RMSE or R² is at least as good as that of R
-  (of D).
-- **Randomness.** One seed (default 0); `SeedSequence([seed, stream, …])` gives the in-sample
-  draws (stream 0), the folds (1) and every fold's draws (2, fold), so the number of draws never
-  changes the folds. The exports record the numpy version.
-- **Baselines** (ADR-030) run on the same distances, with the same rule and the same folds.
 
 ## ADR-020 — Exports: one table model, many formats
 
@@ -433,27 +412,6 @@ the article needs evidence. The evaluation is an option of the analysis, not of 
   versus triangle). Orange and sky blue are below 3:1 contrast on white and always carry labels.
   No meaning rests on colour alone: R is a square, D a circle, blocked spheres dotted.
 
-## ADR-029 — Material for the article
-
-*Accepted, 2026-11-28.*
-
-The results feed the Scopus article "Compactness-Radius Training Set Reduction for Regression";
-every number in it must be traceable to a command.
-
-- `eps-cis article` (and `scripts/article_assets.py`) regenerates `exports/article/` from fixed
-  configurations and seeds: the worked example of the six objects step by step (Step 1, the
-  queue, every iteration, R and D), the datasets, the results per dataset, the readings (six
-  objects and every dataset), the k sweep (all 333 penguins and every dataset) and the evaluation
-  (in-sample and cross-validated, with the random draws and the baselines).
-- Tables as LaTeX (booktabs, captions, labels), CSV and Markdown; figures as PDF, SVG and 300 dpi
-  PNG in one publication style (8–9 pt, colour-blind-safe palette, no titles — captions belong to
-  the article), each for a one-column (3.5 in) and a two-column (7.16 in) layout.
-- `numbers.json` holds every number the article quotes, named, with the configuration hashes, the
-  seed and the versions of the package and numpy; `README.md` lists every table and figure with
-  the command and configuration that produced it. Nothing records a date, so CSV, JSON and
-  Markdown are byte-identical from one run to the next (a test checks it). Generated files are
-  never edited by hand, and everything under `exports/article/` obeys ADR-016.
-
 ## ADR-022 — Hyperspheres: the geometry of Steps 1–5
 
 *Accepted, 2026-11-28.*
@@ -490,3 +448,164 @@ coordinates exactly (S₁ at x < 0, y > 0; the heaviest penguin S₅ in the uppe
 map, which makes the maps of different datasets read alike. The map only shows the arrangement:
 every computation uses ρ.
 
+## ADR-024 — The command line
+
+*Accepted, 2026-11-28.*
+
+- `eps-cis` (typer; also `python -m eps_cis`) is a thin layer over the services: it parses
+  options, calls the same runner, analyses, validation and exporters as the desktop application
+  and prints the same tables (ADR-020), so the console, the exports and the GUI cannot disagree.
+- Commands follow the workbook and the article: `run` (ε, Step 1, the iterations, R and D, the
+  cases; `--save`, `--export`), `spheres` (Steps 1–5 as spheres), `readings` (the 16 readings),
+  `sweep` (the k sweep), `evaluate` (R and D as training samples, one dataset, several or
+  `--every-dataset`), `validate` (every computed sheet), `article` (ADR-029); `runs` and `export`
+  repeat saved run folders; `data`, `config` and `plugins` inspect the inputs; `gui` starts the
+  desktop application. A reading is the code of A, B, C, T (`-r 1211`); k is `-k`.
+- Exit codes: 0 success, 1 a failed check (validation, the dataset folder, a run folder that no
+  longer repeats), 2 a usage error (an unknown dataset, an invalid configuration, k < 2, ε ≤ 0).
+  Errors are one line on stderr.
+- Output is UTF-8 on every Windows code page (S₁, ρ, ε, ∅, ⚠); colours (ADR-021) only on a
+  terminal and never with `NO_COLOR`; every non-literal reading is flagged with ⚠.
+
+## ADR-025 — The desktop application
+
+*Accepted, 2026-11-28.*
+
+- **PySide6** (the extra `gui`; `PySide6-Essentials` is enough) with matplotlib's Qt canvas; the
+  package imports Qt only inside `eps_cis.gui`, so the library and the command line run without
+  it, and `eps-cis gui` explains how to install it when it is missing.
+- **The GUI computes nothing.** Every page calls the services and draws the exporters' tables and
+  `draw_*` figures (ADR-020); a choice the page makes for the user — the last column of a table
+  as its target, the reading in the status bar — is passed to the services explicitly, never
+  guessed there.
+- **Seven pages** in the order of the work: Dataset, Configure, Run, Results (every table of the
+  workbook and the hypersphere explorer), Readings, Training samples, Export. A non-literal
+  reading is flagged ⚠ on every page that shows a run.
+- **Long work runs in the background** (a worker thread per task, results delivered on the GUI
+  thread, the thread waited for before it is released); figures are made outside pyplot, so
+  nothing keeps them alive and no worker touches the window system.
+- **Light, dark or the system's theme** and a zoom of 85–175 % change the palette and the fonts,
+  never the meaning of a colour (ADR-021); both are remembered with the window's geometry.
+- **Self-test.** `eps-cis-gui --self-test [REPORT]` drives every page without a user and checks
+  the workbook's R = {S₁, S₃, S₄}; the tests (`-m gui`, offscreen, their own settings file) and
+  the executable's build (ADR-026) run it.
+
+## ADR-026 — The portable executable
+
+*Accepted, 2026-11-28.*
+
+`scripts/build_exe.py` freezes the desktop application with PyInstaller (the extra `release`) into
+a folder (`dist/eps-cis-gui/`, one-folder mode: it starts faster than a one-file executable and
+needs no unpacking) and packs it as `eps-cis-gui-<version>-windows.zip`; nothing is installed.
+Tools and unused extras are excluded; Qt's software OpenGL renderer and its translations other
+than English are removed. The built-in datasets travel inside the package, so the executable works
+on a machine without the project. The Windows version resource (Properties → Details: file and
+product version, description, copyright) is written from the package's version, the
+application's title and `LICENSE`. The script then runs the frozen application's self-test in an
+empty folder — it must give the workbook's R = {S₁, S₃, S₄} and exercise every page and export — and
+fails the build if any check fails; the continuous integration builds it on every push and keeps
+it with the self-test report.
+
+## ADR-027 — Documentation and releases
+
+*Accepted, 2026-11-28.*
+
+- **Documentation.** MkDocs with the Material theme (the extra `docs`); the pages are `docs/*.md`
+  and the changelog is included from `CHANGELOG.md`; `mkdocs build --strict` must pass (every link
+  and anchor resolves). The figures of *Visualizations* are drawn by `scripts/doc_figures.py` and
+  the screenshots of *Desktop application* by `scripts/gui_screenshots.py`, both from the default
+  experiment, and are committed under `docs/images/`. The repository is private until the article
+  is published; the continuous integration publishes the site from `main` only once it is public.
+- **Offline.** The executable carries the site built for reading from disk (`documentation/`
+  beside `eps-cis-gui.exe`, `.html` links, the search index as a script, the system fonts);
+  Help → Documentation opens it, and the self-test fails without it.
+- **Releases.** Semantic Versioning; the version lives in `pyproject.toml`. A release moves the
+  `Unreleased` entries of `CHANGELOG.md` under the version and date, is merged into `main` and is
+  tagged `v<version>` (annotated). A pushed tag makes the continuous integration build the
+  executable of exactly that commit and create the GitHub release with the changelog entry.
+- **0.1.0** (2026-11-28) is the first release: the validated algorithm, the evaluation with the
+  baselines, the article's material, the command line, the desktop application, the executable
+  and this documentation. Nothing is pushed until the author decides.
+
+## ADR-028 — R and D as training samples: the evaluation
+
+*Accepted, 2026-11-28.*
+
+The problem statement does not say which of R and D is the training sample nor how it is judged;
+the article needs evidence. The evaluation is an option of the analysis, not of the configuration:
+
+- **The rule.** k-NN regression under the metric of the run: the mean target of the
+  `n_neighbours` nearest training objects (default 1), equal distances to the smaller index, as in
+  Step 2. Measures: MAE, RMSE and R² (R² is undefined, NaN, when the predicted targets are all
+  equal).
+- **In-sample.** ε-CIS on E₀; R predicts D and D predicts R; random subsets of E₀ of the size of R
+  (of D) predict their own complement, 100 draws; E₀ is predicted leave-one-out.
+- **Cross-validated.** K folds (default 10) from a seeded permutation, sizes differing by at most
+  one. For every fold V the other folds T are the sample: Step 0 fitted on T, ε from y of T,
+  ε-CIS on T, V unified with the constants of T. R_T, D_T, random subsets of T of their sizes, and
+  T predict V; predictions are pooled over the folds and the d-th draws of the folds are pooled
+  into one draw. A fold where ε ≤ 0 is reported and left out.
+- **Random ≥ R (D).** The number of draws whose MAE, RMSE or R² is at least as good as that of R
+  (of D).
+- **Randomness.** One seed (default 0); `SeedSequence([seed, stream, …])` gives the in-sample
+  draws (stream 0), the folds (1) and every fold's draws (2, fold), so the number of draws never
+  changes the folds. The exports record the numpy version.
+- **Baselines** (ADR-030) run on the same distances, with the same rule and the same folds.
+
+## ADR-029 — Material for the article
+
+*Accepted, 2026-11-28.*
+
+The results feed the Scopus article "Compactness-Radius Training Set Reduction for Regression";
+every number in it must be traceable to a command.
+
+- `eps-cis article` (and `scripts/article_assets.py`) regenerates `exports/article/` from fixed
+  configurations and seeds: the worked example of the six objects step by step (Step 1, the
+  queue, every iteration, R and D), the datasets, the results per dataset, the readings (six
+  objects and every dataset), the k sweep (all 333 penguins and every dataset) and the evaluation
+  (in-sample and cross-validated, with the random draws and the baselines).
+- Tables as LaTeX (booktabs, captions, labels), CSV and Markdown; figures as PDF, SVG and 300 dpi
+  PNG in one publication style (8–9 pt, colour-blind-safe palette, no titles — captions belong to
+  the article), each for a one-column (3.5 in) and a two-column (7.16 in) layout.
+- `numbers.json` holds every number the article quotes, named, with the configuration hashes, the
+  seed and the versions of the package and numpy; `README.md` lists every table and figure with
+  the command and configuration that produced it. Nothing records a date, so CSV, JSON and
+  Markdown are byte-identical from one run to the next (a test checks it). Generated files are
+  never edited by hand, and everything under `exports/article/` obeys ADR-016.
+
+## ADR-030 — Baselines: established instance-selection methods for regression
+
+*Accepted, 2026-11-28 (author: RegENN, RegCNN, DiscENN and DROP-RE / DROP-RT).*
+
+The evaluation compares R and D with random subsets; the article also needs the established
+methods. Each was implemented from its publication (the authors' own versions of the papers and
+their published code were read; references verified):
+
+| Name | Method | Reference |
+|---|---|---|
+| `regenn` | RegENN: in dataset order, x is removed at once when \|y − ŷ\| > α·σ, ŷ the mean and σ the sample standard deviation of the targets of its k nearest neighbours in the current set; α = 5 | M. Kordos, M. Blachnik, ICANN 2012, LNCS 7553, 263–270, doi:10.1007/978-3-642-33266-1_33 (Alg. 1) |
+| `regcnn` | RegCNN: P = {x₁}; one pass; x joins P when the k nearest objects of P predict it worse than α·σ (σ over its k nearest neighbours in the sample); α = 0.25 | same paper (Alg. 2) |
+| `discenn` | DiscENN: y in equal-width bins — 1 … 10 bins, the number minimizing the leave-one-out entropy estimate; a bin with one object rules that number out — then Wilson's ENN on the bins (a tied vote keeps) | Á. Arnaiz-González, J. F. Díez-Pastor, J. J. Rodríguez, C. García-Osorio, Expert Systems with Applications 54 (2016) 340–350, doi:10.1016/j.eswa.2015.12.046 |
+| `drop2-re`, `drop3-re`, `drop2-rt`, `drop3-rt` | DROP2/DROP3 with (k + 1)-neighbour lists and associates (removed objects stay associates); RE: remove x when Σ\|y(a) − ŷ without x\| ≤ Σ\|y(a) − ŷ with x\|; RT: remove x when at least as many associates are within α_D·σ without x as with it (α_D = 0.5); RT and DROP3 visit the objects by the distance to their nearest enemy (\|y − y′\| > α_E·σ over its k nearest), furthest first; DROP3 filters with RegENN first | same authors, Neurocomputing 201 (2016) 66–81, doi:10.1016/j.neucom.2016.04.003 (Alg. 2, 4), on D. R. Wilson, T. R. Martinez, Machine Learning 38 (2000) 257–286 |
+
+Choices where the sources leave room (recorded so the article can state them):
+
+- **The model** inside every method is the unweighted k-NN mean with k = 9 (the papers'
+  experiments), on the run's own distances (min–max, the metric of the dataset type), neighbours
+  ordered by (ρ, index); σ is the sample standard deviation (n − 1), and α itself when fewer than
+  two values exist (the authors' code).
+- **RegENN** removes at once and decides on the shrinking set (the 2012 pseudocode, the later
+  papers and the code), not in a batch at the end.
+- **RegCNN** makes one pass from the first object; σ comes from the k nearest neighbours in the
+  whole sample.
+- **DiscENN** uses true equal-width bins of the chosen number (not the discretizer's internal
+  width of range/10); the ENN vote uses the original set.
+- **DROP**: no tolerance in the RE criterion (the paper); ties remove (the paper); the nearest
+  enemy uses α_E·σ over the k nearest neighbours of x (the code, which Table 1 of the paper
+  supports); α_E = 5 for DROP3-RE and 4 for DROP2-RT and DROP3-RT (the paper's values for a k-NN
+  regressor without noise); DROP2-RE is not sorted (the paper); no removal of duplicates
+  beforehand (the paper does not mention it).
+
+Every baseline runs on the training sample of the evaluation — E₀ in-sample, T in every fold —
+and is measured by the same k-NN regression on the same folds and draws (ADR-028). `eps-cis
+evaluate --baselines all` and the article's material include them.

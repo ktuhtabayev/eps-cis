@@ -28,7 +28,7 @@ from matplotlib.figure import Figure
 from matplotlib.layout_engine import ConstrainedLayoutEngine
 from matplotlib.lines import Line2D
 from matplotlib.patches import Circle
-from matplotlib.ticker import FixedLocator, FuncFormatter, NullLocator
+from matplotlib.ticker import FixedLocator, FuncFormatter, MaxNLocator, NullLocator
 
 from eps_cis.core.hyperspheres import (
     epsilon_windows,
@@ -108,6 +108,15 @@ def style(kind: Style = "report") -> Any:
 def _title(ax: Axes, text: str, kind: Style) -> None:
     if kind == "report":
         ax.set_title(text, loc="left", color=INK)
+
+
+def _legend(ax: Axes, handles: Sequence[Any]) -> None:
+    """The legend above the plot, where it covers nothing (inside it, when the layout is fixed)."""
+    fig = ax.figure
+    if isinstance(fig, Figure) and isinstance(fig.get_layout_engine(), ConstrainedLayoutEngine):
+        fig.legend(handles=list(handles), loc="outside upper center", ncol=2, fontsize="small")
+    else:
+        ax.legend(handles=list(handles), loc="best", fontsize="small")
 
 
 def _labels(run: ExperimentResult) -> bool:
@@ -375,12 +384,16 @@ def draw_readings(ax: Axes, runs: Sequence[ReadingRun], kind: Style = "report") 
     selected = [run.result.selected.size for run in runs]
     reduced = [run.result.reduced.size for run in runs]
     x = np.arange(len(runs))
-    ax.bar(x - 0.2, selected, width=0.4, color=R_ACCENT, label="|R| · selected (removed)")
-    ax.bar(x + 0.2, reduced, width=0.4, color=D_ACCENT, label="|D| · reduced sample")
+    for values, bottom, colour, label in (
+        (selected, None, R_ACCENT, "|R| · selected (removed)"),
+        (reduced, selected, D_ACCENT, "|D| · reduced sample"),
+    ):  # stacked, a surface line between the parts
+        ax.bar(x, values, 0.7, bottom, color=colour, label=label, edgecolor=SURFACE, linewidth=1.0)
     ax.set_xticks(x, codes, rotation=90 if len(codes) > 8 else 0)
+    ax.yaxis.set_major_locator(MaxNLocator(integer=True))
     ax.set_xlabel("reading A B C T (1111 = literal)")
-    ax.set_ylabel("objects")
-    ax.legend(loc="upper left")
+    ax.set_ylabel("objects (|R| + |D| = m)")
+    _legend(ax, ax.get_legend_handles_labels()[0])
     _title(ax, "The readings of the open points", kind)
 
 
@@ -502,11 +515,7 @@ def draw_evaluation(
         handles.append(
             Line2D([], [], color=INK, marker="|", linewidth=0.7, label=f"{count} baselines")
         )
-    fig = ax.figure
-    if isinstance(fig, Figure) and isinstance(fig.get_layout_engine(), ConstrainedLayoutEngine):
-        fig.legend(handles=handles, loc="outside upper center", ncol=2, fontsize="small")
-    else:
-        ax.legend(handles=handles, loc="best", fontsize="small")
+    _legend(ax, handles)
     _title(ax, f"{measure} relative to all objects", kind)
 
 
@@ -530,9 +539,13 @@ def figure(
     width: float | None = None,
     height: float | None = None,
 ) -> Figure:
-    """A matplotlib figure of one drawing."""
+    """A matplotlib figure of one drawing.
+
+    Figures are made outside pyplot: nothing keeps them alive once the caller lets go, and drawing
+    on a worker thread never touches a window system.
+    """
     with style(kind):
-        fig = plt.figure(figsize=(width or spec.width, height or spec.height), layout="constrained")
+        fig = Figure(figsize=(width or spec.width, height or spec.height), layout="constrained")
         ax = fig.add_subplot()
         spec.draw(ax, kind)
     return fig
@@ -616,15 +629,8 @@ def sweep_grid(
     columns = 4 if count > 6 else max(1, min(count, 3))
     rows = int(np.ceil(count / columns))
     with style(kind):
-        fig, axes = plt.subplots(
-            rows,
-            columns,
-            figsize=(width, 1.55 * rows + 0.5),
-            sharex=True,
-            sharey=True,
-            layout="constrained",
-            squeeze=False,
-        )
+        fig = Figure(figsize=(width, 1.55 * rows + 0.5), layout="constrained")
+        axes = fig.subplots(rows, columns, sharex=True, sharey=True, squeeze=False)
         for ax, sweep in zip(axes.flat, sweeps, strict=False):
             for formula, colour, marker in (("sum", R_ACCENT, "o"), ("range", SERIES[2], "s")):
                 rows_ = [row for row in sweep.of(formula) if not row.undefined]
@@ -660,9 +666,8 @@ def panel(
 ) -> Figure:
     """Several drawings side by side (the worked example's panels)."""
     with style(kind):
-        fig, axes = plt.subplots(
-            1, len(draws), figsize=(width, height), layout="constrained", squeeze=False
-        )
+        fig = Figure(figsize=(width, height), layout="constrained")
+        axes = fig.subplots(1, len(draws), squeeze=False)
         for ax, draw in zip(axes.flat, draws, strict=True):
             draw(ax, kind)
     return fig

@@ -541,33 +541,10 @@ def evaluate(
 
 
 def _write_evaluation(evaluations: Sequence[object], output: Path) -> None:
-    from eps_cis.export.evaluation import evaluation_tables
-    from eps_cis.export.excel import write_workbook
-    from eps_cis.export.figures import FigureSpec, draw_evaluation, figure, save
-    from eps_cis.export.text import table_csv, table_latex, table_markdown
+    from eps_cis.export.evaluation import write_evaluation
     from eps_cis.services.evaluation import Evaluation
 
-    found = [e for e in evaluations if isinstance(e, Evaluation)]
-    output.mkdir(parents=True, exist_ok=True)
-    tables = evaluation_tables(found)
-    for table in tables:
-        (output / f"{table.key}.csv").write_text(table_csv(table), encoding="utf-8", newline="\n")
-        (output / f"{table.key}.md").write_text(
-            table_markdown(table), encoding="utf-8", newline="\n"
-        )
-        (output / f"{table.key}.tex").write_text(table_latex(table), encoding="utf-8", newline="\n")
-    write_workbook(tables, output / "evaluation.xlsx", title="R and D as training samples")
-    part = "cross-validated" if found[0].cross is not None else "in-sample"
-    save(
-        figure(
-            FigureSpec(
-                "evaluation",
-                lambda ax, kind: draw_evaluation(ax, found, kind, part=part),
-                height=max(3.0, 0.4 * len(found) + 1.5),
-            )
-        ),
-        output / "evaluation.png",
-    )
+    write_evaluation([e for e in evaluations if isinstance(e, Evaluation)], output)
     typer.echo(f"written to {output.as_posix()}")
 
 

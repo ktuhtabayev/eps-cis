@@ -53,6 +53,9 @@ DATA_SUFFIXES = (".csv", ".dat")
 """The author's dataset files (copied byte for byte) and their built-in copies hold measurements."""
 GENERATED = ("exports", "runs", "site")
 """Folders of generated outputs."""
+VENDORED = ("site/assets/",)
+"""The documentation theme's scripts, styles and fonts, copied verbatim by MkDocs: not written by
+the project (its pages and search index, written from docs/, are searched)."""
 
 
 def _git(*args: str) -> str | None:
@@ -84,8 +87,9 @@ def generated_files() -> Iterator[str]:
         base = ROOT / folder
         if base.is_dir():
             for path in sorted(base.rglob("*")):
-                if path.is_file():
-                    yield path.relative_to(ROOT).as_posix()
+                name = path.relative_to(ROOT).as_posix()
+                if path.is_file() and not name.startswith(VENDORED):
+                    yield name
 
 
 def hits(text: str, patterns: tuple[re.Pattern[str], ...]) -> list[str]:

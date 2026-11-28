@@ -213,7 +213,8 @@ files, copy only the recommended pair»).*
 - Distances are rounded to 10 decimals, the quantitative part first and then the sum, as on
   *Zhuravlev Distances*; mathematically equal distances and radii then tie exactly.
 - r(Sᵢ) is the largest ρ over the ε-neighbours of Sᵢ (Sᵢ itself included, so r = 0 when g = 1);
-  the farthest ε-neighbour shown is the last ε-neighbour in the order (ρ, index).
+  the farthest ε-neighbour shown is the ε-neighbour at distance r with the smallest index, as
+  the workbook's *Sorted Neighbors* marks it.
 - The queue of Step 2 holds the objects of D with r > 0 by r ↑, equal r by reading T. An object
   with r = 0 never enters it (its 1/r does not exist); a blocked object (r < 0) is ignored, as the
   text says.
@@ -314,3 +315,20 @@ Reported, not "fixed" — the defaults follow the text:
 - |L| = 0 cannot happen: ρ(Sᵢ, Sᵢ) = 0 < r(Sᵢ) and g(Sᵢ) ≥ 2, so Sᵢ ∈ L.
 - The note of Step 2 says the negative r are assigned «на шаге 4»; the blocking is done in Step 5б.
 - The names of R and D (ADR-005): the article must state which set is the training sample.
+
+## ADR-023 — The 2-D map: classical MDS oriented by the target
+
+*Accepted, 2026-11-28.*
+
+The map of *Charts* is classical multidimensional scaling of ρ: B = −½·J·ρ²·J with
+J = I − 11ᵀ/m, the two leading eigenvectors scaled by √λ, the coordinates stored with 6 decimals.
+An eigenvector's sign is arbitrary and must be fixed by a rule. "The component of largest magnitude
+is negative" fixes the first axis of the workbook but mirrors the second, so it is not used. The
+rule is taken from the problem itself: **every axis is oriented so that the target y increases
+along it** (positive covariance of the coordinate with y); an axis without covariance falls back to
+"its component of largest magnitude is negative". On the six objects this reproduces the stored
+coordinates exactly (S₁ at x < 0, y > 0; the heaviest penguin S₅ in the upper right) and the note
+(correlation with ρ = 0.963, stress-1 = 0.12); the heavier objects lie to the right and up in every
+map, which makes the maps of different datasets read alike. The map only shows the arrangement:
+every computation uses ρ.
+

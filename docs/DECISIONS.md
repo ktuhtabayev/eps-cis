@@ -743,3 +743,33 @@ of `eps-cis article` (ADR-029), which stays as it was for the submitted version.
   and against ε-CIS on the whole datasets; a mismatch is reported, not hidden.
 - scipy and psutil are optional (`pip install eps-cis[analysis]`); only the statistics and the
   memory measurements use them.
+
+## ADR-036 — Which datasets the repository holds, and the download-and-prepare script
+
+*Accepted, 2026-12-12 (revision).*
+
+The data files keep the licences of their sources, and the repository's MIT licence covers only
+the code. The licence of each dataset was read at its source (DATASETS.md):
+
+- Ten datasets clearly allow redistribution, and the repository holds them: eight from UCI under
+  CC BY 4.0, Penguins under CC0, and Cats under GPL-2 | GPL-3, whose GPL-3.0 text is in
+  `datasets/LICENSES/`.
+- Six do not clearly allow it:
+  - College, Hall-of-Fame and Irish: their owners restrict copying or use.
+  - Credit, Scat and SA-Heart: they carry only the licence of the R package that ships them, and
+    the original source states nothing.
+
+`scripts/fetch_datasets.py` provides those six. It downloads each from a pinned source: a
+version tag of the CRAN package's GitHub copy, or a fixed commit of an ARFF collection. It checks
+the source's SHA-256 and prepares the files with the documented preparation. Then it writes them
+through the package's own writer and checks the SHA-256 of every file written. `--check` checks
+all files present against the recorded hashes.
+
+The prepared files are the ones the published results were computed from, byte for byte; the
+script was verified against them. It needs only the standard library, numpy and this package. R
+data files are read by a small reader of R's documented serialization format (XDR, with gzip,
+bzip2 or xz), so no package for R data is needed.
+
+The per-dataset ReadMe files and `datasets/Datasets-Tree.txt` were the working notes for the
+preparation. DATASETS.md now gives that content in English, so the notes stay out of the public
+repository.

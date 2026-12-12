@@ -25,6 +25,10 @@ and [Semantic Versioning](https://semver.org/).
   Holm) and per dataset over the seeds.
 - A regression test that rebuilds the article's material with the legacy setting and compares
   every number with release 0.1.0.
+- `DATASETS.md`: source, version, licence, target, class, preparation, m, |I| and |J| of every
+  dataset, and the data statement; `scripts/fetch_datasets.py` downloads the six datasets whose
+  licences do not clearly allow redistribution from pinned sources and rebuilds their files,
+  checked by SHA-256 (ADR-036).
 
 ### Changed
 

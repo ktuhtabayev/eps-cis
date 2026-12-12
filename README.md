@@ -102,7 +102,7 @@ result.selected  # array([0, 2, 3])
 
 ```text
 datasets/           default.csv/.dat = Penguins (6, 6, 3); Quantitative/, Heterogeneous/ — the
-                    16 datasets with their ReadMe files; Datasets-Tree.txt
+                    16 datasets (DATASETS.md; six of them come from scripts/fetch_datasets.py)
 configs/            default (the workbook), penguins-333 (the full version)
 docs/               documentation, DECISIONS.md
 resources/          the ε-CIS workbook and the title note (read-only)
@@ -113,7 +113,8 @@ src/eps_cis/
   services/         runner, run folders, readings and the k sweep, the evaluation, the article,
                     workbook validation
   export/ cli/ gui/ exports and figures; the eps-cis command; the desktop application
-scripts/            the executable, the article's material, the documentation's images
+scripts/            the executable, the article's material, the documentation's images, the
+                    download and preparation of the datasets not redistributed
 tests/              golden, unit, property-based, GUI tests; the independence check
 ```
 
@@ -131,5 +132,6 @@ The problem statement is not part of the repository.
 
 ## License
 
-MIT — see [LICENSE](LICENSE). The source and the licence of every dataset are in its
-`ReadMe.txt` (Penguins: the R package palmerpenguins, CC0).
+MIT — see [LICENSE](LICENSE); it covers the code. The data files keep the licences of their
+sources: [DATASETS.md](DATASETS.md) gives the source, the licence, the preparation and the
+citation of every dataset.

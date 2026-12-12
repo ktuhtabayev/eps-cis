@@ -47,7 +47,7 @@ SHORT_NAMES: Mapping[str, str] = {
 }
 """The names of the datasets in the article."""
 SOURCES: Mapping[str, str] = {
-    "auto-mpg-origin-392": "StatLib (cars)",
+    "auto-mpg-origin-392": "UCI (Auto MPG)",
     "cats-144": "R package MASS",
     "college-private-777": "R package ISLR",
     "glass-214": "UCI",

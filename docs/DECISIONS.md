@@ -271,8 +271,8 @@ editable install with extras (`gui`, `release`, `docs`, `dev`). ruff (lint and f
 100), mypy strict, pytest with hypothesis and pytest-qt, coverage ≥ 90 %, pre-commit, GitHub Actions
 on Windows, MkDocs Material, Conventional Commits, Keep a Changelog, Semantic Versioning, MIT.
 Names: distribution and repository `eps-cis`, package `eps_cis`, command `eps-cis`, GUI script
-`eps-cis-gui`, environment variable `EPS_CIS_DATASETS`, display name "ε-CIS". The repository is
-local until the author decides (planned: a private `ktuhtabayev/eps-cis`).
+`eps-cis-gui`, environment variable `EPS_CIS_DATASETS`, display name "ε-CIS". The public
+repository is github.com/ktuhtabayev/eps-cis, built from an allow-list export (ADR-037).
 
 ## ADR-015 — The unpublished material stays local
 

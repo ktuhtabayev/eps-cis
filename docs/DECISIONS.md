@@ -615,3 +615,69 @@ Choices where the sources leave room (recorded so the article can state them):
 Every baseline runs on the training sample of the evaluation — E₀ in-sample, T in every fold —
 and is measured by the same k-NN regression on the same folds and draws (ADR-028). `eps-cis
 evaluate --baselines all` and the article's material include them.
+
+## ADR-031 — Ties in the k-NN regression: the average rule
+
+*Accepted, 2026-12-12 (revision; the legacy rule stays available).*
+
+Several training objects can lie at exactly the same distance from a held-out object — on Cats,
+one quantitative feature with one decimal and the class make many objects coincide (ρ = 0). The
+rule of release 0.1.0 took the first k objects by (ρ, index); since many files are ordered by the
+target, the smaller index is not a neutral choice. The k-NN regression now has the option
+`tie_rule`:
+
+- `average` (default): k = 1 predicts the mean target of all training objects at the minimum
+  distance; k > 1 the mean target of all objects at distance ≤ d_k, the k-th smallest distance.
+  Distances are compared exactly (they are rounded to 10 decimals in Step 0, ADR-012), so ties are
+  ties of the rounded values. The rule does not depend on the order of the training objects.
+- `index`: the first k objects by (ρ, index) — the rule of release 0.1.0.
+
+The rule applies to every k-NN prediction of the evaluation: the cross-validated predictions, the
+in-sample leave-one-out predictions and the random subsets. The baselines keep their internal
+rule as published — neighbours by (ρ, index), DiscENN's tied vote keeps the object — because their
+selection is defined that way; the revision's report lists every baseline's internal rule.
+`eps-cis evaluate --tie-rule` chooses the rule; `eps-cis article` keeps `index`, and its numbers
+are those of release 0.1.0 except the two configuration hashes (`tests/golden/test_legacy.py`
+compares all 1,709 numbers with the submitted `numbers.json`).
+
+## ADR-032 — Empty training samples and undefined folds: the fallback
+
+*Accepted, 2026-12-12 (revision).*
+
+ε-CIS can return an empty D: three objects with one nominal feature of three values (every ρ = 1)
+and targets 10, 10.5 and 11 give, with p = 2 and the literal reading, ε = 10.5, r = 1 for all and
+|A| = 3, so D = ∅. The definition is not changed: the result exposes `empty`, logs a warning, and
+names its parts (`removed_as_candidates` = A, `blocked_candidates` = B, `removed_by_counters` = C,
+`idle` = I₀). A held-out fold may also leave ε undefined on T (ε ≤ 0).
+
+When a training sample is empty, or ε-CIS is undefined on a fold, the held-out objects are
+predicted from the whole training part T instead (in-sample: leave-one-out from E₀). Every such
+event is counted per dataset, seed and method (`Part.fallbacks`, the column `fallbacks` of the
+revision's grid) and listed in the notes, so a reader sees how often the fallback decided a number.
+
+The error raised for ε ≤ 0 names the failed condition: under A = 1, min y + max y > 0 (with the
+values of min y + max y and ε); under A = 2, a target that is not constant.
+
+## ADR-033 — The divisor of ε is called p
+
+*Accepted, 2026-12-12 (revision).*
+
+The divisor of ε (ε = (min y + max y)/p, ADR-010) was called k, the same letter as the k of the
+k-NN regression — a confusion the revision removes. Every user-facing name is now p: the
+configuration key `eps_cis.p`, the CLI option `--divisor/-p` (and `--divisors` of `sweep`), the
+GUI's labels, the tables and figures, the run manifests (`p`). The old names keep working: the
+configuration key `k` is read as p (both at once is an error), `-k` stays an alias of the CLI
+options, and a manifest that records `k` is read. The legacy keys of the article's
+`numbers.json` (`worked.k`, `penguins_333.k2.*`) are kept unchanged, so that the submitted numbers
+stay addressable.
+
+## ADR-034 — An experimental decrement of the counters
+
+*Accepted, 2026-12-12 (revision; an option, not a reading).*
+
+When a candidate Sᵢ is blocked (L ≠ {Sᵢ}), Step 5b lowers the counter g of every other member Sⱼ
+of L. The option `eps_cis.decrement: target-neighbours` lowers only the counters of the Sⱼ whose
+ε-neighbourhood N(j) contains Sᵢ. It is not one of the 16 readings and not a correction of the
+definition; it exists for one ablation of the revision. The default `all` is the definition. A
+configuration that uses the option is flagged (⚠ "experimental option") in its header, the CLI,
+the GUI and every export, and never matches a preset.

@@ -6,7 +6,7 @@ Run from the repository root::
     .\.venv\Scripts\python.exe scripts\gui_screenshots.py OUTFOLDER  # elsewhere
 
 The window is laid out by the platform but never shown on screen. The default dataset is run,
-its 16 readings compared and k swept; every page is grabbed in the light theme and the Results
+its 16 readings compared and p swept; every page is grabbed in the light theme and the Results
 page once more in the dark theme. The Training samples page is grabbed with Penguins (333, 6, 3)
 evaluated: R and D as training samples mean more on 333 objects than on the six of the six-object
 example. The user's settings are never read or changed.
@@ -76,7 +76,7 @@ def main() -> int:
     wait_for(window.run_page.tasks)
     window.readings_page.compare()
     wait_for(window.readings_page.tasks)
-    window.readings_page.ks.setText("2-40")
+    window.readings_page.ps.setText("2-40")
     window.readings_page.sweep()
     wait_for(window.readings_page.tasks)
     window.readings_page.figures.setCurrentWidget(window.readings_page.readings_figure)

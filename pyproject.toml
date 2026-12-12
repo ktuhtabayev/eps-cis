@@ -1,6 +1,6 @@
 [project]
 name = "eps-cis"
-version = "0.1.0"
+version = "1.0.0"
 description = "ε-Compactness Instance Selection (ε-CIS): training-sample selection for regression by compactness radii in the target — library, CLI and desktop GUI."
 readme = "README.md"
 requires-python = ">=3.11"

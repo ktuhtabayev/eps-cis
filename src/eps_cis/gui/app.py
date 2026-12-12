@@ -3,7 +3,7 @@ r"""Start the desktop application: ``eps-cis-gui`` (or ``eps-cis gui``).
 ``eps-cis-gui [DATASET] [--config FILE] [--theme light|dark|system]`` opens the window;
 ``eps-cis-gui --self-test [REPORT]`` drives every page without showing the window — the default
 dataset, both themes, a run (R = {S₁, S₃, S₄}, D = {S₂, S₅, S₆}), the tables, a figure, the
-hypersphere explorer, the 16 readings, a short k sweep, a short evaluation and every export
+hypersphere explorer, the 16 readings, a short sweep over p, a short evaluation and every export
 format — and prints one line per check (✓ or ✗), into ``REPORT`` too when it is given (a windowed
 executable has no console). The exit code is 0 when every check passed.
 """
@@ -33,7 +33,7 @@ from eps_cis.notation import object_set
 SELF_TEST_SECONDS = 600.0
 """The longest the self-test waits for one background task."""
 EXPECTED_R = "{S₁, S₃, S₄}"
-"""R of the workbook's six objects (the literal reading, k = 10)."""
+"""R of the workbook's six objects (the literal reading, p = 10)."""
 EXPECTED_D = "{S₂, S₅, S₆}"
 """D = E₀ \\ R of the workbook's six objects."""
 
@@ -183,11 +183,11 @@ def _run_checks(window: MainWindow, test: SelfTest, problems: list[str], scratch
     wait_for(readings.tasks)
     runs = state.readings or ()
     check("16 readings compare", len(runs) == 16, readings.status.text())
-    readings.ks.setText("2-5")
+    readings.ps.setText("2-5")
     readings.sweep()
     wait_for(readings.tasks)
     sweep = state.sweep
-    check("k sweep", sweep is not None and len(sweep.rows) == 8, readings.status.text())
+    check("p sweep", sweep is not None and len(sweep.rows) == 8, readings.status.text())
 
     training = window.training_page
     window.go_to(training)

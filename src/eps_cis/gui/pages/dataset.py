@@ -378,7 +378,7 @@ class DatasetPage(Page):
             warnings.append("⚠ ε-CIS needs at least two objects.")
         if config.readings.epsilon is EpsilonFormula.SUM and found.y_min + found.y_max <= 0:
             warnings.append(
-                "⚠ min y + max y ≤ 0: the literal ε = (min y + max y)/k is not positive here — "
+                "⚠ min y + max y ≤ 0: the literal ε = (min y + max y)/p is not positive here — "
                 "choose reading A = 2 (the range) on the Configure page."
             )
         if found.y_min == found.y_max:

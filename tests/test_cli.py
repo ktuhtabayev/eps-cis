@@ -96,14 +96,14 @@ def test_run_folders_are_listed_and_exported(tmp_path: Path, monkeypatch: pytest
 @pytest.mark.parametrize(
     ("args", "message"),
     [
-        (("run", "-k", "1"), "k must be an integer ≥ 2"),
+        (("run", "-p", "1"), "p must be an integer ≥ 2"),
         (("run", "-r", "9999"), "switch A takes"),
         (("run", "nothing"), "unknown dataset"),
         (("run", "-c", "missing.yaml"), "cannot read"),
         (("run", "--target", "1"), "nominal"),
         (("spheres", "-s", "S9"), "is not one of"),
         (("spheres", "-i", "9"), "outside"),
-        (("sweep", "-k", "a-b"), "k values"),
+        (("sweep", "-p", "a-b"), "p values"),
         (("evaluate", "--folds", "1"), "folds"),
     ],
 )

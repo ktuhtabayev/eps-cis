@@ -49,7 +49,7 @@ class ExportOptions:
     readings: Sequence[ReadingRun] = ()
     """The readings comparison (``compare_readings``)."""
     sweep: Sweep | None = None
-    """The k sweep."""
+    """The sweep over the divisor p."""
     evaluations: Sequence[Evaluation] = ()
     """R and D as training samples."""
     figures: bool = True
@@ -78,7 +78,7 @@ class Bundle:
         return [
             (f"Dataset {data.name} (m = {data.m}, n = {data.n}), target {data.target_title}"),
             (
-                f"k = {result.k}, ε = {result.epsilon:g}, readings {result.readings.label}, "
+                f"p = {result.p}, ε = {result.epsilon:g}, readings {result.readings.label}, "
                 f"metric {self.run.metric}"
             ),
             f"R · selected (removed): {result.selected.size}"

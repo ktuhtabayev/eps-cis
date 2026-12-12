@@ -1,4 +1,4 @@
-"""Services: the experiment runner and the analyses (the 16 readings, the k sweep)."""
+"""Services: the experiment runner and the analyses (the 16 readings, the sweep over p)."""
 
 from __future__ import annotations
 
@@ -13,7 +13,7 @@ from eps_cis.core.readings import EpsilonFormula, Readings, all_readings
 from eps_cis.data import Dataset
 from eps_cis.errors import AlgorithmUndefinedError, ConfigError
 from eps_cis.notation import object_set
-from eps_cis.services.analysis import class_codes, compare_readings, k_sweep, with_readings
+from eps_cis.services.analysis import class_codes, compare_readings, p_sweep, with_readings
 from eps_cis.services.experiment import (
     ExperimentResult,
     dataset_from_config,
@@ -78,9 +78,9 @@ def test_the_sixteen_readings(default_dataset: Dataset):
     assert len(distinct) == 7
 
 
-def test_the_k_sweep(default_dataset: Dataset):
-    sweep = k_sweep(default_dataset, ks=range(2, 6))
-    assert [row.k for row in sweep.of("sum")] == [2, 3, 4, 5]
+def test_the_p_sweep(default_dataset: Dataset):
+    sweep = p_sweep(default_dataset, ps=range(2, 6))
+    assert [row.p for row in sweep.of("sum")] == [2, 3, 4, 5]
     assert len(sweep.rows) == 8
     first = sweep.of(EpsilonFormula.RANGE)[0]
     assert first.epsilon == pytest.approx(1375.0)
@@ -92,11 +92,11 @@ def test_an_undefined_epsilon_is_reported_in_the_sweep():
     flat = Dataset(
         X=np.array([[1.0], [2.0], [3.0]]), y=[5.0, 5.0, 5.0], feature_types=("quantitative",)
     )
-    sweep = k_sweep(flat, ks=[2])
+    sweep = p_sweep(flat, ps=[2])
     sum_row, range_row = sweep.rows
     assert sum_row.undefined == ""
     assert math.isnan(range_row.epsilon)
-    assert "ε must be > 0" in range_row.undefined
+    assert "needs a target that is not constant" in range_row.undefined
     assert math.isnan(range_row.share)
     codes, names = class_codes(flat)
     assert names == ("—",)
@@ -105,9 +105,9 @@ def test_an_undefined_epsilon_is_reported_in_the_sweep():
 
 def test_with_readings_replaces_k_and_the_readings():
     config = ExperimentConfig(
-        eps_cis=EpsCISConfig(k=4, readings=ReadingsConfig(tie="higher-index"))
+        eps_cis=EpsCISConfig(p=4, readings=ReadingsConfig(tie="higher-index"))
     )
-    other = with_readings(config, Readings.from_code("2111"), k=8)
-    assert other.k == 8
+    other = with_readings(config, Readings.from_code("2111"), p=8)
+    assert other.p == 8
     assert other.readings.code == "2111"
-    assert with_readings(config, Readings()).k == 4
+    assert with_readings(config, Readings()).p == 4

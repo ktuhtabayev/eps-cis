@@ -175,7 +175,7 @@ class MainWindow(QMainWindow):
         self.run_action = self._action("Run ε-CIS", self._run, "F5")
         run_menu.addAction(self.run_action)
         run_menu.addAction(self._action("Compare the 16 readings", self._compare))
-        run_menu.addAction(self._action("Sweep k", self._sweep))
+        run_menu.addAction(self._action("Sweep p", self._sweep))
         run_menu.addAction(self._action("Evaluate R and D", self._evaluate))
         run_menu.addAction(self._action("Export", self._export, "Ctrl+E"))
 
@@ -320,7 +320,7 @@ class MainWindow(QMainWindow):
         )
         readings = config.readings
         flag = "" if readings.literal else " ⚠"
-        self.status_reading.setText(f"k = {config.k} · reading {readings.code}{flag}")
+        self.status_reading.setText(f"p = {config.p} · reading {readings.code}{flag}")
         result = self.state.result
         self.status_result.setText(
             f"|R| = {result.result.selected.size} · |D| = {result.result.reduced.size}"

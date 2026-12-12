@@ -163,7 +163,7 @@ STAGES: dict[str, Stage] = {
     "step0": Stage("Step 0 · scaling and distances", "#7030A0"),
     "steps": Stage("Steps 1–6 · ε-CIS", "#C55A11"),
     "result": Stage("Step 7 · R and D, cases, charts", "#548235"),
-    "analysis": Stage("Readings, the k sweep, the evaluation", "#BF8F00"),
+    "analysis": Stage("Readings, the sweep over p, the evaluation", "#BF8F00"),
 }
 """The stages and their tab colours (the ε-CIS workbook's)."""
 

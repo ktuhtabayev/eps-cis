@@ -104,7 +104,7 @@ class TrainingPage(Page):
         self.neighbours = QSpinBox()
         self.neighbours.setRange(1, MAX_NEIGHBOURS)
         self.neighbours.setValue(1)
-        self.neighbours.setToolTip("k of the k-NN rule (equal distances: the smaller index)")
+        self.neighbours.setToolTip("k of the k-NN rule")
         for column, (label, widget) in enumerate(
             (
                 ("Folds", self.folds),

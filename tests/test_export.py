@@ -39,7 +39,7 @@ from eps_cis.export.text import (
     table_markdown,
 )
 from eps_cis.export.theme import SWATCHES, hex_rgb, legend, stage_of, swatch
-from eps_cis.services.analysis import compare_readings, k_sweep
+from eps_cis.services.analysis import compare_readings, p_sweep
 from eps_cis.services.article import ArticleSettings, build_article
 from eps_cis.services.evaluation import EvaluationSettings, evaluate
 from eps_cis.services.experiment import ExperimentResult, run_experiment
@@ -56,7 +56,7 @@ def run(default_dataset: Dataset) -> ExperimentResult:
 def options(default_dataset: Dataset) -> ExportOptions:
     return ExportOptions(
         readings=compare_readings(default_dataset),
-        sweep=k_sweep(default_dataset, ks=range(2, 8)),
+        sweep=p_sweep(default_dataset, ps=range(2, 8)),
         evaluations=[evaluate(default_dataset, settings=EvaluationSettings(folds=3, draws=5))],
     )
 

@@ -60,7 +60,8 @@ class RunInfo:
     folder: Path
     created: str
     dataset: str
-    k: int
+    p: int
+    """The divisor p of ε."""
     reading: str
     selected: int
     reduced: int
@@ -139,7 +140,7 @@ def result_to_data(experiment: ExperimentResult) -> dict[str, Any]:
     result = experiment.result
     c = result.characteristics
     return {
-        "k": c.k,
+        "p": c.p,
         "epsilon": c.epsilon,
         "readings": result.readings.code,
         "step1": {
@@ -219,7 +220,7 @@ def save_run(experiment: ExperimentResult, runs_dir: Path | None = None) -> Path
         "preset": experiment.preset,
         "readings": result.readings.label,
         "non_literal": [f"⚠ {note.switch}: {note.statement}" for note in experiment.notes],
-        "k": result.k,
+        "p": result.p,
         "epsilon": result.epsilon,
         "result": {
             "selected": int(result.selected.size),
@@ -309,7 +310,7 @@ def list_runs(runs_dir: Path) -> list[RunInfo]:
                 folder,
                 str(manifest["created"]),
                 str(manifest["dataset"]["name"]),
-                int(manifest["k"]),
+                int(manifest["p"] if "p" in manifest else manifest["k"]),  # k: before 1.0
                 str(manifest["readings"]),
                 int(result["selected"]),
                 int(result["reduced"]),

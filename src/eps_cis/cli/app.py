@@ -2,8 +2,9 @@ r"""The ``eps-cis`` command (ADR-024).
 
 Commands: ``run`` (ε-CIS on a dataset: ε, Step 1, the iterations, R and D, the cases; optionally
 saved and exported), ``spheres`` (Steps 1–5 as spheres), ``readings`` (the 16 readings),
-``sweep`` (|R| and |D| against k), ``evaluate`` (R and D as training samples), ``validate`` (the
-package against the workbook), ``article`` (every table, figure and number of the article),
+``sweep`` (|R| and |D| against the divisor p), ``evaluate`` (R and D as training samples),
+``validate`` (the package against the workbook), ``article`` (every table, figure and number of the
+submitted article), ``revision`` (every result of the revision),
 ``runs`` and ``export`` (saved run folders), ``data`` (the dataset folder), ``config``,
 ``plugins`` and ``gui``.
 
@@ -40,11 +41,11 @@ from eps_cis.config import (
 )
 from eps_cis.config.presets import project_configs
 from eps_cis.core.baselines import BASELINES
-from eps_cis.core.characteristics import check_k
+from eps_cis.core.characteristics import check_p
 from eps_cis.core.metrics import METRICS, traits_of
 from eps_cis.core.normalizers import NORMALIZERS
 from eps_cis.core.readings import Readings
-from eps_cis.core.regression import MEASURES
+from eps_cis.core.regression import LEGACY_TIE_RULE, MEASURES, TieRule
 from eps_cis.data import LOADERS, builtin_datasets
 from eps_cis.data.catalog import check_entry, project_catalog
 from eps_cis.errors import EpsCISError
@@ -84,8 +85,14 @@ DatasetArgument = Annotated[
 ConfigOption = Annotated[
     Path | None, typer.Option("--config", "-c", help="A configuration file (YAML, TOML, JSON).")
 ]
-KOption = Annotated[
-    int | None, typer.Option("--k", "-k", help="k of ε = (min y + max y)/k (an integer ≥ 2).")
+POption = Annotated[
+    int | None,
+    typer.Option(
+        "--divisor",
+        "-p",
+        "-k",
+        help="The divisor p of ε = (min y + max y)/p (an integer ≥ 2); -k is its old name.",
+    ),
 ]
 ReadingOption = Annotated[
     str | None,
@@ -184,7 +191,7 @@ def _readings(code: str) -> Readings:
 def _settings(
     config_path: Path | None,
     *,
-    k: int | None = None,
+    p: int | None = None,
     reading: str | None = None,
     target: str | None = None,
     drop_class: bool = False,
@@ -193,9 +200,9 @@ def _settings(
     try:
         config = load_config(config_path) if config_path is not None else ExperimentConfig()
         base = config_path.parent if config_path is not None else None
-        if k is not None or reading is not None:
-            if k is not None:
-                check_k(k)
+        if p is not None or reading is not None:
+            if p is not None:
+                check_p(p)
             section = config.eps_cis
             chosen = (
                 ReadingsConfig.from_readings(_readings(reading))
@@ -204,7 +211,11 @@ def _settings(
             )
             config = config.model_copy(
                 update={
-                    "eps_cis": EpsCISConfig(k=k if k is not None else section.k, readings=chosen)
+                    "eps_cis": EpsCISConfig(
+                        p=p if p is not None else section.p,
+                        readings=chosen,
+                        decrement=section.decrement,
+                    )
                 }
             )
         if target is not None or drop_class:
@@ -240,7 +251,7 @@ def _echo_header(run: ExperimentResult) -> None:
     result = run.result
     typer.echo(
         f"{data.name}  (m = {data.m}, n = {data.n}, {data.dataset_type.value})  ·  "
-        f"target {data.target_title}  ·  k = {result.k}, ε = {result.epsilon:g}"
+        f"target {data.target_title}  ·  p = {result.p}, ε = {result.epsilon:g}"
     )
     typer.echo(
         f"readings {result.readings.label}  ·  "
@@ -296,7 +307,7 @@ def root(
 def run_command(
     source: DatasetArgument = None,
     config_path: ConfigOption = None,
-    k: KOption = None,
+    p: POption = None,
     reading: ReadingOption = None,
     target: TargetOption = None,
     drop_class: NoClassOption = False,
@@ -314,7 +325,7 @@ def run_command(
 ) -> None:
     """ε-CIS on a dataset: ε, Step 1, the iterations, R and D, the cases."""
     config, base = _settings(
-        config_path, k=k, reading=reading, target=target, drop_class=drop_class
+        config_path, p=p, reading=reading, target=target, drop_class=drop_class
     )
     run = _run(source, config, base)
     _echo_header(run)
@@ -353,7 +364,7 @@ def _object(text: str, m: int) -> int:
 def spheres(
     source: DatasetArgument = None,
     config_path: ConfigOption = None,
-    k: KOption = None,
+    p: POption = None,
     reading: ReadingOption = None,
     obj: Annotated[
         str | None, typer.Option("--object", "-s", help="One object's sphere (S1 or 1).")
@@ -376,7 +387,7 @@ def spheres(
         save,
     )
 
-    config, base = _settings(config_path, k=k, reading=reading)
+    config, base = _settings(config_path, p=p, reading=reading)
     run = _run(source, config, base)
     _echo_header(run)
     spec: FigureSpec
@@ -422,12 +433,12 @@ def spheres(
 
 @app.command("readings")
 def readings(
-    source: DatasetArgument = None, config_path: ConfigOption = None, k: KOption = None
+    source: DatasetArgument = None, config_path: ConfigOption = None, p: POption = None
 ) -> None:
     """ε-CIS under all 16 readings A, B, C, T of the open points."""
     from eps_cis.services.analysis import compare_readings
 
-    config, base = _settings(config_path, k=k)
+    config, base = _settings(config_path, p=p)
     run = _run(source, config, base)
     _echo_header(run)
     try:
@@ -437,7 +448,7 @@ def readings(
     echo_table(readings_table(runs, run.config.readings.code), limit=None)
 
 
-def _ks(text: str) -> list[int]:
+def _ps(text: str) -> list[int]:
     try:
         if "-" in text or "…" in text:
             first, last = (int(v) for v in text.replace("…", "-").split("-"))
@@ -445,7 +456,7 @@ def _ks(text: str) -> list[int]:
         return [int(v) for v in text.split(",")]
     except ValueError as error:
         raise _fail(
-            ValueError(f"k values must be a range 2-40 or a list 2,5,10, got {text!r}")
+            ValueError(f"p values must be a range 2-40 or a list 2,5,10, got {text!r}")
         ) from error
 
 
@@ -453,21 +464,27 @@ def _ks(text: str) -> list[int]:
 def sweep(
     source: DatasetArgument = None,
     config_path: ConfigOption = None,
-    ks: Annotated[
-        str, typer.Option("--k", "-k", help="The k values: a range 2-40 or a list 2,5,10.")
+    ps: Annotated[
+        str,
+        typer.Option(
+            "--divisors",
+            "-p",
+            "-k",
+            help="The divisors p: a range 2-40 or a list 2,5,10 (-k is the old name).",
+        ),
     ] = "2-40",
     figure_path: Annotated[
-        Path | None, typer.Option("--figure", "-f", help="Write the figure of |R|/m against k.")
+        Path | None, typer.Option("--figure", "-f", help="Write the figure of |R|/m against p.")
     ] = None,
 ) -> None:
-    """|R| and |D| against k under both ε formulas (the workbook's full dataset run)."""
+    """|R| and |D| against the divisor p under both ε formulas (the workbook's full dataset run)."""
     from eps_cis.export.figures import FigureSpec, draw_sweep, figure, save
-    from eps_cis.services.analysis import k_sweep
+    from eps_cis.services.analysis import p_sweep
 
     config, base = _settings(config_path)
     run = _run(source, config, base)
     _echo_header(run)
-    found = k_sweep(run.dataset, run.config, ks=_ks(ks), distances=run.distances)
+    found = p_sweep(run.dataset, run.config, ps=_ps(ps), distances=run.distances)
     echo_table(sweep_table(found), limit=None)
     if figure_path is not None:
         save(figure(FigureSpec("sweep", lambda ax, kind: draw_sweep(ax, found, kind))), figure_path)
@@ -484,11 +501,19 @@ def evaluate(
         bool, typer.Option("--every-dataset", help="Every dataset of the folder.")
     ] = False,
     config_path: ConfigOption = None,
-    k: KOption = None,
+    p: POption = None,
     reading: ReadingOption = None,
     neighbours: Annotated[
         int, typer.Option("--neighbours", "-n", help="k of the k-NN regression.")
     ] = 1,
+    tie_rule: Annotated[
+        str,
+        typer.Option(
+            "--tie-rule",
+            help="Equal distances in k-NN: average (every object at distance ≤ d_k) or index "
+            "(exactly k, the smaller index first; release 0.1.0).",
+        ),
+    ] = "average",
     folds: Annotated[int, typer.Option("--folds", help="Cross-validation folds (0: none).")] = 10,
     draws: Annotated[int, typer.Option("--draws", help="Random subsets per comparison.")] = 100,
     seed: Annotated[int, typer.Option("--seed", help="The seed of the draws and the folds.")] = 0,
@@ -504,7 +529,7 @@ def evaluate(
     from eps_cis.services.evaluation import EvaluationSettings
     from eps_cis.services.evaluation import evaluate as evaluate_one
 
-    config, base = _settings(config_path, k=k, reading=reading)
+    config, base = _settings(config_path, p=p, reading=reading)
     chosen = (
         ()
         if baselines == "none"
@@ -513,7 +538,13 @@ def evaluate(
         else tuple(b.strip() for b in baselines.split(","))
     )
     try:
-        settings = EvaluationSettings(neighbours, folds, draws, seed, chosen)
+        rule = TieRule(tie_rule.strip().lower())
+    except ValueError as error:
+        raise _fail(
+            EpsCISError(f"--tie-rule must be average or index, got {tie_rule!r}")
+        ) from error
+    try:
+        settings = EvaluationSettings(neighbours, folds, draws, seed, chosen, rule)
     except EpsCISError as error:
         raise _fail(error) from error
     names: list[str | None] = list(sources or [])
@@ -595,7 +626,9 @@ def article(
     from eps_cis.services.evaluation import EvaluationSettings
 
     settings = ArticleSettings(
-        EvaluationSettings(draws=draws, baselines=tuple(BASELINES.names())),
+        EvaluationSettings(
+            draws=draws, baselines=tuple(BASELINES.names()), tie_rule=LEGACY_TIE_RULE
+        ),
         tuple(d.strip() for d in datasets.split(",")) if datasets else (),
     )
     try:
@@ -626,7 +659,7 @@ def runs(
         return
     for info in found:
         typer.echo(
-            f"{info.folder.name}  {info.dataset}  k = {info.k}  {info.reading}  "
+            f"{info.folder.name}  {info.dataset}  p = {info.p}  {info.reading}  "
             f"|R| = {info.selected}  |D| = {info.reduced}  iterations {info.iterations}"
         )
 

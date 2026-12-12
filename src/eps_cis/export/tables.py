@@ -113,7 +113,7 @@ def _feature_marks(run: ExperimentResult) -> list[str]:
 
 
 def parameters_table(run: ExperimentResult) -> Table:
-    """*Parameters*: the sample, the target, k, both ε, the readings, Step 0."""
+    """*Parameters*: the sample, the target, p, both ε, the readings, Step 0."""
     c = run.result.characteristics
     data = run.dataset
     readings = run.config.readings
@@ -124,9 +124,9 @@ def parameters_table(run: ExperimentResult) -> Table:
         ("Target y", data.target_title.removeprefix("y ")),
         ("min y", float(data.y.min())),
         ("max y", float(data.y.max())),
-        ("k (divisor of ε)", c.k),
-        ("ε literal = (min y + max y)/k", c.epsilon_sum),
-        ("ε range = (max y − min y)/k", c.epsilon_range),
+        ("p (divisor of ε)", c.p),
+        ("ε literal = (min y + max y)/p", c.epsilon_sum),
+        ("ε range = (max y − min y)/p", c.epsilon_range),
         ("ε used", c.epsilon),
         ("Readings A B C T", readings.code),
         (
@@ -142,12 +142,12 @@ def parameters_table(run: ExperimentResult) -> Table:
     marks[11] = ("parameter", "literal" if readings.literal else "warning")
     return Table(
         "parameters",
-        "Parameters · the sample, k, ε and the readings",
+        "Parameters · the sample, p, ε and the readings",
         ("Parameter", "Value"),
         tuple(rows),
         tuple(marks),
         sheet="Parameters",
-        note="ε is computed from y of the objects run; k is an integer ≥ 2 (ADR-007).",
+        note="ε is computed from y of the objects run; the divisor p is an integer ≥ 2 (ADR-007).",
     )
 
 
@@ -829,13 +829,13 @@ def readings_table(runs: Sequence[ReadingRun], current: str) -> Table:
 
 
 def sweep_table(sweep: Sweep) -> Table:
-    """*Full Dataset Run*: |R| and |D| for every k under both ε formulas."""
+    """*Full Dataset Run*: |R| and |D| for every divisor p under both ε formulas."""
     rows = []
-    ks = sorted({row.k for row in sweep.rows})
-    for k in ks:
-        line: list[Cell] = [k]
+    ps = sorted({row.p for row in sweep.rows})
+    for p in ps:
+        line: list[Cell] = [p]
         for formula in ("sum", "range"):
-            row = next(r for r in sweep.of(formula) if r.k == k)
+            row = next(r for r in sweep.of(formula) if r.p == p)
             line += [
                 row.epsilon if not row.undefined else DASH,
                 row.selected,
@@ -846,9 +846,9 @@ def sweep_table(sweep: Sweep) -> Table:
         rows.append(tuple(line))
     return Table(
         "sweep",
-        f"The k sweep · {sweep.dataset}",
+        f"The sweep over p · {sweep.dataset}",
         (
-            "k",
+            "p",
             "ε (sum)",
             "|R| (sum)",
             "|D| (sum)",
@@ -875,7 +875,7 @@ def sweep_table(sweep: Sweep) -> Table:
             "isolated",
             None,
         ),
-        note="A = 1 (sum): ε = (min y + max y)/k · A = 2 (range): ε = (max y − min y)/k.",
+        note="A = 1 (sum): ε = (min y + max y)/p · A = 2 (range): ε = (max y − min y)/p.",
     )
 
 

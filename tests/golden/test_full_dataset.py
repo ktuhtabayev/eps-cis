@@ -11,7 +11,7 @@ from openpyxl import load_workbook
 
 from eps_cis.core.readings import EpsilonFormula, all_readings
 from eps_cis.data import Dataset
-from eps_cis.services.analysis import compare_readings, k_sweep
+from eps_cis.services.analysis import compare_readings, p_sweep
 
 from ..conftest import WORKBOOK
 
@@ -28,12 +28,12 @@ def table():
     return rows
 
 
-def test_the_k_sweep_of_both_formulas(penguins333: Dataset, table):
-    sweep = k_sweep(penguins333)
+def test_the_p_sweep_of_both_formulas(penguins333: Dataset, table):
+    sweep = p_sweep(penguins333)
     for row, k in zip(table[:39], range(2, 41), strict=True):
         assert row[0] == k
         for formula, first in ((EpsilonFormula.SUM, 1), (EpsilonFormula.RANGE, 6)):
-            got = next(r for r in sweep.of(formula) if r.k == k)
+            got = next(r for r in sweep.of(formula) if r.p == k)
             assert got.epsilon == pytest.approx(row[first], abs=1e-9)
             assert (got.selected, got.reduced, got.isolated, got.iterations) == tuple(
                 row[first + 1 : first + 5]

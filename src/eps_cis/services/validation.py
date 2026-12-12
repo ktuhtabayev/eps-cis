@@ -1,13 +1,13 @@
 """Validation of the package against the ε-CIS workbook (``eps-cis validate``, ADR-001).
 
 The workbook ``ε-CIS algorithm Penguins (6, 6) - Opus 5.5.xlsx`` is the executable specification.
-Its inputs — the source rows of the six objects, k and the readings A, B, C — are read from the
-workbook itself, the package runs ε-CIS on them, and every computed sheet is rebuilt cell by cell
-at the workbook's own coordinates and compared with the cached values (tolerance 1e-9): numbers,
-the workbook's labels with their rounding, and the ``#N/A`` cells that hide chart points ("point
-absent"). The check is complete: a formula cell of a validated sheet that the package does not
-rebuild is itself a failed check. The engine values of the workbook — the readings table, the full
-dataset run, the 2-D map — are compared the same way.
+Its inputs — the source rows of the six objects, the divisor p and the readings A, B, C — are read
+from the workbook itself, the package runs ε-CIS on them, and every computed sheet is rebuilt cell
+by cell at the workbook's own coordinates and compared with the cached values (tolerance 1e-9):
+numbers, the workbook's labels with their rounding, and the ``#N/A`` cells that hide chart points
+("point absent"). The check is complete: a formula cell of a validated sheet that the package does
+not rebuild is itself a failed check. The engine values of the workbook — the readings table, the
+full dataset run, the 2-D map — are compared the same way.
 
 Two sheets are checked in part: *Object Selection* records a random search that cannot be
 repeated, so only its live table of the chosen objects is checked; *Overview* only links to other
@@ -33,7 +33,7 @@ from eps_cis.services.workbook import (
     find_workbook,
     read_cells,
     source_dataset,
-    workbook_k,
+    workbook_p,
     workbook_readings,
 )
 
@@ -170,11 +170,11 @@ Checker = Callable[[Context], Expected]
 
 
 def workbook_config(cells: WorkbookCells) -> ExperimentConfig:
-    """The configuration of the workbook's experiment: its k and readings, the defaults else."""
+    """The configuration of the workbook's experiment: its divisor p and readings, else defaults."""
     return ExperimentConfig(
         name="eps-cis-workbook",
         eps_cis=EpsCISConfig(
-            k=workbook_k(cells),
+            p=workbook_p(cells),
             readings=ReadingsConfig.from_readings(workbook_readings(cells)),
         ),
     )

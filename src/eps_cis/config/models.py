@@ -16,7 +16,8 @@ from typing import Any, Literal
 
 from pydantic import BaseModel, ConfigDict, Field, JsonValue, field_validator, model_validator
 
-from eps_cis.core.characteristics import DEFAULT_K, MIN_K
+from eps_cis.core.algorithm import Decrement
+from eps_cis.core.characteristics import DEFAULT_P, MIN_P
 from eps_cis.core.readings import BlockedCover, Boundary, EpsilonFormula, Readings, Tie
 
 
@@ -140,7 +141,7 @@ class ReadingsConfig(ConfigModel):
     """The readings of the four open points (ADR-003); the defaults are the literal text."""
 
     epsilon: EpsilonFormula = EpsilonFormula.SUM
-    """A · ``sum`` (A = 1, literal): ε = (min y + max y)/k; ``range`` (A = 2): (max y − min y)/k."""
+    """A · ``sum`` (A = 1, literal): ε = (min y + max y)/p; ``range`` (A = 2): (max y − min y)/p."""
     blocked_cover: BlockedCover = BlockedCover.DROPPED
     """B · ``dropped`` (B = 1, literal): a blocked object never covers again; ``kept`` (B = 2):
     Step 4 compares with |r(Sⱼ)|."""
@@ -165,18 +166,36 @@ class ReadingsConfig(ConfigModel):
 
 
 class EpsCISConfig(ConfigModel):
-    """ε and Steps 1–7 · the one parameter k and the readings of the open points."""
+    """ε and Steps 1–7 · the one parameter p and the readings of the open points.
 
-    k: int = Field(DEFAULT_K, ge=MIN_K)
-    """The divisor of ε, an integer ≥ 2 (default 10, the workbook's; ADR-007)."""
+    The divisor of ε is ``p`` (ADR-033); the key ``k`` of earlier configurations is still read as
+    ``p`` (both at once is an error).
+    """
+
+    p: int = Field(DEFAULT_P, ge=MIN_P)
+    """The divisor p of ε, an integer ≥ 2 (default 10; ADR-007). ``k`` is accepted as an alias."""
     readings: ReadingsConfig = Field(default_factory=ReadingsConfig)
     """The readings A, B, C and T."""
+    decrement: Decrement = Decrement.ALL
+    """Step 5b: ``all`` lowers every member of L \\ {Sᵢ} (the definition); ``target-neighbours`` is
+    an experimental option outside the 16 variants that lowers only those whose target
+    neighbourhood holds Sᵢ (ADR-034). Flagged ⚠ when not ``all``."""
 
-    @field_validator("k", mode="before")
+    @model_validator(mode="before")
+    @classmethod
+    def _accept_k(cls, value: Any) -> Any:
+        """Read the key ``k`` of earlier configurations as ``p``."""
+        if isinstance(value, dict) and "k" in value:
+            if "p" in value:
+                raise ValueError("give the divisor of ε once: p (or its old name k), not both")
+            value = {("p" if key == "k" else key): item for key, item in value.items()}
+        return value
+
+    @field_validator("p", mode="before")
     @classmethod
     def _integer(cls, value: Any) -> Any:
         if isinstance(value, bool) or (isinstance(value, float) and not value.is_integer()):
-            raise ValueError("k must be an integer ≥ 2")
+            raise ValueError("the divisor p must be an integer ≥ 2")
         return value
 
 
@@ -210,6 +229,6 @@ class ExperimentConfig(ConfigModel):
         return self.eps_cis.readings.to_readings()
 
     @property
-    def k(self) -> int:
-        """The divisor of ε."""
-        return self.eps_cis.k
+    def p(self) -> int:
+        """The divisor p of ε."""
+        return self.eps_cis.p

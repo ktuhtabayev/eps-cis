@@ -1,10 +1,10 @@
 # eps-cis experiment configuration (ε-Compactness Instance Selection, ε-CIS)
-# preset: literal  ·  k = 10
+# preset: literal  ·  p = 10
 
 schema_version: 1
 name: eps-cis-penguins-333
 description: 'The full version: all 333 objects of Penguins (333, 6, 3), y = body
-  mass, k = 10, the literal reading.'
+  mass, p = 10, the literal reading.'
 dataset:
   path: penguins-333
   format: auto
@@ -36,12 +36,13 @@ distance:
   features: auto
   decimals: 10
 eps_cis:
-  k: 10
+  p: 10
   readings:
     epsilon: sum
     blocked_cover: dropped
     boundary: strict
     tie: lower-index
+  decrement: all
 output:
   runs_dir: runs
   dataset_formats:

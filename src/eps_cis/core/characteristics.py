@@ -2,7 +2,7 @@ r"""ε and Step 1 — the auxiliary functions g(Sᵢ), r(Sᵢ) and the priority 
 
 The problem statement:
 
-* ε = (min yᵢ + max yᵢ)/k, k an integer ≥ 2 (reading A = 2: (max y − min y)/k);
+* ε = (min yᵢ + max yᵢ)/p, the divisor p an integer ≥ 2 (reading A = 2: (max y − min y)/p);
 * g(Sᵢ) = |{Sⱼ : |yᵢ − yⱼ| < ε}| — the objects close to Sᵢ in the target, Sᵢ itself included, so
   g ≥ 1;
 * r(Sᵢ) — the distance from Sᵢ to the farthest object of that set, the radius of compactness by
@@ -10,7 +10,9 @@ The problem statement:
 * the priority 1/r(Sᵢ), larger first: Step 2 orders by r ascending; equal r by reading T.
 
 Everything is computed once, over the objects run (E₀), and is the state of the first iteration.
-ε comes from y of the objects run; it must be positive (ADR-007). The closeness test compares
+ε comes from y of the objects run; it must be positive (ADR-007): under A = 1 this needs
+min y + max y > 0, under A = 2 a target that is not constant. The divisor is called p (ADR-033);
+k is the number of neighbours of the k-NN rule. The closeness test compares
 |yᵢ − yⱼ| and ε rounded to the decimals of the distances (ADR-010).
 """
 
@@ -29,55 +31,62 @@ from eps_cis.errors import AlgorithmUndefinedError, ConfigError
 
 logger = logging.getLogger(__name__)
 
-DEFAULT_K = 10
-"""The default k of ε, the workbook's (ADR-007). The configuration holds the value in use."""
-MIN_K = 2
-"""The smallest k the problem statement allows (k ≥ 2)."""
+DEFAULT_P = 10
+"""The default divisor p of ε (ADR-007). The configuration holds the value in use."""
+MIN_P = 2
+"""The smallest divisor the problem statement allows (p ≥ 2)."""
 
 
-def check_k(k: object) -> int:
-    """The divisor k of ε as an int.
+def check_p(p: object) -> int:
+    """The divisor p of ε as an int.
 
     Raises:
-        ConfigError: k is not an integer ≥ 2.
+        ConfigError: p is not an integer ≥ 2.
     """
-    if isinstance(k, bool) or not isinstance(k, numbers.Integral) or int(k) < MIN_K:
-        raise ConfigError(f"k must be an integer ≥ {MIN_K} (the problem statement), got {k!r}")
-    return int(k)
+    if isinstance(p, bool) or not isinstance(p, numbers.Integral) or int(p) < MIN_P:
+        raise ConfigError(
+            f"the divisor p must be an integer ≥ {MIN_P} (the problem statement), got {p!r}"
+        )
+    return int(p)
 
 
-def epsilon_value(y: npt.ArrayLike, k: int, formula: EpsilonFormula | str) -> float:
+def epsilon_value(y: npt.ArrayLike, p: int, formula: EpsilonFormula | str) -> float:
     """ε of the given formula (reading A) for the targets y — without the positivity check.
 
-    A = 1 (``sum``): (min y + max y)/k; A = 2 (``range``): (max y − min y)/k.
+    A = 1 (``sum``): (min y + max y)/p; A = 2 (``range``): (max y − min y)/p.
     """
     values = as_float_vector(y)
     if values.size == 0:
         raise AlgorithmUndefinedError("ε needs at least one object")
     lo, hi = float(values.min()), float(values.max())
     total = lo + hi if EpsilonFormula(formula) is EpsilonFormula.SUM else hi - lo
-    return total / check_k(k)
+    return total / check_p(p)
 
 
-def epsilon(y: npt.ArrayLike, k: int, formula: EpsilonFormula | str = EpsilonFormula.SUM) -> float:
+def epsilon(y: npt.ArrayLike, p: int, formula: EpsilonFormula | str = EpsilonFormula.SUM) -> float:
     """ε — the closeness threshold in the target (reading A).
 
     Raises:
-        ConfigError: k is not an integer ≥ 2.
-        AlgorithmUndefinedError: ε ≤ 0 — the formula, its values and k are named (ADR-007).
+        ConfigError: p is not an integer ≥ 2.
+        AlgorithmUndefinedError: ε ≤ 0. The message names the condition that failed — under A = 1
+            ε > 0 needs min y + max y > 0, under A = 2 a target that is not constant — and the
+            values (ADR-007).
     """
-    value = epsilon_value(y, k, formula)
+    value = epsilon_value(y, p, formula)
     if not value > 0:
         values = as_float_vector(y)
         lo, hi = float(values.min()), float(values.max())
-        shown = (
-            f"(min y + max y)/k = ({lo:g} + {hi:g})/{k}"
-            if EpsilonFormula(formula) is EpsilonFormula.SUM
-            else f"(max y − min y)/k = ({hi:g} − {lo:g})/{k}"
-        )
+        if EpsilonFormula(formula) is EpsilonFormula.SUM:
+            raise AlgorithmUndefinedError(
+                "ε-CIS is undefined: under A = 1 (sum threshold) ε > 0 needs min y + max y > 0, "
+                f"but min y + max y = {lo:g} + {hi:g} = {lo + hi:g}, so "
+                f"ε = (min y + max y)/p = {value:g} (p = {p}); the range threshold (A = 2) "
+                "needs only a target that is not constant"
+            )
         raise AlgorithmUndefinedError(
-            f"ε must be > 0, but ε = {shown} = {value:g}; ε-CIS is undefined for this target"
-            + (" (try the range formula, reading A = 2)" if formula == EpsilonFormula.SUM else "")
+            "ε-CIS is undefined: under A = 2 (range threshold) ε > 0 needs a target that is not "
+            f"constant, but max y = min y = {hi:g}, so ε = (max y − min y)/p = {value:g} "
+            f"(p = {p})"
         )
     return value
 
@@ -95,16 +104,16 @@ class Characteristics:
 
     y: FloatArray
     """The target of every object (never rescaled)."""
-    k: int
-    """The divisor of ε."""
+    p: int
+    """The divisor p of ε."""
     formula: EpsilonFormula
     """Reading A: the formula of ε."""
     epsilon: float
     """ε in use."""
     epsilon_sum: float
-    """(min y + max y)/k — the literal formula, shown on *Parameters*."""
+    """(min y + max y)/p — the literal formula, shown on *Parameters*."""
     epsilon_range: float
-    """(max y − min y)/k — the range formula."""
+    """(max y − min y)/p — the range formula."""
     close: BoolArray
     """N(i, j) = [|yᵢ − yⱼ| < ε], shape (m, m); its row sums are g."""
     g: IntArray
@@ -168,7 +177,7 @@ def compute_characteristics(
     matrix: npt.ArrayLike,
     y: npt.ArrayLike,
     *,
-    k: int = DEFAULT_K,
+    p: int = DEFAULT_P,
     readings: Readings = LITERAL,
     decimals: int = 10,
 ) -> Characteristics:
@@ -177,12 +186,12 @@ def compute_characteristics(
     Args:
         matrix: ρ of the objects run (Step 0), shape (m, m).
         y: Their targets.
-        k: The divisor of ε, an integer ≥ 2.
+        p: The divisor of ε, an integer ≥ 2.
         readings: The readings; A chooses ε, T the order of equal r, C the sphere matrix.
         decimals: Rounding of the distances, also used for the closeness test.
 
     Raises:
-        ConfigError: k is not an integer ≥ 2.
+        ConfigError: p is not an integer ≥ 2.
         AlgorithmUndefinedError: ε ≤ 0, or ``matrix`` and ``y`` disagree in size.
     """
     values = as_float_vector(y)
@@ -190,7 +199,7 @@ def compute_characteristics(
     m = values.size
     if rho.shape != (m, m):
         raise AlgorithmUndefinedError(f"ρ has shape {rho.shape} for {m} targets")
-    divisor = check_k(k)
+    divisor = check_p(p)
     eps = epsilon(values, divisor, readings.epsilon)
     close = closeness(values, eps, decimals)
     g = close.sum(axis=1).astype(np.int64)
@@ -213,7 +222,7 @@ def compute_characteristics(
         )
     return Characteristics(
         y=values,
-        k=divisor,
+        p=divisor,
         formula=readings.epsilon,
         epsilon=eps,
         epsilon_sum=epsilon_value(values, divisor, EpsilonFormula.SUM),

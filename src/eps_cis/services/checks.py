@@ -25,7 +25,7 @@ from eps_cis.notation import (
     object_set,
     removals_text,
 )
-from eps_cis.services.analysis import ReadingRun, compare_readings, k_sweep, with_readings
+from eps_cis.services.analysis import ReadingRun, compare_readings, p_sweep, with_readings
 from eps_cis.services.experiment import step0
 from eps_cis.services.validation import NA, Checker, Context, Expected
 from eps_cis.services.workbook import cell_name
@@ -63,7 +63,7 @@ def parameters(context: Context) -> Expected:
     """*Parameters*: N, min y, max y, the k check, both ε, the ε in use, the reading status."""
     c1 = context.run.result.characteristics
     y = context.run.dataset.y
-    k = context.run.config.k
+    k = context.run.config.p  # the sheet calls the divisor k
     code = context.run.config.readings.workbook_code
     status = (
         "✓ literal reading of the problem statement (default)"
@@ -391,7 +391,7 @@ def iterations(context: Context) -> Expected:
     code = context.run.config.readings.code
     out: dict[str, Any] = {
         "A3": (
-            f"Settings: k = {context.run.config.k}  ·  ε = {fixed(c1.epsilon, 2)} {unit(context)}"
+            f"Settings: k = {context.run.config.p}  ·  ε = {fixed(c1.epsilon, 2)} {unit(context)}"
             f"  ·  readings A = {code[0]}, B = {code[1]}, C = {code[2]}"
             "  ·  every cell below is a formula"
         )
@@ -669,7 +669,7 @@ def readings_sheet(context: Context) -> Expected:
         out[c(row, 11)] = "◀ current setting" if is_current else ""
         matches = (
             object_set(run.result.selected) == object_set(context.run.result.selected)
-            and context.run.config.k == 10
+            and context.run.config.p == 10
         )
         out[c(row, 12)] = ("✓ matches" if matches else "⚠ differs") if is_current else ""
         out[c(row, 13)] = code
@@ -679,14 +679,14 @@ def readings_sheet(context: Context) -> Expected:
 def full_run(context: Context) -> Expected:
     """*Full Dataset Run (333)*: the k sweep under both ε formulas, the 8 readings at k = 10."""
     full = context.full
-    config = with_readings(context.run.config, LITERAL, k=10)
+    config = with_readings(context.run.config, LITERAL, p=10)
     step = step0(config, full)
-    sweep = k_sweep(full, config, distances=step)
+    sweep = p_sweep(full, config, distances=step)
     out: dict[str, Any] = {}
     for formula, first in ((EpsilonFormula.SUM, 2), (EpsilonFormula.RANGE, 7)):
         for position, row in enumerate(sweep.of(formula)):
             r = 6 + position
-            out[c(r, 1)] = row.k
+            out[c(r, 1)] = row.p
             out[c(r, first)] = row.epsilon
             out[c(r, first + 1)] = row.selected
             out[c(r, first + 2)] = row.reduced
@@ -724,7 +724,7 @@ def validation_sheet(context: Context) -> Expected:
     found = blocks(context)
     default = (
         tuple(context.run.dataset.source_rows),
-        context.run.config.k,
+        context.run.config.p,
         context.run.config.readings.workbook_code,
     ) == DEFAULT_EXPERIMENT
     out: dict[str, Any] = {

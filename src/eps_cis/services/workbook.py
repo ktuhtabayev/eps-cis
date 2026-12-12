@@ -2,8 +2,8 @@
 
 The workbook is opened twice — once for the cached values (what Excel computed), once for the
 formulas (which cells are computed) — and the experiment's inputs are read from it: the source rows
-of the *Dataset* sheet, k and the readings A, B, C on *Parameters*, the 333 objects of *Source
-Dataset (333)*.
+of the *Dataset* sheet, the divisor p and the readings A, B, C on *Parameters*, the 333 objects of
+*Source Dataset (333)*.
 """
 
 from __future__ import annotations
@@ -115,8 +115,8 @@ def workbook_readings(cells: WorkbookCells) -> Readings:
     return Readings.from_code(code + "1")
 
 
-def workbook_k(cells: WorkbookCells) -> int:
-    """K of *Parameters*."""
+def workbook_p(cells: WorkbookCells) -> int:
+    """The divisor of ε on *Parameters* (the sheet calls it k)."""
     return int(cells.value("Parameters", "B8"))
 
 

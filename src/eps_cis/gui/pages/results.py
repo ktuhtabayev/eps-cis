@@ -41,7 +41,7 @@ TAB_NAMES = {
     "composition": "Composition",
     "map": "2-D map",
     "readings": "Readings",
-    "sweep": "k sweep",
+    "sweep": "p sweep",
 }
 """Tab titles per table key; an iteration's table is ``t = 1``, ``t = 2``, …"""
 FIGURE_NAMES = {

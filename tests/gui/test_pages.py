@@ -15,7 +15,7 @@ from eps_cis.export import EXPORTERS
 from eps_cis.export.tables import run_tables
 from eps_cis.gui.pages.configure import fit_of, type_choices
 from eps_cis.gui.pages.dataset import table_columns
-from eps_cis.gui.pages.readings import parse_ks
+from eps_cis.gui.pages.readings import parse_ps
 from eps_cis.gui.pages.results import EXPLORER, FIGURES, figure_name, tab_name
 from eps_cis.gui.pages.run import brief_lines
 from eps_cis.gui.window import MainWindow
@@ -143,15 +143,15 @@ def test_configure_page_readings_and_k(loaded: MainWindow):
     )
     assert loaded.state.config.readings.code == "2222"
     assert "⚠" in loaded.status_reading.text()
-    page.k_box.setValue(7)
-    assert loaded.state.config.k == 7
+    page.p_box.setValue(7)
+    assert loaded.state.config.p == 7
     page.literal_button.click()
     assert loaded.state.config.readings.literal
-    assert loaded.state.config.k == 10
+    assert loaded.state.config.p == 10
     assert page.preset_badge.text() == "literal"
-    page.k_box.setValue(4)
+    page.p_box.setValue(4)
     page.reset_button.click()
-    assert loaded.state.config.k == 10
+    assert loaded.state.config.p == 10
     assert loaded.state.config.dataset.path is None
 
 
@@ -210,13 +210,13 @@ def test_configure_page_marks_metrics(window: MainWindow):
 
 def test_configure_page_files(loaded: MainWindow, messages: list[str], tmp_path: Path):
     page = loaded.configure_page
-    page.k_box.setValue(5)
+    page.p_box.setValue(5)
     path = tmp_path / "chosen.yaml"
     assert page.save(path)
-    assert load_config(path).k == 5
-    page.k_box.setValue(9)
+    assert load_config(path).p == 5
+    page.p_box.setValue(9)
     assert loaded.open_config(path)
-    assert loaded.state.config.k == 5
+    assert loaded.state.config.p == 5
     assert loaded.state.dataset is not None
     assert loaded.state.dataset.m == 6
     broken = tmp_path / "broken.yaml"
@@ -348,13 +348,13 @@ def test_results_clear_with_a_new_dataset(ran: MainWindow):
 # ---------------------------------------------------------------------- Readings
 
 
-def test_parse_ks():
-    assert parse_ks("") == tuple(range(2, 41))
-    assert parse_ks("2-6:2, 9, 9") == (2, 4, 6, 9)
-    with pytest.raises(ValueError, match="k must be an integer"):
-        parse_ks("1-3")
+def test_parse_ps():
+    assert parse_ps("") == tuple(range(2, 41))
+    assert parse_ps("2-6:2, 9, 9") == (2, 4, 6, 9)
+    with pytest.raises(ValueError, match="p must be an integer"):
+        parse_ps("1-3")
     with pytest.raises(ValueError, match="invalid literal"):
-        parse_ks("two")
+        parse_ps("two")
 
 
 def test_readings_page(ran: MainWindow, qtbot: QtBot, messages: list[str]):
@@ -367,7 +367,7 @@ def test_readings_page(ran: MainWindow, qtbot: QtBot, messages: list[str]):
     assert "7 different R" in page.status.text()
     assert page.readings_figure.figure.axes
     assert "readings" in ran.results_page.views
-    page.ks.setText("2-4")
+    page.ps.setText("2-4")
     with qtbot.waitSignal(page.finished, timeout=TIMEOUT):
         page.sweep()
     assert ran.state.sweep is not None
@@ -376,9 +376,9 @@ def test_readings_page(ran: MainWindow, qtbot: QtBot, messages: list[str]):
     assert "sweep" in ran.results_page.views
     page.share.setChecked(False)
     assert page.sweep_figure.figure.axes
-    page.ks.setText("0-3")
+    page.ps.setText("0-3")
     page.sweep()
-    assert messages[-1].startswith("Invalid k")
+    assert messages[-1].startswith("Invalid p")
 
 
 def test_readings_page_failure(window: MainWindow, qtbot: QtBot, tmp_path: Path):

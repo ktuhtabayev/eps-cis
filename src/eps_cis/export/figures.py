@@ -398,19 +398,19 @@ def draw_readings(ax: Axes, runs: Sequence[ReadingRun], kind: Style = "report") 
 
 
 def draw_sweep(ax: Axes, sweep: Sweep, kind: Style = "report", *, share: bool = True) -> None:
-    """|R| (or |R|/m) against k under both ε formulas."""
+    """|R| (or |R|/m) against the divisor p under both ε formulas."""
     for formula, colour, marker, label in (
-        ("sum", R_ACCENT, "o", "ε = (min y + max y)/k (literal, A = 1)"),
-        ("range", SERIES[2], "s", "ε = (max y − min y)/k (A = 2)"),
+        ("sum", R_ACCENT, "o", "ε = (min y + max y)/p (literal, A = 1)"),
+        ("range", SERIES[2], "s", "ε = (max y − min y)/p (A = 2)"),
     ):
         rows = [row for row in sweep.of(formula) if not row.undefined]
-        ks = [row.k for row in rows]
+        ps = [row.p for row in rows]
         values = [row.share if share else row.selected for row in rows]
-        ax.plot(ks, values, color=colour, marker=marker, markersize=3, label=label)
-    ax.set_xlabel("k")
+        ax.plot(ps, values, color=colour, marker=marker, markersize=3, label=label)
+    ax.set_xlabel("p")
     ax.set_ylabel("|R| / m" if share else "|R|")
     ax.legend(loc="best")
-    _title(ax, f"The k sweep · {sweep.dataset}", kind)
+    _title(ax, f"The sweep over p · {sweep.dataset}", kind)
 
 
 RATIO_TICKS = (0.5, 0.67, 0.8, 1.0, 1.25, 1.5, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0)
@@ -624,7 +624,7 @@ def iteration_gif(run: ExperimentResult, path: Path, *, seconds: float = 1.5) ->
 def sweep_grid(
     sweeps: Sequence[Sweep], kind: Style = "publication", *, width: float = TWO_COLUMN
 ) -> Figure:
-    """Small multiples: |R|/m against k under both ε formulas, one panel per dataset."""
+    """Small multiples: |R|/m against p under both ε formulas, one panel per dataset."""
     count = len(sweeps)
     columns = 4 if count > 6 else max(1, min(count, 3))
     rows = int(np.ceil(count / columns))
@@ -635,7 +635,7 @@ def sweep_grid(
             for formula, colour, marker in (("sum", R_ACCENT, "o"), ("range", SERIES[2], "s")):
                 rows_ = [row for row in sweep.of(formula) if not row.undefined]
                 ax.plot(
-                    [r.k for r in rows_],
+                    [r.p for r in rows_],
                     [r.share for r in rows_],
                     color=colour,
                     marker=marker,
@@ -647,11 +647,11 @@ def sweep_grid(
             ax.set_ylim(-0.02, 1.02)
         for ax in axes.flat[count:]:
             ax.set_visible(False)
-        fig.supxlabel("k")
+        fig.supxlabel("p")
         fig.supylabel("|R| / m")
         handles = [
-            Line2D([], [], color=R_ACCENT, marker="o", label="ε = (min y + max y)/k (literal)"),
-            Line2D([], [], color=SERIES[2], marker="s", label="ε = (max y − min y)/k"),
+            Line2D([], [], color=R_ACCENT, marker="o", label="ε = (min y + max y)/p (literal)"),
+            Line2D([], [], color=SERIES[2], marker="s", label="ε = (max y − min y)/p"),
         ]
         fig.legend(handles=handles, loc="outside upper center", ncol=2)
     return fig

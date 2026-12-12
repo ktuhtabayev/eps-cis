@@ -41,7 +41,7 @@ def test_the_invariants_hold(sample):
     if reading.epsilon.value == "range" and y.max() == y.min():
         return  # ε = 0: a usage error, tested elsewhere
     rho = compute_distances(X, mask).matrix
-    result = run_eps_cis(rho, y, k=k, readings=reading)
+    result = run_eps_cis(rho, y, p=k, readings=reading)
     m = y.size
     assert len(result.iterations) <= m
     selected, reduced = set(result.selected.tolist()), set(result.reduced.tolist())

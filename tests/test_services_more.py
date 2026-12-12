@@ -2,15 +2,19 @@
 
 from __future__ import annotations
 
+import dataclasses
 import json
-import math
 from pathlib import Path
 
 import numpy as np
 import pytest
 
-from eps_cis.config import dumps, load_config
+from eps_cis.config import EpsCISConfig, ExperimentConfig, dumps, load_config
 from eps_cis.config.presets import project_configs
+from eps_cis.core.baselines import select_baseline
+from eps_cis.core.distances import compute_distances, cross_distances
+from eps_cis.core.readings import Readings
+from eps_cis.core.regression import kfold
 from eps_cis.data import Dataset
 from eps_cis.errors import ConfigError
 from eps_cis.services.datasets import folder_summaries, summarize
@@ -18,6 +22,8 @@ from eps_cis.services.evaluation import (
     EvaluationSettings,
     evaluate,
     evaluate_many,
+    fit_fold,
+    select_eps_cis,
     streams,
     summary_rows,
 )
@@ -187,11 +193,104 @@ def test_more_folds_than_objects_and_several_datasets(default_dataset: Dataset):
     assert [name for name, _ in many[0].parts] == ["in-sample"]
 
 
-def test_empty_sets_predict_nothing():
-    rho = np.array([[0.0, 1.0, 2.0], [1.0, 0.0, 1.0], [2.0, 1.0, 0.0]])
+def test_an_empty_training_sample_falls_back_to_all_objects():
     data = Dataset(X=[[0.0], [1.0], [2.0]], y=[1.0, 50.0, 100.0], feature_types=("quantitative",))
     evaluation = evaluate(data, settings=EvaluationSettings(folds=0, draws=3))
-    assert rho.shape == (3, 3)
     assert evaluation.in_sample.sizes["R"] == 0.0
-    assert math.isnan(evaluation.in_sample.samples["R"].mae)
+    # R is empty: its complement (every object) is predicted leave-one-out from E₀ instead
+    assert evaluation.in_sample.samples["R"] == evaluation.in_sample.samples["E₀"]
+    assert evaluation.in_sample.fallbacks["R"] == 1
+    assert evaluation.in_sample.fallbacks["random R"] == 3
+    assert evaluation.in_sample.fallbacks["D"] == 0
     assert any("R is empty" in note for note in evaluation.notes)
+
+
+def _nominal(values: int, y: list[float]) -> Dataset:
+    return Dataset(
+        X=[[float(v)] for v in range(values)], y=y, feature_types=("nominal",), name="nominal"
+    )
+
+
+def test_cross_validation_never_drops_an_object():
+    # every pair of a training part is ε-close and at distance 1: all of T goes to R, D is empty
+    data = _nominal(6, [10.0, 10.2, 10.4, 10.6, 10.8, 11.0])
+    config = ExperimentConfig(eps_cis=EpsCISConfig(p=2))
+    evaluation = evaluate(data, config, EvaluationSettings(folds=3, draws=4))
+    cross = evaluation.cross
+    assert cross is not None
+    assert cross.sizes["D"] == 0.0
+    assert cross.fallbacks["D"] == 3
+    assert cross.fallbacks["random D"] == 3 * 4
+    assert cross.fallbacks["R"] == 0
+    assert cross.samples["D"] == cross.samples["E₀"]  # every object predicted from T
+    assert cross.samples["D"].count == 6
+    assert sum(note.startswith("fold") and "D is empty" in note for note in evaluation.notes) == 3
+    assert evaluation.in_sample.fallbacks["D"] == 1  # in-sample too: all six objects go to R
+
+
+def test_a_fold_where_eps_cis_is_undefined_falls_back():
+    # ε > 0 on all objects (−10 + 20 > 0) but not on the fold that holds out 20
+    y = [-10.0, -9.0, -8.0, -7.0, -6.0, -5.0, 20.0]
+    data = Dataset(X=[[float(v)] for v in range(7)], y=y, feature_types=("quantitative",))
+    config = ExperimentConfig(eps_cis=EpsCISConfig(p=2))
+    evaluation = evaluate(data, config, EvaluationSettings(folds=7, draws=2))
+    cross = evaluation.cross
+    assert cross is not None
+    assert cross.fallbacks["R"] == cross.fallbacks["D"] == 1
+    assert cross.fallbacks["random R"] == cross.fallbacks["random D"] == 2
+    assert cross.samples["R"].count == cross.samples["D"].count == 7
+    assert any("undefined" in note for note in evaluation.notes)
+
+
+def test_the_held_out_fold_never_influences_the_training_part(penguins333: Dataset):
+    """Step 0, ε, ε-CIS and the baselines are fitted on T only (ADR-028, ADR-032)."""
+    config = ExperimentConfig()
+    folds = kfold(np.random.default_rng(1), penguins333.m, 10)
+    held_out = folds[3]
+    train = np.setdiff1d(np.arange(penguins333.m), held_out)
+    changed_X = np.array(penguins333.X, dtype=np.float64)
+    changed_y = np.array(penguins333.y, dtype=np.float64)
+    quantitative = np.flatnonzero(penguins333.quantitative)
+    changed_X[np.ix_(held_out, quantitative)] *= 1000.0  # far outside the range of T
+    changed_X[np.ix_(held_out, quantitative)] -= 77.0
+    changed_y[held_out] = -1e6  # would make ε ≤ 0 if it entered ε
+    changed = dataclasses.replace(penguins333, X=changed_X, y=changed_y, origin=None)
+    first = fit_fold(penguins333, config, train, held_out)
+    second = fit_fold(changed, config, train, held_out)
+    np.testing.assert_array_equal(first.step.scaling.offset, second.step.scaling.offset)
+    np.testing.assert_array_equal(first.step.scaling.scale, second.step.scaling.scale)
+    np.testing.assert_array_equal(first.step.matrix, second.step.matrix)
+    np.testing.assert_array_equal(first.part.y, second.part.y)
+    for code in ("1111", "2111", "1211", "2211"):
+        reading = Readings.from_code(code)
+        a = select_eps_cis(first.step.matrix, first.part.y, config, readings=reading)
+        b = select_eps_cis(second.step.matrix, second.part.y, config, readings=reading)
+        assert a is not None
+        assert b is not None
+        assert a.epsilon == b.epsilon
+        np.testing.assert_array_equal(a.selected, b.selected)
+        np.testing.assert_array_equal(a.reduced, b.reduced)
+    for name in ("regenn", "discenn", "drop3-re"):
+        np.testing.assert_array_equal(
+            select_baseline(name, first.step.matrix, first.part.y),
+            select_baseline(name, second.step.matrix, second.part.y),
+        )
+    # only the distances of the held-out objects themselves change
+    assert not np.array_equal(first.rho_v, second.rho_v)
+
+
+def test_a_constant_feature_contributes_nothing():
+    """A quantitative feature with max = min on the objects run adds 0 to every distance.
+
+    It maps to 0 for the objects run and for any other object (a held-out fold), whatever its value.
+    """
+    X = np.array([[1.0, 5.0, 0.0], [2.0, 5.0, 1.0], [4.0, 5.0, 0.0]])
+    quantitative = np.array([True, True, False])
+    with_constant = compute_distances(X, quantitative)
+    without = compute_distances(X[:, [0, 2]], quantitative[[0, 2]])
+    np.testing.assert_array_equal(with_constant.matrix, without.matrix)
+    assert with_constant.scaling.constant.tolist() == [False, True, False]
+    other = np.array([[3.0, 123.0, 1.0]])
+    np.testing.assert_array_equal(
+        cross_distances(with_constant, other), cross_distances(without, other[:, [0, 2]])
+    )

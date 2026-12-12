@@ -3,7 +3,7 @@
 The CLI, the GUI, the analyses, the evaluation and the validation all run ε-CIS through
 :func:`run_experiment`, so they cannot disagree. The dataset comes from the configuration (or is
 given); Step 0 uses the configuration's normalizer and the metric of the dataset type (``auto``,
-ADR-013); ε, Step 1 and Steps 2–7 use its k and readings.
+ADR-013); ε, Step 1 and Steps 2–7 use its divisor p and readings.
 """
 
 from __future__ import annotations
@@ -158,7 +158,7 @@ def run_experiment(
 
     Raises:
         DatasetError: The dataset cannot be loaded.
-        ConfigError: Invalid components or parameters, or k is not an integer ≥ 2.
+        ConfigError: Invalid components or parameters, or p is not an integer ≥ 2.
         AlgorithmUndefinedError: ε ≤ 0, or fewer than two objects.
     """
     chosen = config or ExperimentConfig()
@@ -169,17 +169,19 @@ def run_experiment(
     characteristics = compute_characteristics(
         distances.matrix,
         data.y,
-        k=chosen.k,
+        p=chosen.p,
         readings=chosen.readings,
         decimals=chosen.distance.decimals,
     )
-    result = run_steps(characteristics, distances.matrix, chosen.readings)
+    result = run_steps(
+        characteristics, distances.matrix, chosen.readings, decrement=chosen.eps_cis.decrement
+    )
     logger.info(
         "ε-CIS run",
         extra={
             "dataset": data.name,
             "m": data.m,
-            "k": chosen.k,
+            "p": chosen.p,
             "reading": chosen.readings.code,
             "selected": int(result.selected.size),
             "reduced": int(result.reduced.size),

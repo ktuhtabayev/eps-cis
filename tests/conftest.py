@@ -37,7 +37,7 @@ def default_distances(default_dataset: Dataset) -> Distances:
 
 @pytest.fixture(scope="session")
 def default_run(default_distances: Distances, default_dataset: Dataset) -> EpsCISResult:
-    """ε-CIS on the workbook's six objects: k = 10, the literal reading."""
+    """ε-CIS on the workbook's six objects: p = 10, the literal reading."""
     return run_eps_cis(default_distances.matrix, default_dataset.y)
 
 

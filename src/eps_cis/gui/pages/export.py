@@ -1,6 +1,6 @@
 r"""Export page: the current run as tables, a workbook, figures, a report and datasets.
 
-Every format is a plug-in of :data:`~eps_cis.export.EXPORTERS`; the readings comparison, the k
+Every format is a plug-in of :data:`~eps_cis.export.EXPORTERS`; the readings comparison, the p
 sweep and the evaluation computed on the other pages can be added. R — selected (removed) — and
 D = E₀ \ R — the reduced sample — are written as datasets in the author's lab layout.
 """
@@ -66,7 +66,7 @@ class ExportPage(Page):
         extras = QGroupBox("Add")
         extras_layout = QVBoxLayout(extras)
         self.with_readings = QCheckBox("the comparison of the 16 readings (Readings page)")
-        self.with_sweep = QCheckBox("the k sweep (Readings page)")
+        self.with_sweep = QCheckBox("the sweep over p (Readings page)")
         self.with_evaluation = QCheckBox("R and D as training samples (Training samples page)")
         self.with_figures = QCheckBox("draw the figures (the figures format and the HTML report)")
         self.with_figures.setChecked(True)

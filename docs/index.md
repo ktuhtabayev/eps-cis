@@ -1,6 +1,6 @@
 # ε-CIS — ε-Compactness Instance Selection
 
-**ε-CIS** is the algorithm of the problem statement *«Алгоритм селекции обучающей выборки для
+**ε-CIS** is the procedure *«Алгоритм селекции обучающей выборки для
 задачи регрессии»* — training-sample selection for **regression**. From a sample E₀ whose objects
 carry a quantitative target y it moves objects whose compactness sphere in the target is redundant
 to the set **R — "selected (removed)"** — and leaves **D = E₀ \ R — "the reduced sample"**. Every
@@ -8,12 +8,12 @@ object Sᵢ gets the number g(Sᵢ) of objects ε-close to it in the target (|y�
 included) and the radius r(Sᵢ) of its compactness sphere — the distance to the farthest of them.
 
 This project implements ε-CIS as a Python library, the `eps-cis` command line, a desktop
-application and a portable Windows executable. The Excel workbook
+application and a portable Windows executable. The Excel file
 `resources/Experiments/ε-CIS algorithm Penguins (6, 6) - Opus 5.5.xlsx` is the executable
 specification: `eps-cis validate` rebuilds every computed sheet cell by cell — **11,474 checks on
 20 sheets, all equal** ([Validation](validation.md)).
 
-!!! warning "Four points of the statement are open — they are switches"
+!!! warning "Four points of the definition are open — they are switches"
     The formula of ε (**A**: `(min y + max y)/k` as printed, or `(max y − min y)/k`), whether a
     blocked object still covers (**B**), the boundary of the sphere in L (**C**: `<` or `≤`) and
     the order of equal r in Step 2 (**T**) are not fixed by the text. The default is the
@@ -39,7 +39,7 @@ When no object of D with r > 0 is left, R and D = E₀ \ R are the result.
 ## The default experiment
 
 The default dataset `datasets/default.dat` (and `.csv`) is **Penguins (6, 6, 3)** — objects 134,
-135, 223, 242, 260 and 322 of Penguins (333, 6, 3), the six objects of the workbook, with the
+135, 223, 242, 260 and 322 of Penguins (333, 6, 3), the six objects of the six-object example, with the
 target body mass (g) and the species as the sixth feature. All 18 cases of the algorithm occur.
 
 ```text

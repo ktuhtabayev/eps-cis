@@ -1,6 +1,6 @@
 # =========================
-# Held back (ADR-015): the problem statement, the article in preparation and the build
-# instructions stay on disk unchanged; they are only kept out of the repository.
+# Held back (ADR-015): the author's local material — the first written definition, the article in
+# preparation and the build instructions — stays on disk unchanged; it is only kept out of the repository.
 # =========================
 resources/Problem Statement/
 resources/Articles/

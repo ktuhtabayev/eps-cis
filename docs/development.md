@@ -24,7 +24,7 @@ Every change passes them before it is committed (ADR-014):
 
 | Marker | Tests |
 |---|---|
-| `golden` | the workbook (every computed sheet, the full dataset run) and the step-by-step guide's worked example |
+| `golden` | the six-object example (every computed sheet, the full dataset run) and the step-by-step guide's worked example |
 | `slow` | all 333 objects, the article's material |
 | `gui` | the desktop application, offscreen, with its own settings file |
 

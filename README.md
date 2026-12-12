@@ -4,7 +4,7 @@ Python implementation of **ε-Compactness Instance Selection (ε-CIS)** — *«�
 обучающей выборки для задачи регрессии»*, training-sample selection for regression — as a
 library, the `eps-cis` command line, a desktop GUI and a portable Windows executable. From a
 sample E₀ with a quantitative target y, ε-CIS moves objects to **R — selected (removed)** — and
-leaves **D = E₀ \ R — the reduced sample**. The Excel workbook
+leaves **D = E₀ \ R — the reduced sample**. The Excel file
 `ε-CIS algorithm Penguins (6, 6) - Opus 5.5.xlsx` is the executable specification. The planned
 article: *Compactness-Radius Training Set Reduction for Regression*.
 
@@ -20,7 +20,7 @@ Step 6  repeat while D holds an object with r > 0      Step 7  R, D = E₀ \ R
 ```
 
 > [!WARNING]
-> **The statement leaves four points open; they are switches, and the default is the literal
+> **The definition leaves four points open; they are switches, and the default is the literal
 > text.**
 > - **A** — ε = (min y + max y)/k as printed, or (max y − min y)/k
 > - **B** — does a blocked object (r < 0) still cover? (literal: no — the signed r is compared)
@@ -35,9 +35,9 @@ Step 6  repeat while D holds an object with r > 0      Step 7  R, D = E₀ \ R
 | Part | Content | State |
 |---|---|---|
 | Core | Step 0 (8 normalizers, 12 metrics), ε and Step 1 (g, r, 1/r), Steps 2–7 with a replayable trace, the readings A, B, C, T, the 18 cases, the hyperspheres, the 2-D map, k-NN regression, 7 baselines | ✓ |
-| Data | the author's lab layout (read and written byte for byte), the regression set-up (target, class as feature), CSV/Excel tables, the workbook's *Dataset* sheet, Parquet; 16 datasets with declared targets, all built in | ✓ |
-| Configuration, services | typed configuration, runner, repeatable run folders, the 16 readings, the k sweep, R and D as training samples (in-sample and cross-validated, against random subsets and baselines), the article's material, validation against every computed sheet of the workbook (11,474 checks on 20 sheets) | ✓ |
-| Exports | CSV, JSON, Markdown, LaTeX, Excel (laid out like the workbook), figures (PNG, SVG, PDF, GIF), HTML report, R and D as datasets | ✓ |
+| Data | the author's lab layout (read and written byte for byte), the regression set-up (target, class as feature), CSV/Excel tables, the six-object example's *Dataset* sheet, Parquet; 16 datasets with declared targets, all built in | ✓ |
+| Configuration, services | typed configuration, runner, repeatable run folders, the 16 readings, the k sweep, R and D as training samples (in-sample and cross-validated, against random subsets and baselines), the article's material, validation against every computed sheet of the six-object example (11,474 checks on 20 sheets) | ✓ |
+| Exports | CSV, JSON, Markdown, LaTeX, Excel (laid out like the six-object example), figures (PNG, SVG, PDF, GIF), HTML report, R and D as datasets | ✓ |
 | Command line | `eps-cis run`, `spheres`, `readings`, `sweep`, `evaluate`, `validate`, `article`, `runs`, `export`, `data`, `config`, `plugins`, `gui` | ✓ |
 | Desktop | desktop GUI (PySide6) and a portable Windows executable that tests itself | ✓ |
 | Documentation | MkDocs site: the algorithm, visualizations, every interface, validation, the evaluation, the article, extending, the decisions | ✓ |
@@ -54,11 +54,11 @@ py -3.12 -m venv .venv
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
-eps-cis run                            # the workbook's six objects: R = {S₁, S₃, S₄}, D = {S₂, S₅, S₆}
+eps-cis run                            # the six-object example: R = {S₁, S₃, S₄}, D = {S₂, S₅, S₆}
 eps-cis run penguins-333 --brief       # all 333 penguins: |R| = 95, |D| = 238
 eps-cis readings                       # the 16 readings A, B, C, T
 eps-cis evaluate penguins-333 --baselines all
-eps-cis validate                       # every computed sheet of the workbook: 11,474 checks
+eps-cis validate                       # every computed sheet of the six-object example: 11,474 checks
 eps-cis article                        # every table, figure and number of the article
 eps-cis gui                            # the desktop application
 ```
@@ -103,15 +103,15 @@ result.selected  # array([0, 2, 3])
 ```text
 datasets/           default.csv/.dat = Penguins (6, 6, 3); Quantitative/, Heterogeneous/ — the
                     16 datasets (DATASETS.md; six of them come from scripts/fetch_datasets.py)
-configs/            default (the workbook), penguins-333 (the full version)
+configs/            default (the six-object example), penguins-333 (the full version)
 docs/               documentation, DECISIONS.md
-resources/          the ε-CIS workbook and the title note (read-only)
+resources/          the six-object example and the title note (read-only)
 src/eps_cis/
   core/             numerical core: normalizers, metrics, Step 0, ε, Steps 1–7, readings, cases,
                     hyperspheres, the 2-D map, k-NN regression, baselines
   config/ data/     typed configuration; datasets, loaders, writers, the folder, built-ins
   services/         runner, run folders, readings and the k sweep, the evaluation, the article,
-                    workbook validation
+                    validation against the six-object example
   export/ cli/ gui/ exports and figures; the eps-cis command; the desktop application
 scripts/            the executable, the article's material, the documentation's images, the
                     download and preparation of the datasets not redistributed
@@ -128,7 +128,7 @@ The documentation is a MkDocs site built from [docs/](docs/index.md) (`mkdocs se
 [exporting](docs/exporting.md) · [the article](docs/article.md) · [extending](docs/extending.md) ·
 [decisions](docs/DECISIONS.md) · [development](docs/development.md) · [changelog](CHANGELOG.md).
 
-The problem statement is not part of the repository.
+The procedure is defined step by step in [the algorithm](docs/algorithm.md).
 
 ## License
 

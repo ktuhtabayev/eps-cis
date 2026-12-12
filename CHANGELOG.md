@@ -36,10 +36,15 @@ and [Semantic Versioning](https://semver.org/).
   configuration key `k` and the CLI option `-k` remain aliases (ADR-033).
 - The error for ε ≤ 0 names the failed condition: min y + max y > 0 under A = 1, a target that is
   not constant under A = 2.
+- Neutral wording: the texts call ε-CIS "the procedure" or "the definition", and its Excel
+  specification "the six-object example". The names follow: `eps_cis.services.example`, the
+  format `eps-cis-example`, `Readings.example_code`, `eps-cis validate --example` (`-e`), the
+  Excel export `tables.xlsx`. The tests that need the local `resources/` files are marked
+  `resources` and skipped without them (ADR-037).
 
 ## [0.1.0] - 2026-11-28
 
-The first release: ε-Compactness Instance Selection (ε-CIS) validated against its workbook, with
+The first release: ε-Compactness Instance Selection (ε-CIS) validated against its six-object example, with
 the evaluation, the article's material, the command line, the desktop application and the
 portable executable.
 
@@ -52,16 +57,16 @@ portable executable.
 - **Baselines**: RegENN, RegCNN, DiscENN, DROP2-RE, DROP3-RE, DROP2-RT, DROP3-RT (ADR-030).
 - **Data**: the regression set-up (a declared target, the class as a feature), the author's lab
   layout read and written byte for byte (both `.dat` dialects), CSV/Excel tables, Parquet, the
-  workbook's *Dataset* sheet; the default Penguins (6, 6, 3) and 16 datasets with declared targets,
+  six-object example's *Dataset* sheet; the default Penguins (6, 6, 3) and 16 datasets with declared targets,
   all built into the package (ADR-002, ADR-008, ADR-009).
 - **Configuration and services**: typed configuration with a canonical hash, repeatable run
   folders, the 16 readings, the k sweep, R and D as training samples (in-sample and
   cross-validated, against random subsets and the baselines), dataset summaries (ADR-018, ADR-019,
   ADR-028).
-- **Validation**: `eps-cis validate` rebuilds every computed sheet of the workbook — 11,474 checks
+- **Validation**: `eps-cis validate` rebuilds every computed sheet of the six-object example — 11,474 checks
   on 20 sheets, all passing, complete coverage of the formula cells — and the worked example of
   the step-by-step guide is a golden test, reproduced exactly (ADR-001).
-- **Exports**: CSV, JSON, Markdown, LaTeX, Excel laid out like the workbook, figures (PNG, SVG,
+- **Exports**: CSV, JSON, Markdown, LaTeX, Excel laid out like the six-object example, figures (PNG, SVG,
   PDF, GIF), an HTML report, R and D as datasets (ADR-020, ADR-021).
 - **The article's material**: `eps-cis article` writes 12 tables, 8 figures and `numbers.json`
   into `exports/article/`, byte-identical from run to run (ADR-029).

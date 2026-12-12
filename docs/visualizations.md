@@ -11,7 +11,7 @@ objects purple triangles; the spheres that hold Sᵢ are gold — no meaning res
 ![The six objects on the 2-D map](images/figures/map.png)
 
 Classical MDS of ρ, every axis oriented so that the target y increases along it (ADR-023); it only
-shows the arrangement — every computation uses ρ itself. *Charts* of the workbook; `figures/map`.
+shows the arrangement — every computation uses ρ itself. *Charts* of the six-object example; `figures/map`.
 
 ## Step 1: ε, g and r
 

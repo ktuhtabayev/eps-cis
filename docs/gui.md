@@ -6,7 +6,7 @@ command line uses and shows their tables and figures (ADR-025).
 
 ```text
 pip install -e ".[gui]"
-eps-cis gui                          # the six objects of the workbook
+eps-cis gui                          # the six objects of the six-object example
 eps-cis-gui penguins-333 --theme dark
 eps-cis-gui --config configs/penguins-333.yaml
 ```
@@ -17,10 +17,10 @@ eps-cis-gui --config configs/penguins-333.yaml
 
 | Page | What it does |
 |---|---|
-| 1 Dataset | a dataset of the folder, a built-in one or a file (lab `.csv`/`.dat`, CSV or Excel table, Parquet); the target y (declared, or another quantitative feature; a table's last column by default) and whether the class is a feature; the objects coloured like the workbook's *Dataset* |
+| 1 Dataset | a dataset of the folder, a built-in one or a file (lab `.csv`/`.dat`, CSV or Excel table, Parquet); the target y (declared, or another quantitative feature; a table's last column by default) and whether the class is a feature; the objects coloured like the six-object example's *Dataset* |
 | 2 Configure | k, the four readings A, B, C, T (a non-literal reading is flagged ⚠), the normalizer, the metric with its parameters; open and save configuration files |
 | 3 Run | ε-CIS in the background (F5), the summary: ε, iterations, \|R\|, \|D\|, the cases |
-| 4 Results | every table of the workbook (Step 0, Step 1, the queue, every iteration, the trace, the 18 cases, R and D, the composition, the 2-D map, the readings, the k sweep), the figures, and the hypersphere explorer |
+| 4 Results | every table of the six-object example (Step 0, Step 1, the queue, every iteration, the trace, the 18 cases, R and D, the composition, the 2-D map, the readings, the k sweep), the figures, and the hypersphere explorer |
 | 5 Readings | the 16 readings and the k sweep on the dataset |
 | 6 Training samples | R and D as k-NN training samples with random subsets and the baselines, in-sample and cross-validated; *Save tables…* writes what `eps-cis evaluate -o` writes |
 | 7 Export | every export format into a folder, R and D as datasets |

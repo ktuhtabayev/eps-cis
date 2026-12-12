@@ -40,7 +40,7 @@ def test_dataset_page_lists_and_loads(window: MainWindow, messages: list[str]):
     keys = page.keys()
     assert keys[0] == "default"
     assert "penguins-333" in keys
-    assert len(keys) >= 17
+    assert len(keys) >= 11  # the default and the ten datasets the repository holds
     assert page.load("default")
     dataset = window.state.dataset
     assert dataset is not None

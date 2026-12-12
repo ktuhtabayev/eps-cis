@@ -3,7 +3,8 @@ r"""Download and prepare the datasets whose files are not redistributed with ε-
 The sources of six of the sixteen datasets do not clearly allow redistribution (DATASETS.md), so
 the repository holds this recipe instead of their files. For each of them the script downloads
 the source from a pinned URL, checks its SHA-256, prepares it exactly as DATASETS.md describes
-(missing values, duplicates, constant features, codes 1, 2, … in the declared order) and writes
+(missing values, duplicates, constant features; codes 1, 2, … in the declared order of the values
+that occur) and writes
 the ``.csv`` and ``.dat`` files into ``datasets/``, checking the SHA-256 of every file written.
 Only the standard library, numpy and eps_cis are used (R data files are read by the small reader
 of R's serialization format below).

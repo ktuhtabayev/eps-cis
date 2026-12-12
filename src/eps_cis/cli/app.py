@@ -644,6 +644,57 @@ def article(
     )
 
 
+def _seeds(text: str) -> list[int]:
+    """``0-9`` or ``0,3,5`` → the seeds."""
+    found: list[int] = []
+    for part in text.split(","):
+        part = part.strip()
+        if not part:
+            continue
+        low, _, high = part.partition("-")
+        if not low.isdigit() or (high and not high.isdigit()):
+            raise typer.BadParameter(f"seeds are integers or ranges (0-9), got {part!r}")
+        found.extend(range(int(low), int(high or low) + 1))
+    if not found:
+        raise typer.BadParameter("no seeds")
+    return sorted(set(found))
+
+
+@app.command("revision")
+def revision(
+    output: Annotated[
+        Path, typer.Option("--output", "-o", help="The folder of the revision's material.")
+    ] = Path("exports") / "revision",
+    stages: Annotated[
+        str, typer.Option("--stages", help="Stages of the grid: all or main,no-class,decrement.")
+    ] = "all",
+    datasets: Annotated[
+        str | None, typer.Option("--datasets", help="Only these dataset ids (comma-separated).")
+    ] = None,
+    seeds: Annotated[str, typer.Option("--seeds", help="Seeds: 0-9 or 0,3,5.")] = "0-9",
+    workers: Annotated[
+        int | None, typer.Option("--workers", "-j", help="Worker processes (cores − 1).")
+    ] = None,
+    parts: Annotated[str, typer.Option("--parts", help="all or grid,timing,outputs.")] = "all",
+) -> None:
+    """The revision's experiments into exports/revision/ (resumable; ADR-035)."""
+    from eps_cis.services.revision.driver import RevisionSettings, run_revision
+
+    try:
+        settings = RevisionSettings(
+            output=output,
+            stages=stages,
+            datasets=tuple(d.strip() for d in datasets.split(",")) if datasets else (),
+            seeds=tuple(_seeds(seeds)),
+            workers=workers,
+            parts=parts,
+            command=" ".join(["eps-cis", *sys.argv[1:]]),
+        )
+        run_revision(settings, progress=lambda text: typer.echo(f"· {text}", err=True))
+    except (EpsCISError, ValueError) as error:
+        raise _fail(error) from error
+
+
 @app.command("runs")
 def runs(
     runs_dir: Annotated[Path, typer.Option("--runs-dir", help="The folder of the runs.")] = Path(

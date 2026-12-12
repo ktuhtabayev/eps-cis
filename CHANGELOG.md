@@ -5,6 +5,30 @@ and [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Added
+
+- **Tie rule** of the k-NN regression: `average` (default) predicts the mean target of every
+  training object at the minimum distance (k = 1) or at distance ≤ d_k (k > 1); `index` is the
+  rule of release 0.1.0. `eps-cis evaluate --tie-rule` (ADR-031).
+- **Fallback**: an empty training sample, or a fold where ε is not positive, predicts from the
+  whole training part; every event is counted and listed (ADR-032). The result of ε-CIS flags an
+  empty D and names A, B, C and I₀.
+- **Experimental option** `eps_cis.decrement: target-neighbours` for one ablation, flagged ⚠
+  everywhere (ADR-034).
+- **`eps-cis revision`**: the cross-validated grid of the revision (16 datasets, seeds 0–9, four
+  variants × p ∈ {5, 10, 20, 40}, the seven baselines, k ∈ {1, 3, 5, 9}, random subsets, two
+  ablations), resumable and parallel, with run time, memory and scalability measurements; the
+  extra `analysis` (scipy, psutil) (ADR-035).
+- A regression test that rebuilds the article's material with the legacy setting and compares
+  every number with release 0.1.0.
+
+### Changed
+
+- The divisor of ε is called **p** everywhere (configuration, CLI, GUI, tables, figures); the
+  configuration key `k` and the CLI option `-k` remain aliases (ADR-033).
+- The error for ε ≤ 0 names the failed condition: min y + max y > 0 under A = 1, a target that is
+  not constant under A = 2.
+
 ## [0.1.0] - 2026-11-28
 
 The first release: ε-Compactness Instance Selection (ε-CIS) validated against its workbook, with

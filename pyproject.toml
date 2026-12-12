@@ -45,8 +45,12 @@ dependencies = [
 gui = ["PySide6-Essentials>=6.7"]
 # Portable Windows executable of the desktop application (ADR-026)
 release = ["pyinstaller>=6.6"]
+# The statistics and the memory measurements of eps-cis revision (ADR-035)
+analysis = ["psutil>=6.0", "scipy>=1.14"]
 dev = [
   "hypothesis>=6.100",
+  "psutil>=6.0",
+  "scipy>=1.14",
   "mypy>=1.11",
   "pre-commit>=3.7",
   "PySide6-Essentials>=6.7",
@@ -54,7 +58,9 @@ dev = [
   "pytest-cov>=5.0",
   "pytest-qt>=4.4",
   "ruff>=0.6",
+  "scipy-stubs>=1.14",
   "types-openpyxl>=3.1",
+  "types-psutil>=6.0",
   "types-PyYAML>=6.0",
 ]
 docs = [

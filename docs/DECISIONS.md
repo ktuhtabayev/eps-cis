@@ -681,3 +681,45 @@ of L. The option `eps_cis.decrement: target-neighbours` lowers only the counters
 definition; it exists for one ablation of the revision. The default `all` is the definition. A
 configuration that uses the option is flagged (⚠ "experimental option") in its header, the CLI,
 the GUI and every export, and never matches a preset.
+
+## ADR-035 — The revision's experiments: `eps-cis revision`
+
+*Accepted, 2026-12-12 (revision).*
+
+One command writes the material of the revised article into `exports/revision/`, the counterpart
+of `eps-cis article` (ADR-029), which stays as it was for the submitted version.
+
+- **The grid** (`services/revision/grid.py`). One cell = one dataset, one seed, one stage; the
+  folds of seed s are those of the evaluation with seed s (stream 1). In each fold: Step 0 on T
+  only; ε-CIS for the variants 1111, 2111, 1211, 2211 × p ∈ {5, 10, 20, 40}, R and D both kept;
+  the seven baselines, once per fold; k-NN with k ∈ {1, 3, 5, 9} (tie rule `average`) and k = 1
+  with the rule `index`, for every training sample and for T; 100 random subsets of the size of R
+  and of D for 1111 and 2111 at p = 10 (k = 1, both rules). The draws of 1111 at p = 10 use the
+  fold's stream (2, fold) of the evaluation, those of 2111 the stream (3, fold): with the rule
+  `index`, seed 0 reproduces the cross-validated numbers of release 0.1.0 exactly (tested on Cats;
+  the report repeats the check on every dataset). Stages: `main`; `no-class` (the class-label
+  feature left out, Zhuravlev's metric on every dataset so that only that feature changes, 1111
+  and 2111 at p = 10, baselines rerun); `decrement` (ADR-034, 1111 and 2111 at p = 10, k = 1,
+  T and the baselines taken from `main`).
+- **Pooled scores.** The predictions of the folds are pooled; MAE, RMSE and R² are computed over
+  all objects. The MAE ratio of a method is its MAE over the MAE of T (same dataset, seed, k and
+  rule). The share kept is the mean of |subset|/|T| over the folds.
+- **Cache and resumption** (`runner.py`). A cell is saved as JSON + NPZ when it finishes, under a
+  key made of the stage's settings and a fingerprint of the computing modules (core, data,
+  configuration, evaluation, grid) taken from their syntax tree without docstrings, comments and
+  the texts of errors and log messages: rewording never invalidates the cache, a change of the
+  computation always does. A run skips the saved cells.
+- **Parallelism.** Worker processes (logical cores − 1 by default), one BLAS thread each, a fresh
+  process per cell; the largest datasets first; a cell starts only while the estimated memory of
+  the running cells stays within 70 % of the memory available at the start.
+- **Timing** (`timing.py`). After the grid, sequentially, one fresh single-threaded process per
+  dataset: per fold of seed 0, Step 0, ε-CIS's Step 1 and Steps 2–7, each baseline and the
+  predictions (k = 1, 9); medians of 3 repetitions of `perf_counter` and `process_time`; the peak
+  memory by `tracemalloc` in an extra repetition, RSS by psutil. Scalability: Credit-Data
+  subsamples m ∈ {500, 1000, 2000, 4037}, 5 each, the fit time (Step 0 + selection) of ε-CIS and
+  every baseline and the slope of log time against log m.
+- **Provenance** (`provenance.py`). Every output records the command, the git commit (flagged when
+  the source differed from it), a SHA-256 fingerprint of the package's source files (so a copy
+  without history can be matched to the outputs), the versions and the settings and seeds.
+- scipy and psutil are optional (`pip install eps-cis[analysis]`); only the statistics and the
+  memory measurements use them.

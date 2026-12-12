@@ -19,6 +19,10 @@ and [Semantic Versioning](https://semver.org/).
   variants × p ∈ {5, 10, 20, 40}, the seven baselines, k ∈ {1, 3, 5, 9}, random subsets, two
   ablations), resumable and parallel, with run time, memory and scalability measurements; the
   extra `analysis` (scipy, psutil) (ADR-035).
+- Its outputs: the tables R1–R10 and S1–S9 (CSV, Markdown, LaTeX), the figures R1–R5 (PNG
+  600 dpi, PDF), `numbers.json`, `provenance.json`, the tidy data and `REVISION_REPORT.md` with
+  the manuscript update guide; the statistics across datasets (Friedman, Nemenyi, Wilcoxon with
+  Holm) and per dataset over the seeds.
 - A regression test that rebuilds the article's material with the legacy setting and compares
   every number with release 0.1.0.
 

@@ -722,5 +722,24 @@ of `eps-cis article` (ADR-029), which stays as it was for the submitted version.
 - **Provenance** (`provenance.py`). Every output records the command, the git commit (flagged when
   the source differed from it), a SHA-256 fingerprint of the package's source files (so a copy
   without history can be matched to the outputs), the versions and the settings and seeds.
+- **Outputs** (`material.py`, `summaries.py`, `plots.py`, `outputs.py`, `report.py`). Built only
+  from the saved cells and measurements, plus analyses of ε-CIS on all objects of every dataset
+  (the decomposition |R|, |A|, |B|, |C|, |I₀|, |D|; the removed share over p; q = max y / min y
+  and |A|, |C|, |R| at p = 2; the Gower check; the visiting order π of the six-object example
+  under T1 and T2; the share kept per target decile and the distance of each removed object to
+  its nearest kept one; D predicting R in-sample). Conventions: the per-dataset value of a method
+  is its mean over the seeds; summaries over datasets take the median; "lowest" counts the
+  datasets where a method's ratio is the minimum of the ten compared methods (D of 1111 and
+  2111, the seven baselines, T), ties counted for each; the Friedman test, the Nemenyi critical
+  difference (α = 0.05) and two-sided Wilcoxon signed-rank tests of each D against the eight
+  others, Holm-adjusted over these 16 comparisons, use the per-dataset mean ratios. Tables are
+  written three times: CSV with the exact values, Markdown and LaTeX rounded as in the article
+  (ratios 3 decimals, shares 2), the caption above. Figures: serif (Times New Roman) 8 pt at a
+  width of 7.5 or 15.5 cm, grayscale-safe markers and line styles, PNG at 600 dpi and PDF with
+  embedded TrueType fonts, the caption (to go below) in the metadata. `numbers.json` names every
+  number the article may quote; `REVISION_REPORT.md` quotes them with their names. The values
+  printed in the submitted article are kept in `report.py` as the "old" side of the manuscript
+  guide and are checked against the legacy setting rebuilt from the grid (seed 0, rule `index`)
+  and against ε-CIS on the whole datasets; a mismatch is reported, not hidden.
 - scipy and psutil are optional (`pip install eps-cis[analysis]`); only the statistics and the
   memory measurements use them.

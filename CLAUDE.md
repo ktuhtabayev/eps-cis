@@ -12,25 +12,38 @@ Training Set Reduction for Regression".
 Start here: `README.md`, `docs/algorithm.md`, `docs/DECISIONS.md` (authoritative decisions).
 
 Non-negotiables (details in docs/DECISIONS.md):
-- **Independence first (ADR-016).** ε-CIS is a project of its own about one problem. No file of
-  the project and no commit message may name another project, its paths or the number of the
-  problem, or say that anything was taken from elsewhere; refer to the problem only as "the problem
-  statement" or by its title «Алгоритм селекции обучающей выборки для задачи регрессии». ADRs give
-  their own reasons. The terms are kept encoded in `tests/test_independence.py`, which searches the
-  working tree, the generated outputs and every commit message; it must stay green.
-- **The results feed the article (ADR-029).** Every number the article quotes comes from a command
-  (`eps-cis article` → `exports/article/`, with `numbers.json`); generated files are never edited
-  by hand; anything that would change a published number is asked of the author first.
-- Specification = `resources/Experiments/ε-CIS algorithm Penguins (6, 6) - Opus 5.5.xlsx`;
-  `eps-cis validate` must reproduce every computed sheet (tolerance 1e-9). The step-by-step guide
+- **Independence first (ADR-016, ADR-037).** ε-CIS is our own procedure. No file of the project
+  and no commit message may name another project, its paths or the number of the problem, or say
+  that anything was taken from elsewhere. Use neutral wording: "the procedure" or "the definition"
+  (or the title «Алгоритм селекции обучающей выборки для задачи регрессии»), never "the problem
+  statement"; the Excel specification is "the six-object example". ADRs give their own reasons.
+  The terms are kept encoded in `tests/test_independence.py`, which searches the working tree, the
+  generated outputs and every commit message; it must stay green.
+- **The revised manuscript relies on `exports/revision/` (ADR-035).** Every number in it comes
+  from `eps-cis revision` (`numbers.json`, the tables, the figures, `REVISION_REPORT.md`); anything
+  that would change those numbers is asked of the author first. The submitted article's material,
+  `exports/article/` from `eps-cis article`, stays as it was (ADR-029; the legacy setting
+  reproduces it, `tests/golden/test_legacy.py`). Generated files are never edited by hand.
+- **The public repository** (github.com/ktuhtabayev/eps-cis) is built only from the allow-list
+  export (`publish/`), never from this folder: it never contains CLAUDE.md, `.claude/`,
+  AGENTS.md, `.github/copilot-instructions.md`, `.junie/`, `.codex/`, `.cursor/` or any similar
+  file, nor `resources/`, `publish/`, `exports/article/`, the six fetched datasets or their
+  built-in copies. To update it, rebuild the export (`python publish/export_public.py`), check it,
+  and commit and push from `D:\PhD\CODING\eps-cis-public`. AI-tool wording may stay in local
+  files; the export removes it, and its search must find nothing.
+- Specification = the six-object example,
+  `resources/Experiments/ε-CIS algorithm Penguins (6, 6) - Opus 5.5.xlsx`; `eps-cis validate` must
+  reproduce every computed sheet (tolerance 1e-9). The step-by-step guide
   (`resources/Interpretation/…docx`) is the second oracle: its worked example (7 objects, the
   literal reading, the eight readings A B C and T = 2) is `tests/golden/test_guide.py`.
-- Default = the literal reading (A = B = C = T = 1), k = 10, min–max over the objects run,
+- Default = the literal reading (A = B = C = T = 1), p = 10, min–max over the objects run,
   `distance.metric: auto` — Zhuravlev on heterogeneous data, Euclidean on quantitative data (the
-  statement's choice), Hamming on nominal data. The open points A, B, C, T are switches; every
+  definition's choice), Hamming on nominal data. The open points A, B, C, T are switches; every
   non-literal reading is flagged (⚠) in the configuration header, the CLI, the GUI and every export.
-- k is an integer ≥ 2 (default 10), read from the configuration only — never hard-coded elsewhere;
-  ε is computed from y of the objects run and must be > 0, otherwise a usage error.
+- The threshold divisor is called **p** (ADR-033; the key `k` and the option `-k` are aliases; k
+  is the number of neighbours of the k-NN regression): an integer ≥ 2 (default 10), read from the
+  configuration only — never hard-coded elsewhere; ε is computed from y of the objects run and must
+  be > 0, otherwise a usage error.
 - Regression set-up (ADR-008): a dataset = a lab file + a declared target (a quantitative feature,
   1-based); y is never a feature and never rescaled; the file's class column is a nominal feature by
   default (`class_as_feature: true`); the dataset type is decided after the target is taken out and

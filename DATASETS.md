@@ -100,7 +100,10 @@ python scripts/fetch_datasets.py --check    # check all sixteen datasets and the
 
 The script needs only the standard library, numpy and this package, and reads R data files with
 its own reader of R's serialization format. It stops with an error when a downloaded source or
-a prepared file differs from the SHA-256 it records. The sources are:
+a prepared file differs from the SHA-256 it records. It writes the `.csv` and `.dat` files into
+`datasets/` and a copy of the `.csv` into the package (`src/eps_cis/data/datasets/`), which carries
+every dataset of the folder as a built-in dataset. The package in the repository carries the ten
+included datasets and the default dataset; after the script it carries all sixteen. The sources are:
 
 | Dataset | Pinned source |
 |---|---|

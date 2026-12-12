@@ -105,7 +105,7 @@ def test_the_builtin_copies_equal_the_folder():
     assert copies.pop("Penguins (6, 6, 3).csv") == (DATASETS / "default.csv").read_bytes()
     assert copies == folder
     assert builtin_datasets()[0].id == DEFAULT_BUILTIN
-    assert len(builtin_datasets()) == 17
+    assert len(builtin_datasets()) == len(folder) + 1  # 17 once the fetched datasets are present
     assert load_builtin("default").content_hash() == resolve_dataset(start=ROOT).content_hash()
     assert find_builtin("nothing") is None
     with pytest.raises(DatasetError, match="unknown built-in"):

@@ -164,3 +164,17 @@ def test_the_dataset_files_are_as_published() -> None:
 def test_check_reports_missing_files(tmp_path: Path, capsys: pytest.CaptureFixture[str]) -> None:
     assert fetch.main(["--check", "--datasets", str(tmp_path)]) == 1
     assert "34 problems" in capsys.readouterr().out
+
+
+def test_main_writes_the_folder_files_and_the_package_copy(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    downloads = tmp_path / "downloads"
+    downloads.mkdir()
+    monkeypatch.setattr(fetch, "RECIPES", (_recipe(downloads),))
+    datasets, package = tmp_path / "datasets", tmp_path / "package"
+    arguments = ["--datasets", str(datasets), "--downloads", str(downloads)]
+    assert fetch.main([*arguments, "--package", str(package)]) == 0
+    written = datasets / "Demo" / "Demo (2, 2, 2).csv"
+    assert (package / "Demo (2, 2, 2).csv").read_bytes() == written.read_bytes()
+    assert (datasets / "Demo" / "Demo (2, 2, 2).dat").is_file()

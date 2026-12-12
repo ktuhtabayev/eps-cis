@@ -5,7 +5,9 @@ the repository holds this recipe instead of their files. For each of them the sc
 the source from a pinned URL, checks its SHA-256, prepares it exactly as DATASETS.md describes
 (missing values, duplicates, constant features; codes 1, 2, … in the declared order of the values
 that occur) and writes
-the ``.csv`` and ``.dat`` files into ``datasets/``, checking the SHA-256 of every file written.
+the ``.csv`` and ``.dat`` files into ``datasets/``, checking the SHA-256 of every file written. The
+``.csv`` is also copied into the package (``src/eps_cis/data/datasets/``), which carries a copy of
+every dataset of the folder (ADR-009).
 Only the standard library, numpy and eps_cis are used (R data files are read by the small reader
 of R's serialization format below).
 
@@ -42,6 +44,8 @@ from eps_cis.data.schema import LabTable
 from eps_cis.data.writers import extended_text
 
 ROOT = Path(__file__).resolve().parents[1]
+PACKAGE_COPIES = ROOT / "src" / "eps_cis" / "data" / "datasets"
+"""The package's copies of the datasets' ``.csv`` files (the built-in datasets)."""
 USER_AGENT = "eps-cis-fetch/1.0"
 
 # ---------------------------------------------------------------------- R serialization (XDR)
@@ -543,6 +547,9 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--datasets", type=Path, default=ROOT / "datasets")
     parser.add_argument("--downloads", type=Path, default=None, help="keep the sources here")
+    parser.add_argument(
+        "--package", type=Path, default=PACKAGE_COPIES, help="where the package keeps its copies"
+    )
     parser.add_argument("--check", action="store_true", help="only check the files present")
     args = parser.parse_args(argv)
     if args.check:
@@ -560,6 +567,8 @@ def main(argv: Sequence[str] | None = None) -> int:
                 path = args.datasets / f"{recipe.stem}{suffix}"
                 path.parent.mkdir(parents=True, exist_ok=True)
                 path.write_bytes(data)
+            args.package.mkdir(parents=True, exist_ok=True)
+            (args.package / f"{Path(recipe.stem).name}.csv").write_bytes(files[".csv"])
             print(f"· {recipe.stem}: prepared and checked")
     return 0
 

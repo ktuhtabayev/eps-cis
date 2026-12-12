@@ -758,11 +758,16 @@ the code. The licence of each dataset was read at its source (DATASETS.md):
   - Credit, Scat and SA-Heart: they carry only the licence of the R package that ships them, and
     the original source states nothing.
 
-`scripts/fetch_datasets.py` provides those six. It downloads each from a pinned source: a
-version tag of the CRAN package's GitHub copy, or a fixed commit of an ARFF collection. It checks
-the source's SHA-256 and prepares the files with the documented preparation. Then it writes them
-through the package's own writer and checks the SHA-256 of every file written. `--check` checks
-all files present against the recorded hashes.
+The package's built-in copies (ADR-009) follow the folder: the public repository holds the
+built-in copies of the ten datasets and of the default dataset only. The code fingerprint of the
+revision's cache (ADR-035) covers the built-in copies, so a clone shows the recorded fingerprint
+once the script below has run.
+
+`scripts/fetch_datasets.py` provides those six, and their built-in copies. It downloads each from a
+pinned source: a version tag of the CRAN package's GitHub copy, or a fixed commit of an ARFF
+collection. It checks the source's SHA-256 and prepares the files with the documented preparation.
+Then it writes them through the package's own writer and checks the SHA-256 of every file written.
+`--check` checks all files present against the recorded hashes.
 
 The prepared files are the ones the published results were computed from, byte for byte; the
 script was verified against them. It needs only the standard library, numpy and this package. R

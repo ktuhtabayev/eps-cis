@@ -121,7 +121,8 @@ _TERMS = (
 ALLOWED: list[list[str]] = WORDING["allowed"]
 """Accepted hits: [file or "" for any, term, text the line must contain]: openpyxl's own class
 name; cell B22 of the six-object example quoted verbatim for validation; the GPL text;
-"exercise" as a verb; the repository's own address."""
+"exercise" as a verb; the repository's own address; the author's email in pyproject.toml (kept
+there by the author's decision)."""
 
 TEXT_SUFFIXES = {
     ".py", ".md", ".txt", ".toml", ".yaml", ".yml", ".json", ".csv", ".dat", ".cfg", ".ini",

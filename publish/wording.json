@@ -142,6 +142,16 @@
    "mkdocs.yml",
    "user name",
    "repo_name: ktuhtabayev/eps-cis"
+  ],
+  [
+   "pyproject.toml",
+   "user name",
+   "email = \"ktuhtabayev@gmail.com\""
+  ],
+  [
+   "pyproject.toml",
+   "own email",
+   "email = \"ktuhtabayev@gmail.com\""
   ]
  ]
 }

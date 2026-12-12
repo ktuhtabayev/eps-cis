@@ -1,4 +1,4 @@
-r"""Steps 1–5 as hyperspheres — the geometry of the workbook's sphere sheets (ADR-022).
+r"""Steps 1–5 as hyperspheres — the geometry of the six-object example's sphere sheets (ADR-022).
 
 Step 1 gives every object Sᵢ a sphere of influence (Sᵢ, r(Sᵢ)): its radius reaches the farthest
 ε-neighbour in the target, its contents are decided by the features, so ε-far objects can lie
@@ -18,7 +18,7 @@ selected Sᵢ form L. This module computes what the sheets *Hyperspheres (Step 1
 * :func:`iteration_diagram` — an iteration as the spheres of D around Sᵢ: Sᵢ at the origin, every
   Sⱼ at distance ρ(Sⱼ, Sᵢ) (angle by index), its circle of radius |r(Sⱼ)|.
 
-Labels are the workbook's, with its rounding (``TEXT(…, "0.00")``, halves up). Pure numpy.
+Labels are the six-object example's, with its rounding (``TEXT(…, "0.00")``, halves up). Pure numpy.
 """
 
 from __future__ import annotations
@@ -43,7 +43,7 @@ CIRCLE_SEGMENTS = 24
 DIAGRAM_HALF_SIDE = 1.15
 """Half side of the axes of the radial diagrams."""
 LABEL_OFFSET = 0.06
-"""Offset of a point's label (reserved by the workbook)."""
+"""Offset of a point's label (reserved by the six-object example)."""
 STRIP_TICK = 0.3
 """Half height of the r tick on a neighbourhood strip."""
 STRIP_LABEL_X = -0.12
@@ -109,7 +109,7 @@ class SphereProfile:
         return self.counted == self.g
 
     def note(self, name: str) -> str:
-        """The workbook's note on the sphere."""
+        """The six-object example's note on the sphere."""
         if self.radius == 0:
             return f"g = 1: the sphere has radius 0 — {name} is isolated in the target"
         if self.far_inside > 0:
@@ -174,7 +174,7 @@ class Containment:
 
     @property
     def note(self) -> str:
-        """The workbook's note on the objects whose surface Sⱼ lies on."""
+        """The six-object example's note on the objects whose surface Sⱼ lies on."""
         if not self.surface:
             return ""
         return (
@@ -400,7 +400,7 @@ def epsilon_windows(result: EpsCISResult) -> tuple[EpsilonWindow, ...]:
 
 
 class Status(StrEnum):
-    """The role of an object in an iteration diagram (the workbook's status text)."""
+    """The role of an object in an iteration diagram (the six-object example's status text)."""
 
     SELECTED = "Sᵢ (selected) · in L"
     COVERS = "in L — covers Sᵢ"
@@ -417,7 +417,7 @@ class IterationView:
     """Steps 2–5 — the per-object rows of iteration ``t`` (*ε-CIS Iterations*), before → after.
 
     For t beyond the last iteration the queue is empty: nothing is selected and the state is the
-    final one (the workbook's "Step 6: stop" blocks).
+    final one (the six-object example's "Step 6: stop" blocks).
     """
 
     t: int

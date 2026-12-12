@@ -1,9 +1,9 @@
-"""Reading the ε-CIS workbook for validation: cached values, formulas, the experiment's inputs.
+"""Reading the six-object example for validation: cached values, formulas, the experiment's inputs.
 
-The workbook is opened twice — once for the cached values (what Excel computed), once for the
-formulas (which cells are computed) — and the experiment's inputs are read from it: the source rows
-of the *Dataset* sheet, the divisor p and the readings A, B, C on *Parameters*, the 333 objects of
-*Source Dataset (333)*.
+The example is an Excel file. It is opened twice — once for the cached values (what Excel computed),
+once for the formulas (which cells are computed) — and the experiment's inputs are read from it: the
+source rows of the *Dataset* sheet, the divisor p and the readings A, B, C on *Parameters*, the 333
+objects of *Source Dataset (333)*.
 """
 
 from __future__ import annotations
@@ -16,17 +16,17 @@ from pathlib import Path
 from typing import Any
 
 import numpy as np
-from openpyxl import load_workbook
+import openpyxl
 from openpyxl.utils import get_column_letter
 
 from eps_cis.core.readings import Readings
-from eps_cis.data.loaders import LoadOptions, load_workbook_dataset
+from eps_cis.data.loaders import LoadOptions, load_example_dataset
 from eps_cis.data.schema import Dataset, LabTable, as_regression, labels_of
 from eps_cis.data.targets import PENGUINS
 from eps_cis.errors import DatasetError
 
-WORKBOOK_NAME = "ε-CIS algorithm Penguins (6, 6) - Opus 5.5.xlsx"
-"""File name of the specification workbook."""
+EXAMPLE_PATTERN = "ε-CIS algorithm Penguins (6, 6)*.xlsx"
+"""File name pattern of the six-object example in ``resources/Experiments/``."""
 SOURCE_SHEET = "Source Dataset (333)"
 """The sheet of all 333 objects."""
 
@@ -47,7 +47,7 @@ def split_cell(name: str) -> tuple[str, int]:
 
 
 @dataclass(frozen=True)
-class WorkbookCells:
+class ExampleCells:
     """The cached values and the formula cells of every sheet."""
 
     values: dict[str, dict[str, Any]]
@@ -73,23 +73,23 @@ class WorkbookCells:
         return next((row for row in rows if row >= start), 0)
 
     def sheets(self) -> Iterator[str]:
-        """The sheet names in workbook order."""
+        """The sheet names in the order of the six-object example."""
         return iter(self.values)
 
 
-def read_cells(path: Path) -> WorkbookCells:
-    """Read every sheet of the workbook: cached values and formula cells.
+def read_cells(path: Path) -> ExampleCells:
+    """Read every sheet of the six-object example: cached values and formula cells.
 
     Raises:
-        DatasetError: The file is not a readable workbook.
+        DatasetError: The file is not a readable Excel file.
     """
     try:
         with warnings.catch_warnings():
             warnings.simplefilter("ignore")  # openpyxl warns about chart and data-validation parts
-            computed = load_workbook(path, data_only=True)
-            written = load_workbook(path, data_only=False)
+            computed = openpyxl.open(path, data_only=True)
+            written = openpyxl.open(path, data_only=False)
     except Exception as error:  # openpyxl raises many types for a bad file
-        raise DatasetError(f"{path.name}: not a readable workbook ({error})") from error
+        raise DatasetError(f"{path.name}: not a readable Excel file ({error})") from error
     values: dict[str, dict[str, Any]] = {}
     formulas: dict[str, frozenset[str]] = {}
     for sheet in written.worksheets:
@@ -106,21 +106,21 @@ def read_cells(path: Path) -> WorkbookCells:
                     sheet_formulas.add(name)
         values[sheet.title] = sheet_values
         formulas[sheet.title] = frozenset(sheet_formulas)
-    return WorkbookCells(values, formulas)
+    return ExampleCells(values, formulas)
 
 
-def workbook_readings(cells: WorkbookCells) -> Readings:
-    """The readings A, B, C of *Parameters* (T = 1: the workbook has no tie switch)."""
+def example_readings(cells: ExampleCells) -> Readings:
+    """The readings A, B, C of *Parameters* (T = 1: the six-object example has no tie switch)."""
     code = "".join(str(int(cells.value("Parameters", name))) for name in ("B19", "B20", "B21"))
     return Readings.from_code(code + "1")
 
 
-def workbook_p(cells: WorkbookCells) -> int:
+def example_p(cells: ExampleCells) -> int:
     """The divisor of ε on *Parameters* (the sheet calls it k)."""
     return int(cells.value("Parameters", "B8"))
 
 
-def source_rows(cells: WorkbookCells) -> tuple[int, ...]:
+def source_rows(cells: ExampleCells) -> tuple[int, ...]:
     """The source rows of S₁ … S₆ (*Dataset* B5:B10)."""
     rows = []
     for row in range(5, 5 + 64):
@@ -131,11 +131,11 @@ def source_rows(cells: WorkbookCells) -> tuple[int, ...]:
     return tuple(rows)
 
 
-def source_dataset(cells: WorkbookCells) -> Dataset:
+def source_dataset(cells: ExampleCells) -> Dataset:
     """All 333 objects of *Source Dataset (333)* in the file's column order, set up for regression.
 
     Raises:
-        DatasetError: The sheet does not have the workbook's layout.
+        DatasetError: The sheet does not have the six-object example's layout.
     """
     sheet = SOURCE_SHEET
     end = cells.find(sheet, "A", "Type")
@@ -163,14 +163,14 @@ def source_dataset(cells: WorkbookCells) -> Dataset:
 
 def experiment_dataset(path: Path) -> Dataset:
     """The six objects of the *Dataset* sheet as the experiment's dataset."""
-    return load_workbook_dataset(path, LoadOptions())
+    return load_example_dataset(path, LoadOptions())
 
 
-def find_workbook(start: Path | None = None) -> Path | None:
-    """The workbook in ``resources/Experiments/`` of the project at ``start`` or a parent."""
+def find_example(start: Path | None = None) -> Path | None:
+    """The example in ``resources/Experiments/`` of the project at ``start`` or a parent."""
     here = (start or Path.cwd()).resolve()
     for folder in (here, *here.parents):
-        candidate = folder / "resources" / "Experiments" / WORKBOOK_NAME
-        if candidate.is_file():
-            return candidate
+        found = sorted((folder / "resources" / "Experiments").glob(EXAMPLE_PATTERN))
+        if found:
+            return found[0]
     return None

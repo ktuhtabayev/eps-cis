@@ -53,7 +53,7 @@ TABLE_FORMATS = ("csv", "xlsx")
 """Formats without a declared target (the last column is the default)."""
 DECLARED = "declared"
 """The data of the target choice that keeps the dataset's declared target."""
-DEFAULT_LABEL = "Penguins (6, 6, 3) — the workbook's six objects (default)"
+DEFAULT_LABEL = "Penguins (6, 6, 3) — the six-object example (default)"
 
 
 def table_columns(path: Path) -> list[str]:
@@ -67,9 +67,9 @@ def table_columns(path: Path) -> list[str]:
             with path.open(encoding="utf-8-sig", newline="") as handle:
                 return [cell.strip() for cell in next(csv.reader(handle), [])]
         if path.suffix.lower() in (".xlsx", ".xlsm"):
-            from openpyxl import load_workbook
+            import openpyxl
 
-            book = load_workbook(path, read_only=True, data_only=True)
+            book = openpyxl.open(path, read_only=True, data_only=True)
             try:
                 sheet = book.active
                 rows = (
@@ -85,7 +85,7 @@ def table_columns(path: Path) -> list[str]:
 
 
 def preview_table(dataset: Dataset) -> Table:
-    """The objects, their features and the target, coloured like the workbook's *Dataset*."""
+    """The objects, their features and the target, coloured like the example's *Dataset*."""
     feature_marks = ["quantitative" if q else "nominal" for q in dataset.quantitative]
     columns = (
         "№",
@@ -117,7 +117,7 @@ class DatasetPage(Page):
 
     title = "Dataset"
     explanation = (
-        "The default is the workbook's sample: six penguins, y = body mass (g). The folder's "
+        "The default is the example's sample: six penguins, y = body mass (g). The folder's "
         "datasets are grouped by type; any file of the lab layout (.dat, .csv), a table "
         "(.csv, .xlsx, .parquet) or a built-in copy can be opened. The target y is never a "
         "feature: it enters ε-CIS only through ε, g and r. The dataset type after the set-up "
@@ -155,7 +155,7 @@ class DatasetPage(Page):
         self.class_box = QCheckBox("the class column stays a nominal feature")
         self.class_box.setChecked(True)
         self.class_box.setToolTip(
-            "A lab file's class column becomes the last nominal feature (the workbook's set-up)"
+            "A lab file's class column becomes the last nominal feature (the example's set-up)"
         )
         self.type_badge = badge()
         self.metric_badge = badge()

@@ -1,10 +1,10 @@
 """Typed experiment configuration (pydantic v2, ADR-018).
 
 One :class:`ExperimentConfig` describes an ε-CIS run completely. Unknown keys are errors and
-instances are immutable. The defaults are the literal reading of the problem statement on the
-workbook's settings — the default dataset (the workbook's six objects), k = 10, min–max scaling,
-A = B = C = T = 1 — which reproduce the workbook (ADR-002); :mod:`.presets` names them. The metric
-is ``auto``: the metric of the dataset type (ADR-013).
+instances are immutable. The defaults are the literal reading of the definition with the settings of
+the six-object example — the default dataset, k = 10, min–max scaling, A = B = C = T = 1 — which
+reproduce the six-object example (ADR-002); :mod:`.presets` names them. The metric is ``auto``:
+the metric of the dataset type (ADR-013).
 
 Pluggable components are :class:`PluginSpec` values (registry name + parameters), validated by the
 component's own parameter type when they are resolved.
@@ -60,14 +60,14 @@ class DatasetConfig(ConfigModel):
     path: str | None = None
     """A dataset file (relative paths: against the configuration file's folder), a dataset of the
     ``datasets`` folder by id or name (``penguins-333``), ``builtin:<id>``, or ``None`` for the
-    default dataset — the workbook's six objects (``datasets/default.dat``)."""
-    format: Literal["auto", "eps-cis-workbook", "extended", "csv", "xlsx", "parquet"] = "auto"
+    default dataset — the six-object example (``datasets/default.dat``)."""
+    format: Literal["auto", "eps-cis-example", "extended", "csv", "xlsx", "parquet"] = "auto"
     """``auto`` picks the loader from the file extension and content."""
     target: int | str | None = None
     """The target: the 1-based number of a quantitative feature of a lab file, or a table's column
     (name or number); ``None`` takes the target declared for the dataset."""
     class_as_feature: bool = True
-    """Keep the file's class column as a nominal feature (the workbook's choice) or drop it."""
+    """Keep the file's class column as a nominal feature (the example's choice) or drop it."""
     sheet: str | None = None
     """Sheet name for Excel files."""
     class_column: str | None = None
@@ -91,7 +91,7 @@ class PreprocessingConfig(ConfigModel):
     """Step 0 · scale unification, fitted on the objects run."""
 
     normalizer: PluginSpec = Field(default_factory=lambda: plugin("minmax"))
-    """Min–max over the objects run by default (the workbook's)."""
+    """Min–max over the objects run by default (the six-object example's)."""
 
 
 AUTO_METRIC = "auto"
@@ -102,11 +102,11 @@ class TypeMetricsConfig(ConfigModel):
     """The metric ``distance.metric: auto`` chooses for each dataset type (ADR-013)."""
 
     quantitative: PluginSpec = Field(default_factory=lambda: plugin("euclidean"))
-    """Datasets with quantitative features only: Euclidean, as the problem statement says."""
+    """Datasets with quantitative features only: Euclidean, as the definition says."""
     nominal: PluginSpec = Field(default_factory=lambda: plugin("hamming"))
     """Datasets with nominal features only: Hamming, the nominal part of the Zhuravlev metric."""
     heterogeneous: PluginSpec = Field(default_factory=lambda: plugin("zhuravlev"))
-    """Datasets with both feature types: Zhuravlev, as the problem statement says."""
+    """Datasets with both feature types: Zhuravlev, as the definition says."""
 
     def for_type(self, dataset_type: str) -> PluginSpec:
         """The metric for ``quantitative``, ``nominal`` or ``heterogeneous`` datasets."""

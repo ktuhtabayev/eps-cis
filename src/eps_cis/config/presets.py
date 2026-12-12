@@ -1,8 +1,8 @@
 """The preset and the readings that differ from the literal text (ADR-004).
 
 ``literal`` (the only preset)
-    The literal reading of the problem statement on the workbook's settings: p = 10,
-    A = B = C = T = 1; reproduces the ε-CIS workbook.
+    The literal reading of the definition on the six-object example's settings: p = 10,
+    A = B = C = T = 1; reproduces the six-object example.
 """
 
 from __future__ import annotations
@@ -77,7 +77,7 @@ def reading_notes(config: ExperimentConfig) -> tuple[ReadingNote, ...]:
 def project_configs() -> dict[str, ExperimentConfig]:
     """The configurations of ``configs/``, written by the package (``eps-cis config init``).
 
-    ``default.yaml`` is the workbook's experiment — its six objects, p = 10, the literal reading;
+    ``default.yaml`` is the example's experiment — its six objects, p = 10, the literal reading;
     ``penguins-333.yaml`` is the full version: all 333 objects of Penguins (333, 6, 3).
     """
     from eps_cis.config.models import DatasetConfig
@@ -88,8 +88,8 @@ def project_configs() -> dict[str, ExperimentConfig]:
             update={
                 "name": "eps-cis-default",
                 "description": (
-                    "The ε-CIS workbook: Penguins (6, 6, 3), y = body mass, p = 10, the literal "
-                    "reading (reproduces every sheet)."
+                    "The six-object example: Penguins (6, 6, 3), y = body mass, p = 10, "
+                    "the literal reading (reproduces every sheet)."
                 ),
             }
         ),

@@ -1,9 +1,9 @@
 """Readings page: the 16 readings A, B, C, T on the dataset, and the sweep over p.
 
-The statement leaves four points open (ADR-003); every combination is run on the current dataset
+The definition leaves four points open (ADR-003); every combination is run on the current dataset
 with the current Step 0 and p, the literal one marked green and the others orange — the
-workbook's sheet *Readings (Switches)*. The sweep runs ε-CIS for the divisors p = 2 … 40 (or the
-given ones) under both ε formulas and shows how |R| depends on p (ADR-017).
+sheet *Readings (Switches)* of the six-object example. The sweep runs ε-CIS for the divisors
+p = 2 … 40 (or the given ones) under both ε formulas and shows how |R| depends on p (ADR-017).
 """
 
 from __future__ import annotations
@@ -63,7 +63,7 @@ class ReadingsPage(Page):
 
     title = "Readings"
     explanation = (
-        "The statement leaves four points open: the formula of ε (A), whether blocked objects "
+        "The definition leaves four points open: the formula of ε (A), whether blocked objects "
         "still cover (B), whether the boundary of a sphere counts (C) and the order of equal r "
         "(T). Compare all 16 combinations on the current dataset — R, D and the iterations of "
         "each — and see how |R| changes with the divisor p under both ε formulas."

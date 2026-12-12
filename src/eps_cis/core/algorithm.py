@@ -1,6 +1,6 @@
 r"""Steps 2–7 of ε-CIS: the queue, the set L, Step 5a / 5b and the output R, D.
 
-One iteration (the problem statement, readings in :mod:`.readings`):
+One iteration (the definition, readings in :mod:`.readings`):
 
 Step 2
     queue = the objects of D with r > 0 by r ascending (1/r descending), equal r by reading T;
@@ -31,7 +31,7 @@ lowers every member.
 
 The trace
 (:class:`Iteration`) records only what changes; :meth:`EpsCISResult.state_after` replays it into
-the full state of any iteration, as the workbook's *ε-CIS Iterations* blocks show it.
+the full state of any iteration, as the six-object example's *ε-CIS Iterations* blocks show it.
 """
 
 from __future__ import annotations
@@ -53,7 +53,7 @@ logger = logging.getLogger(__name__)
 
 
 class Decision(StrEnum):
-    """What Step 5 did with the selected object (the workbook's text)."""
+    """What Step 5 did with the selected object (the six-object example's text)."""
 
     REMOVE = "5a"
     """|L| = 1 → Step 5a: Sᵢ removed to R."""
@@ -62,7 +62,7 @@ class Decision(StrEnum):
 
     @property
     def text(self) -> str:
-        """``|L| = 1 → Step 5a: Sᵢ removed to R`` — the workbook's decision line."""
+        """``|L| = 1 → Step 5a: Sᵢ removed to R`` — the six-object example's decision line."""
         if self is Decision.REMOVE:
             return "|L| = 1 → Step 5a: Sᵢ removed to R"
         return "|L| > 1 → Step 5b: Sᵢ blocked, counters corrected"

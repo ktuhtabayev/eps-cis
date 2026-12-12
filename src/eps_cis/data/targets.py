@@ -7,7 +7,7 @@ was checked in its file (type flag 1, many distinct values) and against leakage:
 is computed from it or it from them, and the class was not derived from it.
 
 Penguins also carries the labels of its features and the meaning of its nominal codes, which the
-workbook's *Dataset* sheet shows.
+*Dataset* sheet of the six-object example shows.
 """
 
 from __future__ import annotations

@@ -43,7 +43,7 @@ class FeatureType(StrEnum):
 
     @property
     def flag(self) -> int:
-        """The type flag of the lab layout and the workbook: 1 = quantitative, 0 = nominal."""
+        """The type flag of the lab layout and of the example: 1 = quantitative, 0 = nominal."""
         return 1 if self is FeatureType.QUANTITATIVE else 0
 
     @classmethod
@@ -289,12 +289,12 @@ class Dataset:
 
     @property
     def target_title(self) -> str:
-        """``y body mass (g)`` — the target as the workbook heads its column."""
+        """``y body mass (g)`` — the target as the six-object example heads its column."""
         label = self.target_label or self.target_name
         return f"y {label} ({self.target_unit})" if self.target_unit else f"y {label}"
 
     def feature_title(self, j: int) -> str:
-        """``x₁ island`` — feature ``j`` (0-based) with its label, as the workbook heads it."""
+        """``x₁ island`` — feature ``j`` (0-based) with its label, as the example heads it."""
         label = self.feature_labels[j]
         return f"{self.feature_names[j]} {label}" if label else self.feature_names[j]
 
@@ -375,7 +375,7 @@ class Dataset:
         """SHA-256 of the content: values, target, feature names and types, object ids.
 
         The name, labels and the source are not part of it, so the same data read from a lab file,
-        a table or the workbook have the same hash.
+        a table or the six-object example have the same hash.
         """
         header = {
             "features": list(self.feature_names),

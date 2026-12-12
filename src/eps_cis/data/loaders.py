@@ -5,8 +5,8 @@ Formats (``LoadOptions.format``; ``auto`` detects them):
 ``extended``
     the author's lab layout (``.csv``/``.dat``): ``m n c``, m rows of n features and the class, the
     n type flags. The target is the family's declared one (:mod:`.targets`) unless given.
-``eps-cis-workbook``
-    the *Dataset* sheet of the ε-CIS workbook: the six objects S₁ … S₆ with their source rows,
+``eps-cis-example``
+    the *Dataset* sheet of the six-object example: the six objects S₁ … S₆ with their source rows,
     x₁ … x₆ and y.
 ``csv``, ``xlsx``, ``parquet``
     a table with a header row; the target column is given by name or 1-based number, an optional
@@ -45,10 +45,10 @@ from eps_cis.data.targets import (
 )
 from eps_cis.errors import DatasetError
 
-FORMATS = ("auto", "extended", "eps-cis-workbook", "csv", "xlsx", "parquet")
+FORMATS = ("auto", "extended", "eps-cis-example", "csv", "xlsx", "parquet")
 """The dataset formats."""
-WORKBOOK_SHEET = "Dataset"
-"""The workbook's sheet of the experiment's objects."""
+EXAMPLE_SHEET = "Dataset"
+"""The six-object example's sheet of the experiment's objects."""
 MISSING = frozenset({"", "?", "na", "nan", "null", "none"})
 """Cells read as a missing value."""
 _MAX_REPORTED = 10
@@ -218,27 +218,27 @@ def load_extended(path: Path, options: LoadOptions) -> Dataset:
     )
 
 
-# ---------------------------------------------------------------------- the workbook
+# ---------------------------------------------------------------------- the six-object example
 
 
-def _open_workbook(path: Path) -> Any:
-    from openpyxl import load_workbook
+def _open_xlsx(path: Path) -> Any:
+    import openpyxl
 
     try:
-        return load_workbook(path, data_only=True, read_only=True)
+        return openpyxl.open(path, data_only=True, read_only=True)
     except Exception as error:  # openpyxl raises many types for a bad file
-        raise DatasetError(f"{path.name}: not a readable Excel workbook ({error})") from error
+        raise DatasetError(f"{path.name}: not a readable Excel file ({error})") from error
 
 
-def _looks_like_workbook(path: Path) -> bool:
+def _looks_like_example(path: Path) -> bool:
     try:
-        book = _open_workbook(path)
+        book = _open_xlsx(path)
     except DatasetError:
         return False
     try:
-        if WORKBOOK_SHEET not in book.sheetnames:
+        if EXAMPLE_SHEET not in book.sheetnames:
             return False
-        title = book[WORKBOOK_SHEET]["A1"].value
+        title = book[EXAMPLE_SHEET]["A1"].value
         return isinstance(title, str) and title.startswith("Dataset ·")
     finally:
         book.close()
@@ -247,21 +247,21 @@ def _looks_like_workbook(path: Path) -> bool:
 _HEADING = re.compile(r"^(?P<name>[xy][₀-₉]*)\s*(?P<label>.*?)(?:\s*\((?P<unit>[^)]*)\))?$")
 
 
-def load_workbook_dataset(path: Path, options: LoadOptions) -> Dataset:
-    """The *Dataset* sheet of the ε-CIS workbook: S₁ … S₆, x₁ … x₆ and y (body mass).
+def load_example_dataset(path: Path, options: LoadOptions) -> Dataset:
+    """The *Dataset* sheet of the six-object example: S₁ … S₆, x₁ … x₆ and y (body mass).
 
     The sheet shows the regression view; the lab table of the same objects is rebuilt in the
     file's column order (the target back at feature 5, species as the class), so the dataset is
     identical to ``datasets/default.dat``.
 
     Raises:
-        DatasetError: The sheet does not have the workbook's layout.
+        DatasetError: The sheet does not have the six-object example's layout.
     """
-    book = _open_workbook(path)
+    book = _open_xlsx(path)
     try:
-        if WORKBOOK_SHEET not in book.sheetnames:
-            raise DatasetError(f"{path.name}: no sheet {WORKBOOK_SHEET!r}")
-        rows = list(book[WORKBOOK_SHEET].iter_rows(min_row=4, max_row=40, values_only=True))
+        if EXAMPLE_SHEET not in book.sheetnames:
+            raise DatasetError(f"{path.name}: no sheet {EXAMPLE_SHEET!r}")
+        rows = list(book[EXAMPLE_SHEET].iter_rows(min_row=4, max_row=40, values_only=True))
     finally:
         book.close()
     header = rows[0]
@@ -270,7 +270,7 @@ def load_workbook_dataset(path: Path, options: LoadOptions) -> Dataset:
         None,
     )
     if target_col is None or header[1] != "Source row":
-        raise DatasetError(f"{path.name}: the sheet {WORKBOOK_SHEET!r} has an unknown layout")
+        raise DatasetError(f"{path.name}: the sheet {EXAMPLE_SHEET!r} has an unknown layout")
     feature_cols = range(2, target_col)
     objects = []
     type_row: tuple[Any, ...] | None = None
@@ -282,8 +282,8 @@ def load_workbook_dataset(path: Path, options: LoadOptions) -> Dataset:
         if isinstance(first, str) and first.startswith("S"):
             objects.append(row)
     if not objects or type_row is None:
-        raise DatasetError(f"{path.name}: no objects or no type row on {WORKBOOK_SHEET!r}")
-    where = f"{path.name}, {WORKBOOK_SHEET}"
+        raise DatasetError(f"{path.name}: no objects or no type row on {EXAMPLE_SHEET!r}")
+    where = f"{path.name}, {EXAMPLE_SHEET}"
     X = np.array(
         [[_number(str(row[k]), where) for k in feature_cols] for row in objects], dtype=np.float64
     )
@@ -445,7 +445,7 @@ def load_csv(path: Path, options: LoadOptions) -> Dataset:
 
 def load_xlsx(path: Path, options: LoadOptions) -> Dataset:
     """A table on a sheet of an Excel file (format ``xlsx``)."""
-    book = _open_workbook(path)
+    book = _open_xlsx(path)
     try:
         name = options.sheet or book.sheetnames[0]
         if name not in book.sheetnames:
@@ -481,7 +481,7 @@ Loader = Callable[[Path, LoadOptions], Dataset]
 
 LOADERS: dict[str, Loader] = {
     "extended": load_extended,
-    "eps-cis-workbook": load_workbook_dataset,
+    "eps-cis-example": load_example_dataset,
     "csv": load_csv,
     "xlsx": load_xlsx,
     "parquet": load_parquet,
@@ -506,7 +506,7 @@ def detect_format(path: Path) -> str:
             raise DatasetError(f"{path.name}: cannot be read ({error})") from error
         return "extended" if _HEADER.match(first.strip()) else "csv"
     if suffix in (".xlsx", ".xlsm"):
-        return "eps-cis-workbook" if _looks_like_workbook(path) else "xlsx"
+        return "eps-cis-example" if _looks_like_example(path) else "xlsx"
     if suffix == ".parquet":
         return "parquet"
     raise DatasetError(f"{path.name}: unknown dataset format {suffix!r}")

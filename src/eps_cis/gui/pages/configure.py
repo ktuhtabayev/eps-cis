@@ -1,6 +1,6 @@
 """Configure page: Step 0 (normalizer, metric), the divisor p and the readings A, B, C, T.
 
-The statement fixes Steps 1–7 except for four points it leaves open; the readings switch between
+The definition fixes Steps 1–7 except for four points it leaves open; the readings switch between
 them. A switch set to anything but the literal text is shown in the warning colours, and so is
 the preset badge whenever the reading is not the literal one (ADR-003, ADR-004). The metric
 ``auto`` takes the metric of the dataset type (ADR-013); a metric that is not defined on the
@@ -112,10 +112,10 @@ class ConfigurePage(Page):
 
     title = "Configure"
     explanation = (
-        "The defaults reproduce the ε-CIS workbook: min–max scaling over E₀, the metric of the "
+        "The defaults reproduce the six-object example: min–max scaling over E₀, the metric of the "
         "dataset type (Zhuravlev on heterogeneous data, Euclidean on quantitative, Hamming on "
         "nominal), distances rounded to 10 decimals, p = 10 and the literal reading "
-        "A = B = C = T = 1. The statement leaves four points open; the readings switch between "
+        "A = B = C = T = 1. The definition leaves four points open; the readings switch between "
         "them, and a reading other than the literal one is flagged ⚠ everywhere."
     )
 
@@ -130,9 +130,11 @@ class ConfigurePage(Page):
 
         self.preset_badge = badge()
         self.literal_button = QPushButton("Literal reading")
-        self.literal_button.setToolTip("A = B = C = T = 1 — the statement's text")
+        self.literal_button.setToolTip("A = B = C = T = 1 — the definition's text")
         self.reset_button = QPushButton("Reset")
-        self.reset_button.setToolTip("Every setting back to the workbook's (the dataset stays)")
+        self.reset_button.setToolTip(
+            "Every setting back to the six-object example's (the dataset stays)"
+        )
         self.header.addWidget(QLabel("Preset:"))
         self.header.addWidget(self.preset_badge)
         self.header.addWidget(self.literal_button)
@@ -174,7 +176,9 @@ class ConfigurePage(Page):
             self.features.addItem(text, value)
         self.decimals = QSpinBox()
         self.decimals.setRange(0, 15)
-        self.decimals.setToolTip("ρ is rounded to this many decimals (10: the workbook's)")
+        self.decimals.setToolTip(
+            "ρ is rounded to this many decimals (10: the six-object example's)"
+        )
         form0.addRow("Normalizer", self.normalizer_box)
         form0.addRow("", self.normalizer_note)
         form0.addRow(self.normalizer_params)
@@ -193,7 +197,7 @@ class ConfigurePage(Page):
         self.p_box = QSpinBox()
         self.p_box.setRange(MIN_P, MAX_P)
         self.p_box.setValue(DEFAULT_P)
-        self.p_box.setToolTip("The divisor p of ε, an integer ≥ 2 (10: the workbook's)")
+        self.p_box.setToolTip("The divisor p of ε, an integer ≥ 2 (10: the six-object example's)")
         form1.addRow("p (divisor of ε)", self.p_box)
         self.readings: dict[str, QComboBox] = {}
         for field, choices in READING_CHOICES.items():

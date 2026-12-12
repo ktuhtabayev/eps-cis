@@ -1,4 +1,4 @@
-"""Golden tests: the package against every computed sheet of the ε-CIS workbook (ADR-001)."""
+"""Golden tests: the package against every computed sheet of the six-object example (ADR-001)."""
 
 from __future__ import annotations
 
@@ -8,11 +8,11 @@ import pytest
 
 from eps_cis.config.models import EpsCISConfig, ExperimentConfig, ReadingsConfig
 from eps_cis.core.readings import Readings
-from eps_cis.services.validation import ValidationReport, same, validate_workbook
+from eps_cis.services.validation import ValidationReport, same, validate_example
 
-from ..conftest import WORKBOOK
+from ..conftest import EXAMPLE
 
-pytestmark = pytest.mark.golden
+pytestmark = [pytest.mark.golden, pytest.mark.resources]
 
 SHEETS = (
     "Parameters",
@@ -36,12 +36,12 @@ SHEETS = (
     "Validation",
     "Hypersphere Data",
 )
-"""Every computed sheet of the workbook."""
+"""Every computed sheet of the six-object example."""
 
 
 @cache
 def report() -> ValidationReport:
-    return validate_workbook(WORKBOOK)
+    return validate_example(EXAMPLE)
 
 
 @pytest.mark.parametrize("sheet", SHEETS)
@@ -52,7 +52,7 @@ def test_every_cell_of_the_sheet_is_reproduced(sheet: str):
     assert failures == []
 
 
-def test_the_whole_workbook_passes():
+def test_the_whole_example_passes():
     assert report().passed
     assert [sheet for sheet, _, _ in report().sheets()] == list(SHEETS)
     assert report().summary.endswith("all passed")
@@ -62,13 +62,13 @@ def test_another_reading_fails_the_comparison():
     other = ExperimentConfig(
         eps_cis=EpsCISConfig(readings=ReadingsConfig.from_readings(Readings.from_code("1211")))
     )
-    failed = validate_workbook(WORKBOOK, config=other)
+    failed = validate_example(EXAMPLE, config=other)
     assert not failed.passed
     assert len(failed.failures) > 100
     assert failed.summary.endswith("failed")
 
 
-def test_cells_are_compared_like_the_workbook():
+def test_cells_are_compared_like_the_example():
     assert same(1.0, 1.0 + 1e-12)
     assert not same(1.0, 1.0 + 1e-6)
     assert same("", None)

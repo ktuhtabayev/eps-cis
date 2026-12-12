@@ -1,6 +1,6 @@
 r"""k-NN regression — how well a training sample predicts the target of other objects (ADR-028).
 
-The problem statement selects R and leaves D = E₀ \\ R but does not say which one is the training
+The definition selects R and leaves D = E₀ \\ R but does not say which one is the training
 sample nor how it is judged. The evaluation uses each as the training sample of the k-nearest-
 neighbour regression rule under the metric of the run: an object's prediction is the mean target
 of its ``n_neighbours`` nearest training objects. Its measures are MAE, RMSE and R².

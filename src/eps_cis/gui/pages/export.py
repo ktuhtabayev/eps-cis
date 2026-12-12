@@ -1,4 +1,4 @@
-r"""Export page: the current run as tables, a workbook, figures, a report and datasets.
+r"""Export page: the current run as tables, an Excel file, figures, a report and datasets.
 
 Every format is a plug-in of :data:`~eps_cis.export.EXPORTERS`; the readings comparison, the p
 sweep and the evaluation computed on the other pages can be added. R — selected (removed) — and
@@ -37,8 +37,8 @@ class ExportPage(Page):
 
     title = "Export"
     explanation = (
-        "CSV and JSON keep every value exactly; the Excel workbook is laid out like the ε-CIS "
-        "workbook, with its colours; the HTML report is one self-contained page; the figures "
+        "CSV and JSON keep every value exactly; the Excel file is laid out like the six-object "
+        "example, with its colours; the HTML report is one self-contained page; the figures "
         "are PNG and SVG; the datasets are R — selected (removed) — and D — the reduced sample — "
         "in the lab layout (.dat and .csv). A reading that is not the literal one is flagged ⚠ "
         "in every report."

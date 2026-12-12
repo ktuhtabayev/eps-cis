@@ -90,7 +90,7 @@ def table_markdown(table: Table, *, heading: str = "###") -> str:
     """The table as a Markdown section: heading, the sheet it mirrors, the table, its note."""
     lines = [f"{heading} {table.title}", ""]
     if table.sheet:
-        lines += [f"*Workbook sheet: {table.sheet}*", ""]
+        lines += [f"*Example sheet: {table.sheet}*", ""]
     lines.append("| " + " | ".join(_md_escape(c) for c in table.columns) + " |")
     lines.append("|" + "|".join("---" for _ in table.columns) + "|")
     for row in table.rows:

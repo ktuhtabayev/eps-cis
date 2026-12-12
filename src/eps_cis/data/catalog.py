@@ -3,8 +3,8 @@
 Layout::
 
     datasets/
-      default.dat, default.csv     the default dataset: Penguins (6, 6, 3), the workbook's six
-                                   objects (objects 134, 135, 223, 242, 260, 322 of the 333)
+      default.dat, default.csv     the default dataset: Penguins (6, 6, 3), the six-object
+                                   example (objects 134, 135, 223, 242, 260, 322 of the 333)
       Quantitative/<Family>/<Name (m, n, c)>.dat|.csv
                                    files whose features are all quantitative,
       Heterogeneous/<Family>/…     quantitative and nominal,

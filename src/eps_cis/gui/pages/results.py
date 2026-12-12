@@ -1,6 +1,6 @@
-"""Results page: every table of the workbook for the current run, the figures and the spheres.
+"""Results page: every table of the six-object example for the current run, figures and spheres.
 
-Each tab carries the colour of its stage, as the workbook's sheet tabs do; the legend under the
+Each tab carries the colour of its stage, as the example's sheet tabs do; the legend under the
 tabs explains the colours of the table on show (ADR-021). The *Hyperspheres* tab explores Steps
 1–6 object by object and iteration by iteration; a double click on an object's or an iteration's
 row opens it there.
@@ -75,11 +75,11 @@ def figure_name(key: str) -> str:
 
 
 class ResultsPage(Page):
-    """The current run, table by table — the sheets of the ε-CIS workbook."""
+    """The current run, table by table — the sheets of the six-object example."""
 
     title = "Results"
     explanation = (
-        "Every table of the ε-CIS workbook for the current run; a tab's square is the colour of "
+        "Every table of the example for the current run; a tab's square is the colour of "
         "its stage. Column headers are coloured by what they hold (feature type, target, g and r, "
         "1/r, parameter) and cells by what they mean (R — selected (removed), D — the reduced "
         "sample, Sᵢ, a member of L, blocked, …) — the legend under the tabs explains the table on "

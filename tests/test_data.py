@@ -7,7 +7,6 @@ from pathlib import Path
 
 import numpy as np
 import pytest
-from openpyxl import Workbook
 
 from eps_cis.data import (
     DEFAULT_BUILTIN,
@@ -35,8 +34,9 @@ from eps_cis.data.builtin import find_builtin
 from eps_cis.data.catalog import check_entry, find_datasets_root
 from eps_cis.data.writers import convention_problem, csv_number, dat_dialect, dat_number
 from eps_cis.errors import DatasetError
+from eps_cis.export.excel import new_book
 
-from .conftest import DATASETS, ROOT, SOURCE_ROWS, WORKBOOK
+from .conftest import DATASETS, EXAMPLE, ROOT, SOURCE_ROWS
 
 FOLDER_FILES = sorted(p for p in DATASETS.rglob("*") if p.suffix in (".csv", ".dat"))
 """Every dataset file of the folder."""
@@ -72,11 +72,13 @@ def test_the_default_dataset_is_six_objects_of_penguins_copied_line_for_line():
         assert default[0].rstrip() in (b"6,6,3,,,,", b"6 6 3")
 
 
-def test_the_default_dataset_equals_the_workbook_dataset_sheet():
+@pytest.mark.resources
+def test_the_default_dataset_equals_the_dataset_sheet_of_the_example():
+    assert EXAMPLE is not None
     from_file = resolve_dataset("default", start=ROOT)
-    from_workbook = load_dataset(WORKBOOK)
-    assert from_file.content_hash() == from_workbook.content_hash()
-    assert from_workbook.source_rows == SOURCE_ROWS == from_file.source_rows
+    from_example = load_dataset(EXAMPLE)
+    assert from_file.content_hash() == from_example.content_hash()
+    assert from_example.source_rows == SOURCE_ROWS == from_file.source_rows
     assert from_file.name == "Penguins (6, 6, 3)"
     np.testing.assert_array_equal(from_file.y, [4250, 3400, 4750, 4875, 6000, 3250])
     assert from_file.dataset_type is DatasetType.HETEROGENEOUS
@@ -92,8 +94,8 @@ def test_the_default_dataset_equals_the_workbook_dataset_sheet():
     assert from_file.category(0, 2) == "Dream"
     assert from_file.category(5, 3) == "Gentoo"
     assert from_file.category(1, 39.7) == "?"
-    assert extended_text(from_workbook, ".csv").encode() == (DATASETS / "default.csv").read_bytes()
-    assert detect_format(WORKBOOK) == "eps-cis-workbook"
+    assert extended_text(from_example, ".csv").encode() == (DATASETS / "default.csv").read_bytes()
+    assert detect_format(EXAMPLE) == "eps-cis-example"
 
 
 def test_the_builtin_copies_equal_the_folder():
@@ -304,7 +306,7 @@ def test_tables_with_missing_values_or_nothing_left_are_rejected(tmp_path: Path)
 
 
 def test_excel_tables_are_read(tmp_path: Path):
-    book = Workbook()
+    book = new_book()
     sheet = book.active
     sheet.title = "Data"
     for row in (["x", "y"], [1, 2.5], [2, 3.5]):
@@ -317,7 +319,7 @@ def test_excel_tables_are_read(tmp_path: Path):
     with pytest.raises(DatasetError, match="no sheet"):
         load_dataset(path, LoadOptions(target="y", sheet="Other"))
     with pytest.raises(DatasetError, match="no sheet 'Dataset'"):
-        load_dataset(path, LoadOptions(format="eps-cis-workbook"))
+        load_dataset(path, LoadOptions(format="eps-cis-example"))
 
 
 def test_formats_and_files_are_checked(tmp_path: Path):
@@ -331,7 +333,7 @@ def test_formats_and_files_are_checked(tmp_path: Path):
         load_dataset(DATASETS / "default.dat", LoadOptions(format="json"))
     assert detect_format(tmp_path / "x.parquet") == "parquet"
     broken = tmp_path / "broken.xlsx"
-    broken.write_bytes(b"not a workbook")
+    broken.write_bytes(b"not an Excel file")
     assert detect_format(broken) == "xlsx"
 
 

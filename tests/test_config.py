@@ -29,7 +29,7 @@ from eps_cis.core.readings import LITERAL, Readings
 from eps_cis.errors import ConfigError
 
 
-def test_the_defaults_are_the_workbook_settings():
+def test_the_defaults_are_the_settings_of_the_example():
     config = ExperimentConfig()
     assert config.p == 10
     assert config.readings == LITERAL

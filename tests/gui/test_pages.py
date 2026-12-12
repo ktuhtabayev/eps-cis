@@ -108,9 +108,9 @@ def test_dataset_page_warns(window: MainWindow, tmp_path: Path):
 
 
 def test_dataset_page_excel_header(tmp_path: Path):
-    from openpyxl import Workbook
+    from eps_cis.export.excel import new_book
 
-    book = Workbook()
+    book = new_book()
     sheet = book.active
     assert sheet is not None
     sheet.append(["x", "z", "target"])

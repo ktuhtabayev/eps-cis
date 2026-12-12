@@ -7,7 +7,7 @@ disagree. :func:`export_result` writes the chosen formats into one folder:
 ``run.json``        every table, the configuration and the versions
 ``report.md``       the tables as Markdown
 ``latex/``          one booktabs table per file
-``workbook.xlsx``   the tables on sheets coloured like the ε-CIS workbook
+``tables.xlsx``   the tables on sheets coloured like the six-object example
 ``figures/``        PNG and SVG of every figure, ``iteration-spheres.gif``
 ``report.html``     one self-contained page
 ``datasets/``       R (``selected.dat|csv``) and D = E₀ \ R (``reduced.dat|csv``) in the author's
@@ -31,7 +31,7 @@ from eps_cis.config.io import config_hash, to_data
 from eps_cis.core.registry import Registry
 from eps_cis.data.writers import write_extended
 from eps_cis.export.evaluation import evaluation_tables
-from eps_cis.export.excel import write_workbook
+from eps_cis.export.excel import write_xlsx
 from eps_cis.export.figures import FigureSpec, figure, iteration_gif, run_figures, save
 from eps_cis.export.report import report_html
 from eps_cis.export.tables import MATRIX_LIMIT, Table, run_tables
@@ -164,10 +164,12 @@ def export_latex(bundle: Bundle, folder: Path) -> list[Path]:
     return written
 
 
-@EXPORTERS.register("xlsx", aliases=("excel",), summary="workbook.xlsx: sheets like the workbook")
+@EXPORTERS.register(
+    "xlsx", aliases=("excel",), summary="tables.xlsx: sheets like the six-object example"
+)
 def export_xlsx(bundle: Bundle, folder: Path) -> list[Path]:
-    """The tables as an Excel workbook."""
-    return [write_workbook(bundle.tables, folder / "workbook.xlsx", title=bundle.run.dataset.name)]
+    """The tables as an Excel file."""
+    return [write_xlsx(bundle.tables, folder / "tables.xlsx", title=bundle.run.dataset.name)]
 
 
 @EXPORTERS.register("figures", summary="PNG and SVG of every figure, the iterations as GIF")

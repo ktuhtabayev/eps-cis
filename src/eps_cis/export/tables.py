@@ -1,6 +1,6 @@
 r"""Plain tables of a run — one model for CSV, JSON, Markdown, LaTeX, Excel, HTML and the GUI.
 
-Every table mirrors a section of a sheet of the ε-CIS workbook and names that sheet (ADR-020).
+Every table mirrors a section of a sheet of the six-object example and names that sheet (ADR-020).
 Cells are plain values (text, integers, floats, ``None``); :attr:`Table.marks` gives a cell an
 optional *mark* — what it means, not how it looks — which the GUI, the Excel writer, the HTML
 report and the console turn into colours (:mod:`eps_cis.export.theme`). :attr:`Table.header_marks`
@@ -68,7 +68,7 @@ class Table:
     matrix: bool = False
     """An m × m table (or a per-iteration block): left out of text reports when m > 60."""
     sheet: str = ""
-    """The workbook sheet this table mirrors."""
+    """The six-object example sheet this table mirrors."""
     extra: dict[str, str] = field(default_factory=dict)
     """Additional text (the summary of an iteration)."""
     header_marks: tuple[str | None, ...] = ()
@@ -882,7 +882,7 @@ def sweep_table(sweep: Sweep) -> Table:
 def run_tables(
     run: ExperimentResult, *, readings: Sequence[ReadingRun] = (), sweep: Sweep | None = None
 ) -> list[Table]:
-    """Every table of a run, in workbook order."""
+    """Every table of a run, in the order of the six-object example."""
     m = run.dataset.m
     matrices = m <= MATRIX_FILE_LIMIT
     tables = [

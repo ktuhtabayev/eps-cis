@@ -10,6 +10,7 @@ import pytest
 from eps_cis.core.algorithm import EpsCISResult, run_eps_cis
 from eps_cis.core.distances import Distances, compute_distances
 from eps_cis.data import Dataset, load_builtin, resolve_dataset
+from eps_cis.services.example import find_example
 
 # GUI tests draw into memory: no window appears and no display is needed (set before Qt loads)
 os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
@@ -17,10 +18,18 @@ os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
 ROOT = Path(__file__).resolve().parents[1]
 DATASETS = ROOT / "datasets"
 CONFIGS = ROOT / "configs"
-WORKBOOK = ROOT / "resources" / "Experiments" / "ε-CIS algorithm Penguins (6, 6) - Opus 5.5.xlsx"
-"""The ε-CIS workbook: the specification and its golden values."""
+EXAMPLE = find_example(ROOT)
+"""The six-object example (``resources/Experiments/``): the specification and its golden values.
+
+None where ``resources/`` is absent (the public repository); the tests marked ``resources`` are
+then skipped.
+"""
+GUIDE = next(
+    iter(sorted((ROOT / "resources" / "Interpretation").glob("*Step-by-Step Guide*.docx"))), None
+)
+"""The step-by-step guide with its worked example, or None where it is absent."""
 SOURCE_ROWS = (134, 135, 223, 242, 260, 322)
-"""The source rows (objects of Penguins (333, 6, 3)) of the workbook's S₁ … S₆."""
+"""The source rows (objects of Penguins (333, 6, 3)) of the six-object example's S₁ … S₆."""
 
 
 FETCHED = (
@@ -35,7 +44,14 @@ FETCHED = (
 
 
 def pytest_collection_modifyitems(config: pytest.Config, items: list[pytest.Item]) -> None:
-    """Skip the tests marked ``fetched`` when the fetched datasets are absent."""
+    """Skip the tests marked ``fetched`` or ``resources`` when what they need is absent."""
+    if EXAMPLE is None or GUIDE is None:
+        missing = pytest.mark.skip(
+            reason="resources/ is absent: the six-object example and the guide"
+        )
+        for item in items:
+            if "resources" in item.keywords:
+                item.add_marker(missing)
     absent = [
         stem for stem in FETCHED
         if not all((DATASETS / f"{stem}{suffix}").is_file() for suffix in (".csv", ".dat"))
@@ -52,7 +68,7 @@ def pytest_collection_modifyitems(config: pytest.Config, items: list[pytest.Item
 
 @pytest.fixture(scope="session")
 def default_dataset() -> Dataset:
-    """Penguins (6, 6, 3) — ``datasets/default.dat``, the workbook's six objects."""
+    """Penguins (6, 6, 3) — ``datasets/default.dat``, the six-object example."""
     return resolve_dataset("default", start=ROOT)
 
 
@@ -64,7 +80,7 @@ def default_distances(default_dataset: Dataset) -> Distances:
 
 @pytest.fixture(scope="session")
 def default_run(default_distances: Distances, default_dataset: Dataset) -> EpsCISResult:
-    """ε-CIS on the workbook's six objects: p = 10, the literal reading."""
+    """ε-CIS on the six-object example: p = 10, the literal reading."""
     return run_eps_cis(default_distances.matrix, default_dataset.y)
 
 

@@ -4,7 +4,7 @@
 (333)*: ε-CIS under every reading on one sample — Step 0 once, ε and Step 1 once per reading A and
 T (the switches that change them), Steps 2–7 for every B and C. ``p_sweep`` is the upper table of
 *Full Dataset Run (333)*: |R| and |D| for every divisor p under both ε formulas. Every run uses
-min–max over the objects run (Step 0 of the configuration), as the workbook does.
+min–max over the objects run (Step 0 of the configuration), as the six-object example does.
 """
 
 from __future__ import annotations
@@ -25,7 +25,7 @@ from eps_cis.errors import AlgorithmUndefinedError
 from eps_cis.services.experiment import step0
 
 DEFAULT_PS = tuple(range(2, 41))
-"""The divisors p of the workbook's sweep: 2 … 40."""
+"""The divisors p of the six-object example's sweep: 2 … 40."""
 
 
 def class_codes(dataset: Dataset) -> tuple[np.ndarray, tuple[str, ...]]:

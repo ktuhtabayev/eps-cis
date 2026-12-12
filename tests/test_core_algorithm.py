@@ -1,4 +1,4 @@
-"""ε, Step 1, Steps 2–7, the readings and the 18 cases — hand-checked on the workbook's objects."""
+"""ε, Step 1, Steps 2–7, the readings and the 18 cases — hand-checked on the six-object example."""
 
 from __future__ import annotations
 
@@ -29,7 +29,7 @@ from eps_cis.errors import AlgorithmUndefinedError, ConfigError
 from eps_cis.notation import changes_text, object_order, object_set, removals_text
 
 R_GOLDEN = [5.531570711, 1.735917898, 5.3140730238, 5.531570711, 0.0, 1.735917898]
-"""r(S₁) … r(S₆) of the workbook."""
+"""r(S₁) … r(S₆) of the six-object example."""
 
 
 def test_epsilon_follows_reading_a():
@@ -98,7 +98,7 @@ def test_closeness_rounds_both_sides():
     assert close[0, 0]
 
 
-def test_step_1_of_the_workbook(default_run: EpsCISResult):
+def test_step_1_of_the_example(default_run: EpsCISResult):
     c = default_run.characteristics
     assert c.epsilon == 925.0
     assert c.epsilon_sum == 925.0
@@ -115,7 +115,7 @@ def test_step_1_of_the_workbook(default_run: EpsCISResult):
     assert c.queued.tolist() == [True, True, True, True, False, True]
 
 
-def test_the_iterations_of_the_workbook(default_run: EpsCISResult):
+def test_the_iterations_of_the_example(default_run: EpsCISResult):
     first, second, third = default_run.iterations
     assert (first.selected, object_set(first.L), first.decision) == (1, "{S₁, S₂, S₃, S₄}", "5b")
     assert changes_text(first.changes) == "S₁: 4 → 3, S₃: 3 → 2, S₄: 3 → 2"
@@ -179,7 +179,7 @@ def test_the_eighteen_cases_occur(default_run: EpsCISResult):
     }
 
 
-WORKBOOK_READINGS = {
+EXAMPLE_READINGS = {
     "111": "{S₁, S₃, S₄}",
     "112": "{S₁, S₄, S₆}",
     "121": "{S₃, S₄}",
@@ -191,8 +191,8 @@ WORKBOOK_READINGS = {
 }
 
 
-@pytest.mark.parametrize(("code", "selected"), WORKBOOK_READINGS.items())
-def test_the_eight_readings_of_the_workbook(
+@pytest.mark.parametrize(("code", "selected"), EXAMPLE_READINGS.items())
+def test_the_eight_readings_of_the_example(
     default_distances: Distances, default_dataset: Dataset, code: str, selected: str
 ):
     result = run_eps_cis(
@@ -210,7 +210,7 @@ def test_readings_codes_and_labels():
     assert reading.non_literal == ("B = 2 (kept)",)
     assert reading.label == "A=1 B=2 C=1 T=1 ⚠ B = 2 (kept)"
     assert Readings.from_code("212").code == "2121"
-    assert Readings.from_code("212").workbook_code == "212"
+    assert Readings.from_code("212").example_code == "212"
     assert Readings("range", "kept", "closed", "higher-index").code == "2222"
     assert len(list(all_readings())) == 16
     assert len(list(all_readings(with_tie=False))) == 8

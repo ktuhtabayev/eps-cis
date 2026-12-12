@@ -1,13 +1,13 @@
-"""Validation of the package against the ε-CIS workbook (``eps-cis validate``, ADR-001).
+"""Validation of the package against the six-object example (``eps-cis validate``, ADR-001).
 
-The workbook ``ε-CIS algorithm Penguins (6, 6) - Opus 5.5.xlsx`` is the executable specification.
-Its inputs — the source rows of the six objects, the divisor p and the readings A, B, C — are read
-from the workbook itself, the package runs ε-CIS on them, and every computed sheet is rebuilt cell
-by cell at the workbook's own coordinates and compared with the cached values (tolerance 1e-9):
-numbers, the workbook's labels with their rounding, and the ``#N/A`` cells that hide chart points
-("point absent"). The check is complete: a formula cell of a validated sheet that the package does
-not rebuild is itself a failed check. The engine values of the workbook — the readings table, the
-full dataset run, the 2-D map — are compared the same way.
+The six-object example, an Excel file in ``resources/Experiments/``, is the executable
+specification. Its inputs — the source rows of the six objects, the divisor p and the readings A,
+B, C — are read from the file itself, the package runs ε-CIS on them, and every computed sheet is
+rebuilt cell by cell at the file's own coordinates and compared with the cached values (tolerance
+1e-9): numbers, the example's labels with their rounding, and the ``#N/A`` cells that hide chart
+points ("point absent"). The check is complete: a formula cell of a validated sheet that the
+package does not rebuild is itself a failed check. The engine values of the example — the readings
+table, the full dataset run, the 2-D map — are compared the same way.
 
 Two sheets are checked in part: *Object Selection* records a random search that cannot be
 repeated, so only its live table of the chosen objects is checked; *Overview* only links to other
@@ -26,21 +26,21 @@ from typing import Any
 from eps_cis.config.models import EpsCISConfig, ExperimentConfig, ReadingsConfig
 from eps_cis.data.schema import Dataset
 from eps_cis.errors import DatasetError
-from eps_cis.services.experiment import ExperimentResult, run_experiment
-from eps_cis.services.workbook import (
-    WorkbookCells,
+from eps_cis.services.example import (
+    ExampleCells,
+    example_p,
+    example_readings,
     experiment_dataset,
-    find_workbook,
+    find_example,
     read_cells,
     source_dataset,
-    workbook_p,
-    workbook_readings,
 )
+from eps_cis.services.experiment import ExperimentResult, run_experiment
 
 logger = logging.getLogger(__name__)
 
 DEFAULT_TOLERANCE = 1e-9
-"""Tolerance of the numeric checks — the workbook's own."""
+"""Tolerance of the numeric checks — the six-object example's own."""
 
 
 class _NotAvailable:
@@ -71,9 +71,9 @@ class Check:
 
 @dataclass(frozen=True)
 class ValidationReport:
-    """The result of validating the package against the workbook."""
+    """The result of validating the package against the six-object example."""
 
-    workbook: str
+    example: str
     checks: tuple[Check, ...]
     tolerance: float = DEFAULT_TOLERANCE
 
@@ -88,7 +88,7 @@ class ValidationReport:
         return tuple(check for check in self.checks if not check.passed)
 
     def sheets(self) -> list[tuple[str, int, int]]:
-        """(sheet, checks, failures) in workbook order."""
+        """(sheet, checks, failures) in the order of the six-object example."""
         order: dict[str, list[int]] = {}
         for check in self.checks:
             counts = order.setdefault(check.sheet, [0, 0])
@@ -123,9 +123,9 @@ def same(expected: Any, actual: Any, tolerance: float = DEFAULT_TOLERANCE) -> bo
 
 @dataclass
 class Collector:
-    """Compares the rebuilt cells of every sheet with the workbook."""
+    """Compares the rebuilt cells of every sheet with the six-object example."""
 
-    cells: WorkbookCells
+    cells: ExampleCells
     tolerance: float = DEFAULT_TOLERANCE
     checks: list[Check] = field(default_factory=list)
 
@@ -152,9 +152,9 @@ class Collector:
 
 @dataclass(frozen=True)
 class Context:
-    """What the checkers need: the workbook, the run and the full dataset."""
+    """What the checkers need: the six-object example, the run and the full dataset."""
 
-    cells: WorkbookCells
+    cells: ExampleCells
     run: ExperimentResult
     full: Dataset
     """All 333 objects of *Source Dataset (333)*."""
@@ -169,19 +169,19 @@ Checker = Callable[[Context], Expected]
 """Rebuilds the computed cells of one sheet."""
 
 
-def workbook_config(cells: WorkbookCells) -> ExperimentConfig:
-    """The configuration of the workbook's experiment: its divisor p and readings, else defaults."""
+def example_config(cells: ExampleCells) -> ExperimentConfig:
+    """The configuration of the example's experiment: its divisor p and readings, else defaults."""
     return ExperimentConfig(
-        name="eps-cis-workbook",
+        name="eps-cis-example",
         eps_cis=EpsCISConfig(
-            p=workbook_p(cells),
-            readings=ReadingsConfig.from_readings(workbook_readings(cells)),
+            p=example_p(cells),
+            readings=ReadingsConfig.from_readings(example_readings(cells)),
         ),
     )
 
 
 def checkers(order: list[str] | None = None) -> list[tuple[str, Checker, frozenset[str]]]:
-    """(sheet, checker, exempt cells), in the workbook's sheet order when ``order`` is given."""
+    """(sheet, checker, exempt cells), in the example's sheet order when ``order`` is given."""
     from eps_cis.services import checks, checks_spheres
 
     found = [*checks.CHECKERS, *checks_spheres.CHECKERS]
@@ -190,34 +190,37 @@ def checkers(order: list[str] | None = None) -> list[tuple[str, Checker, frozens
     return found
 
 
-def validate_workbook(
+def validate_example(
     path: Path,
     *,
     tolerance: float = DEFAULT_TOLERANCE,
     config: ExperimentConfig | None = None,
 ) -> ValidationReport:
-    """Validate the package against every computed sheet of the workbook.
+    """Validate the package against every computed sheet of the six-object example.
 
     Args:
-        path: The workbook.
+        path: The six-object example.
         tolerance: The numeric tolerance.
-        config: Run with this configuration instead of the workbook's own (to show that the
+        config: Run with this configuration instead of the example's own (to show that the
             comparison is not lenient: another reading fails).
 
     Raises:
-        DatasetError: The file is not the ε-CIS workbook.
+        DatasetError: The file is not the six-object example.
     """
     cells = read_cells(path)
     if "Dataset" not in cells.values or "Parameters" not in cells.values:
-        raise DatasetError(f"{path.name}: not the ε-CIS workbook (no Dataset or Parameters sheet)")
-    run = run_experiment(config or workbook_config(cells), dataset=experiment_dataset(path))
+        raise DatasetError(
+            f"{path.name}: not the six-object example (no Dataset or Parameters sheet)"
+        )
+    run = run_experiment(config or example_config(cells), dataset=experiment_dataset(path))
     context = Context(cells, run, source_dataset(cells))
     out = Collector(cells, tolerance)
     for sheet, checker, exempt in checkers(list(cells.sheets())):
         out.compare(sheet, checker(context), exempt=exempt)
     report = ValidationReport(path.name, tuple(out.checks), tolerance)
     logger.info(
-        "workbook validated", extra={"checks": len(report.checks), "failed": len(report.failures)}
+        "six-object example validated",
+        extra={"checks": len(report.checks), "failed": len(report.failures)},
     )
     return report
 
@@ -228,7 +231,7 @@ __all__ = [
     "Collector",
     "Context",
     "ValidationReport",
-    "find_workbook",
+    "find_example",
     "same",
-    "validate_workbook",
+    "validate_example",
 ]

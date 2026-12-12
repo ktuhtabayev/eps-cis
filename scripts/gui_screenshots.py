@@ -8,8 +8,8 @@ Run from the repository root::
 The window is laid out by the platform but never shown on screen. The default dataset is run,
 its 16 readings compared and k swept; every page is grabbed in the light theme and the Results
 page once more in the dark theme. The Training samples page is grabbed with Penguins (333, 6, 3)
-evaluated: R and D as training samples mean more on 333 objects than on the workbook's six. The
-user's settings are never read or changed.
+evaluated: R and D as training samples mean more on 333 objects than on the six of the six-object
+example. The user's settings are never read or changed.
 """
 
 from __future__ import annotations

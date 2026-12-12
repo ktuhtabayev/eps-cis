@@ -16,7 +16,7 @@ configurations and seeds:
     every table and figure with the command and the configuration that produced it.
 
 The same command on the same version gives byte-identical CSV, JSON and Markdown files: nothing
-records a date. Generated files are never edited by hand (CLAUDE.md).
+records a date. Generated files are never edited by hand (ADR-029).
 """
 
 from __future__ import annotations
@@ -190,7 +190,7 @@ def _iteration_drawing(run: ExperimentResult, t: int) -> Callable[[Any, Any], No
 
 def worked_example(material: Material, run: ExperimentResult) -> None:
     """The six objects step by step: Step 1, the queue, the iterations, R and D, figures."""
-    source = "configs/default.yaml (the workbook's six objects, p = 10, literal reading)"
+    source = "configs/default.yaml (the six-object example, p = 10, literal reading)"
     c = run.result.characteristics
     _write_table(
         material,

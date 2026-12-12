@@ -1,6 +1,6 @@
 r"""R and D as training samples: k-NN regression against random subsets and all objects (ADR-028).
 
-The problem statement selects R and leaves D = E₀ \ R without saying which one is the training
+The definition selects R and leaves D = E₀ \ R without saying which one is the training
 sample. The evaluation measures both with the k-NN regression rule (:mod:`eps_cis.core.regression`)
 under the metric of the run, so the article can decide on evidence:
 

@@ -1,10 +1,10 @@
 """Step 0 — from the feature values to the distance matrix ρ(Sᵢ, Sⱼ).
 
-The problem statement names the metric by the scale of the data — «метрика Журавлёва (для
-разнотипных данных) или евклидова метрика (для количественных признаков)» — and the workbook
-rescales the quantitative features to [0, 1] first. Step 0 is a pipeline of three exchangeable
-parts: the feature selection, a normalizer (:mod:`.normalizers`) and a metric (:mod:`.metrics`).
-Its result, :class:`Distances`, is everything Steps 1–7 need besides the target.
+The definition names the metric by the scale of the data — «метрика Журавлёва (для разнотипных
+данных) или евклидова метрика (для количественных признаков)» — and the six-object example rescales
+the quantitative features to [0, 1] first. Step 0 is a pipeline of three exchangeable parts: the
+feature selection, a normalizer (:mod:`.normalizers`) and a metric (:mod:`.metrics`). Its result,
+:class:`Distances`, is everything Steps 1–7 need besides the target.
 """
 
 from __future__ import annotations
@@ -182,7 +182,7 @@ def compute_distances(
             of the dataset type (:func:`auto_metric`).
         metric_params: The metric's parameters.
         features: The features the metric sees (:data:`FeatureSelection`).
-        decimals: Rounding of the distances (10 in the workbook).
+        decimals: Rounding of the distances (10 in the six-object example).
         names: Feature names for messages.
 
     Raises:

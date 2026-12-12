@@ -4,7 +4,7 @@ Workflow: Dataset → Configure → Run → Results → Readings → Training sa
 application is one more interface above the services — it computes nothing itself. A run is
 :func:`~eps_cis.services.experiment.run_experiment` in a worker thread; what the pages show are
 the tables (:mod:`eps_cis.export.tables`) and figures (:mod:`eps_cis.export.figures`) the
-exporters write, so the screen, the exported files and the workbook cannot disagree.
+exporters write, so the screen, the exported files and the six-object example cannot disagree.
 
 PySide6 is the optional extra ``[gui]``; nothing here is imported by the library or the command
 line unless the application is started (``eps-cis gui`` or ``eps-cis-gui``).

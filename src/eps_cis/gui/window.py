@@ -27,7 +27,7 @@ from PySide6.QtWidgets import (
     QWidget,
 )
 
-from eps_cis import DISPLAY_NAME, PROBLEM_TITLE, TITLE, __version__
+from eps_cis import DISPLAY_NAME, TITLE, TITLE_RU, __version__
 from eps_cis.errors import EpsCISError
 from eps_cis.gui import DOCUMENTATION_FOLDER
 from eps_cis.gui.pages.configure import ConfigurePage
@@ -341,7 +341,7 @@ class MainWindow(QMainWindow):
         """The text of Help → About."""
         return (
             f"<b>{html.escape(APP_TITLE)}</b><br>version {html.escape(__version__)}<br><br>"
-            f"{html.escape(TITLE)} — «{html.escape(PROBLEM_TITLE)}». Every object Sᵢ gets the "
+            f"{html.escape(TITLE)} — «{html.escape(TITLE_RU)}». Every object Sᵢ gets the "
             "number g(Sᵢ) of objects ε-close to it in the target and the radius r(Sᵢ) of the "
             "farthest of them; the objects are visited by the priority 1/r(Sᵢ). The result is "
             "R — the selected (removed) objects — and D = E₀ \\ R — the reduced sample."

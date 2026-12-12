@@ -3,8 +3,8 @@
 
 schema_version: 1
 name: eps-cis-default
-description: 'The ε-CIS workbook: Penguins (6, 6, 3), y = body mass, p = 10, the literal
-  reading (reproduces every sheet).'
+description: 'The six-object example: Penguins (6, 6, 3), y = body mass, p = 10, the
+  literal reading (reproduces every sheet).'
 dataset:
   path: null
   format: auto

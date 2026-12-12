@@ -33,9 +33,9 @@ from eps_cis.notation import object_set
 SELF_TEST_SECONDS = 600.0
 """The longest the self-test waits for one background task."""
 EXPECTED_R = "{S₁, S₃, S₄}"
-"""R of the workbook's six objects (the literal reading, p = 10)."""
+"""R of the six-object example (the literal reading, p = 10)."""
 EXPECTED_D = "{S₂, S₅, S₆}"
-"""D = E₀ \\ R of the workbook's six objects."""
+"""D = E₀ \\ R of the six-object example."""
 
 
 def create_application(argv: Sequence[str] | None = None) -> QApplication:

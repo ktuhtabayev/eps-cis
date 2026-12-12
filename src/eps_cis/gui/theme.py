@@ -1,11 +1,11 @@
 """The design system of the desktop application (ADR-025).
 
-One set of tokens per theme drives Qt's palette and the style sheet: colours, font size, spacing
-and the shapes of the widgets. Themes: light (the default), dark, and *system*, which follows the
-Windows light or dark mode. The tinted table cells and headers keep their light tints and dark
-ink in every theme: they carry the workbook's meaning (feature type, target, R, D, the selected
-object, a member of L, …) and look the same on screen, in Excel and in the HTML report
-(:mod:`eps_cis.export.theme`, ADR-021). A reading other than the literal text is shown in the
+One set of tokens per theme drives Qt's palette and the style sheet: colours, font size, spacing and
+the shapes of the widgets. Themes: light (the default), dark, and *system*, which follows the
+Windows light or dark mode. The tinted table cells and headers keep their light tints and dark ink
+in every theme: they carry the meaning they have in the six-object example (feature type, target, R,
+D, the selected object, a member of L, …) and look the same on screen, in Excel and in the HTML
+report (:mod:`eps_cis.export.theme`, ADR-021). A reading other than the literal text is shown in the
 warning colours wherever it is chosen.
 """
 

@@ -1,4 +1,4 @@
-r"""The 18 cases of ε-CIS — the workbook's *Case Checklist*.
+r"""The 18 cases of ε-CIS — the six-object example's *Case Checklist*.
 
 Cases 1–4 come from Step 1 and Step 2, cases 5–14 from the iterations, cases 15–18 from the whole
 run and the output of Step 7. Every case is detected from the run exactly as the checklist detects
@@ -24,7 +24,7 @@ class CaseInfo:
     number: int
     """1 … 18."""
     text: str
-    """What happens (the workbook's wording)."""
+    """What happens (the six-object example's wording)."""
     sheet: str
     """The sheet where the case is checked."""
     kind: str

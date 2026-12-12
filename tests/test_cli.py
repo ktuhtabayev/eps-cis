@@ -12,7 +12,7 @@ from eps_cis.cli.app import app, paint
 from eps_cis.config import save_config
 from eps_cis.config.presets import project_configs
 
-from .conftest import ROOT, WORKBOOK
+from .conftest import EXAMPLE, ROOT
 
 runner = CliRunner()
 
@@ -50,7 +50,7 @@ def test_version_and_help():
         assert command in output
 
 
-def test_run_prints_the_workbook_result():
+def test_run_prints_the_result_of_the_example():
     code, output = call("run")
     assert code == 0, output
     assert "R · selected (removed):            3   {S₁, S₃, S₄}" in output
@@ -144,18 +144,19 @@ def test_evaluate(tmp_path: Path):
 
 
 @pytest.mark.golden
+@pytest.mark.resources
 def test_validate_reproduces_every_sheet():
-    code, output = call("validate", "--workbook", str(WORKBOOK))
+    code, output = call("validate", "--example", str(EXAMPLE))
     assert code == 0, output
     assert "20 sheets, all passed" in output
 
 
-def test_validate_reports_a_missing_or_wrong_workbook(tmp_path: Path):
+def test_validate_reports_a_wrong_file(tmp_path: Path):
     bad = tmp_path / "other.xlsx"
-    bad.write_bytes(b"not a workbook")
-    code, output = call("validate", "--workbook", str(bad))
+    bad.write_bytes(b"not an Excel file")
+    code, output = call("validate", "--example", str(bad))
     assert code == 2
-    assert "not a readable workbook" in output
+    assert "not a readable Excel file" in output
 
 
 def test_data_and_plugins():

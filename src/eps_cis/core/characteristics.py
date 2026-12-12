@@ -1,6 +1,6 @@
 r"""ε and Step 1 — the auxiliary functions g(Sᵢ), r(Sᵢ) and the priority 1/r(Sᵢ).
 
-The problem statement:
+The definition:
 
 * ε = (min yᵢ + max yᵢ)/p, the divisor p an integer ≥ 2 (reading A = 2: (max y − min y)/p);
 * g(Sᵢ) = |{Sⱼ : |yᵢ − yⱼ| < ε}| — the objects close to Sᵢ in the target, Sᵢ itself included, so
@@ -34,7 +34,7 @@ logger = logging.getLogger(__name__)
 DEFAULT_P = 10
 """The default divisor p of ε (ADR-007). The configuration holds the value in use."""
 MIN_P = 2
-"""The smallest divisor the problem statement allows (p ≥ 2)."""
+"""The smallest divisor the definition allows (p ≥ 2)."""
 
 
 def check_p(p: object) -> int:
@@ -44,9 +44,7 @@ def check_p(p: object) -> int:
         ConfigError: p is not an integer ≥ 2.
     """
     if isinstance(p, bool) or not isinstance(p, numbers.Integral) or int(p) < MIN_P:
-        raise ConfigError(
-            f"the divisor p must be an integer ≥ {MIN_P} (the problem statement), got {p!r}"
-        )
+        raise ConfigError(f"the divisor p must be an integer ≥ {MIN_P} (the definition), got {p!r}")
     return int(p)
 
 

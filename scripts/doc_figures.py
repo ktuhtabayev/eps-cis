@@ -4,7 +4,7 @@ Run from the repository root::
 
     .\.venv\Scripts\python.exe scripts\doc_figures.py
 
-The figures of *Visualizations* come from the default experiment (the workbook's six objects) and
+The figures of *Visualizations* come from the default experiment (the six-object example) and
 the full version (all 333 penguins), drawn by the package's own ``draw_*`` functions (ADR-027).
 """
 

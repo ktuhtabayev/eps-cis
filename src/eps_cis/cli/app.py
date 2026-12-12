@@ -3,8 +3,8 @@ r"""The ``eps-cis`` command (ADR-024).
 Commands: ``run`` (ε-CIS on a dataset: ε, Step 1, the iterations, R and D, the cases; optionally
 saved and exported), ``spheres`` (Steps 1–5 as spheres), ``readings`` (the 16 readings),
 ``sweep`` (|R| and |D| against the divisor p), ``evaluate`` (R and D as training samples),
-``validate`` (the package against the workbook), ``article`` (every table, figure and number of the
-submitted article), ``revision`` (every result of the revision),
+``validate`` (the package against the six-object example), ``article`` (every table, figure and
+number of the submitted article), ``revision`` (every result of the revision),
 ``runs`` and ``export`` (saved run folders), ``data`` (the dataset folder), ``config``,
 ``plugins`` and ``gui``.
 
@@ -477,7 +477,7 @@ def sweep(
         Path | None, typer.Option("--figure", "-f", help="Write the figure of |R|/m against p.")
     ] = None,
 ) -> None:
-    """|R| and |D| against the divisor p under both ε formulas (the workbook's full dataset run)."""
+    """|R| and |D| against the divisor p under both ε formulas (the example's full dataset run)."""
     from eps_cis.export.figures import FigureSpec, draw_sweep, figure, save
     from eps_cis.services.analysis import p_sweep
 
@@ -495,7 +495,7 @@ def sweep(
 def evaluate(
     sources: Annotated[
         list[str] | None,
-        typer.Argument(help="Datasets (ids, names or files); default: the workbook's six objects."),
+        typer.Argument(help="Datasets (ids, names or files); default: the six-object example."),
     ] = None,
     every_dataset: Annotated[
         bool, typer.Option("--every-dataset", help="Every dataset of the folder.")
@@ -581,23 +581,25 @@ def _write_evaluation(evaluations: Sequence[object], output: Path) -> None:
 
 @app.command("validate")
 def validate(
-    workbook: Annotated[
+    example: Annotated[
         Path | None,
-        typer.Option("--workbook", "-w", help="The workbook (default: resources/Experiments/)."),
+        typer.Option(
+            "--example", "-e", help="The six-object example (default: resources/Experiments/)."
+        ),
     ] = None,
     failures: Annotated[int, typer.Option(help="How many failed checks to list.")] = 20,
 ) -> None:
-    """Compare the package with every computed sheet of the workbook (tolerance 1e-9)."""
-    from eps_cis.services.validation import find_workbook, validate_workbook
+    """Compare the package with every computed sheet of the six-object example (tolerance 1e-9)."""
+    from eps_cis.services.validation import find_example, validate_example
 
-    path = workbook or find_workbook()
+    path = example or find_example()
     if path is None:
-        raise _fail(EpsCISError("the workbook is not found; give it with --workbook"))
+        raise _fail(EpsCISError("the six-object example is not found; give it with --example"))
     try:
-        report = validate_workbook(path)
+        report = validate_example(path)
     except EpsCISError as error:
         raise _fail(error) from error
-    typer.echo(f"Workbook: {path.name}")
+    typer.echo(f"Example: {path.name}")
     width = max(len(sheet) for sheet, _, _ in report.sheets())
     for sheet, total, failed in report.sheets():
         mark = paint("✓", "yes") if failed == 0 else paint("✗", "no")
@@ -605,7 +607,7 @@ def validate(
     for check in report.failures[:failures]:
         typer.echo(
             f"  ✗ {check.sheet}!{check.cell}: expected {check.expected!r}, "
-            f"workbook {check.actual!r} {check.note}".rstrip()
+            f"example {check.actual!r} {check.note}".rstrip()
         )
     typer.echo(paint(report.summary, "yes" if report.passed else "no", bold=True))
     raise typer.Exit(0 if report.passed else 1)
@@ -863,7 +865,7 @@ def config_init(
     ] = Path("configs"),
     overwrite: Annotated[bool, typer.Option("--overwrite", help="Replace existing files.")] = False,
 ) -> None:
-    """Write configs/default.yaml (the workbook) and configs/penguins-333.yaml (all 333)."""
+    """Write configs/default.yaml (the six-object example) and configs/penguins-333.yaml."""
     for name, config in project_configs().items():
         try:
             path = save_config(config, folder / name, overwrite=overwrite)

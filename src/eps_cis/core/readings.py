@@ -1,8 +1,8 @@
-"""The four open points of the problem statement as typed switches (ADR-003).
+"""The four open points of the definition as typed switches (ADR-003).
 
 Value 1 of every switch is the literal text and the default; a reading is written as the code of
-A, B, C, T (``1111``, ``1211``) — 16 readings. The workbook's *Readings (Switches)* sheet holds the
-8 readings of A, B, C with T = 1.
+A, B, C, T (``1111``, ``1211``) — 16 readings. The sheet *Readings (Switches)* of the six-object
+example holds the 8 readings of A, B, C with T = 1.
 
 A · ``epsilon``
     ``sum`` — ε = (min y + max y)/k as printed; ``range`` — ε = (max y − min y)/k.
@@ -95,8 +95,8 @@ class Readings:
         )
 
     @property
-    def workbook_code(self) -> str:
-        """``111`` — A B C, the code of the workbook's *Readings (Switches)* (T = 1 there)."""
+    def example_code(self) -> str:
+        """``111`` — A B C, the code of the example's *Readings (Switches)* (T = 1 there)."""
         return self.code[:3]
 
     @property
@@ -123,7 +123,7 @@ class Readings:
 
     @classmethod
     def from_code(cls, code: str) -> Readings:
-        """``1211`` → B = kept; a 3-digit workbook code means T = 1.
+        """``1211`` → B = kept; a 3-digit code (the six-object example's) means T = 1.
 
         Raises:
             ValueError: The code is not 3 or 4 digits within the switches' ranges.
@@ -145,11 +145,11 @@ class Readings:
 
 
 LITERAL = Readings()
-"""The literal reading A = B = C = T = 1 — the default, the workbook's."""
+"""The literal reading A = B = C = T = 1 — the default, the six-object example's."""
 
 
 def all_readings(*, with_tie: bool = True) -> Iterator[Readings]:
-    """The 16 readings in code order (``1111``, ``1112``, …); the workbook's 8 without T."""
+    """The 16 readings in code order (``1111``, ``1112``, …); the example's 8 without T."""
     kinds = SWITCHES if with_tie else SWITCHES[:3]
     for values in product(*(list(kind) for kind in kinds)):
         yield Readings(*values)  # type: ignore[arg-type]

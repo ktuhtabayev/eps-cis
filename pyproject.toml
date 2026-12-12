@@ -106,10 +106,11 @@ filterwarnings = [
 ]
 qt_api = "pyside6"
 markers = [
-  "golden: acceptance tests against the ε-CIS workbook and the step-by-step guide",
+  "golden: acceptance tests against the six-object example and the step-by-step guide",
   "slow: long-running tests (all 333 objects, the k sweep, every dataset of the folder)",
   "gui: tests that need a Qt application",
   "fetched: tests that need the six datasets of scripts/fetch_datasets.py (skipped without them)",
+  "resources: tests that need the local resources/ files: the six-object example and the guide",
 ]
 
 [tool.coverage.run]
@@ -148,16 +149,16 @@ select = [
   "PIE", "RET", "ISC",
   "PTH",          # pathlib
   "N",            # naming
-  "D",            # docstrings (every public function names its step of the problem statement)
+  "D",            # docstrings (every public function names its step of the definition)
   "NPY",          # numpy
   "PT",           # pytest style
   "T20",          # no print() in the library
   "RUF",
 ]
 ignore = [
-  # The statement's notation is kept in docstrings and messages (ρ, ε, ∅, ×, −, …)
+  # The definition's notation is kept in docstrings and messages (ρ, ε, ∅, ×, −, …)
   "RUF001", "RUF002", "RUF003",
-  # Mathematical names follow the statement (X, D, R, L, …)
+  # Mathematical names follow the definition (X, D, R, L, …)
   "N803", "N806",
 ]
 

@@ -711,7 +711,8 @@ of `eps-cis article` (ADR-029), which stays as it was for the submitted version.
   computation always does. A run skips the saved cells.
 - **Parallelism.** Worker processes (logical cores − 1 by default), one BLAS thread each, a fresh
   process per cell; the largest datasets first; a cell starts only while the estimated memory of
-  the running cells stays within 70 % of the memory available at the start.
+  the running cells stays within 70 % of the memory available now plus the estimates of the
+  running cells (checked before every start).
 - **Timing** (`timing.py`). After the grid, sequentially, one fresh single-threaded process per
   dataset: per fold of seed 0, Step 0, ε-CIS's Step 1 and Steps 2–7, each baseline and the
   predictions (k = 1, 9); medians of 3 repetitions of `perf_counter` and `process_time`; the peak

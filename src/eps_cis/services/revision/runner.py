@@ -13,8 +13,8 @@ stopped, and a change of the computing code starts a new cache instead of mixing
 
 The cells run in worker processes (default: the logical cores − 1), each with one BLAS thread and
 a fresh process per cell; the largest datasets start first, and a cell starts only while the
-estimated memory of the running cells stays within the budget (70 % of the memory available at
-the start when ``psutil`` is installed, else 4 GB).
+estimated memory of the running cells stays within the budget: 70 % of the memory available
+now plus the estimates of the running cells (``psutil``; 4 GB without it).
 """
 
 from __future__ import annotations
@@ -62,8 +62,10 @@ THREAD_VARIABLES = (
 """Environment variables that set the BLAS threads of a worker."""
 BYTES_PER_PAIR = 64.0
 """Estimated peak memory of a cell per pair of objects (m² pairs), from the pilot."""
-BASE_BYTES = 250e6
-"""Estimated memory of a worker process without data."""
+BASE_BYTES = 80e6
+"""Estimated memory of a worker process without data (the pilot: 54 MB on Cats)."""
+BUDGET_SHARE = 0.7
+"""The share of the memory that the running cells may use."""
 FALLBACK_BUDGET = 4e9
 """The memory budget when ``psutil`` is not installed."""
 
@@ -326,7 +328,9 @@ def run_grid(
         out: The output folder (``exports/revision``).
         root: The project folder (its ``datasets/``).
         workers: Worker processes; :func:`default_workers` by default.
-        budget: Memory budget in bytes; 70 % of the available memory by default.
+        budget: Memory budget in bytes; by default, before each start, 70 % of the memory
+            available now plus the estimates of the running cells (memory freed by other
+            programs is used, memory they take is left to them).
         fingerprint: The code fingerprint (:func:`code_fingerprint` by default).
         progress: Receives one line per finished cell.
 
@@ -338,7 +342,6 @@ def run_grid(
     """
     code = fingerprint or code_fingerprint()
     count = workers or default_workers()
-    limit = budget if budget is not None else 0.7 * available_memory()
     report = progress or (lambda line: log.info("%s", line))
     single_thread_environment()
     pending = list(tasks)
@@ -351,6 +354,7 @@ def run_grid(
         while pending or running:
             while pending and len(running) < count and failure is None:
                 used = sum(task.memory() for task in running.values())
+                limit = budget if budget is not None else BUDGET_SHARE * (available_memory() + used)
                 fits = [t for t in pending if not running or used + t.memory() <= limit]
                 if not fits:
                     break

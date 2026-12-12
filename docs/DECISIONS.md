@@ -281,29 +281,28 @@ local until the author decides (planned: a private `ktuhtabayev/eps-cis`).
 The six-object example, the guide, the title note and the datasets are committed. The author's
 other material in `resources/` — the first written definition, the article in preparation and
 `resources/AI Agent/` (the build instructions) — is listed in `.gitignore` and stays on disk
-unchanged. None of `resources/` is part of the public repository (ADR-037). `resources/` and the datasets are stored byte for byte (`-text`); other text files use
-LF.
+unchanged. None of `resources/` is part of the public repository (ADR-037). `resources/` and the
+datasets are stored byte for byte (`-text`); other text files use LF.
 
 ## ADR-016 — Independence
 
 *Accepted, 2026-11-28.*
 
-ε-CIS is a project of its own about one problem. Nothing in it — code, comments, docstrings, tests,
-configurations, documentation, decisions, README, CLAUDE.md, CHANGELOG, generated exports, GUI and
-CLI texts, figure labels — nor any commit message names another project, its paths, the number of
-the problem or the source the problem comes from, or says that something was taken from elsewhere.
-The procedure is our own: the texts call it "the procedure", "the definition" or «Алгоритм
-селекции обучающей выборки для задачи регрессии» (ADR-037). Every decision here gives its own
-reasons.
+ε-CIS is our own procedure, and the project stands on its own. Nothing in it — code, comments,
+docstrings, tests, configurations, documentation, decisions, README, CLAUDE.md, CHANGELOG,
+generated exports, GUI and CLI texts, figure labels — nor any commit message names another
+project or its paths, or says that something was taken from elsewhere. The texts call the
+procedure "the procedure", "the definition" or «Алгоритм селекции обучающей выборки для задачи
+регрессии» (ADR-037). Every decision here gives its own reasons.
 
 `tests/test_independence.py` enforces it: it keeps the forbidden terms encoded (so that the test
 file does not contain them), and searches, case-insensitively, the project's files (tracked and
 untracked, not ignored), the generated outputs (`exports/`, `runs/`, `site/`) and
-`git log --all --format=%B`. Numbers are matched as whole tokens (`327.2727` is not a problem
-number). Only the git-ignored material of `resources/` — the author's, never modified — is
-exempt. Generated files store paths relative to the project, never absolute
-ones. The check runs before every release; a hit in a commit message is reported to the author, and the
-local history is rewritten only with the author's consent.
+`git log --all --format=%B`. Numbers are matched as whole tokens (`327.2727` is not a match). Only
+the git-ignored material of `resources/` — the author's, never modified — is exempt. Generated
+files store paths relative to the project, never absolute ones. The check runs before every
+release; a hit in a commit message is reported to the author, and the local history is rewritten
+only with the author's consent.
 
 ## ADR-017 — Findings for the article
 

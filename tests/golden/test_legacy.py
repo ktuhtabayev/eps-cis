@@ -21,7 +21,7 @@ from eps_cis.services.evaluation import EvaluationSettings
 
 from ..conftest import ROOT
 
-pytestmark = [pytest.mark.golden, pytest.mark.slow]
+pytestmark = [pytest.mark.golden, pytest.mark.slow, pytest.mark.fetched]
 
 REFERENCE = Path(__file__).parent / "data" / "numbers-0.1.0.json"
 CHANGED = {"config_hash.default", "config_hash.penguins_333"}

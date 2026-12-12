@@ -173,6 +173,7 @@ def test_a_small_stage_with_fallbacks():
     assert all(r["fallbacks"] == 10 * 3 for r in draws)
 
 
+@pytest.mark.fetched
 def test_plan_resume_and_run(tmp_path: Path):
     catalog = project_catalog(ROOT)
     assert catalog is not None
@@ -195,6 +196,7 @@ def test_plan_resume_and_run(tmp_path: Path):
     assert cache_folder(tmp_path, STAGES["decrement"], code).is_dir()
 
 
+@pytest.mark.fetched
 def test_the_driver_runs_the_grid(tmp_path: Path):
     settings = RevisionSettings(
         output=tmp_path, stages="decrement", datasets=("scat-91",), seeds=(2,), workers=1,

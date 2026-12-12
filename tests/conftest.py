@@ -23,6 +23,33 @@ SOURCE_ROWS = (134, 135, 223, 242, 260, 322)
 """The source rows (objects of Penguins (333, 6, 3)) of the workbook's S₁ … S₆."""
 
 
+FETCHED = (
+    "Quantitative/College-Private/College-Private (777, 17, 2)",
+    "Heterogeneous/Credit-Data/Credit-Data (4037, 13, 2)",
+    "Heterogeneous/Hall-of-Fame/Hall-of-Fame (1320, 16, 3)",
+    "Heterogeneous/Irish-Education/Irish-Education (438, 5, 3)",
+    "Heterogeneous/Scat/Scat (91, 17, 3)",
+    "Heterogeneous/South-African-Heart/South-African-Heart (462, 9, 2)",
+)
+"""The datasets the repository does not hold: ``scripts/fetch_datasets.py`` prepares them."""
+
+
+def pytest_collection_modifyitems(config: pytest.Config, items: list[pytest.Item]) -> None:
+    """Skip the tests marked ``fetched`` when the fetched datasets are absent."""
+    absent = [
+        stem for stem in FETCHED
+        if not all((DATASETS / f"{stem}{suffix}").is_file() for suffix in (".csv", ".dat"))
+    ]  # fmt: skip
+    if not absent:
+        return
+    skip = pytest.mark.skip(
+        reason=f"{len(absent)} datasets are absent: run python scripts/fetch_datasets.py"
+    )
+    for item in items:
+        if "fetched" in item.keywords:
+            item.add_marker(skip)
+
+
 @pytest.fixture(scope="session")
 def default_dataset() -> Dataset:
     """Penguins (6, 6, 3) — ``datasets/default.dat``, the workbook's six objects."""

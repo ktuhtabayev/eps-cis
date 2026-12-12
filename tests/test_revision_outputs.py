@@ -125,7 +125,9 @@ def test_decile_errors_average_over_seeds():
     assert all(math.isnan(r["mae"]) for r in rows if r["method"] == "D")
 
 
-@pytest.mark.parametrize("dataset_id", ["cats-144", "scat-91"])
+@pytest.mark.parametrize(
+    "dataset_id", ["cats-144", pytest.param("scat-91", marks=pytest.mark.fetched)]
+)
 def test_gower_gives_the_same_selection_fast(dataset_id: str):
     found = analyses.gower_check(_dataset(dataset_id), dataset_id)
     assert found["same_R"]
@@ -133,6 +135,7 @@ def test_gower_gives_the_same_selection_fast(dataset_id: str):
 
 
 @pytest.mark.slow
+@pytest.mark.fetched
 def test_gower_gives_the_same_selection():
     """m14: ρ/(|I| + |J|) gives the same R and D as ρ on all 16 datasets (1111, p = 10)."""
     catalog = project_catalog(ROOT)
@@ -279,6 +282,7 @@ def written(revision_folder: Path) -> Path:
     return revision_folder
 
 
+@pytest.mark.fetched
 def test_gather_reads_the_cells(revision_folder: Path):
     material = gather(revision_folder, root=ROOT, datasets=("cats-144", "scat-91"), seeds=(0,))
     assert isinstance(material, Material)
@@ -292,6 +296,7 @@ def test_gather_reads_the_cells(revision_folder: Path):
     assert all(not math.isnan(r["mae_ratio"]) for r in decrement)
 
 
+@pytest.mark.fetched
 def test_the_numbers_match_the_cells(written: Path):
     document = json.loads((written / "numbers.json").read_text(encoding="utf-8"))
     assert "git_commit" in document["generated_by"]
@@ -311,6 +316,7 @@ def test_the_numbers_match_the_cells(written: Path):
     assert numbers["fallbacks.total_folds"] == 0
 
 
+@pytest.mark.fetched
 def test_the_tables_figures_and_report_are_written(written: Path):
     for key in ("r1", "r2", "r3", "r4", "r6", "r7", "r8", "r9", "r10", "s7_legacy"):
         csv = (written / "tables" / f"{key}.csv").read_text(encoding="utf-8")

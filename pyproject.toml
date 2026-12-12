@@ -109,6 +109,7 @@ markers = [
   "golden: acceptance tests against the ε-CIS workbook and the step-by-step guide",
   "slow: long-running tests (all 333 objects, the k sweep, every dataset of the folder)",
   "gui: tests that need a Qt application",
+  "fetched: tests that need the six datasets of scripts/fetch_datasets.py (skipped without them)",
 ]
 
 [tool.coverage.run]

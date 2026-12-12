@@ -49,6 +49,7 @@ def test_every_file_of_the_folder_is_rewritten_byte_for_byte(path: Path):
     assert text.encode("utf-8") == path.read_bytes()
 
 
+@pytest.mark.fetched
 def test_the_folder_passes_every_check():
     catalog = project_catalog(ROOT)
     assert catalog is not None

@@ -19,15 +19,21 @@ ROOT = Path(__file__).resolve().parents[1]
 DATASETS = ROOT / "datasets"
 CONFIGS = ROOT / "configs"
 EXAMPLE = find_example(ROOT)
-"""The six-object example (``resources/Experiments/``): the specification and its golden values.
+"""``resources/Experiments/ε-CIS algorithm Penguins (6, 6) - Opus 5.5.xlsx``, the six-object
+example: the specification and its golden values.
 
-None where ``resources/`` is absent (the public repository); the tests marked ``resources`` are
-then skipped.
+None where ``resources/`` is absent (it is not part of the GitHub repository); the tests marked
+``resources`` are then skipped.
 """
-GUIDE = next(
-    iter(sorted((ROOT / "resources" / "Interpretation").glob("*Step-by-Step Guide*.docx"))), None
+GUIDE_FILE = (
+    ROOT
+    / "resources"
+    / "Interpretation"
+    / "ε-CIS Algorithm – Step-by-Step Guide with a Worked Example - Opus 5.5.docx"
 )
-"""The step-by-step guide with its worked example, or None where it is absent."""
+"""The step-by-step guide with its worked example."""
+GUIDE = GUIDE_FILE if GUIDE_FILE.is_file() else None
+"""The step-by-step guide, or None where it is absent."""
 SOURCE_ROWS = (134, 135, 223, 242, 260, 322)
 """The source rows (objects of Penguins (333, 6, 3)) of the six-object example's S₁ … S₆."""
 

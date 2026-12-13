@@ -1,6 +1,6 @@
 """Validation of the package against the six-object example (``eps-cis validate``, ADR-001).
 
-The six-object example, an Excel file in ``resources/Experiments/``, is the executable
+The six-object example ``ε-CIS algorithm Penguins (6, 6) - Opus 5.5.xlsx`` is the executable
 specification. Its inputs — the source rows of the six objects, the divisor p and the readings A,
 B, C — are read from the file itself, the package runs ε-CIS on them, and every computed sheet is
 rebuilt cell by cell at the file's own coordinates and compared with the cached values (tolerance

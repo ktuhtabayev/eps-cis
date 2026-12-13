@@ -1,10 +1,10 @@
 """Golden tests of the step-by-step guide: its worked example is the second oracle (ADR-001).
 
-The step-by-step guide (``resources/Interpretation/``) works ε-CIS through by hand on seven penguins
-with four features (bill and flipper length, quantitative; island and sex, nominal) and the body
-mass as y, p = 10. Its Tables 3–14 give every intermediate number of the literal reading, Table 16
-the reading T = 2 and Table 17 the eight readings A B C; the values below are transcribed from those
-tables.
+``resources/Interpretation/ε-CIS Algorithm – Step-by-Step Guide with a Worked Example - Opus
+5.5.docx`` works ε-CIS through by hand on seven penguins with four features (bill and flipper
+length, quantitative; island and sex, nominal) and the body mass as y, p = 10. Its Tables 3–14
+give every intermediate number of the literal reading, Table 16 the reading T = 2 and Table 17 the
+eight readings A B C; the values below are transcribed from those tables.
 """
 
 from __future__ import annotations

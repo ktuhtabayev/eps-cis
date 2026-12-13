@@ -25,8 +25,8 @@ from eps_cis.data.schema import Dataset, LabTable, as_regression, labels_of
 from eps_cis.data.targets import PENGUINS
 from eps_cis.errors import DatasetError
 
-EXAMPLE_PATTERN = "ε-CIS algorithm Penguins (6, 6)*.xlsx"
-"""File name pattern of the six-object example in ``resources/Experiments/``."""
+EXAMPLE_NAME = "ε-CIS algorithm Penguins (6, 6) - Opus 5.5.xlsx"
+"""File name of the six-object example in ``resources/Experiments/``."""
 SOURCE_SHEET = "Source Dataset (333)"
 """The sheet of all 333 objects."""
 
@@ -170,7 +170,7 @@ def find_example(start: Path | None = None) -> Path | None:
     """The example in ``resources/Experiments/`` of the project at ``start`` or a parent."""
     here = (start or Path.cwd()).resolve()
     for folder in (here, *here.parents):
-        found = sorted((folder / "resources" / "Experiments").glob(EXAMPLE_PATTERN))
-        if found:
-            return found[0]
+        candidate = folder / "resources" / "Experiments" / EXAMPLE_NAME
+        if candidate.is_file():
+            return candidate
     return None

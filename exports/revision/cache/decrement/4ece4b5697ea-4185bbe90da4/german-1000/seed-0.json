@@ -1,0 +1,106 @@
+{
+ "dataset": "german-1000",
+ "seed": 0,
+ "stage": "decrement",
+ "m": 1000,
+ "rows": [
+  {
+   "dataset": "german-1000",
+   "seed": 0,
+   "stage": "decrement",
+   "method": "R",
+   "variant": "1111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 2265.503,
+   "rmse": 2923.9331529636584,
+   "r2": -0.07405952065110677,
+   "train_size": 2.0,
+   "share_kept": 0.0022222222222222222,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "german-1000",
+   "seed": 0,
+   "stage": "decrement",
+   "method": "D",
+   "variant": "1111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 1901.617,
+   "rmse": 2860.8207619492696,
+   "r2": -0.02819329615181898,
+   "train_size": 898.0,
+   "share_kept": 0.9977777777777777,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "german-1000",
+   "seed": 0,
+   "stage": "decrement",
+   "method": "R",
+   "variant": "2111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 2265.503,
+   "rmse": 2923.9331529636584,
+   "r2": -0.07405952065110677,
+   "train_size": 2.0,
+   "share_kept": 0.0022222222222222222,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "german-1000",
+   "seed": 0,
+   "stage": "decrement",
+   "method": "D",
+   "variant": "2111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 1901.617,
+   "rmse": 2860.8207619492696,
+   "r2": -0.02819329615181898,
+   "train_size": 898.0,
+   "share_kept": 0.9977777777777777,
+   "fallbacks": 0
+  }
+ ],
+ "random": [],
+ "events": [],
+ "seconds": {
+  "step0": 2.434369,
+  "eps-cis": 2.278807,
+  "baselines": 1.4e-05,
+  "predict": 0.028681,
+  "random": 1.9e-05,
+  "total": 4.741889
+ },
+ "arrays": {
+  "predictions": {
+   "D|1111|10|1|average": "p0",
+   "D|2111|10|1|average": "p1",
+   "R|1111|10|1|average": "p2",
+   "R|2111|10|1|average": "p3"
+  },
+  "baselines": {},
+  "folds": [
+   "f0",
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8",
+   "f9"
+  ]
+ },
+ "peak_memory_mb": 108.71875,
+ "worker_seconds": 4.803,
+ "code": "4185bbe90da42b49f618d372892f189a46e672b2f7cd3456a27b03a5eab3b202"
+}

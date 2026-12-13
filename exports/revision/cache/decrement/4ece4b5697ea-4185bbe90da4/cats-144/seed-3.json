@@ -1,0 +1,106 @@
+{
+ "dataset": "cats-144",
+ "seed": 3,
+ "stage": "decrement",
+ "m": 144,
+ "rows": [
+  {
+   "dataset": "cats-144",
+   "seed": 3,
+   "stage": "decrement",
+   "method": "R",
+   "variant": "1111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 1.7416666666666667,
+   "rmse": 2.236937390471376,
+   "r2": 0.14990765052178434,
+   "train_size": 2.0,
+   "share_kept": 0.01543231961836613,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "cats-144",
+   "seed": 3,
+   "stage": "decrement",
+   "method": "D",
+   "variant": "1111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 1.3512076445930612,
+   "rmse": 1.7317306109684787,
+   "r2": 0.49052941117619053,
+   "train_size": 127.6,
+   "share_kept": 0.9845676803816339,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "cats-144",
+   "seed": 3,
+   "stage": "decrement",
+   "method": "R",
+   "variant": "2111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 1.8312500000000003,
+   "rmse": 2.3249402620760438,
+   "r2": 0.08170536518352567,
+   "train_size": 2.0,
+   "share_kept": 0.01543231961836613,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "cats-144",
+   "seed": 3,
+   "stage": "decrement",
+   "method": "D",
+   "variant": "2111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 1.3608992781909448,
+   "rmse": 1.7381090441516975,
+   "r2": 0.4867694629346214,
+   "train_size": 127.6,
+   "share_kept": 0.9845676803816339,
+   "fallbacks": 0
+  }
+ ],
+ "random": [],
+ "events": [],
+ "seconds": {
+  "step0": 0.018615,
+  "eps-cis": 0.092813,
+  "baselines": 1.1e-05,
+  "predict": 0.00176,
+  "random": 6e-06,
+  "total": 0.113204
+ },
+ "arrays": {
+  "predictions": {
+   "D|1111|10|1|average": "p0",
+   "D|2111|10|1|average": "p1",
+   "R|1111|10|1|average": "p2",
+   "R|2111|10|1|average": "p3"
+  },
+  "baselines": {},
+  "folds": [
+   "f0",
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8",
+   "f9"
+  ]
+ },
+ "peak_memory_mb": 48.70703125,
+ "worker_seconds": 0.126,
+ "code": "4185bbe90da42b49f618d372892f189a46e672b2f7cd3456a27b03a5eab3b202"
+}

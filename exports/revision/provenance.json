@@ -1,10 +1,10 @@
 {
  "command": "eps-cis revision --parts outputs",
- "git_commit": "c8cafb284ee03d471873e51c86b870d54dce794f",
- "source_sha256": "fbe1082ae8b366c155ad847c7717128aa636ddc0df6ed8e259da335b3d450e9c",
+ "git_commit": "5d278117129dc18e7c9cd2306178bcee71248964",
+ "source_sha256": "c260406969bd71e8a38e19f8613511ca1fabb8e9cc56f6c299fb12039fd22f4c",
  "versions": {
   "python": "3.12.10",
-  "eps_cis": "1.0.0",
+  "eps_cis": "1.1.0",
   "numpy": "2.5.5",
   "scipy": "1.18.1",
   "matplotlib": "3.11.2",
@@ -103,7 +103,8 @@
      "drop2-re",
      "drop3-re",
      "drop2-rt",
-     "drop3-rt"
+     "drop3-rt",
+     "crdisa"
     ],
     "whole": true,
     "random": [
@@ -145,7 +146,8 @@
      "drop2-re",
      "drop3-re",
      "drop2-rt",
-     "drop3-rt"
+     "drop3-rt",
+     "crdisa"
     ],
     "whole": true,
     "random": [],
@@ -221,7 +223,7 @@
    "no-class": 160,
    "decrement": 160
   },
-  "code_fingerprint": "4da97b3101691d7ca929df6d78191835148df91180c2650eb361fae3edddbf17",
+  "code_fingerprint": "4185bbe90da42b49f618d372892f189a46e672b2f7cd3456a27b03a5eab3b202",
   "datasets": [
    "auto-mpg-origin-392",
    "cats-144",

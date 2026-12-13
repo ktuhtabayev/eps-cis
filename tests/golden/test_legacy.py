@@ -14,7 +14,7 @@ from pathlib import Path
 
 import pytest
 
-from eps_cis.core.baselines import BASELINES
+from eps_cis.core.baselines import SUBMITTED
 from eps_cis.core.regression import LEGACY_TIE_RULE
 from eps_cis.services.article import ArticleSettings, build_article
 from eps_cis.services.evaluation import EvaluationSettings
@@ -31,9 +31,7 @@ CHANGED = {"config_hash.default", "config_hash.penguins_333"}
 def test_the_legacy_setting_reproduces_release_0_1_0(tmp_path: Path, monkeypatch):
     monkeypatch.chdir(ROOT)
     reference = json.loads(REFERENCE.read_text(encoding="utf-8"))["numbers"]
-    settings = ArticleSettings(
-        EvaluationSettings(baselines=tuple(BASELINES.names()), tie_rule=LEGACY_TIE_RULE)
-    )
+    settings = ArticleSettings(EvaluationSettings(baselines=SUBMITTED, tie_rule=LEGACY_TIE_RULE))
     build_article(tmp_path, settings=settings)
     numbers = json.loads((tmp_path / "numbers.json").read_text(encoding="utf-8"))["numbers"]
     assert set(numbers) == set(reference)

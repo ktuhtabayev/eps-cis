@@ -5,6 +5,29 @@ and [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-13
+
+### Added
+
+- **CRDISA** (Yin et al., Applied Sciences 16 (2026) 913), an eighth baseline, `crdisa`, from
+  the equations of its paper (ADR-039): random halves of the training sample, experts that
+  estimate the other half's targets, soft boundaries λ·σ and two majority votes (k = 9,
+  λ = 2.5). A test checks it against a word-for-word version of the paper's equations. The
+  revision's grid, timing, statistics, tables, figures and report include it (Reviewer 3,
+  request 20).
+
+### Changed
+
+- The revision compares eleven methods (D of 1111 and 2111, eight baselines, T); the Wilcoxon
+  tests are Holm-adjusted over 18 comparisons. Every cell of the grid is computed again on the new
+  code; the numbers of the other methods are unchanged. The timing is measured again for every
+  method.
+- The submitted article's material (`eps-cis article`, the legacy setting) and the legacy setting
+  rebuilt from the grid (Table S7) keep their seven baselines (`SUBMITTED`), so
+  `exports/article/` and `legacy.seed0.*` do not change.
+- SBNNR (Seyghaly et al., Future Internet 16 (2024) 422) is not implemented; ADR-039 and the
+  revision report give the reasons.
+
 ## [1.0.0] - 2026-12-13
 
 ### Added

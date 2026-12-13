@@ -1,7 +1,7 @@
 {
   "title": "ε-Compactness Instance Selection (ε-CIS)",
   "upload_type": "software",
-  "description": "<p>ε-CIS selects a training sample for regression. Each object receives a compactness radius in the target, and objects whose radius sphere is redundant are moved to the selected set R, leaving the reduced sample D. The package is a library, a command-line tool and a desktop application. It also holds the experiments, tables and figures of the accompanying article: cross-validated nearest-neighbour regression on sixteen public datasets, seven established instance-selection methods, random subsets of equal size, run times and statistical tests.</p>",
+  "description": "<p>ε-CIS selects a training sample for regression. Each object receives a compactness radius in the target, and objects whose radius sphere is redundant are moved to the selected set R, leaving the reduced sample D. The package is a library, a command-line tool and a desktop application. It also holds the experiments, tables and figures of the accompanying article: cross-validated nearest-neighbour regression on sixteen public datasets, eight established instance-selection methods, random subsets of equal size, run times and statistical tests.</p>",
   "creators": [
     {
       "name": "Tuhtabayev, Kudratillo",
@@ -25,7 +25,7 @@
     }
   ],
   "license": "MIT",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "keywords": [
     "instance selection",
     "training set reduction",

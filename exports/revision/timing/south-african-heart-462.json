@@ -6,10 +6,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.017176599998492748,
+  "wall_s": 0.019242899999881047,
   "cpu_s": 0.015625,
   "peak_mb": 8.057844161987305,
-  "rss_mb": 52.87890625
+  "rss_mb": 53.234375
  },
  {
   "dataset": "south-african-heart-462",
@@ -18,10 +18,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.00282839999999851,
+  "wall_s": 0.0027114000004075933,
   "cpu_s": 0.0,
   "peak_mb": 2.6351089477539062,
-  "rss_mb": 55.984375
+  "rss_mb": 55.8203125
  },
  {
   "dataset": "south-african-heart-462",
@@ -30,10 +30,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.006927399983396754,
-  "cpu_s": 0.015625,
+  "wall_s": 0.007606400000440772,
+  "cpu_s": 0.0,
   "peak_mb": 1.9646492004394531,
-  "rss_mb": 56.39453125
+  "rss_mb": 56.984375
  },
  {
   "dataset": "south-african-heart-462",
@@ -42,10 +42,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.01214030000846833,
+  "wall_s": 0.012707699999737088,
   "cpu_s": 0.015625,
   "peak_mb": 0.023070335388183594,
-  "rss_mb": 56.48046875
+  "rss_mb": 57.06640625
  },
  {
   "dataset": "south-african-heart-462",
@@ -54,10 +54,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.020257500000298023,
-  "cpu_s": 0.015625,
+  "wall_s": 0.031163800000285846,
+  "cpu_s": 0.03125,
   "peak_mb": 0.026281356811523438,
-  "rss_mb": 56.51171875
+  "rss_mb": 57.06640625
  },
  {
   "dataset": "south-african-heart-462",
@@ -66,10 +66,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.008924499998101965,
-  "cpu_s": 0.0,
+  "wall_s": 0.009053100000528502,
+  "cpu_s": 0.015625,
   "peak_mb": 0.028173446655273438,
-  "rss_mb": 56.55078125
+  "rss_mb": 57.0703125
  },
  {
   "dataset": "south-african-heart-462",
@@ -78,10 +78,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.05463100000633858,
-  "cpu_s": 0.0625,
+  "wall_s": 0.0466480999984924,
+  "cpu_s": 0.046875,
   "peak_mb": 1.042922019958496,
-  "rss_mb": 56.84765625
+  "rss_mb": 56.6015625
  },
  {
   "dataset": "south-african-heart-462",
@@ -90,10 +90,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.06558429999859072,
-  "cpu_s": 0.0625,
+  "wall_s": 0.07040820000111125,
+  "cpu_s": 0.078125,
   "peak_mb": 1.0381155014038086,
-  "rss_mb": 56.7890625
+  "rss_mb": 57.7734375
  },
  {
   "dataset": "south-african-heart-462",
@@ -102,10 +102,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.11106140000629239,
+  "wall_s": 0.11705179999989923,
   "cpu_s": 0.109375,
   "peak_mb": 1.0482091903686523,
-  "rss_mb": 56.82421875
+  "rss_mb": 57.875
  },
  {
   "dataset": "south-african-heart-462",
@@ -114,10 +114,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 0.12170139999943785,
+  "wall_s": 0.1296641000008094,
   "cpu_s": 0.125,
   "peak_mb": 1.0357656478881836,
-  "rss_mb": 56.8359375
+  "rss_mb": 57.89453125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 1,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.03168540000115172,
+  "cpu_s": 0.03125,
+  "peak_mb": 1.0338592529296875,
+  "rss_mb": 58.9453125
  },
  {
   "dataset": "south-african-heart-462",
@@ -126,10 +138,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 6.769999163225293e-05,
+  "wall_s": 6.0200000007171184e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2095346450805664,
-  "rss_mb": 57.16015625
+  "rss_mb": 58.94921875
  },
  {
   "dataset": "south-african-heart-462",
@@ -138,10 +150,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 0.00010470001143403351,
+  "wall_s": 0.00010040000051958486,
   "cpu_s": 0.0,
   "peak_mb": 0.3351297378540039,
-  "rss_mb": 57.328125
+  "rss_mb": 58.98828125
  },
  {
   "dataset": "south-african-heart-462",
@@ -150,10 +162,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 5.879998207092285e-05,
+  "wall_s": 5.300000157149043e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.23501873016357422,
-  "rss_mb": 57.375
+  "rss_mb": 58.98828125
  },
  {
   "dataset": "south-african-heart-462",
@@ -162,10 +174,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 0.00012620000052265823,
+  "wall_s": 0.000103599999420112,
   "cpu_s": 0.0,
   "peak_mb": 0.3828458786010742,
-  "rss_mb": 57.39453125
+  "rss_mb": 58.98828125
  },
  {
   "dataset": "south-african-heart-462",
@@ -174,10 +186,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 4.8299989430233836e-05,
+  "wall_s": 4.489999992074445e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.1976146697998047,
-  "rss_mb": 57.5078125
+  "rss_mb": 58.98828125
  },
  {
   "dataset": "south-african-heart-462",
@@ -186,10 +198,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 9.379998664371669e-05,
+  "wall_s": 8.650000017951243e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.31281089782714844,
-  "rss_mb": 57.5078125
+  "rss_mb": 58.98828125
  },
  {
   "dataset": "south-african-heart-462",
@@ -198,10 +210,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 2.889998722821474e-05,
+  "wall_s": 2.7399999453336932e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.11751079559326172,
-  "rss_mb": 57.61328125
+  "rss_mb": 58.98828125
  },
  {
   "dataset": "south-african-heart-462",
@@ -210,10 +222,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 5.089998012408614e-05,
+  "wall_s": 5.77000009798212e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.17067241668701172,
-  "rss_mb": 57.66796875
+  "rss_mb": 58.98828125
  },
  {
   "dataset": "south-african-heart-462",
@@ -222,10 +234,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 4.470002022571862e-05,
+  "wall_s": 4.179999996267725e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.18569469451904297,
-  "rss_mb": 57.76953125
+  "rss_mb": 58.9921875
  },
  {
   "dataset": "south-african-heart-462",
@@ -234,10 +246,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 8.200001320801675e-05,
+  "wall_s": 7.749999895168003e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.29049205780029297,
-  "rss_mb": 57.7734375
+  "rss_mb": 58.9921875
  },
  {
   "dataset": "south-african-heart-462",
@@ -246,10 +258,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 4.549999721348286e-05,
+  "wall_s": 4.240000089339446e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.1893939971923828,
-  "rss_mb": 57.7734375
+  "rss_mb": 58.9921875
  },
  {
   "dataset": "south-african-heart-462",
@@ -258,10 +270,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 8.559998241253197e-05,
+  "wall_s": 8.030000026337802e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.29741859436035156,
-  "rss_mb": 57.77734375
+  "rss_mb": 58.9921875
  },
  {
   "dataset": "south-african-heart-462",
@@ -270,10 +282,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 3.260001540184021e-05,
+  "wall_s": 3.0100000003585592e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.14209461212158203,
-  "rss_mb": 57.84765625
+  "rss_mb": 58.9921875
  },
  {
   "dataset": "south-african-heart-462",
@@ -282,10 +294,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 5.9600017266348004e-05,
+  "wall_s": 5.760000021837186e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.20888233184814453,
-  "rss_mb": 57.84765625
+  "rss_mb": 58.9921875
  },
  {
   "dataset": "south-african-heart-462",
@@ -294,10 +306,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 3.339999238960445e-05,
+  "wall_s": 3.369999831193127e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.14127254486083984,
-  "rss_mb": 57.84765625
+  "rss_mb": 58.9921875
  },
  {
   "dataset": "south-african-heart-462",
@@ -306,10 +318,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 5.85000088904053e-05,
+  "wall_s": 5.5900000006658956e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.20734310150146484,
-  "rss_mb": 57.84765625
+  "rss_mb": 58.9921875
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 1,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 4.3799998820759356e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.19391536712646484,
+  "rss_mb": 58.9921875
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 1,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 8.320000051753595e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.30588436126708984,
+  "rss_mb": 58.9921875
  },
  {
   "dataset": "south-african-heart-462",
@@ -318,10 +354,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 5.690002581104636e-05,
+  "wall_s": 6.190000021888409e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2358407974243164,
-  "rss_mb": 57.84765625
+  "rss_mb": 58.9921875
  },
  {
   "dataset": "south-african-heart-462",
@@ -330,10 +366,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.00011029999586753547,
+  "wall_s": 0.00011230000018258579,
   "cpu_s": 0.0,
   "peak_mb": 0.3843851089477539,
-  "rss_mb": 57.8515625
+  "rss_mb": 58.9921875
  },
  {
   "dataset": "south-african-heart-462",
@@ -342,10 +378,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.017199099995195866,
+  "wall_s": 0.019070899999860558,
   "cpu_s": 0.015625,
   "peak_mb": 8.057165145874023,
-  "rss_mb": 59.53125
+  "rss_mb": 60.34375
  },
  {
   "dataset": "south-african-heart-462",
@@ -354,298 +390,334 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.0026914000045508146,
+  "wall_s": 0.0028509000003396068,
   "cpu_s": 0.0,
   "peak_mb": 2.6351089477539062,
+  "rss_mb": 59.34375
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 2,
+  "part": "selection",
+  "method": "ε-CIS Steps 2–7",
+  "k": "",
+  "wall_s": 0.007165000000895816,
+  "cpu_s": 0.0,
+  "peak_mb": 1.9923934936523438,
+  "rss_mb": 59.1640625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 2,
+  "part": "selection",
+  "method": "RegENN",
+  "k": "",
+  "wall_s": 0.012806000000637141,
+  "cpu_s": 0.015625,
+  "peak_mb": 0.023077964782714844,
+  "rss_mb": 57.84765625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 2,
+  "part": "selection",
+  "method": "RegCNN",
+  "k": "",
+  "wall_s": 0.02102320000085456,
+  "cpu_s": 0.015625,
+  "peak_mb": 0.026327133178710938,
+  "rss_mb": 57.84765625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 2,
+  "part": "selection",
+  "method": "DiscENN",
+  "k": "",
+  "wall_s": 0.00940190000073926,
+  "cpu_s": 0.015625,
+  "peak_mb": 0.027257919311523438,
+  "rss_mb": 57.84765625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 2,
+  "part": "selection",
+  "method": "DROP2-RE",
+  "k": "",
+  "wall_s": 0.04465180000079272,
+  "cpu_s": 0.046875,
+  "peak_mb": 1.0383367538452148,
+  "rss_mb": 58.77734375
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 2,
+  "part": "selection",
+  "method": "DROP3-RE",
+  "k": "",
+  "wall_s": 0.06958639999902516,
+  "cpu_s": 0.0625,
+  "peak_mb": 1.0334692001342773,
+  "rss_mb": 58.77734375
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 2,
+  "part": "selection",
+  "method": "DROP2-RT",
+  "k": "",
+  "wall_s": 0.11691220000102476,
+  "cpu_s": 0.125,
+  "peak_mb": 1.0492010116577148,
+  "rss_mb": 58.84375
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 2,
+  "part": "selection",
+  "method": "DROP3-RT",
+  "k": "",
+  "wall_s": 0.13210030000118422,
+  "cpu_s": 0.125,
+  "peak_mb": 1.0455617904663086,
+  "rss_mb": 58.84375
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 2,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.032073400001536356,
+  "cpu_s": 0.03125,
+  "peak_mb": 1.0340728759765625,
+  "rss_mb": 59.78125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 2,
+  "part": "prediction",
+  "method": "D",
+  "k": 1,
+  "wall_s": 6.910000047355425e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.2107677459716797,
+  "rss_mb": 59.78125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 2,
+  "part": "prediction",
+  "method": "D",
+  "k": 9,
+  "wall_s": 0.00015440000061062165,
+  "cpu_s": 0.0,
+  "peak_mb": 0.33743858337402344,
+  "rss_mb": 59.78125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 2,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 1,
+  "wall_s": 6.380000013450626e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.23501873016357422,
+  "rss_mb": 59.78125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 2,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 9,
+  "wall_s": 0.00012040000001434237,
+  "cpu_s": 0.0,
+  "peak_mb": 0.3828458786010742,
+  "rss_mb": 59.78125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 2,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 1,
+  "wall_s": 4.489999992074445e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.20008087158203125,
+  "rss_mb": 59.78125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 2,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 9,
+  "wall_s": 8.150000030582305e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.3174285888671875,
+  "rss_mb": 59.78125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 2,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 1,
+  "wall_s": 3.509999987727497e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.11828041076660156,
+  "rss_mb": 57.703125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 2,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 9,
+  "wall_s": 4.710000030172523e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.1718006134033203,
+  "rss_mb": 57.7578125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 2,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 1,
+  "wall_s": 4.289999924367294e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.18898296356201172,
+  "rss_mb": 57.98828125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 2,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 9,
+  "wall_s": 7.800000093993731e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.2966489791870117,
+  "rss_mb": 58.09765625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 2,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 1,
+  "wall_s": 4.369999987829942e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.19350433349609375,
+  "rss_mb": 58.17578125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 2,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 9,
+  "wall_s": 7.870000081311446e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.30511474609375,
+  "rss_mb": 58.1796875
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 2,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 1,
+  "wall_s": 3.06999991153134e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.14579391479492188,
+  "rss_mb": 58.203125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 2,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 9,
+  "wall_s": 5.380000038712751e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.21580886840820312,
+  "rss_mb": 58.23828125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 2,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 1,
+  "wall_s": 2.970000059576705e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.14168357849121094,
   "rss_mb": 58.2421875
  },
  {
   "dataset": "south-african-heart-462",
   "m": 462,
   "fold": 2,
-  "part": "selection",
-  "method": "ε-CIS Steps 2–7",
-  "k": "",
-  "wall_s": 0.007172999990871176,
-  "cpu_s": 0.0,
-  "peak_mb": 1.9923934936523438,
-  "rss_mb": 58.12109375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 2,
-  "part": "selection",
-  "method": "RegENN",
-  "k": "",
-  "wall_s": 0.011730099999113008,
-  "cpu_s": 0.015625,
-  "peak_mb": 0.023077964782714844,
-  "rss_mb": 58.12109375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 2,
-  "part": "selection",
-  "method": "RegCNN",
-  "k": "",
-  "wall_s": 0.01879570001619868,
-  "cpu_s": 0.015625,
-  "peak_mb": 0.026327133178710938,
-  "rss_mb": 58.12109375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 2,
-  "part": "selection",
-  "method": "DiscENN",
-  "k": "",
-  "wall_s": 0.00859640000271611,
-  "cpu_s": 0.015625,
-  "peak_mb": 0.027257919311523438,
-  "rss_mb": 58.12109375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 2,
-  "part": "selection",
-  "method": "DROP2-RE",
-  "k": "",
-  "wall_s": 0.04251929998281412,
-  "cpu_s": 0.046875,
-  "peak_mb": 1.0383367538452148,
-  "rss_mb": 59.03125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 2,
-  "part": "selection",
-  "method": "DROP3-RE",
-  "k": "",
-  "wall_s": 0.06548119999933988,
-  "cpu_s": 0.0625,
-  "peak_mb": 1.0334692001342773,
-  "rss_mb": 59.12109375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 2,
-  "part": "selection",
-  "method": "DROP2-RT",
-  "k": "",
-  "wall_s": 0.1118846999888774,
-  "cpu_s": 0.109375,
-  "peak_mb": 1.0492010116577148,
-  "rss_mb": 59.18359375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 2,
-  "part": "selection",
-  "method": "DROP3-RT",
-  "k": "",
-  "wall_s": 0.12236519998987205,
-  "cpu_s": 0.125,
-  "peak_mb": 1.0455617904663086,
-  "rss_mb": 59.18359375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 2,
-  "part": "prediction",
-  "method": "D",
-  "k": 1,
-  "wall_s": 7.460001506842673e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.2107677459716797,
-  "rss_mb": 59.1875
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 2,
-  "part": "prediction",
-  "method": "D",
-  "k": 9,
-  "wall_s": 0.00010110001312568784,
-  "cpu_s": 0.0,
-  "peak_mb": 0.33743858337402344,
-  "rss_mb": 59.22265625
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 2,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 1,
-  "wall_s": 5.9900019550696015e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.23501873016357422,
-  "rss_mb": 59.22265625
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 2,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 9,
-  "wall_s": 0.00011129997437819839,
-  "cpu_s": 0.0,
-  "peak_mb": 0.3828458786010742,
-  "rss_mb": 59.2265625
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 2,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 1,
-  "wall_s": 5.09000092279166e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.20008087158203125,
-  "rss_mb": 59.2265625
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 2,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 9,
-  "wall_s": 9.830002090893686e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.3174285888671875,
-  "rss_mb": 59.2265625
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 2,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 1,
-  "wall_s": 2.9499991796910763e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.11828041076660156,
-  "rss_mb": 59.25390625
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 2,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 9,
-  "wall_s": 5.319999763742089e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.1718006134033203,
-  "rss_mb": 59.2578125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 2,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 1,
-  "wall_s": 4.7900015488266945e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.18898296356201172,
-  "rss_mb": 59.26953125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 2,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 9,
-  "wall_s": 8.50000069476664e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.2966489791870117,
-  "rss_mb": 59.26953125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 2,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 1,
-  "wall_s": 4.809998790733516e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.19350433349609375,
-  "rss_mb": 59.26953125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 2,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 9,
-  "wall_s": 8.710002293810248e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.30511474609375,
-  "rss_mb": 59.26953125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 2,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 1,
-  "wall_s": 3.5200006095692515e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.14579391479492188,
-  "rss_mb": 59.2734375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 2,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 9,
-  "wall_s": 5.859998054802418e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.21580886840820312,
-  "rss_mb": 59.2734375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 2,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 1,
-  "wall_s": 3.190001007169485e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.14168357849121094,
-  "rss_mb": 59.2734375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 2,
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 5.9699988923966885e-05,
+  "wall_s": 5.569999848376028e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2081127166748047,
-  "rss_mb": 59.2734375
+  "rss_mb": 58.24609375
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 2,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 4.930000068270601e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.19144916534423828,
+  "rss_mb": 58.24609375
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 2,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 7.929999992484227e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.3012666702270508,
+  "rss_mb": 58.24609375
  },
  {
   "dataset": "south-african-heart-462",
@@ -654,10 +726,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 5.970001802779734e-05,
+  "wall_s": 5.360000068321824e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2358407974243164,
-  "rss_mb": 59.2734375
+  "rss_mb": 58.2890625
  },
  {
   "dataset": "south-african-heart-462",
@@ -666,682 +738,754 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.00011180000728927553,
+  "wall_s": 0.00011269999959040433,
   "cpu_s": 0.0,
   "peak_mb": 0.3843851089477539,
+  "rss_mb": 58.33203125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 3,
+  "part": "step0",
+  "method": "Step 0",
+  "k": "",
+  "wall_s": 0.01905810000062047,
+  "cpu_s": 0.015625,
+  "peak_mb": 8.095403671264648,
+  "rss_mb": 60.21484375
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 3,
+  "part": "selection",
+  "method": "ε-CIS Step 1",
+  "k": "",
+  "wall_s": 0.0030743000006623333,
+  "cpu_s": 0.0,
+  "peak_mb": 2.6478042602539062,
+  "rss_mb": 60.85546875
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 3,
+  "part": "selection",
+  "method": "ε-CIS Steps 2–7",
+  "k": "",
+  "wall_s": 0.007162399999288027,
+  "cpu_s": 0.0,
+  "peak_mb": 1.976613998413086,
+  "rss_mb": 60.89453125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 3,
+  "part": "selection",
+  "method": "RegENN",
+  "k": "",
+  "wall_s": 0.012427300000126706,
+  "cpu_s": 0.015625,
+  "peak_mb": 0.0231170654296875,
+  "rss_mb": 59.578125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 3,
+  "part": "selection",
+  "method": "RegCNN",
+  "k": "",
+  "wall_s": 0.021187899999858928,
+  "cpu_s": 0.015625,
+  "peak_mb": 0.026336669921875,
+  "rss_mb": 59.578125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 3,
+  "part": "selection",
+  "method": "DiscENN",
+  "k": "",
+  "wall_s": 0.008872599999449449,
+  "cpu_s": 0.015625,
+  "peak_mb": 0.02729034423828125,
+  "rss_mb": 59.578125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 3,
+  "part": "selection",
+  "method": "DROP2-RE",
+  "k": "",
+  "wall_s": 0.046392099999138736,
+  "cpu_s": 0.046875,
+  "peak_mb": 1.0470657348632812,
+  "rss_mb": 59.83203125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 3,
+  "part": "selection",
+  "method": "DROP3-RE",
+  "k": "",
+  "wall_s": 0.07192269999904966,
+  "cpu_s": 0.078125,
+  "peak_mb": 1.0416717529296875,
+  "rss_mb": 59.859375
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 3,
+  "part": "selection",
+  "method": "DROP2-RT",
+  "k": "",
+  "wall_s": 0.12010609999924782,
+  "cpu_s": 0.125,
+  "peak_mb": 1.0533828735351562,
+  "rss_mb": 59.859375
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 3,
+  "part": "selection",
+  "method": "DROP3-RT",
+  "k": "",
+  "wall_s": 0.13265139999930398,
+  "cpu_s": 0.140625,
+  "peak_mb": 1.0500984191894531,
+  "rss_mb": 59.86328125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 3,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.03186149999964982,
+  "cpu_s": 0.03125,
+  "peak_mb": 1.0386581420898438,
+  "rss_mb": 59.828125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 3,
+  "part": "prediction",
+  "method": "D",
+  "k": 1,
+  "wall_s": 6.0799999118898995e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.20859527587890625,
+  "rss_mb": 59.828125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 3,
+  "part": "prediction",
+  "method": "D",
+  "k": 9,
+  "wall_s": 0.00010179999844694976,
+  "cpu_s": 0.0,
+  "peak_mb": 0.33327484130859375,
+  "rss_mb": 59.828125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 3,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 1,
+  "wall_s": 6.10999995842576e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.23193740844726562,
+  "rss_mb": 59.828125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 3,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 9,
+  "wall_s": 0.00011450000056356657,
+  "cpu_s": 0.0,
+  "peak_mb": 0.3769721984863281,
+  "rss_mb": 59.828125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 3,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 1,
+  "wall_s": 4.940000144415535e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.19692420959472656,
+  "rss_mb": 59.83203125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 3,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 9,
+  "wall_s": 9.329999920737464e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.31142616271972656,
+  "rss_mb": 59.83203125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 3,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 1,
+  "wall_s": 3.280000055383425e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.13853836059570312,
+  "rss_mb": 59.83203125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 3,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 9,
+  "wall_s": 6.0200000007171184e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.20215225219726562,
+  "rss_mb": 59.83203125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 3,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 1,
+  "wall_s": 4.619999890564941e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.18605804443359375,
+  "rss_mb": 59.83203125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 3,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 9,
+  "wall_s": 9.610000051907264e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.29108428955078125,
+  "rss_mb": 59.83203125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 3,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 1,
+  "wall_s": 4.5700000555370934e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.18605804443359375,
+  "rss_mb": 59.83203125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 3,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 9,
+  "wall_s": 9.140000111074187e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.29108428955078125,
+  "rss_mb": 59.83203125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 3,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 1,
+  "wall_s": 5.6200000472017564e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.13853836059570312,
+  "rss_mb": 59.83203125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 3,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 9,
+  "wall_s": 8.159999924828298e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.20215225219726562,
+  "rss_mb": 59.83203125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 3,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 1,
+  "wall_s": 3.529999958118424e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.13617515563964844,
+  "rss_mb": 59.83203125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 3,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 9,
+  "wall_s": 6.349999966914766e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.19803428649902344,
+  "rss_mb": 59.83203125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 3,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 6.149999899207614e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.19128990173339844,
+  "rss_mb": 59.83203125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 3,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 8.789999992586672e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.30087852478027344,
+  "rss_mb": 59.86328125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 3,
+  "part": "prediction",
+  "method": "T",
+  "k": 1,
+  "wall_s": 5.79999996261904e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.2327423095703125,
+  "rss_mb": 59.86328125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 3,
+  "part": "prediction",
+  "method": "T",
+  "k": 9,
+  "wall_s": 0.00011509999967529438,
+  "cpu_s": 0.0,
+  "peak_mb": 0.37847900390625,
+  "rss_mb": 59.86328125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 4,
+  "part": "step0",
+  "method": "Step 0",
+  "k": "",
+  "wall_s": 0.01953230000071926,
+  "cpu_s": 0.015625,
+  "peak_mb": 8.095281600952148,
+  "rss_mb": 61.52734375
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 4,
+  "part": "selection",
+  "method": "ε-CIS Step 1",
+  "k": "",
+  "wall_s": 0.002723800000239862,
+  "cpu_s": 0.0,
+  "peak_mb": 2.6478042602539062,
+  "rss_mb": 61.5390625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 4,
+  "part": "selection",
+  "method": "ε-CIS Steps 2–7",
+  "k": "",
+  "wall_s": 0.007085799999913434,
+  "cpu_s": 0.015625,
+  "peak_mb": 1.9876842498779297,
+  "rss_mb": 61.53515625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 4,
+  "part": "selection",
+  "method": "RegENN",
+  "k": "",
+  "wall_s": 0.012477500000386499,
+  "cpu_s": 0.015625,
+  "peak_mb": 0.0231170654296875,
+  "rss_mb": 60.2109375
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 4,
+  "part": "selection",
+  "method": "RegCNN",
+  "k": "",
+  "wall_s": 0.02053900000100839,
+  "cpu_s": 0.015625,
+  "peak_mb": 0.02639007568359375,
+  "rss_mb": 60.2109375
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 4,
+  "part": "selection",
+  "method": "DiscENN",
+  "k": "",
+  "wall_s": 0.009245999999620835,
+  "cpu_s": 0.0,
+  "peak_mb": 0.027313232421875,
+  "rss_mb": 60.2109375
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 4,
+  "part": "selection",
+  "method": "DROP2-RE",
+  "k": "",
+  "wall_s": 0.045828999998775544,
+  "cpu_s": 0.046875,
+  "peak_mb": 1.045623779296875,
+  "rss_mb": 60.4140625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 4,
+  "part": "selection",
+  "method": "DROP3-RE",
+  "k": "",
+  "wall_s": 0.07180569999945874,
+  "cpu_s": 0.0625,
+  "peak_mb": 1.0429534912109375,
+  "rss_mb": 60.42578125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 4,
+  "part": "selection",
+  "method": "DROP2-RT",
+  "k": "",
+  "wall_s": 0.11799979999887,
+  "cpu_s": 0.109375,
+  "peak_mb": 1.0527725219726562,
+  "rss_mb": 60.42578125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 4,
+  "part": "selection",
+  "method": "DROP3-RT",
+  "k": "",
+  "wall_s": 0.12483959999917715,
+  "cpu_s": 0.125,
+  "peak_mb": 1.0440444946289062,
+  "rss_mb": 60.4296875
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 4,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.030738000001292676,
+  "cpu_s": 0.03125,
+  "peak_mb": 1.0387115478515625,
+  "rss_mb": 60.42578125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 4,
+  "part": "prediction",
+  "method": "D",
+  "k": 1,
+  "wall_s": 6.050000047252979e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.20859527587890625,
+  "rss_mb": 60.42578125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 4,
+  "part": "prediction",
+  "method": "D",
+  "k": 9,
+  "wall_s": 0.00010459999975864775,
+  "cpu_s": 0.0,
+  "peak_mb": 0.33327484130859375,
+  "rss_mb": 60.42578125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 4,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 1,
+  "wall_s": 5.9699999837903306e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.23193740844726562,
+  "rss_mb": 60.42578125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 4,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 9,
+  "wall_s": 0.00010269999984302558,
+  "cpu_s": 0.0,
+  "peak_mb": 0.3769721984863281,
+  "rss_mb": 60.42578125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 4,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 1,
+  "wall_s": 4.509999962465372e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.19893646240234375,
+  "rss_mb": 60.42578125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 4,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 9,
+  "wall_s": 9.32000002649147e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.31519317626953125,
+  "rss_mb": 60.42578125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 1,
+  "wall_s": 2.5299999833805487e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.10980606079101562,
+  "rss_mb": 60.42578125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 9,
+  "wall_s": 4.489999992074445e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.15938186645507812,
+  "rss_mb": 60.42578125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 1,
+  "wall_s": 4.0299999454873614e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.18163108825683594,
+  "rss_mb": 60.42578125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 9,
+  "wall_s": 7.349999941652641e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.28279685974121094,
+  "rss_mb": 60.42578125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 1,
+  "wall_s": 4.0299999454873614e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.18203353881835938,
+  "rss_mb": 60.42578125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 9,
+  "wall_s": 7.709999954386149e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.2835502624511719,
+  "rss_mb": 60.42578125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 1,
+  "wall_s": 3.3599999369471334e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.13934326171875,
+  "rss_mb": 60.42578125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 9,
+  "wall_s": 5.579999924520962e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.2036590576171875,
+  "rss_mb": 60.42578125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 1,
+  "wall_s": 2.8300000849412754e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.1331615447998047,
+  "rss_mb": 60.42578125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 9,
+  "wall_s": 5.129999954078812e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.1936168670654297,
+  "rss_mb": 60.42578125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 4,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 9.490000047662761e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.19048500061035156,
+  "rss_mb": 58.97265625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 4,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 7.820000064384658e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.29937171936035156,
+  "rss_mb": 59.078125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 4,
+  "part": "prediction",
+  "method": "T",
+  "k": 1,
+  "wall_s": 5.439999949885532e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.2327423095703125,
   "rss_mb": 59.2734375
  },
  {
   "dataset": "south-african-heart-462",
   "m": 462,
-  "fold": 3,
-  "part": "step0",
-  "method": "Step 0",
-  "k": "",
-  "wall_s": 0.01832889998331666,
-  "cpu_s": 0.015625,
-  "peak_mb": 8.095861434936523,
-  "rss_mb": 60.78125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 3,
-  "part": "selection",
-  "method": "ε-CIS Step 1",
-  "k": "",
-  "wall_s": 0.0027695000171661377,
-  "cpu_s": 0.0,
-  "peak_mb": 2.6478042602539062,
-  "rss_mb": 59.515625
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 3,
-  "part": "selection",
-  "method": "ε-CIS Steps 2–7",
-  "k": "",
-  "wall_s": 0.006835999985923991,
-  "cpu_s": 0.0,
-  "peak_mb": 1.976613998413086,
-  "rss_mb": 59.5859375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 3,
-  "part": "selection",
-  "method": "RegENN",
-  "k": "",
-  "wall_s": 0.011681200005114079,
-  "cpu_s": 0.015625,
-  "peak_mb": 0.0231170654296875,
-  "rss_mb": 59.5859375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 3,
-  "part": "selection",
-  "method": "RegCNN",
-  "k": "",
-  "wall_s": 0.01856910000788048,
-  "cpu_s": 0.015625,
-  "peak_mb": 0.026336669921875,
-  "rss_mb": 59.5859375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 3,
-  "part": "selection",
-  "method": "DiscENN",
-  "k": "",
-  "wall_s": 0.00865699999849312,
-  "cpu_s": 0.015625,
-  "peak_mb": 0.02729034423828125,
-  "rss_mb": 59.5859375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 3,
-  "part": "selection",
-  "method": "DROP2-RE",
-  "k": "",
-  "wall_s": 0.04299919999903068,
-  "cpu_s": 0.046875,
-  "peak_mb": 1.0470657348632812,
-  "rss_mb": 59.78125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 3,
-  "part": "selection",
-  "method": "DROP3-RE",
-  "k": "",
-  "wall_s": 0.06625100001110695,
-  "cpu_s": 0.0625,
-  "peak_mb": 1.0416717529296875,
-  "rss_mb": 59.77734375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 3,
-  "part": "selection",
-  "method": "DROP2-RT",
-  "k": "",
-  "wall_s": 0.11114350002026185,
-  "cpu_s": 0.109375,
-  "peak_mb": 1.0533828735351562,
-  "rss_mb": 59.77734375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 3,
-  "part": "selection",
-  "method": "DROP3-RT",
-  "k": "",
-  "wall_s": 0.12222960000508465,
-  "cpu_s": 0.125,
-  "peak_mb": 1.0500984191894531,
-  "rss_mb": 59.77734375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 3,
-  "part": "prediction",
-  "method": "D",
-  "k": 1,
-  "wall_s": 5.77000027988106e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.20859527587890625,
-  "rss_mb": 59.77734375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 3,
-  "part": "prediction",
-  "method": "D",
-  "k": 9,
-  "wall_s": 9.710001177154481e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.33327484130859375,
-  "rss_mb": 59.77734375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 3,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 1,
-  "wall_s": 5.7900004321709275e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.23193740844726562,
-  "rss_mb": 59.78125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 3,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 9,
-  "wall_s": 0.00011079999967478216,
-  "cpu_s": 0.0,
-  "peak_mb": 0.3769721984863281,
-  "rss_mb": 59.78125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 3,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 1,
-  "wall_s": 4.8200017772614956e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.19692420959472656,
-  "rss_mb": 59.78125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 3,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 9,
-  "wall_s": 9.169999975711107e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.31142616271972656,
-  "rss_mb": 59.78125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 3,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 1,
-  "wall_s": 3.2400013878941536e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.13853836059570312,
-  "rss_mb": 59.78125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 3,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 9,
-  "wall_s": 5.930001498199999e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.20215225219726562,
-  "rss_mb": 59.78125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 3,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 1,
-  "wall_s": 4.529999569058418e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.18605804443359375,
-  "rss_mb": 59.78125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 3,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 9,
-  "wall_s": 8.399999933317304e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.29108428955078125,
-  "rss_mb": 59.78125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 3,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 1,
-  "wall_s": 4.530002479441464e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.18605804443359375,
-  "rss_mb": 59.78125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 3,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 9,
-  "wall_s": 8.750002598389983e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.29108428955078125,
-  "rss_mb": 59.78125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 3,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 1,
-  "wall_s": 3.190001007169485e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.13853836059570312,
-  "rss_mb": 59.78125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 3,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 9,
-  "wall_s": 5.870001041330397e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.20215225219726562,
-  "rss_mb": 59.78125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 3,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 1,
-  "wall_s": 3.0499999411404133e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.13617515563964844,
-  "rss_mb": 59.78125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 3,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 9,
-  "wall_s": 5.530001362785697e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.19803428649902344,
-  "rss_mb": 59.78125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 3,
-  "part": "prediction",
-  "method": "T",
-  "k": 1,
-  "wall_s": 6.009999196976423e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.2327423095703125,
-  "rss_mb": 59.78125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 3,
+  "fold": 4,
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.0001039999770000577,
+  "wall_s": 0.00010139999903913122,
   "cpu_s": 0.0,
   "peak_mb": 0.37847900390625,
-  "rss_mb": 59.78125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 4,
-  "part": "step0",
-  "method": "Step 0",
-  "k": "",
-  "wall_s": 0.017752099985955283,
-  "cpu_s": 0.015625,
-  "peak_mb": 8.095281600952148,
-  "rss_mb": 61.28515625
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 4,
-  "part": "selection",
-  "method": "ε-CIS Step 1",
-  "k": "",
-  "wall_s": 0.0028557000041473657,
-  "cpu_s": 0.0,
-  "peak_mb": 2.6478042602539062,
-  "rss_mb": 59.99609375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 4,
-  "part": "selection",
-  "method": "ε-CIS Steps 2–7",
-  "k": "",
-  "wall_s": 0.006368800008203834,
-  "cpu_s": 0.015625,
-  "peak_mb": 1.9876842498779297,
-  "rss_mb": 59.99609375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 4,
-  "part": "selection",
-  "method": "RegENN",
-  "k": "",
-  "wall_s": 0.012381600012304261,
-  "cpu_s": 0.015625,
-  "peak_mb": 0.0231170654296875,
-  "rss_mb": 59.99609375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 4,
-  "part": "selection",
-  "method": "RegCNN",
-  "k": "",
-  "wall_s": 0.01988470001379028,
-  "cpu_s": 0.015625,
-  "peak_mb": 0.02639007568359375,
-  "rss_mb": 59.99609375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 4,
-  "part": "selection",
-  "method": "DiscENN",
-  "k": "",
-  "wall_s": 0.008561499998904765,
-  "cpu_s": 0.015625,
-  "peak_mb": 0.027313232421875,
-  "rss_mb": 59.99609375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 4,
-  "part": "selection",
-  "method": "DROP2-RE",
-  "k": "",
-  "wall_s": 0.04302409998490475,
-  "cpu_s": 0.046875,
-  "peak_mb": 1.045623779296875,
-  "rss_mb": 60.08203125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 4,
-  "part": "selection",
-  "method": "DROP3-RE",
-  "k": "",
-  "wall_s": 0.06980880000628531,
-  "cpu_s": 0.078125,
-  "peak_mb": 1.0429534912109375,
-  "rss_mb": 60.08203125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 4,
-  "part": "selection",
-  "method": "DROP2-RT",
-  "k": "",
-  "wall_s": 0.1109606999962125,
-  "cpu_s": 0.109375,
-  "peak_mb": 1.0527725219726562,
-  "rss_mb": 60.08203125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 4,
-  "part": "selection",
-  "method": "DROP3-RT",
-  "k": "",
-  "wall_s": 0.12340979999862611,
-  "cpu_s": 0.125,
-  "peak_mb": 1.0440444946289062,
-  "rss_mb": 60.08203125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 4,
-  "part": "prediction",
-  "method": "D",
-  "k": 1,
-  "wall_s": 6.139997276477516e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.20859527587890625,
-  "rss_mb": 60.08203125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 4,
-  "part": "prediction",
-  "method": "D",
-  "k": 9,
-  "wall_s": 9.810001938603818e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.33327484130859375,
-  "rss_mb": 60.08203125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 4,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 1,
-  "wall_s": 5.949998740106821e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.23193740844726562,
-  "rss_mb": 60.08203125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 4,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 9,
-  "wall_s": 0.00011480000102892518,
-  "cpu_s": 0.0,
-  "peak_mb": 0.3769721984863281,
-  "rss_mb": 60.08203125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 4,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 1,
-  "wall_s": 5.09000092279166e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.19893646240234375,
-  "rss_mb": 60.08203125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 4,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 9,
-  "wall_s": 9.53000271692872e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.31519317626953125,
-  "rss_mb": 60.08203125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 1,
-  "wall_s": 2.820001100189984e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.10980606079101562,
-  "rss_mb": 60.08203125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 9,
-  "wall_s": 4.889999399892986e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.15938186645507812,
-  "rss_mb": 60.08203125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 1,
-  "wall_s": 4.3599982745945454e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.18163108825683594,
-  "rss_mb": 60.08203125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 9,
-  "wall_s": 8.019999950192869e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.28279685974121094,
-  "rss_mb": 60.08203125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 1,
-  "wall_s": 4.370001261122525e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.18203353881835938,
-  "rss_mb": 60.08203125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 9,
-  "wall_s": 8.19999841041863e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.2835502624511719,
-  "rss_mb": 60.08203125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 1,
-  "wall_s": 3.2100011594593525e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.13934326171875,
-  "rss_mb": 60.08203125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 9,
-  "wall_s": 6.059999577701092e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.2036590576171875,
-  "rss_mb": 60.08203125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 1,
-  "wall_s": 3.100000321865082e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.1331615447998047,
-  "rss_mb": 60.08203125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 9,
-  "wall_s": 5.490001058205962e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.1936168670654297,
-  "rss_mb": 60.08203125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 4,
-  "part": "prediction",
-  "method": "T",
-  "k": 1,
-  "wall_s": 5.77000027988106e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.2327423095703125,
-  "rss_mb": 60.08203125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 4,
-  "part": "prediction",
-  "method": "T",
-  "k": 9,
-  "wall_s": 0.00011709998943842947,
-  "cpu_s": 0.0,
-  "peak_mb": 0.37847900390625,
-  "rss_mb": 60.08203125
+  "rss_mb": 59.4375
  },
  {
   "dataset": "south-african-heart-462",
@@ -1350,10 +1494,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.017563700006576255,
+  "wall_s": 0.0191475999999966,
   "cpu_s": 0.015625,
   "peak_mb": 8.095174789428711,
-  "rss_mb": 61.41015625
+  "rss_mb": 61.30859375
  },
  {
   "dataset": "south-african-heart-462",
@@ -1362,10 +1506,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.0027227000100538135,
+  "wall_s": 0.0027073000001109904,
   "cpu_s": 0.0,
   "peak_mb": 2.6478042602539062,
-  "rss_mb": 60.0859375
+  "rss_mb": 61.40625
  },
  {
   "dataset": "south-african-heart-462",
@@ -1374,10 +1518,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.00667460000840947,
+  "wall_s": 0.00705279999965569,
   "cpu_s": 0.0,
   "peak_mb": 1.9777917861938477,
-  "rss_mb": 60.0859375
+  "rss_mb": 61.609375
  },
  {
   "dataset": "south-african-heart-462",
@@ -1386,10 +1530,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.011748599994461983,
+  "wall_s": 0.012819899999158224,
   "cpu_s": 0.015625,
   "peak_mb": 0.0231170654296875,
-  "rss_mb": 60.0859375
+  "rss_mb": 60.28515625
  },
  {
   "dataset": "south-african-heart-462",
@@ -1398,10 +1542,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.018511600006604567,
+  "wall_s": 0.02111279999917315,
   "cpu_s": 0.015625,
   "peak_mb": 0.02643585205078125,
-  "rss_mb": 60.0859375
+  "rss_mb": 60.28515625
  },
  {
   "dataset": "south-african-heart-462",
@@ -1410,10 +1554,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.008935100020607933,
+  "wall_s": 0.009442800001124851,
   "cpu_s": 0.015625,
   "peak_mb": 0.02729034423828125,
-  "rss_mb": 60.0859375
+  "rss_mb": 60.28515625
  },
  {
   "dataset": "south-african-heart-462",
@@ -1422,10 +1566,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.04476200000499375,
+  "wall_s": 0.04684559999986959,
   "cpu_s": 0.046875,
   "peak_mb": 1.04931640625,
-  "rss_mb": 60.15234375
+  "rss_mb": 60.33984375
  },
  {
   "dataset": "south-african-heart-462",
@@ -1434,10 +1578,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.06740259999060072,
-  "cpu_s": 0.0625,
+  "wall_s": 0.07165229999918665,
+  "cpu_s": 0.078125,
   "peak_mb": 1.0379791259765625,
-  "rss_mb": 60.18359375
+  "rss_mb": 60.3828125
  },
  {
   "dataset": "south-african-heart-462",
@@ -1446,10 +1590,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.11323560000164434,
-  "cpu_s": 0.109375,
+  "wall_s": 0.12226190000001225,
+  "cpu_s": 0.125,
   "peak_mb": 1.0539627075195312,
-  "rss_mb": 60.1796875
+  "rss_mb": 60.4375
  },
  {
   "dataset": "south-african-heart-462",
@@ -1458,10 +1602,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 0.12097739998716861,
+  "wall_s": 0.13169190000007802,
   "cpu_s": 0.125,
   "peak_mb": 1.0354461669921875,
-  "rss_mb": 60.20703125
+  "rss_mb": 60.4375
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 5,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.03391220000048634,
+  "cpu_s": 0.03125,
+  "peak_mb": 1.0386428833007812,
+  "rss_mb": 60.30078125
  },
  {
   "dataset": "south-african-heart-462",
@@ -1470,10 +1626,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 6.0200021835044026e-05,
+  "wall_s": 5.849999979545828e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.20738792419433594,
-  "rss_mb": 60.20703125
+  "rss_mb": 60.30078125
  },
  {
   "dataset": "south-african-heart-462",
@@ -1482,10 +1638,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 0.00010279999696649611,
+  "wall_s": 0.00010289999954693485,
   "cpu_s": 0.0,
   "peak_mb": 0.33101463317871094,
-  "rss_mb": 60.20703125
+  "rss_mb": 60.3984375
  },
  {
   "dataset": "south-african-heart-462",
@@ -1494,10 +1650,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 5.679999594576657e-05,
+  "wall_s": 6.150000081106555e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.23193740844726562,
-  "rss_mb": 60.20703125
+  "rss_mb": 60.3984375
  },
  {
   "dataset": "south-african-heart-462",
@@ -1506,10 +1662,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 0.00010710000060498714,
+  "wall_s": 0.00011809999887191225,
   "cpu_s": 0.0,
   "peak_mb": 0.3769721984863281,
-  "rss_mb": 60.20703125
+  "rss_mb": 60.3984375
  },
  {
   "dataset": "south-african-heart-462",
@@ -1518,10 +1674,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 4.7900015488266945e-05,
+  "wall_s": 5.160000000614673e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.20135116577148438,
-  "rss_mb": 60.20703125
+  "rss_mb": 60.44921875
  },
  {
   "dataset": "south-african-heart-462",
@@ -1530,10 +1686,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 9.2999980552122e-05,
+  "wall_s": 0.00010069999916595407,
   "cpu_s": 0.0,
   "peak_mb": 0.3197135925292969,
-  "rss_mb": 60.20703125
+  "rss_mb": 60.44921875
  },
  {
   "dataset": "south-african-heart-462",
@@ -1542,10 +1698,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 3.199998172931373e-05,
+  "wall_s": 3.449999894655775e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.13974571228027344,
-  "rss_mb": 60.20703125
+  "rss_mb": 60.44921875
  },
  {
   "dataset": "south-african-heart-462",
@@ -1554,10 +1710,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 5.649999366141856e-05,
+  "wall_s": 6.060000123397913e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.20441246032714844,
-  "rss_mb": 60.20703125
+  "rss_mb": 60.44921875
  },
  {
   "dataset": "south-african-heart-462",
@@ -1566,10 +1722,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 4.089999129064381e-05,
+  "wall_s": 4.4099999286117963e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.17438697814941406,
-  "rss_mb": 60.20703125
+  "rss_mb": 60.4609375
  },
  {
   "dataset": "south-african-heart-462",
@@ -1578,10 +1734,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 7.88999896030873e-05,
+  "wall_s": 8.160000106727239e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.26923561096191406,
-  "rss_mb": 60.20703125
+  "rss_mb": 60.4609375
  },
  {
   "dataset": "south-african-heart-462",
@@ -1590,10 +1746,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 4.220000118948519e-05,
+  "wall_s": 4.55999997939216e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.17961883544921875,
-  "rss_mb": 60.20703125
+  "rss_mb": 60.4609375
  },
  {
   "dataset": "south-african-heart-462",
@@ -1602,10 +1758,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 7.609999738633633e-05,
+  "wall_s": 8.38999985717237e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.27902984619140625,
-  "rss_mb": 60.20703125
+  "rss_mb": 60.4609375
  },
  {
   "dataset": "south-african-heart-462",
@@ -1613,35 +1769,35 @@
   "fold": 5,
   "part": "prediction",
   "method": "DROP2-RT",
+  "k": 1,
+  "wall_s": 3.3399999665562063e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.13934326171875,
+  "rss_mb": 60.4609375
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 5,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 9,
+  "wall_s": 6.41999995423248e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.2036590576171875,
+  "rss_mb": 60.4609375
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 5,
+  "part": "prediction",
+  "method": "DROP3-RT",
   "k": 1,
   "wall_s": 3.440000000409782e-05,
   "cpu_s": 0.0,
-  "peak_mb": 0.13934326171875,
-  "rss_mb": 60.20703125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 5,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 9,
-  "wall_s": 5.729999975301325e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.2036590576171875,
-  "rss_mb": 60.20703125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 5,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 1,
-  "wall_s": 3.1100003980100155e-05,
-  "cpu_s": 0.0,
   "peak_mb": 0.14095306396484375,
-  "rss_mb": 60.20703125
+  "rss_mb": 60.4609375
  },
  {
   "dataset": "south-african-heart-462",
@@ -1650,10 +1806,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 5.470000905916095e-05,
+  "wall_s": 6.209999992279336e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.20667266845703125,
-  "rss_mb": 60.20703125
+  "rss_mb": 60.46484375
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 5,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 4.9500000386615284e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.1920948028564453,
+  "rss_mb": 60.47265625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 5,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 9.139999929175247e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.3023853302001953,
+  "rss_mb": 60.47265625
  },
  {
   "dataset": "south-african-heart-462",
@@ -1662,10 +1842,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 5.530001362785697e-05,
+  "wall_s": 6.009999924572185e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2327423095703125,
-  "rss_mb": 60.20703125
+  "rss_mb": 60.47265625
  },
  {
   "dataset": "south-african-heart-462",
@@ -1674,10 +1854,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.00010359997395426035,
+  "wall_s": 0.00011559999984456226,
   "cpu_s": 0.0,
   "peak_mb": 0.37847900390625,
-  "rss_mb": 60.20703125
+  "rss_mb": 60.47265625
  },
  {
   "dataset": "south-african-heart-462",
@@ -1686,10 +1866,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.01865499999257736,
+  "wall_s": 0.020380300000397256,
   "cpu_s": 0.015625,
   "peak_mb": 8.095174789428711,
-  "rss_mb": 61.6875
+  "rss_mb": 62.08984375
  },
  {
   "dataset": "south-african-heart-462",
@@ -1698,10 +1878,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.0030738000059500337,
+  "wall_s": 0.00290589999895019,
   "cpu_s": 0.0,
   "peak_mb": 2.6478042602539062,
-  "rss_mb": 60.37109375
+  "rss_mb": 62.09765625
  },
  {
   "dataset": "south-african-heart-462",
@@ -1710,10 +1890,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.006578000000445172,
+  "wall_s": 0.007300799999939045,
   "cpu_s": 0.0,
   "peak_mb": 1.9861640930175781,
-  "rss_mb": 60.3671875
+  "rss_mb": 62.09765625
  },
  {
   "dataset": "south-african-heart-462",
@@ -1722,10 +1902,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.012736999982735142,
+  "wall_s": 0.013054299999566865,
   "cpu_s": 0.015625,
   "peak_mb": 0.0231170654296875,
-  "rss_mb": 60.3671875
+  "rss_mb": 60.7734375
  },
  {
   "dataset": "south-african-heart-462",
@@ -1734,10 +1914,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.019242199981817976,
+  "wall_s": 0.021537399999942863,
   "cpu_s": 0.015625,
   "peak_mb": 0.02635955810546875,
-  "rss_mb": 60.3671875
+  "rss_mb": 60.7734375
  },
  {
   "dataset": "south-african-heart-462",
@@ -1746,10 +1926,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.008722600003238767,
+  "wall_s": 0.009848499999861815,
   "cpu_s": 0.015625,
   "peak_mb": 0.02730560302734375,
-  "rss_mb": 60.3671875
+  "rss_mb": 60.7734375
  },
  {
   "dataset": "south-african-heart-462",
@@ -1758,10 +1938,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.04180450001149438,
+  "wall_s": 0.04597310000099242,
   "cpu_s": 0.046875,
   "peak_mb": 1.0440597534179688,
-  "rss_mb": 60.375
+  "rss_mb": 60.828125
  },
  {
   "dataset": "south-african-heart-462",
@@ -1770,10 +1950,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.06648029998177662,
-  "cpu_s": 0.0625,
+  "wall_s": 0.07240739999906509,
+  "cpu_s": 0.078125,
   "peak_mb": 1.0454483032226562,
-  "rss_mb": 60.375
+  "rss_mb": 60.828125
  },
  {
   "dataset": "south-african-heart-462",
@@ -1782,10 +1962,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.10832729999674484,
+  "wall_s": 0.1203602999994473,
   "cpu_s": 0.109375,
   "peak_mb": 1.0554428100585938,
-  "rss_mb": 60.375
+  "rss_mb": 60.828125
  },
  {
   "dataset": "south-african-heart-462",
@@ -1794,10 +1974,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 0.12285789998713881,
+  "wall_s": 0.13143359999958193,
   "cpu_s": 0.125,
   "peak_mb": 1.0454826354980469,
-  "rss_mb": 60.375
+  "rss_mb": 60.828125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 6,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.033251899998504086,
+  "cpu_s": 0.03125,
+  "peak_mb": 1.0385513305664062,
+  "rss_mb": 61.828125
  },
  {
   "dataset": "south-african-heart-462",
@@ -1806,10 +1998,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 6.459999713115394e-05,
+  "wall_s": 6.860000030428637e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.20779037475585938,
-  "rss_mb": 60.375
+  "rss_mb": 61.828125
  },
  {
   "dataset": "south-african-heart-462",
@@ -1818,10 +2010,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 9.76000155787915e-05,
+  "wall_s": 0.00010230000043520704,
   "cpu_s": 0.0,
   "peak_mb": 0.3317680358886719,
-  "rss_mb": 60.375
+  "rss_mb": 61.828125
  },
  {
   "dataset": "south-african-heart-462",
@@ -1830,10 +2022,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 5.8600009651854634e-05,
+  "wall_s": 6.899999971210491e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2327423095703125,
-  "rss_mb": 60.375
+  "rss_mb": 61.828125
  },
  {
   "dataset": "south-african-heart-462",
@@ -1842,10 +2034,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 0.0001120000088121742,
+  "wall_s": 0.0001173999989987351,
   "cpu_s": 0.0,
   "peak_mb": 0.37847900390625,
-  "rss_mb": 60.375
+  "rss_mb": 61.828125
  },
  {
   "dataset": "south-african-heart-462",
@@ -1854,10 +2046,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 4.839999019168317e-05,
+  "wall_s": 5.1199998779338785e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.19692420959472656,
-  "rss_mb": 60.375
+  "rss_mb": 61.828125
  },
  {
   "dataset": "south-african-heart-462",
@@ -1866,10 +2058,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 9.899999713525176e-05,
+  "wall_s": 9.91000015346799e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.31142616271972656,
-  "rss_mb": 60.375
+  "rss_mb": 61.828125
  },
  {
   "dataset": "south-african-heart-462",
@@ -1878,10 +2070,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 2.780000795610249e-05,
+  "wall_s": 2.9299999368959107e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.10980606079101562,
-  "rss_mb": 60.375
+  "rss_mb": 61.828125
  },
  {
   "dataset": "south-african-heart-462",
@@ -1890,10 +2082,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 4.8999994760379195e-05,
+  "wall_s": 5.310000051395036e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.15938186645507812,
-  "rss_mb": 60.375
+  "rss_mb": 61.828125
  },
  {
   "dataset": "south-african-heart-462",
@@ -1902,10 +2094,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 4.579999949783087e-05,
+  "wall_s": 5.2999999752501026e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.18726539611816406,
-  "rss_mb": 60.375
+  "rss_mb": 61.828125
  },
  {
   "dataset": "south-african-heart-462",
@@ -1914,10 +2106,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 8.58000130392611e-05,
+  "wall_s": 9.920000047713984e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.29334449768066406,
-  "rss_mb": 60.375
+  "rss_mb": 61.828125
  },
  {
   "dataset": "south-african-heart-462",
@@ -1926,10 +2118,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 4.3400010326877236e-05,
+  "wall_s": 4.640000042854808e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.18203353881835938,
-  "rss_mb": 60.375
+  "rss_mb": 61.828125
  },
  {
   "dataset": "south-african-heart-462",
@@ -1938,10 +2130,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 8.16000101622194e-05,
+  "wall_s": 9.219999992637895e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2835502624511719,
-  "rss_mb": 60.375
+  "rss_mb": 61.828125
  },
  {
   "dataset": "south-african-heart-462",
@@ -1950,10 +2142,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 3.090000245720148e-05,
+  "wall_s": 3.370000013092067e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.1373310089111328,
-  "rss_mb": 60.375
+  "rss_mb": 61.828125
  },
  {
   "dataset": "south-african-heart-462",
@@ -1962,694 +2154,766 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 5.520001286640763e-05,
+  "wall_s": 6.149999899207614e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.1998920440673828,
-  "rss_mb": 60.375
+  "rss_mb": 61.828125
  },
  {
   "dataset": "south-african-heart-462",
   "m": 462,
   "fold": 6,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 1,
+  "wall_s": 3.300000025774352e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.13692855834960938,
+  "rss_mb": 61.828125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 6,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 9,
+  "wall_s": 6.329999996523838e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.19913864135742188,
+  "rss_mb": 61.828125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 6,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 4.9000000217347406e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.190887451171875,
+  "rss_mb": 61.828125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 6,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 9.099999988393392e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.3001251220703125,
+  "rss_mb": 61.828125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 6,
+  "part": "prediction",
+  "method": "T",
+  "k": 1,
+  "wall_s": 6.240000038815197e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.2327423095703125,
+  "rss_mb": 61.828125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 6,
+  "part": "prediction",
+  "method": "T",
+  "k": 9,
+  "wall_s": 0.00011989999984507449,
+  "cpu_s": 0.0,
+  "peak_mb": 0.37847900390625,
+  "rss_mb": 61.828125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 7,
+  "part": "step0",
+  "method": "Step 0",
+  "k": "",
+  "wall_s": 0.019543800000974443,
+  "cpu_s": 0.015625,
+  "peak_mb": 8.095174789428711,
+  "rss_mb": 63.15625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 7,
+  "part": "selection",
+  "method": "ε-CIS Step 1",
+  "k": "",
+  "wall_s": 0.0030501000001095235,
+  "cpu_s": 0.0,
+  "peak_mb": 2.6478042602539062,
+  "rss_mb": 60.98046875
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 7,
+  "part": "selection",
+  "method": "ε-CIS Steps 2–7",
+  "k": "",
+  "wall_s": 0.0071238000000448665,
+  "cpu_s": 0.015625,
+  "peak_mb": 1.9780158996582031,
+  "rss_mb": 61.3828125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 7,
+  "part": "selection",
+  "method": "RegENN",
+  "k": "",
+  "wall_s": 0.013202200001614983,
+  "cpu_s": 0.015625,
+  "peak_mb": 0.02310943603515625,
+  "rss_mb": 60.05859375
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 7,
+  "part": "selection",
+  "method": "RegCNN",
+  "k": "",
+  "wall_s": 0.02163010000003851,
+  "cpu_s": 0.015625,
+  "peak_mb": 0.026336669921875,
+  "rss_mb": 60.05859375
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 7,
+  "part": "selection",
+  "method": "DiscENN",
+  "k": "",
+  "wall_s": 0.009710300000733696,
+  "cpu_s": 0.015625,
+  "peak_mb": 0.027313232421875,
+  "rss_mb": 60.05859375
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 7,
+  "part": "selection",
+  "method": "DROP2-RE",
+  "k": "",
+  "wall_s": 0.04807000000073458,
+  "cpu_s": 0.046875,
+  "peak_mb": 1.0468826293945312,
+  "rss_mb": 60.19140625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 7,
+  "part": "selection",
+  "method": "DROP3-RE",
+  "k": "",
+  "wall_s": 0.07356960000106483,
+  "cpu_s": 0.078125,
+  "peak_mb": 1.04193115234375,
+  "rss_mb": 60.19140625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 7,
+  "part": "selection",
+  "method": "DROP2-RT",
+  "k": "",
+  "wall_s": 0.12883700000020326,
+  "cpu_s": 0.125,
+  "peak_mb": 1.0512161254882812,
+  "rss_mb": 60.19140625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 7,
+  "part": "selection",
+  "method": "DROP3-RT",
+  "k": "",
+  "wall_s": 0.1352169000001595,
+  "cpu_s": 0.125,
+  "peak_mb": 1.0445213317871094,
+  "rss_mb": 60.19140625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 7,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.03415280000081111,
+  "cpu_s": 0.03125,
+  "peak_mb": 1.0387039184570312,
+  "rss_mb": 61.09765625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 7,
+  "part": "prediction",
+  "method": "D",
+  "k": 1,
+  "wall_s": 6.589999975403771e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.20779037475585938,
+  "rss_mb": 61.09765625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 7,
+  "part": "prediction",
+  "method": "D",
+  "k": 9,
+  "wall_s": 0.00012969999988854397,
+  "cpu_s": 0.0,
+  "peak_mb": 0.3317680358886719,
+  "rss_mb": 61.09765625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 7,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 1,
+  "wall_s": 6.570000005012844e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.23193740844726562,
+  "rss_mb": 61.09765625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 7,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 9,
+  "wall_s": 0.0001224999996338738,
+  "cpu_s": 0.0,
+  "peak_mb": 0.3769721984863281,
+  "rss_mb": 61.09765625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 7,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 1,
+  "wall_s": 5.599999894911889e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.19571685791015625,
+  "rss_mb": 61.09765625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 7,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 9,
+  "wall_s": 9.760000102687627e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.30916595458984375,
+  "rss_mb": 61.09765625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 7,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 1,
+  "wall_s": 2.9799999538226984e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.10754585266113281,
+  "rss_mb": 61.19921875
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 7,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 9,
+  "wall_s": 5.500000042957254e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.1560688018798828,
+  "rss_mb": 61.19921875
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 7,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 1,
+  "wall_s": 4.9000000217347406e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.18283843994140625,
+  "rss_mb": 61.25390625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 7,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 9,
+  "wall_s": 9.15000000532018e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.28505706787109375,
+  "rss_mb": 61.25390625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 7,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 1,
+  "wall_s": 4.760000047099311e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.18082618713378906,
+  "rss_mb": 61.25390625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 7,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 9,
+  "wall_s": 8.600000001024455e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.28129005432128906,
+  "rss_mb": 61.25390625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 7,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 1,
+  "wall_s": 3.6699999327538535e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.13773345947265625,
+  "rss_mb": 61.2578125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 7,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 9,
+  "wall_s": 6.159999975352548e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.20064544677734375,
+  "rss_mb": 61.2578125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 7,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 1,
+  "wall_s": 3.400000059627928e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.13617515563964844,
+  "rss_mb": 61.2578125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 7,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 9,
+  "wall_s": 6.120000034570694e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.19803428649902344,
+  "rss_mb": 61.26171875
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 7,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 5.109999983687885e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.1941070556640625,
+  "rss_mb": 61.26953125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 7,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 9.959999988495838e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.30615234375,
+  "rss_mb": 61.26953125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 7,
+  "part": "prediction",
+  "method": "T",
+  "k": 1,
+  "wall_s": 6.290000055741984e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.2327423095703125,
+  "rss_mb": 61.26953125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 7,
+  "part": "prediction",
+  "method": "T",
+  "k": 9,
+  "wall_s": 0.00011749999976018444,
+  "cpu_s": 0.0,
+  "peak_mb": 0.37847900390625,
+  "rss_mb": 61.26953125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 8,
+  "part": "step0",
+  "method": "Step 0",
+  "k": "",
+  "wall_s": 0.01925670000127866,
+  "cpu_s": 0.015625,
+  "peak_mb": 8.095174789428711,
+  "rss_mb": 62.62109375
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 8,
+  "part": "selection",
+  "method": "ε-CIS Step 1",
+  "k": "",
+  "wall_s": 0.0029334999999264255,
+  "cpu_s": 0.0,
+  "peak_mb": 2.6478042602539062,
+  "rss_mb": 62.671875
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 8,
+  "part": "selection",
+  "method": "ε-CIS Steps 2–7",
+  "k": "",
+  "wall_s": 0.007327400000576745,
+  "cpu_s": 0.015625,
+  "peak_mb": 1.9789810180664062,
+  "rss_mb": 62.671875
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 8,
+  "part": "selection",
+  "method": "RegENN",
+  "k": "",
+  "wall_s": 0.01304609999897366,
+  "cpu_s": 0.015625,
+  "peak_mb": 0.0231170654296875,
+  "rss_mb": 61.34765625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 8,
+  "part": "selection",
+  "method": "RegCNN",
+  "k": "",
+  "wall_s": 0.02075169999989157,
+  "cpu_s": 0.03125,
+  "peak_mb": 0.026397705078125,
+  "rss_mb": 61.34765625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 8,
+  "part": "selection",
+  "method": "DiscENN",
+  "k": "",
+  "wall_s": 0.009945499999957974,
+  "cpu_s": 0.015625,
+  "peak_mb": 0.02730560302734375,
+  "rss_mb": 61.34765625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 8,
+  "part": "selection",
+  "method": "DROP2-RE",
+  "k": "",
+  "wall_s": 0.047053099999175174,
+  "cpu_s": 0.046875,
+  "peak_mb": 1.0420989990234375,
+  "rss_mb": 61.453125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 8,
+  "part": "selection",
+  "method": "DROP3-RE",
+  "k": "",
+  "wall_s": 0.07275309999931778,
+  "cpu_s": 0.078125,
+  "peak_mb": 1.0406608581542969,
+  "rss_mb": 61.453125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 8,
+  "part": "selection",
+  "method": "DROP2-RT",
+  "k": "",
+  "wall_s": 0.12913900000057765,
+  "cpu_s": 0.125,
+  "peak_mb": 1.0515213012695312,
+  "rss_mb": 61.4921875
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 8,
+  "part": "selection",
+  "method": "DROP3-RT",
+  "k": "",
+  "wall_s": 0.14367920000040613,
+  "cpu_s": 0.140625,
+  "peak_mb": 1.0508079528808594,
+  "rss_mb": 61.5
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 8,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.033837599999969825,
+  "cpu_s": 0.03125,
+  "peak_mb": 1.0387191772460938,
+  "rss_mb": 61.83203125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 8,
+  "part": "prediction",
+  "method": "D",
+  "k": 1,
+  "wall_s": 5.710000004910398e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.2069854736328125,
+  "rss_mb": 61.83203125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 8,
+  "part": "prediction",
+  "method": "D",
+  "k": 9,
+  "wall_s": 0.00010430000111227855,
+  "cpu_s": 0.0,
+  "peak_mb": 0.33026123046875,
+  "rss_mb": 61.83203125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 8,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 1,
+  "wall_s": 6.769999890821055e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.23233985900878906,
+  "rss_mb": 61.83203125
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 8,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 9,
+  "wall_s": 0.00021879999985685572,
+  "cpu_s": 0.0,
+  "peak_mb": 0.37772560119628906,
+  "rss_mb": 61.83984375
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 8,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 1,
+  "wall_s": 0.00011099999937869143,
+  "cpu_s": 0.0,
+  "peak_mb": 0.19893646240234375,
+  "rss_mb": 61.83984375
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 8,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 9,
+  "wall_s": 0.00022639999951934442,
+  "cpu_s": 0.0,
+  "peak_mb": 0.31519317626953125,
+  "rss_mb": 61.83984375
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 1,
+  "wall_s": 3.130000004603062e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.1113128662109375,
+  "rss_mb": 61.83984375
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 9,
+  "wall_s": 5.919999966863543e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.161590576171875,
+  "rss_mb": 61.83984375
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 1,
+  "wall_s": 6.050000047252979e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.18404579162597656,
+  "rss_mb": 61.8515625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 9,
+  "wall_s": 8.590000106778461e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.28731727600097656,
+  "rss_mb": 61.8515625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 1,
+  "wall_s": 5.1799999710056e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.1856555938720703,
+  "rss_mb": 61.8515625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 9,
+  "wall_s": 9.990000035031699e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.2903308868408203,
+  "rss_mb": 61.8515625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 1,
+  "wall_s": 3.319999996165279e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.13090133666992188,
+  "rss_mb": 61.8515625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 9,
+  "wall_s": 5.980000059935264e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.19030380249023438,
+  "rss_mb": 61.8515625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 8,
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
   "wall_s": 3.060000017285347e-05,
   "cpu_s": 0.0,
-  "peak_mb": 0.13692855834960938,
-  "rss_mb": 60.375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 6,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 9,
-  "wall_s": 5.989999044686556e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.19913864135742188,
-  "rss_mb": 60.375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 6,
-  "part": "prediction",
-  "method": "T",
-  "k": 1,
-  "wall_s": 5.6599994422867894e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.2327423095703125,
-  "rss_mb": 60.375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 6,
-  "part": "prediction",
-  "method": "T",
-  "k": 9,
-  "wall_s": 0.00010759997530840337,
-  "cpu_s": 0.0,
-  "peak_mb": 0.37847900390625,
-  "rss_mb": 60.375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 7,
-  "part": "step0",
-  "method": "Step 0",
-  "k": "",
-  "wall_s": 0.017572099983226508,
-  "cpu_s": 0.015625,
-  "peak_mb": 8.095174789428711,
-  "rss_mb": 61.7109375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 7,
-  "part": "selection",
-  "method": "ε-CIS Step 1",
-  "k": "",
-  "wall_s": 0.0027381000109016895,
-  "cpu_s": 0.0,
-  "peak_mb": 2.6478042602539062,
-  "rss_mb": 60.44921875
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 7,
-  "part": "selection",
-  "method": "ε-CIS Steps 2–7",
-  "k": "",
-  "wall_s": 0.006983499974012375,
-  "cpu_s": 0.0,
-  "peak_mb": 1.9780158996582031,
-  "rss_mb": 60.4453125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 7,
-  "part": "selection",
-  "method": "RegENN",
-  "k": "",
-  "wall_s": 0.011577700002817437,
-  "cpu_s": 0.015625,
-  "peak_mb": 0.02310943603515625,
-  "rss_mb": 60.4453125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 7,
-  "part": "selection",
-  "method": "RegCNN",
-  "k": "",
-  "wall_s": 0.01893510000081733,
-  "cpu_s": 0.015625,
-  "peak_mb": 0.026336669921875,
-  "rss_mb": 60.4453125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 7,
-  "part": "selection",
-  "method": "DiscENN",
-  "k": "",
-  "wall_s": 0.008258899993961677,
-  "cpu_s": 0.015625,
-  "peak_mb": 0.027313232421875,
-  "rss_mb": 60.4453125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 7,
-  "part": "selection",
-  "method": "DROP2-RE",
-  "k": "",
-  "wall_s": 0.04224209999665618,
-  "cpu_s": 0.046875,
-  "peak_mb": 1.0468826293945312,
-  "rss_mb": 60.4375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 7,
-  "part": "selection",
-  "method": "DROP3-RE",
-  "k": "",
-  "wall_s": 0.0680716999922879,
-  "cpu_s": 0.0625,
-  "peak_mb": 1.04193115234375,
-  "rss_mb": 60.4375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 7,
-  "part": "selection",
-  "method": "DROP2-RT",
-  "k": "",
-  "wall_s": 0.11448899999959394,
-  "cpu_s": 0.109375,
-  "peak_mb": 1.0512161254882812,
-  "rss_mb": 60.4375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 7,
-  "part": "selection",
-  "method": "DROP3-RT",
-  "k": "",
-  "wall_s": 0.12513230001786724,
-  "cpu_s": 0.125,
-  "peak_mb": 1.0445213317871094,
-  "rss_mb": 60.4375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 7,
-  "part": "prediction",
-  "method": "D",
-  "k": 1,
-  "wall_s": 6.620000931434333e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.20779037475585938,
-  "rss_mb": 60.4375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 7,
-  "part": "prediction",
-  "method": "D",
-  "k": 9,
-  "wall_s": 9.84000216703862e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.3317680358886719,
-  "rss_mb": 60.4375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 7,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 1,
-  "wall_s": 5.950001650489867e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.23193740844726562,
-  "rss_mb": 60.44140625
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 7,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 9,
-  "wall_s": 0.00011480000102892518,
-  "cpu_s": 0.0,
-  "peak_mb": 0.3769721984863281,
-  "rss_mb": 60.44140625
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 7,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 1,
-  "wall_s": 5.3800002206116915e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.19571685791015625,
-  "rss_mb": 60.44140625
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 7,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 9,
-  "wall_s": 9.029998909682035e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.30916595458984375,
-  "rss_mb": 60.44140625
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 7,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 1,
-  "wall_s": 2.7700007194653153e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.10754585266113281,
-  "rss_mb": 60.44140625
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 7,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 9,
-  "wall_s": 5.0700007705017924e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.1560688018798828,
-  "rss_mb": 60.44140625
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 7,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 1,
-  "wall_s": 4.5199994929134846e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.18283843994140625,
-  "rss_mb": 60.44140625
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 7,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 9,
-  "wall_s": 8.510000770911574e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.28505706787109375,
-  "rss_mb": 60.44140625
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 7,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 1,
-  "wall_s": 4.4100015657022595e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.18082618713378906,
-  "rss_mb": 60.44140625
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 7,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 9,
-  "wall_s": 8.579998393543065e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.28129005432128906,
-  "rss_mb": 60.44140625
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 7,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 1,
-  "wall_s": 3.169997944496572e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.13773345947265625,
-  "rss_mb": 60.44140625
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 7,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 9,
-  "wall_s": 5.699999746866524e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.20064544677734375,
-  "rss_mb": 60.44140625
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 7,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 1,
-  "wall_s": 3.1100003980100155e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.13617515563964844,
-  "rss_mb": 60.44140625
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 7,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 9,
-  "wall_s": 5.549998604692519e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.19803428649902344,
-  "rss_mb": 60.44140625
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 7,
-  "part": "prediction",
-  "method": "T",
-  "k": 1,
-  "wall_s": 5.800000508315861e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.2327423095703125,
-  "rss_mb": 60.44140625
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 7,
-  "part": "prediction",
-  "method": "T",
-  "k": 9,
-  "wall_s": 0.00010569998994469643,
-  "cpu_s": 0.0,
-  "peak_mb": 0.37847900390625,
-  "rss_mb": 60.44140625
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 8,
-  "part": "step0",
-  "method": "Step 0",
-  "k": "",
-  "wall_s": 0.01754390000132844,
-  "cpu_s": 0.015625,
-  "peak_mb": 8.095174789428711,
-  "rss_mb": 61.7734375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 8,
-  "part": "selection",
-  "method": "ε-CIS Step 1",
-  "k": "",
-  "wall_s": 0.002729900006670505,
-  "cpu_s": 0.0,
-  "peak_mb": 2.6478042602539062,
-  "rss_mb": 60.44921875
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 8,
-  "part": "selection",
-  "method": "ε-CIS Steps 2–7",
-  "k": "",
-  "wall_s": 0.006706599990138784,
-  "cpu_s": 0.0,
-  "peak_mb": 1.9789810180664062,
-  "rss_mb": 60.44921875
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 8,
-  "part": "selection",
-  "method": "RegENN",
-  "k": "",
-  "wall_s": 0.01176389999454841,
-  "cpu_s": 0.015625,
-  "peak_mb": 0.0231170654296875,
-  "rss_mb": 60.44921875
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 8,
-  "part": "selection",
-  "method": "RegCNN",
-  "k": "",
-  "wall_s": 0.019335999997565523,
-  "cpu_s": 0.015625,
-  "peak_mb": 0.026397705078125,
-  "rss_mb": 60.44921875
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 8,
-  "part": "selection",
-  "method": "DiscENN",
-  "k": "",
-  "wall_s": 0.008636399987153709,
-  "cpu_s": 0.015625,
-  "peak_mb": 0.02730560302734375,
-  "rss_mb": 60.44921875
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 8,
-  "part": "selection",
-  "method": "DROP2-RE",
-  "k": "",
-  "wall_s": 0.04233799999929033,
-  "cpu_s": 0.046875,
-  "peak_mb": 1.0420989990234375,
-  "rss_mb": 60.44140625
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 8,
-  "part": "selection",
-  "method": "DROP3-RE",
-  "k": "",
-  "wall_s": 0.06458249999559484,
-  "cpu_s": 0.0625,
-  "peak_mb": 1.0406608581542969,
-  "rss_mb": 60.44140625
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 8,
-  "part": "selection",
-  "method": "DROP2-RT",
-  "k": "",
-  "wall_s": 0.11809130001347512,
-  "cpu_s": 0.109375,
-  "peak_mb": 1.0515213012695312,
-  "rss_mb": 60.45703125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 8,
-  "part": "selection",
-  "method": "DROP3-RT",
-  "k": "",
-  "wall_s": 0.12992810001014732,
-  "cpu_s": 0.125,
-  "peak_mb": 1.0508079528808594,
-  "rss_mb": 60.45703125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 8,
-  "part": "prediction",
-  "method": "D",
-  "k": 1,
-  "wall_s": 6.390002090483904e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.2069854736328125,
-  "rss_mb": 60.45703125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 8,
-  "part": "prediction",
-  "method": "D",
-  "k": 9,
-  "wall_s": 9.989997488446534e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.33026123046875,
-  "rss_mb": 60.4609375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 8,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 1,
-  "wall_s": 6.029999349266291e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.23233985900878906,
-  "rss_mb": 60.4609375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 8,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 9,
-  "wall_s": 0.00011590000940486789,
-  "cpu_s": 0.0,
-  "peak_mb": 0.37772560119628906,
-  "rss_mb": 60.4609375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 8,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 1,
-  "wall_s": 5.1799986977130175e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.19893646240234375,
-  "rss_mb": 60.4609375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 8,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 9,
-  "wall_s": 9.2999980552122e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.31519317626953125,
-  "rss_mb": 60.4609375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 1,
-  "wall_s": 2.81000102404505e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.1113128662109375,
-  "rss_mb": 58.91015625
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 9,
-  "wall_s": 5.3000025218352675e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.161590576171875,
-  "rss_mb": 58.95703125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 1,
-  "wall_s": 4.490002174861729e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.18404579162597656,
-  "rss_mb": 59.17578125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 9,
-  "wall_s": 8.519997936673462e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.28731727600097656,
-  "rss_mb": 59.2734375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 1,
-  "wall_s": 4.5599997974932194e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.1856555938720703,
-  "rss_mb": 59.2734375
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 9,
-  "wall_s": 8.460000390186906e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.2903308868408203,
-  "rss_mb": 59.37890625
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 1,
-  "wall_s": 3.029999788850546e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.13090133666992188,
-  "rss_mb": 59.453125
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 9,
-  "wall_s": 6.260001100599766e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.19030380249023438,
-  "rss_mb": 59.51171875
- },
- {
-  "dataset": "south-african-heart-462",
-  "m": 462,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 1,
-  "wall_s": 2.8900016332045197e-05,
-  "cpu_s": 0.0,
   "peak_mb": 0.1233673095703125,
-  "rss_mb": 59.51171875
+  "rss_mb": 61.8515625
  },
  {
   "dataset": "south-african-heart-462",
@@ -2658,10 +2922,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 5.189998773857951e-05,
+  "wall_s": 5.7499999456922524e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.17926025390625,
-  "rss_mb": 59.51171875
+  "rss_mb": 61.8515625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 8,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 5.290000081004109e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.1876678466796875,
+  "rss_mb": 61.8515625
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 8,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.00010230000043520704,
+  "cpu_s": 0.0,
+  "peak_mb": 0.294097900390625,
+  "rss_mb": 61.8515625
  },
  {
   "dataset": "south-african-heart-462",
@@ -2670,10 +2958,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 5.8200006606057286e-05,
+  "wall_s": 6.359999861160759e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2327423095703125,
-  "rss_mb": 59.56640625
+  "rss_mb": 61.8515625
  },
  {
   "dataset": "south-african-heart-462",
@@ -2682,10 +2970,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.00010519998613744974,
+  "wall_s": 0.0001253000009455718,
   "cpu_s": 0.0,
   "peak_mb": 0.37847900390625,
-  "rss_mb": 59.7109375
+  "rss_mb": 61.8515625
  },
  {
   "dataset": "south-african-heart-462",
@@ -2694,10 +2982,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.017691199987893924,
+  "wall_s": 0.022100299998783157,
   "cpu_s": 0.015625,
   "peak_mb": 8.095174789428711,
-  "rss_mb": 61.48828125
+  "rss_mb": 63.19921875
  },
  {
   "dataset": "south-african-heart-462",
@@ -2706,10 +2994,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.0027851000195369124,
+  "wall_s": 0.00356389999979001,
   "cpu_s": 0.0,
   "peak_mb": 2.6478042602539062,
-  "rss_mb": 60.4375
+  "rss_mb": 63.19921875
  },
  {
   "dataset": "south-african-heart-462",
@@ -2718,10 +3006,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.007049299980280921,
-  "cpu_s": 0.0,
+  "wall_s": 0.007873399999880348,
+  "cpu_s": 0.015625,
   "peak_mb": 1.984360694885254,
-  "rss_mb": 60.5078125
+  "rss_mb": 61.13671875
  },
  {
   "dataset": "south-african-heart-462",
@@ -2730,10 +3018,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.012112500000512227,
+  "wall_s": 0.01339650000045367,
   "cpu_s": 0.015625,
   "peak_mb": 0.0231170654296875,
-  "rss_mb": 60.5078125
+  "rss_mb": 59.8125
  },
  {
   "dataset": "south-african-heart-462",
@@ -2742,10 +3030,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.018906400015112013,
+  "wall_s": 0.021360400000048685,
   "cpu_s": 0.015625,
   "peak_mb": 0.02635955810546875,
-  "rss_mb": 60.5078125
+  "rss_mb": 59.8125
  },
  {
   "dataset": "south-african-heart-462",
@@ -2754,10 +3042,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.008340700005646795,
+  "wall_s": 0.009414800000740797,
   "cpu_s": 0.015625,
   "peak_mb": 0.02730560302734375,
-  "rss_mb": 60.5078125
+  "rss_mb": 59.8125
  },
  {
   "dataset": "south-african-heart-462",
@@ -2766,10 +3054,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.043573800008744,
+  "wall_s": 0.04574589999901946,
   "cpu_s": 0.046875,
   "peak_mb": 1.0456466674804688,
-  "rss_mb": 60.51171875
+  "rss_mb": 60.09765625
  },
  {
   "dataset": "south-african-heart-462",
@@ -2778,10 +3066,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.06583840001258068,
-  "cpu_s": 0.0625,
+  "wall_s": 0.07176240000080725,
+  "cpu_s": 0.078125,
   "peak_mb": 1.040802001953125,
-  "rss_mb": 60.51171875
+  "rss_mb": 60.09765625
  },
  {
   "dataset": "south-african-heart-462",
@@ -2790,10 +3078,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.11400599998887628,
-  "cpu_s": 0.109375,
+  "wall_s": 0.12357159999919531,
+  "cpu_s": 0.125,
   "peak_mb": 1.0575637817382812,
-  "rss_mb": 60.5625
+  "rss_mb": 60.10546875
  },
  {
   "dataset": "south-african-heart-462",
@@ -2802,10 +3090,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 0.12677140001324005,
-  "cpu_s": 0.125,
+  "wall_s": 0.1384994000000006,
+  "cpu_s": 0.140625,
   "peak_mb": 1.0477638244628906,
-  "rss_mb": 60.5625
+  "rss_mb": 60.10546875
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 9,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.032308199999533826,
+  "cpu_s": 0.03125,
+  "peak_mb": 1.0390396118164062,
+  "rss_mb": 61.1953125
  },
  {
   "dataset": "south-african-heart-462",
@@ -2814,10 +3114,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 5.679999594576657e-05,
+  "wall_s": 5.779999992228113e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2069854736328125,
-  "rss_mb": 60.5625
+  "rss_mb": 61.1953125
  },
  {
   "dataset": "south-african-heart-462",
@@ -2826,10 +3126,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 0.00010380000458098948,
+  "wall_s": 0.00010280000060447492,
   "cpu_s": 0.0,
   "peak_mb": 0.33026123046875,
-  "rss_mb": 60.5625
+  "rss_mb": 61.3203125
  },
  {
   "dataset": "south-african-heart-462",
@@ -2838,10 +3138,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 5.3099996875971556e-05,
+  "wall_s": 6.779999966965988e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.23193740844726562,
-  "rss_mb": 60.5625
+  "rss_mb": 61.34375
  },
  {
   "dataset": "south-african-heart-462",
@@ -2850,10 +3150,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 9.799998952075839e-05,
+  "wall_s": 0.0001235999989148695,
   "cpu_s": 0.0,
   "peak_mb": 0.3769721984863281,
-  "rss_mb": 60.5625
+  "rss_mb": 61.34375
  },
  {
   "dataset": "south-african-heart-462",
@@ -2862,10 +3162,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 4.429998807609081e-05,
+  "wall_s": 5.1799999710056e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.19813156127929688,
-  "rss_mb": 60.5625
+  "rss_mb": 61.34375
  },
  {
   "dataset": "south-african-heart-462",
@@ -2874,10 +3174,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 8.379999781027436e-05,
+  "wall_s": 9.689999933470972e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.3136863708496094,
-  "rss_mb": 60.5625
+  "rss_mb": 61.34375
  },
  {
   "dataset": "south-african-heart-462",
@@ -2886,10 +3186,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 2.579999272711575e-05,
+  "wall_s": 3.0100000003585592e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.11583328247070312,
-  "rss_mb": 60.5625
+  "rss_mb": 61.44921875
  },
  {
   "dataset": "south-african-heart-462",
@@ -2898,10 +3198,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 4.6900007873773575e-05,
+  "wall_s": 5.520000013348181e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.16821670532226562,
-  "rss_mb": 60.5625
+  "rss_mb": 61.44921875
  },
  {
   "dataset": "south-african-heart-462",
@@ -2910,10 +3210,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 4.1099992813542485e-05,
+  "wall_s": 5.899999996472616e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.1844482421875,
-  "rss_mb": 60.5625
+  "rss_mb": 61.4609375
  },
  {
   "dataset": "south-african-heart-462",
@@ -2922,10 +3222,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 7.51999905332923e-05,
+  "wall_s": 0.00012229999992996454,
   "cpu_s": 0.0,
   "peak_mb": 0.2880706787109375,
-  "rss_mb": 60.5625
+  "rss_mb": 61.4609375
  },
  {
   "dataset": "south-african-heart-462",
@@ -2934,10 +3234,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 4.159999662078917e-05,
+  "wall_s": 5.090000013296958e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.18726539611816406,
-  "rss_mb": 60.5625
+  "rss_mb": 61.4609375
  },
  {
   "dataset": "south-african-heart-462",
@@ -2946,10 +3246,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 7.829998503439128e-05,
+  "wall_s": 9.28999997995561e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.29334449768066406,
-  "rss_mb": 60.5625
+  "rss_mb": 61.4609375
  },
  {
   "dataset": "south-african-heart-462",
@@ -2958,10 +3258,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 2.850001328624785e-05,
+  "wall_s": 4.930000068270601e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.13773345947265625,
-  "rss_mb": 60.5625
+  "rss_mb": 61.4609375
  },
  {
   "dataset": "south-african-heart-462",
@@ -2970,10 +3270,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 5.470000905916095e-05,
+  "wall_s": 6.199999916134402e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.20064544677734375,
-  "rss_mb": 60.5625
+  "rss_mb": 61.4609375
  },
  {
   "dataset": "south-african-heart-462",
@@ -2982,10 +3282,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 2.750000567175448e-05,
+  "wall_s": 3.1600000511389226e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.13090133666992188,
-  "rss_mb": 60.5625
+  "rss_mb": 61.46484375
  },
  {
   "dataset": "south-african-heart-462",
@@ -2994,10 +3294,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 5.020000389777124e-05,
+  "wall_s": 5.579999924520962e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.19030380249023438,
-  "rss_mb": 60.5625
+  "rss_mb": 61.46484375
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 9,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 5.100000089441892e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.190887451171875,
+  "rss_mb": 61.46484375
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 9,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 8.81000014487654e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.3001251220703125,
+  "rss_mb": 61.46484375
  },
  {
   "dataset": "south-african-heart-462",
@@ -3006,10 +3330,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 5.269999383017421e-05,
+  "wall_s": 6.009999924572185e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2327423095703125,
-  "rss_mb": 60.5625
+  "rss_mb": 61.46484375
  },
  {
   "dataset": "south-african-heart-462",
@@ -3018,10 +3342,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 9.940000018104911e-05,
+  "wall_s": 0.00013080000098852906,
   "cpu_s": 0.0,
   "peak_mb": 0.37847900390625,
-  "rss_mb": 60.5625
+  "rss_mb": 61.46484375
  },
  {
   "dataset": "south-african-heart-462",
@@ -3030,10 +3354,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.017856799997389317,
+  "wall_s": 0.019325199999002507,
   "cpu_s": 0.015625,
-  "peak_mb": 8.095632553100586,
-  "rss_mb": 61.91015625
+  "peak_mb": 8.095174789428711,
+  "rss_mb": 62.9296875
  },
  {
   "dataset": "south-african-heart-462",
@@ -3042,10 +3366,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.0026570999762043357,
+  "wall_s": 0.003158699999403325,
   "cpu_s": 0.0,
   "peak_mb": 2.6478042602539062,
-  "rss_mb": 60.5859375
+  "rss_mb": 62.9296875
  },
  {
   "dataset": "south-african-heart-462",
@@ -3054,10 +3378,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.006989999994402751,
-  "cpu_s": 0.0,
+  "wall_s": 0.007540399999925285,
+  "cpu_s": 0.015625,
   "peak_mb": 1.9609746932983398,
-  "rss_mb": 60.5859375
+  "rss_mb": 62.9296875
  },
  {
   "dataset": "south-african-heart-462",
@@ -3066,10 +3390,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.012699099985184148,
+  "wall_s": 0.012889100000393228,
   "cpu_s": 0.015625,
   "peak_mb": 0.0231170654296875,
-  "rss_mb": 60.5859375
+  "rss_mb": 61.60546875
  },
  {
   "dataset": "south-african-heart-462",
@@ -3078,10 +3402,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.019202600000426173,
+  "wall_s": 0.020618200000171782,
   "cpu_s": 0.015625,
   "peak_mb": 0.02639007568359375,
-  "rss_mb": 60.5859375
+  "rss_mb": 61.60546875
  },
  {
   "dataset": "south-african-heart-462",
@@ -3090,10 +3414,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.009182599984342232,
-  "cpu_s": 0.015625,
+  "wall_s": 0.009644699999626027,
+  "cpu_s": 0.0,
   "peak_mb": 0.027313232421875,
-  "rss_mb": 60.5859375
+  "rss_mb": 61.60546875
  },
  {
   "dataset": "south-african-heart-462",
@@ -3102,10 +3426,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.04349529999308288,
+  "wall_s": 0.046089600000414066,
   "cpu_s": 0.046875,
   "peak_mb": 1.0450439453125,
-  "rss_mb": 60.59765625
+  "rss_mb": 61.671875
  },
  {
   "dataset": "south-african-heart-462",
@@ -3114,10 +3438,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.06578999999328516,
-  "cpu_s": 0.0625,
+  "wall_s": 0.09072010000090813,
+  "cpu_s": 0.09375,
   "peak_mb": 1.0437736511230469,
-  "rss_mb": 60.59765625
+  "rss_mb": 61.671875
  },
  {
   "dataset": "south-african-heart-462",
@@ -3126,10 +3450,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.11688499999581836,
-  "cpu_s": 0.109375,
+  "wall_s": 0.12483509999947273,
+  "cpu_s": 0.125,
   "peak_mb": 1.0568771362304688,
-  "rss_mb": 60.59765625
+  "rss_mb": 61.6875
  },
  {
   "dataset": "south-african-heart-462",
@@ -3138,10 +3462,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 0.12666340000578202,
+  "wall_s": 0.13461930000084976,
   "cpu_s": 0.125,
   "peak_mb": 1.0466346740722656,
-  "rss_mb": 60.59765625
+  "rss_mb": 61.6875
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 10,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.0325343000004068,
+  "cpu_s": 0.03125,
+  "peak_mb": 1.03875732421875,
+  "rss_mb": 61.8515625
  },
  {
   "dataset": "south-african-heart-462",
@@ -3150,10 +3486,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 6.0200021835044026e-05,
+  "wall_s": 5.810000038763974e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2057781219482422,
-  "rss_mb": 60.59765625
+  "rss_mb": 61.8515625
  },
  {
   "dataset": "south-african-heart-462",
@@ -3162,10 +3498,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 9.580000187270343e-05,
+  "wall_s": 9.7400001322967e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.3280010223388672,
-  "rss_mb": 60.59765625
+  "rss_mb": 61.8515625
  },
  {
   "dataset": "south-african-heart-462",
@@ -3174,10 +3510,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 6.050002411939204e-05,
+  "wall_s": 6.159999975352548e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.23233985900878906,
-  "rss_mb": 60.59765625
+  "rss_mb": 61.8515625
  },
  {
   "dataset": "south-african-heart-462",
@@ -3186,10 +3522,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 0.0001112000027205795,
+  "wall_s": 0.00011319999975967221,
   "cpu_s": 0.0,
   "peak_mb": 0.37772560119628906,
-  "rss_mb": 60.6015625
+  "rss_mb": 61.8515625
  },
  {
   "dataset": "south-african-heart-462",
@@ -3198,10 +3534,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 4.9700000090524554e-05,
+  "wall_s": 5.18000015290454e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.1985340118408203,
-  "rss_mb": 60.6015625
+  "rss_mb": 61.8515625
  },
  {
   "dataset": "south-african-heart-462",
@@ -3210,10 +3546,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 9.670000872574747e-05,
+  "wall_s": 0.0001004999994620448,
   "cpu_s": 0.0,
   "peak_mb": 0.3144397735595703,
-  "rss_mb": 60.6015625
+  "rss_mb": 61.8515625
  },
  {
   "dataset": "south-african-heart-462",
@@ -3222,10 +3558,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 2.829998265951872e-05,
+  "wall_s": 3.0199998946045525e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.11507987976074219,
-  "rss_mb": 60.60546875
+  "rss_mb": 61.90234375
  },
  {
   "dataset": "south-african-heart-462",
@@ -3234,10 +3570,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 5.229999078437686e-05,
+  "wall_s": 5.339999916031957e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.1671123504638672,
-  "rss_mb": 60.60546875
+  "rss_mb": 61.90234375
  },
  {
   "dataset": "south-african-heart-462",
@@ -3246,10 +3582,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 4.370001261122525e-05,
+  "wall_s": 4.5900000259280205e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.1812286376953125,
-  "rss_mb": 60.60546875
+  "rss_mb": 61.90234375
  },
  {
   "dataset": "south-african-heart-462",
@@ -3258,10 +3594,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 9.060002048499882e-05,
+  "wall_s": 8.410000009462237e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.28204345703125,
-  "rss_mb": 60.60546875
+  "rss_mb": 61.90234375
  },
  {
   "dataset": "south-african-heart-462",
@@ -3270,10 +3606,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 4.529999569058418e-05,
+  "wall_s": 4.6999999540275894e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.1856555938720703,
-  "rss_mb": 60.60546875
+  "rss_mb": 61.90234375
  },
  {
   "dataset": "south-african-heart-462",
@@ -3282,10 +3618,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 8.259998867288232e-05,
+  "wall_s": 9.790000149223488e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2903308868408203,
-  "rss_mb": 60.60546875
+  "rss_mb": 61.90234375
  },
  {
   "dataset": "south-african-heart-462",
@@ -3294,10 +3630,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 3.130000550299883e-05,
+  "wall_s": 3.2100000680657104e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.1316547393798828,
-  "rss_mb": 60.60546875
+  "rss_mb": 61.90234375
  },
  {
   "dataset": "south-african-heart-462",
@@ -3306,10 +3642,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 5.5599986808374524e-05,
+  "wall_s": 5.9899999541812576e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.1914081573486328,
-  "rss_mb": 60.60546875
+  "rss_mb": 61.90234375
  },
  {
   "dataset": "south-african-heart-462",
@@ -3318,10 +3654,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 3.169997944496572e-05,
+  "wall_s": 3.960000140068587e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.13773345947265625,
-  "rss_mb": 60.60546875
+  "rss_mb": 61.90234375
  },
  {
   "dataset": "south-african-heart-462",
@@ -3330,10 +3666,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 5.8600009651854634e-05,
+  "wall_s": 6.070000017643906e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.20064544677734375,
-  "rss_mb": 60.60546875
+  "rss_mb": 61.90234375
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 10,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 4.9500000386615284e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.19169235229492188,
+  "rss_mb": 61.90234375
+ },
+ {
+  "dataset": "south-african-heart-462",
+  "m": 462,
+  "fold": 10,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 9.380000119563192e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.3016319274902344,
+  "rss_mb": 61.90234375
  },
  {
   "dataset": "south-african-heart-462",
@@ -3342,10 +3702,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 5.840000812895596e-05,
+  "wall_s": 6.089999988034833e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2327423095703125,
-  "rss_mb": 60.60546875
+  "rss_mb": 61.90234375
  },
  {
   "dataset": "south-african-heart-462",
@@ -3354,9 +3714,9 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.00010710000060498714,
+  "wall_s": 0.0001126000006479444,
   "cpu_s": 0.0,
   "peak_mb": 0.37847900390625,
-  "rss_mb": 60.60546875
+  "rss_mb": 61.90234375
  }
 ]

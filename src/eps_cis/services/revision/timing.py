@@ -36,12 +36,12 @@ import numpy as np
 
 from eps_cis.config import ExperimentConfig
 from eps_cis.core.algorithm import run_steps
-from eps_cis.core.baselines import select_baseline
+from eps_cis.core.baselines import seeded_params, select_baseline
 from eps_cis.core.characteristics import compute_characteristics
 from eps_cis.core.readings import Readings
 from eps_cis.core.regression import TieRule, kfold, knn_predict
 from eps_cis.data import Dataset
-from eps_cis.services.evaluation import _complement, fit_fold, streams
+from eps_cis.services.evaluation import BASELINE_STREAM, _complement, fit_fold, streams
 from eps_cis.services.experiment import step0
 from eps_cis.services.revision.grid import BASELINE_LABELS, FOLDS, STAGES, WHOLE, load_dataset
 from eps_cis.services.revision.runner import dataset_entries, single_thread_environment
@@ -154,10 +154,10 @@ def time_dataset(dataset_id: str, root: str | None) -> list[dict[str, Any]]:
         )
         subsets: dict[str, np.ndarray[Any, Any]] = {"D": result.reduced}
         for name, label in BASELINE_LABELS.items():
-            subsets[label] = select_baseline(name, matrix, y_t)
-            add(
-                number, "selection", label, "", measure(partial(select_baseline, name, matrix, y_t))
-            )
+            own = seeded_params(name, streams(TIMING_SEED)(BASELINE_STREAM, number))
+            subsets[label] = select_baseline(name, matrix, y_t, own)
+            selection = partial(select_baseline, name, matrix, y_t, own)
+            add(number, "selection", label, "", measure(selection))
         subsets[WHOLE] = np.arange(fit.part.m)
         for label, subset in subsets.items():
             index = np.sort(subset)
@@ -188,7 +188,8 @@ def time_scaling(root: str | None) -> list[dict[str, Any]]:
                 "ε-CIS": partial(_eps_cis_fit, config, part, readings),
             }
             for name, label in BASELINE_LABELS.items():
-                methods[label] = partial(_baseline_fit, name, config, part)
+                own = seeded_params(name, streams(TIMING_SEED)(BASELINE_STREAM, size, draw))
+                methods[label] = partial(_baseline_fit, name, config, part, own)
             for label, operation in methods.items():
                 found = measure(operation, repeats=1)
                 rows.append({"m": size, "draw": draw + 1, "method": label, **found})
@@ -202,9 +203,11 @@ def _eps_cis_fit(config: ExperimentConfig, part: Dataset, readings: Readings) ->
     return run_steps(c1, distances.matrix, readings)
 
 
-def _baseline_fit(name: str, config: ExperimentConfig, part: Dataset) -> object:
+def _baseline_fit(
+    name: str, config: ExperimentConfig, part: Dataset, params: dict[str, object] | None
+) -> object:
     """Step 0 and a baseline's selection on ``part``."""
-    return select_baseline(name, step0(config, part).matrix, part.y)
+    return select_baseline(name, step0(config, part).matrix, part.y, params)
 
 
 def machine() -> dict[str, Any]:

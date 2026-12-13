@@ -6,10 +6,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.11672009999165311,
-  "cpu_s": 0.125,
+  "wall_s": 0.12829710000005434,
+  "cpu_s": 0.140625,
   "peak_mb": 75.87652206420898,
-  "rss_mb": 88.32421875
+  "rss_mb": 88.15625
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -18,10 +18,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.023552500002551824,
-  "cpu_s": 0.015625,
+  "wall_s": 0.02411359999950946,
+  "cpu_s": 0.03125,
   "peak_mb": 25.09857940673828,
-  "rss_mb": 104.03125
+  "rss_mb": 103.875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -30,10 +30,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.02544669999042526,
-  "cpu_s": 0.03125,
+  "wall_s": 0.030889399999978195,
+  "cpu_s": 0.015625,
   "peak_mb": 12.020617485046387,
-  "rss_mb": 105.44140625
+  "rss_mb": 105.78515625
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -42,10 +42,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.08499000000301749,
-  "cpu_s": 0.078125,
+  "wall_s": 0.0889961000002586,
+  "cpu_s": 0.09375,
   "peak_mb": 0.05356025695800781,
-  "rss_mb": 105.5546875
+  "rss_mb": 105.86328125
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -54,10 +54,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.15824929998780135,
-  "cpu_s": 0.15625,
+  "wall_s": 0.1700180999996519,
+  "cpu_s": 0.171875,
   "peak_mb": 0.06312179565429688,
-  "rss_mb": 106.07421875
+  "rss_mb": 106.03125
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -66,10 +66,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.07474250000086613,
+  "wall_s": 0.07851169999958074,
   "cpu_s": 0.078125,
   "peak_mb": 0.06608963012695312,
-  "rss_mb": 106.08203125
+  "rss_mb": 106.03515625
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -78,10 +78,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.18664260000514332,
+  "wall_s": 0.19175649999942834,
   "cpu_s": 0.1875,
   "peak_mb": 7.753458023071289,
-  "rss_mb": 107.41015625
+  "rss_mb": 107.375
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -90,10 +90,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.3621606999950018,
-  "cpu_s": 0.359375,
+  "wall_s": 0.3799152999999933,
+  "cpu_s": 0.375,
   "peak_mb": 7.745206832885742,
-  "rss_mb": 107.71875
+  "rss_mb": 107.6796875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -102,10 +102,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.4609111999889137,
-  "cpu_s": 0.453125,
+  "wall_s": 0.48029870000027586,
+  "cpu_s": 0.46875,
   "peak_mb": 7.793031692504883,
-  "rss_mb": 107.828125
+  "rss_mb": 107.4453125
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -114,10 +114,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 0.5439215999940643,
-  "cpu_s": 0.546875,
+  "wall_s": 0.5693253000008553,
+  "cpu_s": 0.5625,
   "peak_mb": 7.756071090698242,
-  "rss_mb": 108.03515625
+  "rss_mb": 107.62109375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 1,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.1559613999997964,
+  "cpu_s": 0.15625,
+  "peak_mb": 9.548324584960938,
+  "rss_mb": 108.5390625
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -126,10 +138,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 0.0004219999973429367,
+  "wall_s": 0.0002590000003692694,
   "cpu_s": 0.0,
   "peak_mb": 0.92608642578125,
-  "rss_mb": 109.58203125
+  "rss_mb": 110.16796875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -138,10 +150,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 0.0006990999972913414,
+  "wall_s": 0.0006728999996994389,
   "cpu_s": 0.0,
   "peak_mb": 1.6844253540039062,
-  "rss_mb": 110.3828125
+  "rss_mb": 110.96875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -150,10 +162,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 0.0007626000005984679,
+  "wall_s": 0.0007676000004721573,
   "cpu_s": 0.0,
   "peak_mb": 1.6460962295532227,
-  "rss_mb": 109.09765625
+  "rss_mb": 108.60546875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -162,10 +174,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 0.0016500000056112185,
+  "wall_s": 0.0016771000000517233,
   "cpu_s": 0.0,
   "peak_mb": 3.04049015045166,
-  "rss_mb": 109.09765625
+  "rss_mb": 108.60546875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -174,10 +186,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 0.0006990999972913414,
+  "wall_s": 0.0005773999992015888,
   "cpu_s": 0.0,
   "peak_mb": 1.360809326171875,
-  "rss_mb": 108.86328125
+  "rss_mb": 108.375
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -186,10 +198,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 0.0013185999996494502,
+  "wall_s": 0.0014467999999396852,
   "cpu_s": 0.0,
   "peak_mb": 2.5031814575195312,
-  "rss_mb": 108.87109375
+  "rss_mb": 108.3828125
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -198,10 +210,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 0.0001799000019673258,
+  "wall_s": 0.00018249999993713573,
   "cpu_s": 0.0,
   "peak_mb": 0.7618303298950195,
-  "rss_mb": 109.02734375
+  "rss_mb": 108.5390625
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -210,10 +222,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 0.0004056000034324825,
+  "wall_s": 0.00041710000004968606,
   "cpu_s": 0.0,
   "peak_mb": 1.375065803527832,
-  "rss_mb": 109.640625
+  "rss_mb": 109.15234375
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -222,10 +234,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 0.0002668999950401485,
+  "wall_s": 0.000278700000308163,
   "cpu_s": 0.0,
   "peak_mb": 1.1162776947021484,
-  "rss_mb": 111.59765625
+  "rss_mb": 111.12890625
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -234,10 +246,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 0.001137600003858097,
+  "wall_s": 0.0012907999998788,
   "cpu_s": 0.0,
   "peak_mb": 2.042631149291992,
-  "rss_mb": 108.51953125
+  "rss_mb": 108.046875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -246,10 +258,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 0.0002671000111149624,
+  "wall_s": 0.0003179000004820409,
   "cpu_s": 0.0,
   "peak_mb": 1.0878725051879883,
-  "rss_mb": 109.51953125
+  "rss_mb": 109.0078125
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -258,10 +270,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 0.0010869999969145283,
+  "wall_s": 0.0012163000001237378,
   "cpu_s": 0.0,
   "peak_mb": 1.9891328811645508,
-  "rss_mb": 108.390625
+  "rss_mb": 108.01953125
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -270,10 +282,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 0.0002049999893642962,
+  "wall_s": 0.0002088999999614316,
   "cpu_s": 0.0,
   "peak_mb": 0.7988805770874023,
-  "rss_mb": 109.8828125
+  "rss_mb": 109.44921875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -282,10 +294,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 0.0004718999989563599,
+  "wall_s": 0.0004917000005661976,
   "cpu_s": 0.0,
   "peak_mb": 1.4448461532592773,
-  "rss_mb": 110.52734375
+  "rss_mb": 110.09375
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -294,10 +306,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 0.0001770999951986596,
+  "wall_s": 0.0001922999999806052,
   "cpu_s": 0.0,
   "peak_mb": 0.8124656677246094,
-  "rss_mb": 110.5546875
+  "rss_mb": 110.19921875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -306,10 +318,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 0.0004234000080032274,
+  "wall_s": 0.0005080000000816653,
   "cpu_s": 0.0,
   "peak_mb": 1.4704322814941406,
-  "rss_mb": 110.5703125
+  "rss_mb": 110.2109375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 1,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 0.0005389999996623374,
+  "cpu_s": 0.0,
+  "peak_mb": 1.2978239059448242,
+  "rss_mb": 108.29296875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 1,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.001590599999872211,
+  "cpu_s": 0.0,
+  "peak_mb": 2.384554862976074,
+  "rss_mb": 108.30078125
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -318,10 +354,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 0.0008636999991722405,
+  "wall_s": 0.0006730000004608883,
   "cpu_s": 0.0,
   "peak_mb": 1.649801254272461,
-  "rss_mb": 109.109375
+  "rss_mb": 108.78515625
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -330,10 +366,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.0018407000025035813,
+  "wall_s": 0.001536899999337038,
   "cpu_s": 0.0,
   "peak_mb": 3.0474681854248047,
-  "rss_mb": 109.109375
+  "rss_mb": 108.78515625
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -342,10 +378,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.12274140000226907,
+  "wall_s": 0.1230651999994734,
   "cpu_s": 0.125,
-  "peak_mb": 75.87630081176758,
-  "rss_mb": 122.2109375
+  "peak_mb": 75.8758430480957,
+  "rss_mb": 121.7734375
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -354,10 +390,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.02356040000449866,
-  "cpu_s": 0.03125,
+  "wall_s": 0.023034300000290386,
+  "cpu_s": 0.015625,
   "peak_mb": 25.09857940673828,
-  "rss_mb": 109.7890625
+  "rss_mb": 122.02734375
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -366,10 +402,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.026422399998409674,
-  "cpu_s": 0.03125,
+  "wall_s": 0.02595599999949627,
+  "cpu_s": 0.015625,
   "peak_mb": 11.78625774383545,
-  "rss_mb": 110.65625
+  "rss_mb": 123.04296875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -378,238 +414,250 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.08403719999478199,
+  "wall_s": 0.08729330000005575,
   "cpu_s": 0.078125,
   "peak_mb": 0.05356025695800781,
+  "rss_mb": 110.50390625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 2,
+  "part": "selection",
+  "method": "RegCNN",
+  "k": "",
+  "wall_s": 0.16719359999933658,
+  "cpu_s": 0.15625,
+  "peak_mb": 0.06307601928710938,
+  "rss_mb": 110.56640625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 2,
+  "part": "selection",
+  "method": "DiscENN",
+  "k": "",
+  "wall_s": 0.07554559999971389,
+  "cpu_s": 0.078125,
+  "peak_mb": 0.06515121459960938,
+  "rss_mb": 110.56640625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 2,
+  "part": "selection",
+  "method": "DROP2-RE",
+  "k": "",
+  "wall_s": 0.1861786999998003,
+  "cpu_s": 0.1875,
+  "peak_mb": 7.75370979309082,
+  "rss_mb": 111.96875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 2,
+  "part": "selection",
+  "method": "DROP3-RE",
+  "k": "",
+  "wall_s": 0.37769269999989774,
+  "cpu_s": 0.375,
+  "peak_mb": 7.738790512084961,
+  "rss_mb": 111.95703125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 2,
+  "part": "selection",
+  "method": "DROP2-RT",
+  "k": "",
+  "wall_s": 0.4911448000002565,
+  "cpu_s": 0.484375,
+  "peak_mb": 7.788850784301758,
+  "rss_mb": 111.76171875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 2,
+  "part": "selection",
+  "method": "DROP3-RT",
+  "k": "",
+  "wall_s": 0.5976453000002948,
+  "cpu_s": 0.59375,
+  "peak_mb": 7.71418571472168,
+  "rss_mb": 111.88671875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 2,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.16841779999958817,
+  "cpu_s": 0.171875,
+  "peak_mb": 9.547805786132812,
+  "rss_mb": 112.6328125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 2,
+  "part": "prediction",
+  "method": "D",
+  "k": 1,
+  "wall_s": 0.00037799999972776277,
+  "cpu_s": 0.0,
+  "peak_mb": 0.9186763763427734,
+  "rss_mb": 112.7578125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 2,
+  "part": "prediction",
+  "method": "D",
+  "k": 9,
+  "wall_s": 0.0006437000001824345,
+  "cpu_s": 0.0,
+  "peak_mb": 1.6704692840576172,
+  "rss_mb": 113.51953125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 2,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 1,
+  "wall_s": 0.000697099999342754,
+  "cpu_s": 0.0,
+  "peak_mb": 1.6460962295532227,
+  "rss_mb": 111.359375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 2,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 9,
+  "wall_s": 0.0017202999997607549,
+  "cpu_s": 0.0,
+  "peak_mb": 3.04049015045166,
+  "rss_mb": 111.359375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 2,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 1,
+  "wall_s": 0.0005855999997947947,
+  "cpu_s": 0.0,
+  "peak_mb": 1.3558692932128906,
+  "rss_mb": 111.26171875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 2,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 9,
+  "wall_s": 0.0013848999997208011,
+  "cpu_s": 0.0,
+  "peak_mb": 2.493877410888672,
+  "rss_mb": 111.265625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 2,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 1,
+  "wall_s": 0.0003163999999742373,
+  "cpu_s": 0.0,
+  "peak_mb": 1.1063976287841797,
+  "rss_mb": 112.078125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 2,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 9,
+  "wall_s": 0.0009638000001359615,
+  "cpu_s": 0.0,
+  "peak_mb": 2.0240230560302734,
+  "rss_mb": 112.66015625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 2,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 1,
+  "wall_s": 0.00041739999960554997,
+  "cpu_s": 0.0,
+  "peak_mb": 1.1533279418945312,
+  "rss_mb": 111.85546875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 2,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 9,
+  "wall_s": 0.0013127000001986744,
+  "cpu_s": 0.0,
+  "peak_mb": 2.1124114990234375,
+  "rss_mb": 110.8828125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 2,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 1,
+  "wall_s": 0.0003069000003961264,
+  "cpu_s": 0.0,
+  "peak_mb": 1.1175127029418945,
+  "rss_mb": 111.8125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 2,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 9,
+  "wall_s": 0.0012094999992768862,
+  "cpu_s": 0.0,
+  "peak_mb": 2.044957160949707,
   "rss_mb": 110.671875
  },
  {
   "dataset": "contraceptive-method-1425",
   "m": 1425,
   "fold": 2,
-  "part": "selection",
-  "method": "RegCNN",
-  "k": "",
-  "wall_s": 0.15837720000126865,
-  "cpu_s": 0.15625,
-  "peak_mb": 0.06307601928710938,
-  "rss_mb": 110.73828125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 2,
-  "part": "selection",
-  "method": "DiscENN",
-  "k": "",
-  "wall_s": 0.07393420000153128,
-  "cpu_s": 0.078125,
-  "peak_mb": 0.06515121459960938,
-  "rss_mb": 110.73828125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 2,
-  "part": "selection",
-  "method": "DROP2-RE",
-  "k": "",
-  "wall_s": 0.1950042999960715,
-  "cpu_s": 0.1875,
-  "peak_mb": 7.75370979309082,
-  "rss_mb": 112.3125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 2,
-  "part": "selection",
-  "method": "DROP3-RE",
-  "k": "",
-  "wall_s": 0.3664933999971254,
-  "cpu_s": 0.359375,
-  "peak_mb": 7.738790512084961,
-  "rss_mb": 112.328125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 2,
-  "part": "selection",
-  "method": "DROP2-RT",
-  "k": "",
-  "wall_s": 0.4690857999958098,
-  "cpu_s": 0.46875,
-  "peak_mb": 7.788850784301758,
-  "rss_mb": 112.0859375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 2,
-  "part": "selection",
-  "method": "DROP3-RT",
-  "k": "",
-  "wall_s": 0.5498626000044169,
-  "cpu_s": 0.546875,
-  "peak_mb": 7.71418571472168,
-  "rss_mb": 112.2578125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 2,
-  "part": "prediction",
-  "method": "D",
-  "k": 1,
-  "wall_s": 0.0002640999882714823,
-  "cpu_s": 0.0,
-  "peak_mb": 0.9186763763427734,
-  "rss_mb": 112.4453125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 2,
-  "part": "prediction",
-  "method": "D",
-  "k": 9,
-  "wall_s": 0.0006204999954206869,
-  "cpu_s": 0.0,
-  "peak_mb": 1.6704692840576172,
-  "rss_mb": 113.19921875
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 2,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 1,
-  "wall_s": 0.00066970000625588,
-  "cpu_s": 0.0,
-  "peak_mb": 1.6460962295532227,
-  "rss_mb": 110.84765625
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 2,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 9,
-  "wall_s": 0.0016447999951196834,
-  "cpu_s": 0.0,
-  "peak_mb": 3.04049015045166,
-  "rss_mb": 110.84765625
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 2,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 1,
-  "wall_s": 0.0005971999926259741,
-  "cpu_s": 0.0,
-  "peak_mb": 1.3558692932128906,
-  "rss_mb": 110.75
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 2,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 9,
-  "wall_s": 0.0014220000011846423,
-  "cpu_s": 0.0,
-  "peak_mb": 2.493877410888672,
-  "rss_mb": 110.76171875
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 2,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 1,
-  "wall_s": 0.0004915999888908118,
-  "cpu_s": 0.0,
-  "peak_mb": 1.1063976287841797,
-  "rss_mb": 111.578125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 2,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 9,
-  "wall_s": 0.0015696000045863912,
-  "cpu_s": 0.0,
-  "peak_mb": 2.0240230560302734,
-  "rss_mb": 112.17578125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 2,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 1,
-  "wall_s": 0.00031629999284632504,
-  "cpu_s": 0.0,
-  "peak_mb": 1.1533279418945312,
-  "rss_mb": 111.34765625
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 2,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 9,
-  "wall_s": 0.0014067000010982156,
-  "cpu_s": 0.0,
-  "peak_mb": 2.1124114990234375,
-  "rss_mb": 110.19140625
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 2,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 1,
-  "wall_s": 0.0003566999948816374,
-  "cpu_s": 0.0,
-  "peak_mb": 1.1175127029418945,
-  "rss_mb": 111.30078125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 2,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 9,
-  "wall_s": 0.0013488999975379556,
-  "cpu_s": 0.0,
-  "peak_mb": 2.044957160949707,
-  "rss_mb": 110.16015625
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 2,
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 0.0004191999905742705,
+  "wall_s": 0.00020670000048994552,
   "cpu_s": 0.0,
   "peak_mb": 0.7717103958129883,
-  "rss_mb": 111.5390625
+  "rss_mb": 111.4296875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -618,10 +666,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 0.0005039999959990382,
+  "wall_s": 0.0007113000001481851,
   "cpu_s": 0.0,
   "peak_mb": 1.3936738967895508,
-  "rss_mb": 112.1640625
+  "rss_mb": 112.05078125
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -630,10 +678,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 0.00018440000712871552,
+  "wall_s": 0.00019829999928333564,
   "cpu_s": 0.0,
   "peak_mb": 0.7754154205322266,
-  "rss_mb": 112.171875
+  "rss_mb": 112.05859375
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -642,10 +690,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 0.0004684000014094636,
+  "wall_s": 0.0004850999994232552,
   "cpu_s": 0.0,
   "peak_mb": 1.4006519317626953,
-  "rss_mb": 112.796875
+  "rss_mb": 112.05859375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 2,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 0.0005615000000034343,
+  "cpu_s": 0.0,
+  "peak_mb": 1.2854738235473633,
+  "rss_mb": 111.00390625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 2,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.0013227999997980078,
+  "cpu_s": 0.0,
+  "peak_mb": 2.361294746398926,
+  "rss_mb": 111.00390625
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -654,10 +726,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 0.0006788000027881935,
+  "wall_s": 0.0008919000001696986,
   "cpu_s": 0.0,
   "peak_mb": 1.649801254272461,
-  "rss_mb": 110.859375
+  "rss_mb": 111.50390625
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -666,10 +738,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.0017646999913267791,
+  "wall_s": 0.0016896999995879014,
   "cpu_s": 0.0,
   "peak_mb": 3.0474681854248047,
-  "rss_mb": 110.859375
+  "rss_mb": 111.50390625
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -678,10 +750,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.12476950000564102,
+  "wall_s": 0.13317639999968378,
   "cpu_s": 0.125,
   "peak_mb": 75.87563705444336,
-  "rss_mb": 124.328125
+  "rss_mb": 124.83984375
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -690,10 +762,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.025503299999400042,
+  "wall_s": 0.02445850000003702,
   "cpu_s": 0.03125,
   "peak_mb": 25.09857940673828,
-  "rss_mb": 114.37890625
+  "rss_mb": 126.57421875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -702,10 +774,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.025579100009053946,
+  "wall_s": 0.02690829999937705,
   "cpu_s": 0.03125,
   "peak_mb": 12.088624000549316,
-  "rss_mb": 113.6953125
+  "rss_mb": 127.29296875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -714,10 +786,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.09236850000161212,
+  "wall_s": 0.09468820000074629,
   "cpu_s": 0.09375,
   "peak_mb": 0.05356025695800781,
-  "rss_mb": 113.6953125
+  "rss_mb": 114.75
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -726,10 +798,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.16262950000236742,
-  "cpu_s": 0.15625,
+  "wall_s": 0.1707472999996753,
+  "cpu_s": 0.171875,
   "peak_mb": 0.06321334838867188,
-  "rss_mb": 113.71875
+  "rss_mb": 114.76171875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -738,10 +810,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.07421859999885783,
+  "wall_s": 0.08283849999952508,
   "cpu_s": 0.078125,
   "peak_mb": 0.06515121459960938,
-  "rss_mb": 113.71875
+  "rss_mb": 114.76171875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -750,10 +822,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.18541590000677388,
+  "wall_s": 0.20090870000058203,
   "cpu_s": 0.1875,
   "peak_mb": 7.745866775512695,
-  "rss_mb": 116.1953125
+  "rss_mb": 115.5625
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -762,10 +834,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.3634141999937128,
-  "cpu_s": 0.359375,
+  "wall_s": 0.39428200000020297,
+  "cpu_s": 0.390625,
   "peak_mb": 7.743005752563477,
-  "rss_mb": 116.4375
+  "rss_mb": 114.84375
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -774,10 +846,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.4649402000068221,
-  "cpu_s": 0.46875,
+  "wall_s": 0.5067410000001473,
+  "cpu_s": 0.5,
   "peak_mb": 7.784746170043945,
-  "rss_mb": 114.90234375
+  "rss_mb": 115.62890625
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -786,10 +858,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 0.541103600000497,
-  "cpu_s": 0.546875,
+  "wall_s": 0.6697681000005105,
+  "cpu_s": 0.65625,
   "peak_mb": 7.751337051391602,
-  "rss_mb": 115.94140625
+  "rss_mb": 115.0859375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 3,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.16820600000028207,
+  "cpu_s": 0.171875,
+  "peak_mb": 9.548286437988281,
+  "rss_mb": 116.1015625
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -798,10 +882,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 0.0002525000018067658,
+  "wall_s": 0.00037850000080652535,
   "cpu_s": 0.0,
   "peak_mb": 0.9359664916992188,
-  "rss_mb": 116.078125
+  "rss_mb": 116.265625
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -810,10 +894,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 0.0007572000031359494,
+  "wall_s": 0.0006607000004805741,
   "cpu_s": 0.0,
   "peak_mb": 1.703033447265625,
-  "rss_mb": 116.8359375
+  "rss_mb": 117.0390625
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -822,10 +906,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 0.0006653999880654737,
+  "wall_s": 0.0006892000001244014,
   "cpu_s": 0.0,
   "peak_mb": 1.6473312377929688,
-  "rss_mb": 114.5546875
+  "rss_mb": 114.04296875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -834,10 +918,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 0.0016998000064631924,
+  "wall_s": 0.0020472000005611335,
   "cpu_s": 0.0,
   "peak_mb": 3.042816162109375,
-  "rss_mb": 114.5546875
+  "rss_mb": 114.04296875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -846,10 +930,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 0.000567900002351962,
+  "wall_s": 0.0005971999999019317,
   "cpu_s": 0.0,
   "peak_mb": 1.3780994415283203,
-  "rss_mb": 114.328125
+  "rss_mb": 113.81640625
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -858,10 +942,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 0.0013543000095523894,
+  "wall_s": 0.0014654000005975831,
   "cpu_s": 0.0,
   "peak_mb": 2.535745620727539,
-  "rss_mb": 114.33203125
+  "rss_mb": 113.8203125
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -870,10 +954,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 0.00039760000072419643,
+  "wall_s": 0.00034330000016780104,
   "cpu_s": 0.0,
   "peak_mb": 1.0928125381469727,
-  "rss_mb": 115.09765625
+  "rss_mb": 114.59375
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -882,10 +966,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 0.0007428999961121008,
+  "wall_s": 0.0007936000001791399,
   "cpu_s": 0.0,
   "peak_mb": 1.9984369277954102,
-  "rss_mb": 116.00390625
+  "rss_mb": 115.5
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -894,10 +978,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 0.0004926999972667545,
+  "wall_s": 0.0003040000001419685,
   "cpu_s": 0.0,
   "peak_mb": 1.1632080078125,
-  "rss_mb": 117.1640625
+  "rss_mb": 114.734375
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -906,10 +990,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 0.0008093999931588769,
+  "wall_s": 0.0012933999996675993,
   "cpu_s": 0.0,
   "peak_mb": 2.1310195922851562,
-  "rss_mb": 117.23828125
+  "rss_mb": 113.75390625
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -918,10 +1002,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 0.0002851000026566908,
+  "wall_s": 0.00030479999986710027,
   "cpu_s": 0.0,
   "peak_mb": 1.1348028182983398,
-  "rss_mb": 115.32421875
+  "rss_mb": 114.69921875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -930,10 +1014,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 0.0007653999928152189,
+  "wall_s": 0.0014068999998926301,
   "cpu_s": 0.0,
   "peak_mb": 2.077521324157715,
-  "rss_mb": 116.2421875
+  "rss_mb": 113.72265625
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -942,10 +1026,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 0.00020880000374745578,
+  "wall_s": 0.00021999999989930075,
   "cpu_s": 0.0,
   "peak_mb": 0.7852954864501953,
-  "rss_mb": 114.328125
+  "rss_mb": 113.8203125
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -954,10 +1038,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 0.0004490999999688938,
+  "wall_s": 0.00050809999993362,
   "cpu_s": 0.0,
   "peak_mb": 1.419260025024414,
-  "rss_mb": 114.96484375
+  "rss_mb": 114.45703125
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -966,10 +1050,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 0.000185500000952743,
+  "wall_s": 0.00020020000010845251,
   "cpu_s": 0.0,
   "peak_mb": 0.7927055358886719,
-  "rss_mb": 114.98046875
+  "rss_mb": 113.84375
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -978,10 +1062,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 0.0005453000048873946,
+  "wall_s": 0.0005473000001074979,
   "cpu_s": 0.0,
   "peak_mb": 1.4332160949707031,
-  "rss_mb": 114.9921875
+  "rss_mb": 114.48828125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 3,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 0.0005830000000059954,
+  "cpu_s": 0.0,
+  "peak_mb": 1.2965888977050781,
+  "rss_mb": 114.4296875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 3,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.0014416000003620866,
+  "cpu_s": 0.0,
+  "peak_mb": 2.3822288513183594,
+  "rss_mb": 114.4296875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -990,10 +1098,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 0.0006751000037183985,
+  "wall_s": 0.0007255000000441214,
   "cpu_s": 0.0,
   "peak_mb": 1.649801254272461,
-  "rss_mb": 116.56640625
+  "rss_mb": 114.78125
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -1002,10 +1110,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.0016552000015508384,
+  "wall_s": 0.0017305000001215376,
   "cpu_s": 0.0,
   "peak_mb": 3.0474681854248047,
-  "rss_mb": 116.56640625
+  "rss_mb": 114.78125
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -1014,10 +1122,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.12491240000235848,
+  "wall_s": 0.12832019999950717,
   "cpu_s": 0.125,
-  "peak_mb": 75.87597274780273,
-  "rss_mb": 129.75
+  "peak_mb": 75.87551498413086,
+  "rss_mb": 127.79296875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -1026,10 +1134,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.0223796000063885,
-  "cpu_s": 0.015625,
+  "wall_s": 0.025096400000620633,
+  "cpu_s": 0.03125,
   "peak_mb": 25.09857940673828,
-  "rss_mb": 117.25
+  "rss_mb": 127.36328125
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -1038,10 +1146,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.024268999986816198,
+  "wall_s": 0.026170099999944796,
   "cpu_s": 0.03125,
   "peak_mb": 12.139836311340332,
-  "rss_mb": 118.34765625
+  "rss_mb": 130.37890625
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -1050,490 +1158,538 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.08399029998690821,
-  "cpu_s": 0.078125,
-  "peak_mb": 0.05356025695800781,
-  "rss_mb": 118.34765625
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 4,
-  "part": "selection",
-  "method": "RegCNN",
-  "k": "",
-  "wall_s": 0.16239840000343975,
-  "cpu_s": 0.15625,
-  "peak_mb": 0.06312942504882812,
-  "rss_mb": 118.37109375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 4,
-  "part": "selection",
-  "method": "DiscENN",
-  "k": "",
-  "wall_s": 0.0782863000058569,
-  "cpu_s": 0.078125,
-  "peak_mb": 0.06515121459960938,
-  "rss_mb": 118.37109375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 4,
-  "part": "selection",
-  "method": "DROP2-RE",
-  "k": "",
-  "wall_s": 0.19309200000134297,
-  "cpu_s": 0.1875,
-  "peak_mb": 7.746965408325195,
-  "rss_mb": 119.67578125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 4,
-  "part": "selection",
-  "method": "DROP3-RE",
-  "k": "",
-  "wall_s": 0.36304029999882914,
-  "cpu_s": 0.359375,
-  "peak_mb": 7.736421585083008,
-  "rss_mb": 119.1328125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 4,
-  "part": "selection",
-  "method": "DROP2-RT",
-  "k": "",
-  "wall_s": 0.4784559999970952,
-  "cpu_s": 0.46875,
-  "peak_mb": 7.788728713989258,
-  "rss_mb": 119.42578125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 4,
-  "part": "selection",
-  "method": "DROP3-RT",
-  "k": "",
-  "wall_s": 0.5554125000053318,
-  "cpu_s": 0.5625,
-  "peak_mb": 7.76408576965332,
-  "rss_mb": 119.9609375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 4,
-  "part": "prediction",
-  "method": "D",
-  "k": 1,
-  "wall_s": 0.00045020000834483653,
-  "cpu_s": 0.0,
-  "peak_mb": 0.9446115493774414,
-  "rss_mb": 119.62890625
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 4,
-  "part": "prediction",
-  "method": "D",
-  "k": 9,
-  "wall_s": 0.0006105999927967787,
-  "cpu_s": 0.0,
-  "peak_mb": 1.719315528869629,
-  "rss_mb": 120.40625
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 4,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 1,
-  "wall_s": 0.0007469999982276931,
-  "cpu_s": 0.0,
-  "peak_mb": 1.6448612213134766,
-  "rss_mb": 117.484375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 4,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 9,
-  "wall_s": 0.0016389999946113676,
-  "cpu_s": 0.0,
-  "peak_mb": 3.0381641387939453,
-  "rss_mb": 117.484375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 4,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 1,
-  "wall_s": 0.0005507000023499131,
-  "cpu_s": 0.0,
-  "peak_mb": 1.3645143508911133,
-  "rss_mb": 117.390625
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 4,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 9,
-  "wall_s": 0.001424999994924292,
-  "cpu_s": 0.0,
-  "peak_mb": 2.510159492492676,
-  "rss_mb": 117.3984375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 1,
-  "wall_s": 0.00027550000231713057,
-  "cpu_s": 0.0,
-  "peak_mb": 1.0816974639892578,
-  "rss_mb": 118.15625
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 9,
-  "wall_s": 0.0007234999939100817,
-  "cpu_s": 0.0,
-  "peak_mb": 1.9775028228759766,
-  "rss_mb": 119.0546875
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 1,
-  "wall_s": 0.0002801999944495037,
-  "cpu_s": 0.0,
-  "peak_mb": 1.1409778594970703,
-  "rss_mb": 118.27734375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 9,
-  "wall_s": 0.0011727999954018742,
-  "cpu_s": 0.0,
-  "peak_mb": 2.089151382446289,
-  "rss_mb": 117.31640625
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 1,
-  "wall_s": 0.00028029999521095306,
-  "cpu_s": 0.0,
-  "peak_mb": 1.1212177276611328,
-  "rss_mb": 118.25
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 9,
-  "wall_s": 0.001324700002442114,
-  "cpu_s": 0.0,
-  "peak_mb": 2.0519351959228516,
-  "rss_mb": 117.296875
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 1,
-  "wall_s": 0.00021070000366307795,
-  "cpu_s": 0.0,
-  "peak_mb": 0.7766504287719727,
-  "rss_mb": 117.2578125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 9,
-  "wall_s": 0.0007702000002609566,
-  "cpu_s": 0.0,
-  "peak_mb": 1.4029779434204102,
-  "rss_mb": 116.625
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 1,
-  "wall_s": 0.0002108999906340614,
-  "cpu_s": 0.0,
-  "peak_mb": 0.7803554534912109,
-  "rss_mb": 117.88671875
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 9,
-  "wall_s": 0.0004870999982813373,
-  "cpu_s": 0.0,
-  "peak_mb": 1.4099559783935547,
-  "rss_mb": 117.8984375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 4,
-  "part": "prediction",
-  "method": "T",
-  "k": 1,
-  "wall_s": 0.0007268000044859946,
-  "cpu_s": 0.0,
-  "peak_mb": 1.649801254272461,
-  "rss_mb": 118.203125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 4,
-  "part": "prediction",
-  "method": "T",
-  "k": 9,
-  "wall_s": 0.0016595999913988635,
-  "cpu_s": 0.0,
-  "peak_mb": 3.0474681854248047,
-  "rss_mb": 118.203125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 5,
-  "part": "step0",
-  "method": "Step 0",
-  "k": "",
-  "wall_s": 0.12162830001034308,
-  "cpu_s": 0.125,
-  "peak_mb": 75.87540817260742,
-  "rss_mb": 131.44140625
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 5,
-  "part": "selection",
-  "method": "ε-CIS Step 1",
-  "k": "",
-  "wall_s": 0.024993900005938485,
-  "cpu_s": 0.03125,
-  "peak_mb": 25.09857940673828,
-  "rss_mb": 117.5546875
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 5,
-  "part": "selection",
-  "method": "ε-CIS Steps 2–7",
-  "k": "",
-  "wall_s": 0.02298759999393951,
-  "cpu_s": 0.015625,
-  "peak_mb": 12.051628112792969,
-  "rss_mb": 117.8359375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 5,
-  "part": "selection",
-  "method": "RegENN",
-  "k": "",
-  "wall_s": 0.0867277999932412,
+  "wall_s": 0.09494640000048093,
   "cpu_s": 0.09375,
   "peak_mb": 0.05356025695800781,
+  "rss_mb": 117.83984375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 4,
+  "part": "selection",
+  "method": "RegCNN",
+  "k": "",
+  "wall_s": 0.17519569999967644,
+  "cpu_s": 0.171875,
+  "peak_mb": 0.06312942504882812,
+  "rss_mb": 117.83984375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 4,
+  "part": "selection",
+  "method": "DiscENN",
+  "k": "",
+  "wall_s": 0.079259600000114,
+  "cpu_s": 0.078125,
+  "peak_mb": 0.06515121459960938,
+  "rss_mb": 117.83984375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 4,
+  "part": "selection",
+  "method": "DROP2-RE",
+  "k": "",
+  "wall_s": 0.20399220000035712,
+  "cpu_s": 0.203125,
+  "peak_mb": 7.746965408325195,
+  "rss_mb": 117.08984375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 4,
+  "part": "selection",
+  "method": "DROP3-RE",
+  "k": "",
+  "wall_s": 0.3956973000003927,
+  "cpu_s": 0.390625,
+  "peak_mb": 7.736421585083008,
+  "rss_mb": 118.3046875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 4,
+  "part": "selection",
+  "method": "DROP2-RT",
+  "k": "",
+  "wall_s": 0.5081462999996802,
+  "cpu_s": 0.5,
+  "peak_mb": 7.788728713989258,
+  "rss_mb": 119.375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 4,
+  "part": "selection",
+  "method": "DROP3-RT",
+  "k": "",
+  "wall_s": 0.5879381000004287,
+  "cpu_s": 0.59375,
+  "peak_mb": 7.76408576965332,
+  "rss_mb": 119.09375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 4,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.16566660000080446,
+  "cpu_s": 0.171875,
+  "peak_mb": 9.54791259765625,
+  "rss_mb": 120.140625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 4,
+  "part": "prediction",
+  "method": "D",
+  "k": 1,
+  "wall_s": 0.0002635000000736909,
+  "cpu_s": 0.0,
+  "peak_mb": 0.9446115493774414,
+  "rss_mb": 119.65234375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 4,
+  "part": "prediction",
+  "method": "D",
+  "k": 9,
+  "wall_s": 0.0007682999994358397,
+  "cpu_s": 0.0,
+  "peak_mb": 1.719315528869629,
+  "rss_mb": 120.16796875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 4,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 1,
+  "wall_s": 0.0007000000005064066,
+  "cpu_s": 0.0,
+  "peak_mb": 1.6448612213134766,
+  "rss_mb": 121.734375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 4,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 9,
+  "wall_s": 0.0016753999998400104,
+  "cpu_s": 0.0,
+  "peak_mb": 3.0381641387939453,
+  "rss_mb": 121.734375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 4,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 1,
+  "wall_s": 0.000588600000810402,
+  "cpu_s": 0.0,
+  "peak_mb": 1.3645143508911133,
+  "rss_mb": 121.57421875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 4,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 9,
+  "wall_s": 0.0017258000007132068,
+  "cpu_s": 0.0,
+  "peak_mb": 2.510159492492676,
+  "rss_mb": 121.58203125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 1,
+  "wall_s": 0.0004558000000542961,
+  "cpu_s": 0.0,
+  "peak_mb": 1.0816974639892578,
+  "rss_mb": 121.46484375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 9,
+  "wall_s": 0.0007619999996677507,
+  "cpu_s": 0.0,
+  "peak_mb": 1.9775028228759766,
+  "rss_mb": 122.36328125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 1,
+  "wall_s": 0.00028250000013940735,
+  "cpu_s": 0.0,
+  "peak_mb": 1.1409778594970703,
+  "rss_mb": 121.58984375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 9,
+  "wall_s": 0.0012031000005663373,
+  "cpu_s": 0.0,
+  "peak_mb": 2.089151382446289,
+  "rss_mb": 120.62890625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 1,
+  "wall_s": 0.00031769999986863695,
+  "cpu_s": 0.0,
+  "peak_mb": 1.1212177276611328,
+  "rss_mb": 121.5625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 9,
+  "wall_s": 0.001232200000231387,
+  "cpu_s": 0.0,
+  "peak_mb": 2.0519351959228516,
+  "rss_mb": 120.609375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 1,
+  "wall_s": 0.0002252000003863941,
+  "cpu_s": 0.0,
+  "peak_mb": 0.7766504287719727,
+  "rss_mb": 120.62109375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 9,
+  "wall_s": 0.00048380000043835025,
+  "cpu_s": 0.0,
+  "peak_mb": 1.4029779434204102,
+  "rss_mb": 120.62109375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 1,
+  "wall_s": 0.00020169999970676145,
+  "cpu_s": 0.0,
+  "peak_mb": 0.7803554534912109,
+  "rss_mb": 120.62109375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 9,
+  "wall_s": 0.0004957999999533058,
+  "cpu_s": 0.0,
+  "peak_mb": 1.4099559783935547,
+  "rss_mb": 120.62109375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 4,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 0.0006825000000389991,
+  "cpu_s": 0.0,
+  "peak_mb": 1.294118881225586,
+  "rss_mb": 116.69921875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 4,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.001385399999890069,
+  "cpu_s": 0.0,
+  "peak_mb": 2.3775768280029297,
+  "rss_mb": 116.69921875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 4,
+  "part": "prediction",
+  "method": "T",
+  "k": 1,
+  "wall_s": 0.000676499999826774,
+  "cpu_s": 0.0,
+  "peak_mb": 1.649801254272461,
+  "rss_mb": 117.1875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 4,
+  "part": "prediction",
+  "method": "T",
+  "k": 9,
+  "wall_s": 0.0017354000001432723,
+  "cpu_s": 0.0,
+  "peak_mb": 3.0474681854248047,
+  "rss_mb": 117.1875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 5,
+  "part": "step0",
+  "method": "Step 0",
+  "k": "",
+  "wall_s": 0.12515960000018822,
+  "cpu_s": 0.125,
+  "peak_mb": 75.87540817260742,
+  "rss_mb": 130.46875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 5,
+  "part": "selection",
+  "method": "ε-CIS Step 1",
+  "k": "",
+  "wall_s": 0.023621100000127626,
+  "cpu_s": 0.015625,
+  "peak_mb": 25.09857940673828,
+  "rss_mb": 129.9375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 5,
+  "part": "selection",
+  "method": "ε-CIS Steps 2–7",
+  "k": "",
+  "wall_s": 0.024604899999758345,
+  "cpu_s": 0.03125,
+  "peak_mb": 12.051628112792969,
+  "rss_mb": 130.453125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 5,
+  "part": "selection",
+  "method": "RegENN",
+  "k": "",
+  "wall_s": 0.09262349999971775,
+  "cpu_s": 0.09375,
+  "peak_mb": 0.05356025695800781,
+  "rss_mb": 117.9140625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 5,
+  "part": "selection",
+  "method": "RegCNN",
+  "k": "",
+  "wall_s": 0.17751749999933963,
+  "cpu_s": 0.171875,
+  "peak_mb": 0.06299209594726562,
+  "rss_mb": 117.9375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 5,
+  "part": "selection",
+  "method": "DiscENN",
+  "k": "",
+  "wall_s": 0.08039599999938218,
+  "cpu_s": 0.078125,
+  "peak_mb": 0.06515121459960938,
+  "rss_mb": 117.9375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 5,
+  "part": "selection",
+  "method": "DROP2-RE",
+  "k": "",
+  "wall_s": 0.20002310000018042,
+  "cpu_s": 0.203125,
+  "peak_mb": 7.754793167114258,
+  "rss_mb": 119.0859375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 5,
+  "part": "selection",
+  "method": "DROP3-RE",
+  "k": "",
+  "wall_s": 0.3832798000003095,
+  "cpu_s": 0.375,
+  "peak_mb": 7.742040634155273,
+  "rss_mb": 119.09375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 5,
+  "part": "selection",
+  "method": "DROP2-RT",
+  "k": "",
+  "wall_s": 0.5032379000003857,
+  "cpu_s": 0.5,
+  "peak_mb": 7.791048049926758,
+  "rss_mb": 119.2890625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 5,
+  "part": "selection",
+  "method": "DROP3-RT",
+  "k": "",
+  "wall_s": 0.5737902999999278,
+  "cpu_s": 0.5625,
+  "peak_mb": 7.750268936157227,
+  "rss_mb": 119.5078125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 5,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.16181500000038795,
+  "cpu_s": 0.15625,
+  "peak_mb": 9.548164367675781,
+  "rss_mb": 120.3984375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 5,
+  "part": "prediction",
+  "method": "D",
+  "k": 1,
+  "wall_s": 0.0002955999998448533,
+  "cpu_s": 0.0,
+  "peak_mb": 0.9322614669799805,
+  "rss_mb": 119.64453125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 5,
+  "part": "prediction",
+  "method": "D",
+  "k": 9,
+  "wall_s": 0.0006424000002880348,
+  "cpu_s": 0.0,
+  "peak_mb": 1.6960554122924805,
+  "rss_mb": 120.41015625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 5,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 1,
+  "wall_s": 0.0006797999994887505,
+  "cpu_s": 0.0,
+  "peak_mb": 1.6460962295532227,
+  "rss_mb": 118.10546875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 5,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 9,
+  "wall_s": 0.0016869000000951928,
+  "cpu_s": 0.0,
+  "peak_mb": 3.04049015045166,
+  "rss_mb": 118.10546875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 5,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 1,
+  "wall_s": 0.000813900000139256,
+  "cpu_s": 0.0,
+  "peak_mb": 1.3422842025756836,
   "rss_mb": 117.8359375
  },
  {
   "dataset": "contraceptive-method-1425",
   "m": 1425,
   "fold": 5,
-  "part": "selection",
-  "method": "RegCNN",
-  "k": "",
-  "wall_s": 0.16090030000486877,
-  "cpu_s": 0.15625,
-  "peak_mb": 0.06299209594726562,
-  "rss_mb": 117.8515625
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 5,
-  "part": "selection",
-  "method": "DiscENN",
-  "k": "",
-  "wall_s": 0.07377430000633467,
-  "cpu_s": 0.0625,
-  "peak_mb": 0.06515121459960938,
-  "rss_mb": 117.85546875
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 5,
-  "part": "selection",
-  "method": "DROP2-RE",
-  "k": "",
-  "wall_s": 0.18704560000333004,
-  "cpu_s": 0.1875,
-  "peak_mb": 7.754793167114258,
-  "rss_mb": 123.0703125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 5,
-  "part": "selection",
-  "method": "DROP3-RE",
-  "k": "",
-  "wall_s": 0.36588760001177434,
-  "cpu_s": 0.359375,
-  "peak_mb": 7.742040634155273,
-  "rss_mb": 123.09765625
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 5,
-  "part": "selection",
-  "method": "DROP2-RT",
-  "k": "",
-  "wall_s": 0.46796350000659004,
-  "cpu_s": 0.46875,
-  "peak_mb": 7.791048049926758,
-  "rss_mb": 118.0
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 5,
-  "part": "selection",
-  "method": "DROP3-RT",
-  "k": "",
-  "wall_s": 0.5600115999986883,
-  "cpu_s": 0.5625,
-  "peak_mb": 7.750268936157227,
-  "rss_mb": 124.1171875
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 5,
-  "part": "prediction",
-  "method": "D",
-  "k": 1,
-  "wall_s": 0.00035710001247934997,
-  "cpu_s": 0.0,
-  "peak_mb": 0.9322614669799805,
-  "rss_mb": 123.578125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 5,
-  "part": "prediction",
-  "method": "D",
-  "k": 9,
-  "wall_s": 0.0007308999920496717,
-  "cpu_s": 0.0,
-  "peak_mb": 1.6960554122924805,
-  "rss_mb": 124.34375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 5,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 1,
-  "wall_s": 0.0006483000033767894,
-  "cpu_s": 0.0,
-  "peak_mb": 1.6460962295532227,
-  "rss_mb": 124.3828125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 5,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 9,
-  "wall_s": 0.00163050000264775,
-  "cpu_s": 0.0,
-  "peak_mb": 3.04049015045166,
-  "rss_mb": 124.3828125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 5,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 1,
-  "wall_s": 0.0005392000020947307,
-  "cpu_s": 0.0,
-  "peak_mb": 1.3422842025756836,
-  "rss_mb": 124.25390625
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 5,
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 0.0013104000099701807,
+  "wall_s": 0.0014262000004237052,
   "cpu_s": 0.0,
   "peak_mb": 2.4682912826538086,
-  "rss_mb": 124.25390625
+  "rss_mb": 117.8359375
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -1542,10 +1698,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 0.0003015999973285943,
+  "wall_s": 0.00044019999950251076,
   "cpu_s": 0.0,
   "peak_mb": 1.1076326370239258,
-  "rss_mb": 125.01953125
+  "rss_mb": 118.65625
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -1554,10 +1710,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 0.0007084000098984689,
+  "wall_s": 0.000785600000199338,
   "cpu_s": 0.0,
   "peak_mb": 2.0263490676879883,
-  "rss_mb": 125.9453125
+  "rss_mb": 119.578125
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -1566,10 +1722,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 0.00026889999571722,
+  "wall_s": 0.0003340999992360594,
   "cpu_s": 0.0,
   "peak_mb": 1.1150426864624023,
-  "rss_mb": 125.03515625
+  "rss_mb": 118.67578125
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -1578,10 +1734,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 0.0007203999994089827,
+  "wall_s": 0.0010130999999091728,
   "cpu_s": 0.0,
   "peak_mb": 2.0403051376342773,
-  "rss_mb": 125.96484375
+  "rss_mb": 119.60546875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -1590,10 +1746,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 0.0004005999944638461,
+  "wall_s": 0.0004409000002851826,
   "cpu_s": 0.0,
   "peak_mb": 1.1385078430175781,
-  "rss_mb": 125.08203125
+  "rss_mb": 118.72265625
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -1602,10 +1758,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 0.0007793999975547194,
+  "wall_s": 0.0007843000003049383,
   "cpu_s": 0.0,
   "peak_mb": 2.0844993591308594,
-  "rss_mb": 126.02734375
+  "rss_mb": 119.66796875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -1614,10 +1770,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 0.00019869999960064888,
+  "wall_s": 0.00020419999964360613,
   "cpu_s": 0.0,
   "peak_mb": 0.7692403793334961,
-  "rss_mb": 124.13671875
+  "rss_mb": 119.0859375
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -1626,10 +1782,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 0.00046350000775419176,
+  "wall_s": 0.0004637000001821434,
   "cpu_s": 0.0,
   "peak_mb": 1.389021873474121,
-  "rss_mb": 124.7578125
+  "rss_mb": 119.0859375
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -1638,1198 +1794,1342 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 0.00019459999748505652,
+  "wall_s": 0.00019160000010742806,
   "cpu_s": 0.0,
   "peak_mb": 0.7902355194091797,
-  "rss_mb": 124.7578125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 5,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 9,
-  "wall_s": 0.0005754000012530014,
-  "cpu_s": 0.0,
-  "peak_mb": 1.4285640716552734,
-  "rss_mb": 124.77734375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 5,
-  "part": "prediction",
-  "method": "T",
-  "k": 1,
-  "wall_s": 0.0006911000091349706,
-  "cpu_s": 0.0,
-  "peak_mb": 1.649801254272461,
-  "rss_mb": 126.1796875
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 5,
-  "part": "prediction",
-  "method": "T",
-  "k": 9,
-  "wall_s": 0.0016820000018924475,
-  "cpu_s": 0.0,
-  "peak_mb": 3.0474681854248047,
-  "rss_mb": 126.1796875
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 6,
-  "part": "step0",
-  "method": "Step 0",
-  "k": "",
-  "wall_s": 0.12068290000024717,
-  "cpu_s": 0.125,
-  "peak_mb": 75.99377822875977,
-  "rss_mb": 139.07421875
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 6,
-  "part": "selection",
-  "method": "ε-CIS Step 1",
-  "k": "",
-  "wall_s": 0.02356139999756124,
-  "cpu_s": 0.03125,
-  "peak_mb": 25.137733459472656,
-  "rss_mb": 128.6171875
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 6,
-  "part": "selection",
-  "method": "ε-CIS Steps 2–7",
-  "k": "",
-  "wall_s": 0.022662399991531856,
-  "cpu_s": 0.015625,
-  "peak_mb": 12.058444023132324,
-  "rss_mb": 120.96875
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 6,
-  "part": "selection",
-  "method": "RegENN",
-  "k": "",
-  "wall_s": 0.08477109999512322,
-  "cpu_s": 0.078125,
-  "peak_mb": 0.05359935760498047,
-  "rss_mb": 120.96875
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 6,
-  "part": "selection",
-  "method": "RegCNN",
-  "k": "",
-  "wall_s": 0.15774310000415426,
-  "cpu_s": 0.15625,
-  "peak_mb": 0.06320762634277344,
-  "rss_mb": 120.984375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 6,
-  "part": "selection",
-  "method": "DiscENN",
-  "k": "",
-  "wall_s": 0.07361249999667052,
-  "cpu_s": 0.078125,
-  "peak_mb": 0.06519889831542969,
-  "rss_mb": 120.984375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 6,
-  "part": "selection",
-  "method": "DROP2-RE",
-  "k": "",
-  "wall_s": 0.1898693999974057,
-  "cpu_s": 0.1875,
-  "peak_mb": 7.774096488952637,
-  "rss_mb": 125.828125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 6,
-  "part": "selection",
-  "method": "DROP3-RE",
-  "k": "",
-  "wall_s": 0.35971439999411814,
-  "cpu_s": 0.34375,
-  "peak_mb": 7.752337455749512,
-  "rss_mb": 121.90625
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 6,
-  "part": "selection",
-  "method": "DROP2-RT",
-  "k": "",
-  "wall_s": 0.4548655999969924,
-  "cpu_s": 0.453125,
-  "peak_mb": 7.8017072677612305,
-  "rss_mb": 126.09375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 6,
-  "part": "selection",
-  "method": "DROP3-RT",
-  "k": "",
-  "wall_s": 0.5330755000031786,
-  "cpu_s": 0.53125,
-  "peak_mb": 7.750788688659668,
-  "rss_mb": 121.203125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 6,
-  "part": "prediction",
-  "method": "D",
-  "k": 1,
-  "wall_s": 0.00036109999928157777,
-  "cpu_s": 0.0,
-  "peak_mb": 0.9319267272949219,
-  "rss_mb": 121.484375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 6,
-  "part": "prediction",
-  "method": "D",
-  "k": 9,
-  "wall_s": 0.0005262000049697235,
-  "cpu_s": 0.0,
-  "peak_mb": 1.6957969665527344,
-  "rss_mb": 122.25
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 6,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 1,
-  "wall_s": 0.000638999990769662,
-  "cpu_s": 0.0,
-  "peak_mb": 1.635894775390625,
-  "rss_mb": 122.28125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 6,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 9,
-  "wall_s": 0.0015210999990813434,
-  "cpu_s": 0.0,
-  "peak_mb": 3.0216217041015625,
-  "rss_mb": 122.28125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 6,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 1,
-  "wall_s": 0.0005267999949865043,
-  "cpu_s": 0.0,
-  "peak_mb": 1.361175537109375,
-  "rss_mb": 122.1875
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 6,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 9,
-  "wall_s": 0.0012863000010838732,
-  "cpu_s": 0.0,
-  "peak_mb": 2.5042266845703125,
-  "rss_mb": 122.19140625
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 6,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 1,
-  "wall_s": 0.0002764000091701746,
-  "cpu_s": 0.0,
-  "peak_mb": 1.095041275024414,
-  "rss_mb": 122.88671875
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 6,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 9,
-  "wall_s": 0.0007837000011932105,
-  "cpu_s": 0.0,
-  "peak_mb": 2.003000259399414,
-  "rss_mb": 123.62109375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 6,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 1,
-  "wall_s": 0.0002234999992651865,
-  "cpu_s": 0.0,
-  "peak_mb": 1.0643806457519531,
-  "rss_mb": 123.62109375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 6,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 9,
-  "wall_s": 0.00102530000731349,
-  "cpu_s": 0.0,
-  "peak_mb": 1.9452552795410156,
-  "rss_mb": 121.80078125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 6,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 1,
-  "wall_s": 0.0002825999981723726,
-  "cpu_s": 0.0,
-  "peak_mb": 1.136739730834961,
-  "rss_mb": 123.69921875
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 6,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 9,
-  "wall_s": 0.0007922000077087432,
-  "cpu_s": 0.0,
-  "peak_mb": 2.081533432006836,
-  "rss_mb": 123.73828125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 6,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 1,
-  "wall_s": 0.000185800003237091,
-  "cpu_s": 0.0,
-  "peak_mb": 0.7957935333251953,
-  "rss_mb": 121.84375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 6,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 9,
-  "wall_s": 0.0005079999973531812,
-  "cpu_s": 0.0,
-  "peak_mb": 1.4394092559814453,
-  "rss_mb": 122.4921875
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 6,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 1,
-  "wall_s": 0.00017389999993611127,
-  "cpu_s": 0.0,
-  "peak_mb": 0.8154163360595703,
-  "rss_mb": 122.4921875
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 6,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 9,
-  "wall_s": 0.0005221000028541312,
-  "cpu_s": 0.0,
-  "peak_mb": 1.4763660430908203,
-  "rss_mb": 122.5078125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 6,
-  "part": "prediction",
-  "method": "T",
-  "k": 1,
-  "wall_s": 0.0006433000089600682,
-  "cpu_s": 0.0,
-  "peak_mb": 1.6395740509033203,
-  "rss_mb": 121.2421875
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 6,
-  "part": "prediction",
-  "method": "T",
-  "k": 9,
-  "wall_s": 0.0015773999912198633,
-  "cpu_s": 0.0,
-  "peak_mb": 3.0285511016845703,
-  "rss_mb": 121.2421875
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 7,
-  "part": "step0",
-  "method": "Step 0",
-  "k": "",
-  "wall_s": 0.13386289999471046,
-  "cpu_s": 0.140625,
-  "peak_mb": 75.99332046508789,
-  "rss_mb": 134.40234375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 7,
-  "part": "selection",
-  "method": "ε-CIS Step 1",
-  "k": "",
-  "wall_s": 0.07123310001043137,
-  "cpu_s": 0.078125,
-  "peak_mb": 25.137733459472656,
-  "rss_mb": 120.3828125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 7,
-  "part": "selection",
-  "method": "ε-CIS Steps 2–7",
-  "k": "",
-  "wall_s": 0.08816200000001118,
-  "cpu_s": 0.0625,
-  "peak_mb": 12.011874198913574,
-  "rss_mb": 120.3046875
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 7,
-  "part": "selection",
-  "method": "RegENN",
-  "k": "",
-  "wall_s": 0.23342469999624882,
-  "cpu_s": 0.21875,
-  "peak_mb": 0.05359935760498047,
-  "rss_mb": 120.3046875
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 7,
-  "part": "selection",
-  "method": "RegCNN",
-  "k": "",
-  "wall_s": 0.3840194999938831,
-  "cpu_s": 0.375,
-  "peak_mb": 0.06316184997558594,
-  "rss_mb": 120.3203125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 7,
-  "part": "selection",
-  "method": "DiscENN",
-  "k": "",
-  "wall_s": 0.15516680000291672,
-  "cpu_s": 0.15625,
-  "peak_mb": 0.06519889831542969,
-  "rss_mb": 120.3203125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 7,
-  "part": "selection",
-  "method": "DROP2-RE",
-  "k": "",
-  "wall_s": 0.529897800006438,
-  "cpu_s": 0.515625,
-  "peak_mb": 7.769183158874512,
-  "rss_mb": 125.9375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 7,
-  "part": "selection",
-  "method": "DROP3-RE",
-  "k": "",
-  "wall_s": 0.9172939999989467,
-  "cpu_s": 0.890625,
-  "peak_mb": 7.749667167663574,
-  "rss_mb": 125.84765625
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 7,
-  "part": "selection",
-  "method": "DROP2-RT",
-  "k": "",
-  "wall_s": 1.4389965000009397,
-  "cpu_s": 1.40625,
-  "peak_mb": 7.7910871505737305,
-  "rss_mb": 125.9765625
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 7,
-  "part": "selection",
-  "method": "DROP3-RT",
-  "k": "",
-  "wall_s": 1.6394929999951273,
-  "cpu_s": 1.5625,
-  "peak_mb": 7.739520072937012,
-  "rss_mb": 126.01953125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 7,
-  "part": "prediction",
-  "method": "D",
-  "k": 1,
-  "wall_s": 0.0005310000124154612,
-  "cpu_s": 0.0,
-  "peak_mb": 0.9257946014404297,
-  "rss_mb": 125.45703125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 7,
-  "part": "prediction",
-  "method": "D",
-  "k": 9,
-  "wall_s": 0.0019232000049669296,
-  "cpu_s": 0.0,
-  "peak_mb": 1.6842479705810547,
-  "rss_mb": 126.21484375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 7,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 1,
-  "wall_s": 0.0009514999983366579,
-  "cpu_s": 0.0,
-  "peak_mb": 1.635894775390625,
-  "rss_mb": 126.2578125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 7,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 9,
-  "wall_s": 0.002786299999570474,
-  "cpu_s": 0.0,
-  "peak_mb": 3.0216217041015625,
-  "rss_mb": 126.2578125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 7,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 1,
-  "wall_s": 0.0015863000007811934,
-  "cpu_s": 0.0,
-  "peak_mb": 1.3538169860839844,
-  "rss_mb": 126.16015625
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 7,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 9,
-  "wall_s": 0.0046820999996270984,
-  "cpu_s": 0.0,
-  "peak_mb": 2.490367889404297,
-  "rss_mb": 126.16015625
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 7,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 1,
-  "wall_s": 0.0009638999908929691,
-  "cpu_s": 0.0,
-  "peak_mb": 1.0913619995117188,
-  "rss_mb": 126.0703125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 7,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 9,
-  "wall_s": 0.0026455000042915344,
-  "cpu_s": 0.0,
-  "peak_mb": 1.9960708618164062,
-  "rss_mb": 126.9765625
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 7,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 1,
-  "wall_s": 0.0009080000018002465,
-  "cpu_s": 0.0,
-  "peak_mb": 1.086456298828125,
-  "rss_mb": 126.9765625
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 7,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 9,
-  "wall_s": 0.002446700003929436,
-  "cpu_s": 0.0,
-  "peak_mb": 1.9868316650390625,
-  "rss_mb": 126.9765625
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 7,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 1,
-  "wall_s": 0.0008259000023826957,
-  "cpu_s": 0.0,
-  "peak_mb": 1.1355133056640625,
-  "rss_mb": 126.1484375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 7,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 9,
-  "wall_s": 0.0015697999915573746,
-  "cpu_s": 0.0,
-  "peak_mb": 2.0792236328125,
-  "rss_mb": 127.09375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 7,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 1,
-  "wall_s": 0.00035170000046491623,
-  "cpu_s": 0.0,
-  "peak_mb": 0.7773971557617188,
-  "rss_mb": 127.09375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 7,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 9,
-  "wall_s": 0.00118530000327155,
-  "cpu_s": 0.0,
-  "peak_mb": 1.4047622680664062,
-  "rss_mb": 126.45703125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 7,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 1,
-  "wall_s": 0.0003456999984337017,
-  "cpu_s": 0.0,
-  "peak_mb": 0.7810764312744141,
-  "rss_mb": 125.8359375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 7,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 9,
-  "wall_s": 0.001050599996233359,
-  "cpu_s": 0.0,
-  "peak_mb": 1.411691665649414,
-  "rss_mb": 126.46875
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 7,
-  "part": "prediction",
-  "method": "T",
-  "k": 1,
-  "wall_s": 0.0009429999918211251,
-  "cpu_s": 0.0,
-  "peak_mb": 1.6395740509033203,
-  "rss_mb": 126.59375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 7,
-  "part": "prediction",
-  "method": "T",
-  "k": 9,
-  "wall_s": 0.003635400003986433,
-  "cpu_s": 0.0,
-  "peak_mb": 3.0285511016845703,
-  "rss_mb": 126.59375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 8,
-  "part": "step0",
-  "method": "Step 0",
-  "k": "",
-  "wall_s": 0.2451833999948576,
-  "cpu_s": 0.234375,
-  "peak_mb": 75.99377822875977,
-  "rss_mb": 139.49609375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 8,
-  "part": "selection",
-  "method": "ε-CIS Step 1",
-  "k": "",
-  "wall_s": 0.05641839999589138,
-  "cpu_s": 0.0625,
-  "peak_mb": 25.137733459472656,
-  "rss_mb": 122.52734375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 8,
-  "part": "selection",
-  "method": "ε-CIS Steps 2–7",
-  "k": "",
-  "wall_s": 0.0707638999883784,
-  "cpu_s": 0.0625,
-  "peak_mb": 11.989523887634277,
-  "rss_mb": 123.6015625
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 8,
-  "part": "selection",
-  "method": "RegENN",
-  "k": "",
-  "wall_s": 0.18565650000527967,
-  "cpu_s": 0.171875,
-  "peak_mb": 0.05359935760498047,
-  "rss_mb": 123.6015625
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 8,
-  "part": "selection",
-  "method": "RegCNN",
-  "k": "",
-  "wall_s": 0.344307099992875,
-  "cpu_s": 0.34375,
-  "peak_mb": 0.06315422058105469,
-  "rss_mb": 123.6015625
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 8,
-  "part": "selection",
-  "method": "DiscENN",
-  "k": "",
-  "wall_s": 0.15053600000101142,
-  "cpu_s": 0.125,
-  "peak_mb": 0.06519889831542969,
-  "rss_mb": 123.6015625
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 8,
-  "part": "selection",
-  "method": "DROP2-RE",
-  "k": "",
-  "wall_s": 0.5661686999956146,
-  "cpu_s": 0.53125,
-  "peak_mb": 7.763201713562012,
-  "rss_mb": 126.69921875
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 8,
-  "part": "selection",
-  "method": "DROP3-RE",
-  "k": "",
-  "wall_s": 0.9050368000025628,
-  "cpu_s": 0.875,
-  "peak_mb": 7.7674360275268555,
-  "rss_mb": 127.01953125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 8,
-  "part": "selection",
-  "method": "DROP2-RT",
-  "k": "",
-  "wall_s": 1.4404094999918016,
-  "cpu_s": 1.375,
-  "peak_mb": 7.7951765060424805,
-  "rss_mb": 126.55078125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 8,
-  "part": "selection",
-  "method": "DROP3-RT",
-  "k": "",
-  "wall_s": 1.6461796999938088,
-  "cpu_s": 1.609375,
-  "peak_mb": 7.767718315124512,
-  "rss_mb": 125.61328125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 8,
-  "part": "prediction",
-  "method": "D",
-  "k": 1,
-  "wall_s": 0.0004349000082584098,
-  "cpu_s": 0.0,
-  "peak_mb": 0.9319267272949219,
-  "rss_mb": 124.34375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 8,
-  "part": "prediction",
-  "method": "D",
-  "k": 9,
-  "wall_s": 0.0014969000039855018,
-  "cpu_s": 0.0,
-  "peak_mb": 1.6957969665527344,
-  "rss_mb": 123.0546875
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 8,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 1,
-  "wall_s": 0.0017194999963976443,
-  "cpu_s": 0.0,
-  "peak_mb": 1.6371212005615234,
-  "rss_mb": 124.4921875
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 8,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 9,
-  "wall_s": 0.004829600002267398,
-  "cpu_s": 0.0,
-  "peak_mb": 3.0239315032958984,
-  "rss_mb": 124.4921875
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 8,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 1,
-  "wall_s": 0.0012742999970214441,
-  "cpu_s": 0.0,
-  "peak_mb": 1.352590560913086,
-  "rss_mb": 124.24609375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 8,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 9,
-  "wall_s": 0.0023038000072119758,
-  "cpu_s": 0.0,
-  "peak_mb": 2.488058090209961,
-  "rss_mb": 124.24609375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 1,
-  "wall_s": 0.00048210000386461616,
-  "cpu_s": 0.0,
-  "peak_mb": 1.0852298736572266,
-  "rss_mb": 124.92578125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 9,
-  "wall_s": 0.002572199999121949,
-  "cpu_s": 0.0,
-  "peak_mb": 1.9845218658447266,
-  "rss_mb": 125.82421875
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 1,
-  "wall_s": 0.0008268999954452738,
-  "cpu_s": 0.0,
-  "peak_mb": 1.1036262512207031,
-  "rss_mb": 124.95703125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 9,
-  "wall_s": 0.002672200003871694,
-  "cpu_s": 0.0,
-  "peak_mb": 2.0191688537597656,
-  "rss_mb": 125.875
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 1,
-  "wall_s": 0.0007722000009380281,
-  "cpu_s": 0.0,
-  "peak_mb": 1.0766448974609375,
-  "rss_mb": 125.875
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 9,
-  "wall_s": 0.0024618000024929643,
-  "cpu_s": 0.0,
-  "peak_mb": 1.968353271484375,
-  "rss_mb": 125.875
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 1,
-  "wall_s": 0.0005957999965175986,
-  "cpu_s": 0.0,
-  "peak_mb": 0.8056049346923828,
-  "rss_mb": 124.0390625
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 9,
-  "wall_s": 0.0018339000089326873,
-  "cpu_s": 0.0,
-  "peak_mb": 1.4578876495361328,
-  "rss_mb": 124.6953125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 1,
-  "wall_s": 0.0005731000128434971,
-  "cpu_s": 0.0,
-  "peak_mb": 0.7761707305908203,
-  "rss_mb": 124.6953125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 9,
-  "wall_s": 0.001702100009424612,
-  "cpu_s": 0.0,
-  "peak_mb": 1.4024524688720703,
-  "rss_mb": 124.6953125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 8,
-  "part": "prediction",
-  "method": "T",
-  "k": 1,
-  "wall_s": 0.0015295000048354268,
-  "cpu_s": 0.0,
-  "peak_mb": 1.6395740509033203,
-  "rss_mb": 126.0859375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 8,
-  "part": "prediction",
-  "method": "T",
-  "k": 9,
-  "wall_s": 0.005144400012795813,
-  "cpu_s": 0.0,
-  "peak_mb": 3.0285511016845703,
-  "rss_mb": 126.0859375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 9,
-  "part": "step0",
-  "method": "Step 0",
-  "k": "",
-  "wall_s": 0.2316106999933254,
-  "cpu_s": 0.21875,
-  "peak_mb": 75.99332046508789,
-  "rss_mb": 138.99609375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 9,
-  "part": "selection",
-  "method": "ε-CIS Step 1",
-  "k": "",
-  "wall_s": 0.04325149999931455,
-  "cpu_s": 0.046875,
-  "peak_mb": 25.137733459472656,
-  "rss_mb": 119.546875
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 9,
-  "part": "selection",
-  "method": "ε-CIS Steps 2–7",
-  "k": "",
-  "wall_s": 0.055762400006642565,
-  "cpu_s": 0.0625,
-  "peak_mb": 12.013407707214355,
-  "rss_mb": 120.95703125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 9,
-  "part": "selection",
-  "method": "RegENN",
-  "k": "",
-  "wall_s": 0.2040971999958856,
-  "cpu_s": 0.203125,
-  "peak_mb": 0.05359172821044922,
-  "rss_mb": 120.95703125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 9,
-  "part": "selection",
-  "method": "RegCNN",
-  "k": "",
-  "wall_s": 0.31565609999233857,
-  "cpu_s": 0.3125,
-  "peak_mb": 0.06317710876464844,
-  "rss_mb": 120.953125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 9,
-  "part": "selection",
-  "method": "DiscENN",
-  "k": "",
-  "wall_s": 0.19121699999959674,
-  "cpu_s": 0.171875,
-  "peak_mb": 0.06519889831542969,
-  "rss_mb": 120.953125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 9,
-  "part": "selection",
-  "method": "DROP2-RE",
-  "k": "",
-  "wall_s": 0.5323642000003019,
-  "cpu_s": 0.515625,
-  "peak_mb": 7.764346122741699,
-  "rss_mb": 125.75390625
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 9,
-  "part": "selection",
-  "method": "DROP3-RE",
-  "k": "",
-  "wall_s": 0.9579321999917738,
-  "cpu_s": 0.875,
-  "peak_mb": 7.751818656921387,
-  "rss_mb": 124.63671875
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 9,
-  "part": "selection",
-  "method": "DROP2-RT",
-  "k": "",
-  "wall_s": 1.513813500001561,
-  "cpu_s": 1.453125,
-  "peak_mb": 7.809481620788574,
-  "rss_mb": 119.828125
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 9,
-  "part": "selection",
-  "method": "DROP3-RT",
-  "k": "",
-  "wall_s": 1.5649310000007972,
-  "cpu_s": 1.5,
-  "peak_mb": 7.756587028503418,
-  "rss_mb": 118.8984375
- },
- {
-  "dataset": "contraceptive-method-1425",
-  "m": 1425,
-  "fold": 9,
-  "part": "prediction",
-  "method": "D",
-  "k": 1,
-  "wall_s": 0.0007022999925538898,
-  "cpu_s": 0.0,
-  "peak_mb": 0.9319267272949219,
   "rss_mb": 119.12890625
  },
  {
   "dataset": "contraceptive-method-1425",
   "m": 1425,
+  "fold": 5,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 9,
+  "wall_s": 0.00048069999957078835,
+  "cpu_s": 0.0,
+  "peak_mb": 1.4285640716552734,
+  "rss_mb": 119.12890625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 5,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 0.00061450000066543,
+  "cpu_s": 0.0,
+  "peak_mb": 1.2916488647460938,
+  "rss_mb": 120.21484375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 5,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.0013938000001871842,
+  "cpu_s": 0.0,
+  "peak_mb": 2.3729248046875,
+  "rss_mb": 120.21484375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 5,
+  "part": "prediction",
+  "method": "T",
+  "k": 1,
+  "wall_s": 0.0006953999991310411,
+  "cpu_s": 0.0,
+  "peak_mb": 1.649801254272461,
+  "rss_mb": 120.53125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 5,
+  "part": "prediction",
+  "method": "T",
+  "k": 9,
+  "wall_s": 0.001870500000222819,
+  "cpu_s": 0.0,
+  "peak_mb": 3.0474681854248047,
+  "rss_mb": 120.53125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 6,
+  "part": "step0",
+  "method": "Step 0",
+  "k": "",
+  "wall_s": 0.1284380000006422,
+  "cpu_s": 0.125,
+  "peak_mb": 75.99332046508789,
+  "rss_mb": 133.734375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 6,
+  "part": "selection",
+  "method": "ε-CIS Step 1",
+  "k": "",
+  "wall_s": 0.02523410000048898,
+  "cpu_s": 0.03125,
+  "peak_mb": 25.137733459472656,
+  "rss_mb": 132.0625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 6,
+  "part": "selection",
+  "method": "ε-CIS Steps 2–7",
+  "k": "",
+  "wall_s": 0.025013000000399188,
+  "cpu_s": 0.03125,
+  "peak_mb": 12.058444023132324,
+  "rss_mb": 132.9140625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 6,
+  "part": "selection",
+  "method": "RegENN",
+  "k": "",
+  "wall_s": 0.09226420000049984,
+  "cpu_s": 0.09375,
+  "peak_mb": 0.05359935760498047,
+  "rss_mb": 120.37109375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 6,
+  "part": "selection",
+  "method": "RegCNN",
+  "k": "",
+  "wall_s": 0.16727349999928265,
+  "cpu_s": 0.15625,
+  "peak_mb": 0.06320762634277344,
+  "rss_mb": 120.3984375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 6,
+  "part": "selection",
+  "method": "DiscENN",
+  "k": "",
+  "wall_s": 0.0787560000007943,
+  "cpu_s": 0.078125,
+  "peak_mb": 0.06519889831542969,
+  "rss_mb": 120.3984375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 6,
+  "part": "selection",
+  "method": "DROP2-RE",
+  "k": "",
+  "wall_s": 0.197035500000311,
+  "cpu_s": 0.1875,
+  "peak_mb": 7.774096488952637,
+  "rss_mb": 120.19140625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 6,
+  "part": "selection",
+  "method": "DROP3-RE",
+  "k": "",
+  "wall_s": 0.37642630000027566,
+  "cpu_s": 0.375,
+  "peak_mb": 7.752337455749512,
+  "rss_mb": 125.04296875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 6,
+  "part": "selection",
+  "method": "DROP2-RT",
+  "k": "",
+  "wall_s": 0.47482899999977235,
+  "cpu_s": 0.46875,
+  "peak_mb": 7.8017072677612305,
+  "rss_mb": 122.265625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 6,
+  "part": "selection",
+  "method": "DROP3-RT",
+  "k": "",
+  "wall_s": 0.5562413999996352,
+  "cpu_s": 0.5625,
+  "peak_mb": 7.750788688659668,
+  "rss_mb": 126.14453125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 6,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.15917999999965105,
+  "cpu_s": 0.15625,
+  "peak_mb": 9.562614440917969,
+  "rss_mb": 126.76171875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 6,
+  "part": "prediction",
+  "method": "D",
+  "k": 1,
+  "wall_s": 0.0002520000007280032,
+  "cpu_s": 0.0,
+  "peak_mb": 0.9319267272949219,
+  "rss_mb": 125.6953125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 6,
+  "part": "prediction",
+  "method": "D",
+  "k": 9,
+  "wall_s": 0.0006333999999696971,
+  "cpu_s": 0.0,
+  "peak_mb": 1.6957969665527344,
+  "rss_mb": 126.45703125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 6,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 1,
+  "wall_s": 0.0006777999997211737,
+  "cpu_s": 0.0,
+  "peak_mb": 1.635894775390625,
+  "rss_mb": 128.01953125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 6,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 9,
+  "wall_s": 0.001705299999230192,
+  "cpu_s": 0.0,
+  "peak_mb": 3.0216217041015625,
+  "rss_mb": 128.01953125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 6,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 1,
+  "wall_s": 0.0005897000000913977,
+  "cpu_s": 0.0,
+  "peak_mb": 1.361175537109375,
+  "rss_mb": 127.91796875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 6,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 9,
+  "wall_s": 0.0013397000002441928,
+  "cpu_s": 0.0,
+  "peak_mb": 2.5042266845703125,
+  "rss_mb": 127.91796875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 6,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 1,
+  "wall_s": 0.00029689999973925296,
+  "cpu_s": 0.0,
+  "peak_mb": 1.095041275024414,
+  "rss_mb": 127.828125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 6,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 9,
+  "wall_s": 0.0007279000001290115,
+  "cpu_s": 0.0,
+  "peak_mb": 2.003000259399414,
+  "rss_mb": 128.73828125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 6,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 1,
+  "wall_s": 0.00028949999978067353,
+  "cpu_s": 0.0,
+  "peak_mb": 1.0643806457519531,
+  "rss_mb": 127.76953125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 6,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 9,
+  "wall_s": 0.0007296999992831843,
+  "cpu_s": 0.0,
+  "peak_mb": 1.9452552795410156,
+  "rss_mb": 128.65234375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 6,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 1,
+  "wall_s": 0.00027859999954671366,
+  "cpu_s": 0.0,
+  "peak_mb": 1.136739730834961,
+  "rss_mb": 127.9140625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 6,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 9,
+  "wall_s": 0.0011684999999488355,
+  "cpu_s": 0.0,
+  "peak_mb": 2.081533432006836,
+  "rss_mb": 126.95703125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 6,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 1,
+  "wall_s": 0.0002113999998982763,
+  "cpu_s": 0.0,
+  "peak_mb": 0.7957935333251953,
+  "rss_mb": 126.95703125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 6,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 9,
+  "wall_s": 0.000501500000609667,
+  "cpu_s": 0.0,
+  "peak_mb": 1.4394092559814453,
+  "rss_mb": 126.95703125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 6,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 1,
+  "wall_s": 0.0001916999999593827,
+  "cpu_s": 0.0,
+  "peak_mb": 0.8154163360595703,
+  "rss_mb": 126.95703125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 6,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 9,
+  "wall_s": 0.000514399999701709,
+  "cpu_s": 0.0,
+  "peak_mb": 1.4763660430908203,
+  "rss_mb": 126.95703125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 6,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 0.0005940000000919099,
+  "cpu_s": 0.0,
+  "peak_mb": 1.2875900268554688,
+  "rss_mb": 128.171875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 6,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.0012650999997276813,
+  "cpu_s": 0.0,
+  "peak_mb": 2.3656387329101562,
+  "rss_mb": 128.171875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 6,
+  "part": "prediction",
+  "method": "T",
+  "k": 1,
+  "wall_s": 0.0007569999997940613,
+  "cpu_s": 0.0,
+  "peak_mb": 1.6395740509033203,
+  "rss_mb": 128.48046875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 6,
+  "part": "prediction",
+  "method": "T",
+  "k": 9,
+  "wall_s": 0.0019426000008024857,
+  "cpu_s": 0.0,
+  "peak_mb": 3.0285511016845703,
+  "rss_mb": 128.48046875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 7,
+  "part": "step0",
+  "method": "Step 0",
+  "k": "",
+  "wall_s": 0.1263063999995211,
+  "cpu_s": 0.125,
+  "peak_mb": 75.99332046508789,
+  "rss_mb": 141.33203125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 7,
+  "part": "selection",
+  "method": "ε-CIS Step 1",
+  "k": "",
+  "wall_s": 0.023558500000035565,
+  "cpu_s": 0.03125,
+  "peak_mb": 25.137733459472656,
+  "rss_mb": 132.8359375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 7,
+  "part": "selection",
+  "method": "ε-CIS Steps 2–7",
+  "k": "",
+  "wall_s": 0.023118199999771605,
+  "cpu_s": 0.015625,
+  "peak_mb": 12.011874198913574,
+  "rss_mb": 133.1796875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 7,
+  "part": "selection",
+  "method": "RegENN",
+  "k": "",
+  "wall_s": 0.0886715999995431,
+  "cpu_s": 0.09375,
+  "peak_mb": 0.05359935760498047,
+  "rss_mb": 120.6171875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 7,
+  "part": "selection",
+  "method": "RegCNN",
+  "k": "",
+  "wall_s": 0.16489799999999377,
+  "cpu_s": 0.171875,
+  "peak_mb": 0.06316184997558594,
+  "rss_mb": 120.6328125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 7,
+  "part": "selection",
+  "method": "DiscENN",
+  "k": "",
+  "wall_s": 0.07609140000022308,
+  "cpu_s": 0.0625,
+  "peak_mb": 0.06519889831542969,
+  "rss_mb": 120.6328125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 7,
+  "part": "selection",
+  "method": "DROP2-RE",
+  "k": "",
+  "wall_s": 0.19523920000028738,
+  "cpu_s": 0.1875,
+  "peak_mb": 7.769183158874512,
+  "rss_mb": 120.78515625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 7,
+  "part": "selection",
+  "method": "DROP3-RE",
+  "k": "",
+  "wall_s": 0.369490200000655,
+  "cpu_s": 0.375,
+  "peak_mb": 7.749667167663574,
+  "rss_mb": 125.85546875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 7,
+  "part": "selection",
+  "method": "DROP2-RT",
+  "k": "",
+  "wall_s": 0.48203120000016497,
+  "cpu_s": 0.46875,
+  "peak_mb": 7.7910871505737305,
+  "rss_mb": 125.84375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 7,
+  "part": "selection",
+  "method": "DROP3-RT",
+  "k": "",
+  "wall_s": 0.5592279000002236,
+  "cpu_s": 0.546875,
+  "peak_mb": 7.739520072937012,
+  "rss_mb": 125.80859375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 7,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.15664879999985715,
+  "cpu_s": 0.15625,
+  "peak_mb": 9.562980651855469,
+  "rss_mb": 126.640625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 7,
+  "part": "prediction",
+  "method": "D",
+  "k": 1,
+  "wall_s": 0.00026280000020051375,
+  "cpu_s": 0.0,
+  "peak_mb": 0.9257946014404297,
+  "rss_mb": 125.359375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 7,
+  "part": "prediction",
+  "method": "D",
+  "k": 9,
+  "wall_s": 0.0008569999999963329,
+  "cpu_s": 0.0,
+  "peak_mb": 1.6842479705810547,
+  "rss_mb": 126.1171875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 7,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 1,
+  "wall_s": 0.0006419000001187669,
+  "cpu_s": 0.0,
+  "peak_mb": 1.635894775390625,
+  "rss_mb": 127.6796875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 7,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 9,
+  "wall_s": 0.001613599999473081,
+  "cpu_s": 0.0,
+  "peak_mb": 3.0216217041015625,
+  "rss_mb": 127.6796875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 7,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 1,
+  "wall_s": 0.0005691000005754177,
+  "cpu_s": 0.0,
+  "peak_mb": 1.3538169860839844,
+  "rss_mb": 127.5703125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 7,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 9,
+  "wall_s": 0.0017852000000857515,
+  "cpu_s": 0.0,
+  "peak_mb": 2.490367889404297,
+  "rss_mb": 127.57421875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 7,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 1,
+  "wall_s": 0.00030609999976149993,
+  "cpu_s": 0.0,
+  "peak_mb": 1.0913619995117188,
+  "rss_mb": 127.484375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 7,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 9,
+  "wall_s": 0.0007137000002330751,
+  "cpu_s": 0.0,
+  "peak_mb": 1.9960708618164062,
+  "rss_mb": 128.390625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 7,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 1,
+  "wall_s": 0.0002611999998407555,
+  "cpu_s": 0.0,
+  "peak_mb": 1.086456298828125,
+  "rss_mb": 127.47265625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 7,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 9,
+  "wall_s": 0.0007291000001714565,
+  "cpu_s": 0.0,
+  "peak_mb": 1.9868316650390625,
+  "rss_mb": 128.375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 7,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 1,
+  "wall_s": 0.0003193000002283952,
+  "cpu_s": 0.0,
+  "peak_mb": 1.1355133056640625,
+  "rss_mb": 127.57421875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 7,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 9,
+  "wall_s": 0.0013576000001194188,
+  "cpu_s": 0.0,
+  "peak_mb": 2.0792236328125,
+  "rss_mb": 126.61328125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 7,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 1,
+  "wall_s": 0.0002071999997497187,
+  "cpu_s": 0.0,
+  "peak_mb": 0.7773971557617188,
+  "rss_mb": 126.61328125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 7,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 9,
+  "wall_s": 0.00048430000060761813,
+  "cpu_s": 0.0,
+  "peak_mb": 1.4047622680664062,
+  "rss_mb": 126.61328125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 7,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 1,
+  "wall_s": 0.00018449999970471254,
+  "cpu_s": 0.0,
+  "peak_mb": 0.7810764312744141,
+  "rss_mb": 126.61328125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 7,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 9,
+  "wall_s": 0.0004731999997602543,
+  "cpu_s": 0.0,
+  "peak_mb": 1.411691665649414,
+  "rss_mb": 126.61328125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 7,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 0.0005358000007618102,
+  "cpu_s": 0.0,
+  "peak_mb": 1.2728729248046875,
+  "rss_mb": 119.50390625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 7,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.0014229999997041887,
+  "cpu_s": 0.0,
+  "peak_mb": 2.337921142578125,
+  "rss_mb": 119.50390625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 7,
+  "part": "prediction",
+  "method": "T",
+  "k": 1,
+  "wall_s": 0.0006303000000116299,
+  "cpu_s": 0.0,
+  "peak_mb": 1.6395740509033203,
+  "rss_mb": 120.0
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 7,
+  "part": "prediction",
+  "method": "T",
+  "k": 9,
+  "wall_s": 0.001602400000592752,
+  "cpu_s": 0.0,
+  "peak_mb": 3.0285511016845703,
+  "rss_mb": 120.0
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 8,
+  "part": "step0",
+  "method": "Step 0",
+  "k": "",
+  "wall_s": 0.12463239999942743,
+  "cpu_s": 0.125,
+  "peak_mb": 75.99332046508789,
+  "rss_mb": 133.1328125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 8,
+  "part": "selection",
+  "method": "ε-CIS Step 1",
+  "k": "",
+  "wall_s": 0.023393299999952433,
+  "cpu_s": 0.03125,
+  "peak_mb": 25.137733459472656,
+  "rss_mb": 135.38671875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 8,
+  "part": "selection",
+  "method": "ε-CIS Steps 2–7",
+  "k": "",
+  "wall_s": 0.02187060000051133,
+  "cpu_s": 0.03125,
+  "peak_mb": 11.989523887634277,
+  "rss_mb": 137.109375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 8,
+  "part": "selection",
+  "method": "RegENN",
+  "k": "",
+  "wall_s": 0.0884169999999358,
+  "cpu_s": 0.078125,
+  "peak_mb": 0.05359935760498047,
+  "rss_mb": 124.546875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 8,
+  "part": "selection",
+  "method": "RegCNN",
+  "k": "",
+  "wall_s": 0.1652629000000161,
+  "cpu_s": 0.15625,
+  "peak_mb": 0.06315422058105469,
+  "rss_mb": 124.55078125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 8,
+  "part": "selection",
+  "method": "DiscENN",
+  "k": "",
+  "wall_s": 0.07489999999961583,
+  "cpu_s": 0.0625,
+  "peak_mb": 0.06519889831542969,
+  "rss_mb": 124.55078125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 8,
+  "part": "selection",
+  "method": "DROP2-RE",
+  "k": "",
+  "wall_s": 0.1921490000004269,
+  "cpu_s": 0.1875,
+  "peak_mb": 7.763201713562012,
+  "rss_mb": 127.390625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 8,
+  "part": "selection",
+  "method": "DROP3-RE",
+  "k": "",
+  "wall_s": 0.37431870000000345,
+  "cpu_s": 0.375,
+  "peak_mb": 7.7674360275268555,
+  "rss_mb": 123.57421875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 8,
+  "part": "selection",
+  "method": "DROP2-RT",
+  "k": "",
+  "wall_s": 0.46490820000053645,
+  "cpu_s": 0.453125,
+  "peak_mb": 7.7951765060424805,
+  "rss_mb": 127.64453125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 8,
+  "part": "selection",
+  "method": "DROP3-RT",
+  "k": "",
+  "wall_s": 0.5551216999992903,
+  "cpu_s": 0.5625,
+  "peak_mb": 7.767718315124512,
+  "rss_mb": 127.25
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 8,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.15886140000020532,
+  "cpu_s": 0.15625,
+  "peak_mb": 9.562652587890625,
+  "rss_mb": 127.98046875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 8,
+  "part": "prediction",
+  "method": "D",
+  "k": 1,
+  "wall_s": 0.0009213000003001071,
+  "cpu_s": 0.0,
+  "peak_mb": 0.9319267272949219,
+  "rss_mb": 126.67578125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 8,
+  "part": "prediction",
+  "method": "D",
+  "k": 9,
+  "wall_s": 0.0009601000001566717,
+  "cpu_s": 0.0,
+  "peak_mb": 1.6957969665527344,
+  "rss_mb": 127.2265625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 8,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 1,
+  "wall_s": 0.0007512000001952401,
+  "cpu_s": 0.0,
+  "peak_mb": 1.6371212005615234,
+  "rss_mb": 128.7890625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 8,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 9,
+  "wall_s": 0.003920300000572752,
+  "cpu_s": 0.0,
+  "peak_mb": 3.0239315032958984,
+  "rss_mb": 128.7890625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 8,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 1,
+  "wall_s": 0.001073999999789521,
+  "cpu_s": 0.0,
+  "peak_mb": 1.352590560913086,
+  "rss_mb": 128.53515625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 8,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 9,
+  "wall_s": 0.0030097999997451552,
+  "cpu_s": 0.0,
+  "peak_mb": 2.488058090209961,
+  "rss_mb": 128.54296875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 1,
+  "wall_s": 0.0004121000001759967,
+  "cpu_s": 0.0,
+  "peak_mb": 1.0852298736572266,
+  "rss_mb": 128.703125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 9,
+  "wall_s": 0.0006755999993401929,
+  "cpu_s": 0.0,
+  "peak_mb": 1.9845218658447266,
+  "rss_mb": 129.60546875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 1,
+  "wall_s": 0.00029460000041581225,
+  "cpu_s": 0.0,
+  "peak_mb": 1.1036262512207031,
+  "rss_mb": 128.75
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 9,
+  "wall_s": 0.0011291000000710483,
+  "cpu_s": 0.0,
+  "peak_mb": 2.0191688537597656,
+  "rss_mb": 127.81640625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 1,
+  "wall_s": 0.00025550000009388896,
+  "cpu_s": 0.0,
+  "peak_mb": 1.0766448974609375,
+  "rss_mb": 128.7109375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 9,
+  "wall_s": 0.0010073000003103516,
+  "cpu_s": 0.0,
+  "peak_mb": 1.968353271484375,
+  "rss_mb": 127.79296875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 1,
+  "wall_s": 0.00018369999997958075,
+  "cpu_s": 0.0,
+  "peak_mb": 0.8056049346923828,
+  "rss_mb": 127.875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 9,
+  "wall_s": 0.00044780000007449416,
+  "cpu_s": 0.0,
+  "peak_mb": 1.4578876495361328,
+  "rss_mb": 127.875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 1,
+  "wall_s": 0.00016700000014679972,
+  "cpu_s": 0.0,
+  "peak_mb": 0.7761707305908203,
+  "rss_mb": 127.875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 9,
+  "wall_s": 0.0005633000000671018,
+  "cpu_s": 0.0,
+  "peak_mb": 1.4024524688720703,
+  "rss_mb": 127.875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 8,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 0.000515800000357558,
+  "cpu_s": 0.0,
+  "peak_mb": 1.271646499633789,
+  "rss_mb": 128.94140625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 8,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.0012618999999176594,
+  "cpu_s": 0.0,
+  "peak_mb": 2.335611343383789,
+  "rss_mb": 128.94140625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 8,
+  "part": "prediction",
+  "method": "T",
+  "k": 1,
+  "wall_s": 0.0006665000000793952,
+  "cpu_s": 0.0,
+  "peak_mb": 1.6395740509033203,
+  "rss_mb": 129.265625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 8,
+  "part": "prediction",
+  "method": "T",
+  "k": 9,
+  "wall_s": 0.0017483999999967637,
+  "cpu_s": 0.0,
+  "peak_mb": 3.0285511016845703,
+  "rss_mb": 129.265625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 9,
+  "part": "step0",
+  "method": "Step 0",
+  "k": "",
+  "wall_s": 0.12458729999980278,
+  "cpu_s": 0.125,
+  "peak_mb": 75.99332046508789,
+  "rss_mb": 142.2109375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 9,
+  "part": "selection",
+  "method": "ε-CIS Step 1",
+  "k": "",
+  "wall_s": 0.023618399999577377,
+  "cpu_s": 0.015625,
+  "peak_mb": 25.137733459472656,
+  "rss_mb": 143.13671875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 9,
+  "part": "selection",
+  "method": "ε-CIS Steps 2–7",
+  "k": "",
+  "wall_s": 0.023102199999812,
+  "cpu_s": 0.015625,
+  "peak_mb": 12.013407707214355,
+  "rss_mb": 143.26171875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 9,
+  "part": "selection",
+  "method": "RegENN",
+  "k": "",
+  "wall_s": 0.09109429999989516,
+  "cpu_s": 0.09375,
+  "peak_mb": 0.05359172821044922,
+  "rss_mb": 130.69921875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 9,
+  "part": "selection",
+  "method": "RegCNN",
+  "k": "",
+  "wall_s": 0.16511480000008305,
+  "cpu_s": 0.171875,
+  "peak_mb": 0.06317710876464844,
+  "rss_mb": 130.69921875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 9,
+  "part": "selection",
+  "method": "DiscENN",
+  "k": "",
+  "wall_s": 0.07439120000071853,
+  "cpu_s": 0.078125,
+  "peak_mb": 0.06519889831542969,
+  "rss_mb": 130.69921875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 9,
+  "part": "selection",
+  "method": "DROP2-RE",
+  "k": "",
+  "wall_s": 0.1931629000000612,
+  "cpu_s": 0.1875,
+  "peak_mb": 7.764346122741699,
+  "rss_mb": 126.8125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 9,
+  "part": "selection",
+  "method": "DROP3-RE",
+  "k": "",
+  "wall_s": 0.36846090000017284,
+  "cpu_s": 0.359375,
+  "peak_mb": 7.751818656921387,
+  "rss_mb": 127.09765625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 9,
+  "part": "selection",
+  "method": "DROP2-RT",
+  "k": "",
+  "wall_s": 0.47891750000053435,
+  "cpu_s": 0.46875,
+  "peak_mb": 7.809481620788574,
+  "rss_mb": 122.76953125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 9,
+  "part": "selection",
+  "method": "DROP3-RT",
+  "k": "",
+  "wall_s": 0.5542142000003878,
+  "cpu_s": 0.5625,
+  "peak_mb": 7.756587028503418,
+  "rss_mb": 120.83203125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 9,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.15662669999983336,
+  "cpu_s": 0.15625,
+  "peak_mb": 9.562950134277344,
+  "rss_mb": 122.140625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 9,
+  "part": "prediction",
+  "method": "D",
+  "k": 1,
+  "wall_s": 0.0005029000003560213,
+  "cpu_s": 0.0,
+  "peak_mb": 0.9319267272949219,
+  "rss_mb": 122.42578125
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
   "fold": 9,
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 0.0028587999986484647,
+  "wall_s": 0.0006067000003895373,
   "cpu_s": 0.0,
   "peak_mb": 1.6957969665527344,
-  "rss_mb": 118.359375
+  "rss_mb": 123.1875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -2838,10 +3138,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 0.0016357999993488193,
+  "wall_s": 0.0006472000004578149,
   "cpu_s": 0.0,
   "peak_mb": 1.635894775390625,
-  "rss_mb": 119.921875
+  "rss_mb": 124.75
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -2850,10 +3150,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 0.003706100003910251,
+  "wall_s": 0.0015985000000000582,
   "cpu_s": 0.0,
   "peak_mb": 3.0216217041015625,
-  "rss_mb": 119.921875
+  "rss_mb": 124.75
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -2862,10 +3162,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 0.0007983999967109412,
+  "wall_s": 0.0006425000001399894,
   "cpu_s": 0.0,
   "peak_mb": 1.3562698364257812,
-  "rss_mb": 119.828125
+  "rss_mb": 124.65234375
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -2874,10 +3174,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 0.003448699993896298,
+  "wall_s": 0.0013930999994045123,
   "cpu_s": 0.0,
   "peak_mb": 2.4949874877929688,
-  "rss_mb": 119.8359375
+  "rss_mb": 124.65625
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -2886,10 +3186,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 0.0013780000008409843,
+  "wall_s": 0.00039259999994101236,
   "cpu_s": 0.0,
   "peak_mb": 1.0889091491699219,
-  "rss_mb": 119.8515625
+  "rss_mb": 124.671875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -2898,10 +3198,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 0.003631999992649071,
+  "wall_s": 0.0008555999993404839,
   "cpu_s": 0.0,
   "peak_mb": 1.9914512634277344,
-  "rss_mb": 118.9453125
+  "rss_mb": 125.57421875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -2910,10 +3210,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 0.0009144999930867925,
+  "wall_s": 0.00036410000029718503,
   "cpu_s": 0.0,
   "peak_mb": 1.1122112274169922,
-  "rss_mb": 120.91015625
+  "rss_mb": 124.73046875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -2922,10 +3222,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 0.0021074999967822805,
+  "wall_s": 0.0013216000006650575,
   "cpu_s": 0.0,
   "peak_mb": 2.035337448120117,
-  "rss_mb": 121.83203125
+  "rss_mb": 123.7890625
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -2934,10 +3234,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 0.0009550000104354694,
+  "wall_s": 0.0003100000003541936,
   "cpu_s": 0.0,
   "peak_mb": 1.134286880493164,
-  "rss_mb": 121.0703125
+  "rss_mb": 125.6796875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -2946,10 +3246,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 0.0033968999923672527,
+  "wall_s": 0.0007719000004726695,
   "cpu_s": 0.0,
   "peak_mb": 2.076913833618164,
-  "rss_mb": 120.11328125
+  "rss_mb": 125.70703125
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -2958,10 +3258,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 0.0005715000006603077,
+  "wall_s": 0.0001864000005298294,
   "cpu_s": 0.0,
   "peak_mb": 0.7283401489257812,
-  "rss_mb": 120.1171875
+  "rss_mb": 123.88671875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -2970,10 +3270,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 0.002189199993154034,
+  "wall_s": 0.0004300999999031774,
   "cpu_s": 0.0,
   "peak_mb": 1.3123703002929688,
-  "rss_mb": 119.2109375
+  "rss_mb": 123.88671875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -2982,10 +3282,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 0.0005609000072581694,
+  "wall_s": 0.000178799999957846,
   "cpu_s": 0.0,
   "peak_mb": 0.7540950775146484,
-  "rss_mb": 119.82421875
+  "rss_mb": 123.88671875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -2994,10 +3294,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 0.0023811999999452382,
+  "wall_s": 0.00045900000077381264,
   "cpu_s": 0.0,
   "peak_mb": 1.3608760833740234,
-  "rss_mb": 119.21484375
+  "rss_mb": 123.88671875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 9,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 0.0006739000000379747,
+  "cpu_s": 0.0,
+  "peak_mb": 1.291269302368164,
+  "rss_mb": 125.10546875
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 9,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.0013150999993740697,
+  "cpu_s": 0.0,
+  "peak_mb": 2.372568130493164,
+  "rss_mb": 125.10546875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -3006,10 +3330,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 0.0015985000063665211,
+  "wall_s": 0.0006819999998697313,
   "cpu_s": 0.0,
   "peak_mb": 1.6395740509033203,
-  "rss_mb": 120.60546875
+  "rss_mb": 125.41015625
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -3018,10 +3342,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.004859600012423471,
+  "wall_s": 0.001640899999983958,
   "cpu_s": 0.0,
   "peak_mb": 3.0285511016845703,
-  "rss_mb": 120.60546875
+  "rss_mb": 125.41015625
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -3030,10 +3354,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.2803696999908425,
-  "cpu_s": 0.28125,
-  "peak_mb": 75.99377822875977,
-  "rss_mb": 133.69921875
+  "wall_s": 0.12612579999949958,
+  "cpu_s": 0.125,
+  "peak_mb": 75.99332046508789,
+  "rss_mb": 138.41796875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -3042,10 +3366,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.04633280000416562,
-  "cpu_s": 0.046875,
+  "wall_s": 0.023153799999818148,
+  "cpu_s": 0.03125,
   "peak_mb": 25.137733459472656,
-  "rss_mb": 121.8671875
+  "rss_mb": 139.85546875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -3054,10 +3378,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.07753900000534486,
-  "cpu_s": 0.078125,
+  "wall_s": 0.02267039999969711,
+  "cpu_s": 0.03125,
   "peak_mb": 12.130447387695312,
-  "rss_mb": 122.53125
+  "rss_mb": 140.73828125
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -3066,10 +3390,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.19875079998746514,
-  "cpu_s": 0.203125,
+  "wall_s": 0.08695310000075551,
+  "cpu_s": 0.09375,
   "peak_mb": 0.05359935760498047,
-  "rss_mb": 122.53125
+  "rss_mb": 128.17578125
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -3078,10 +3402,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.34662399999797344,
-  "cpu_s": 0.328125,
+  "wall_s": 0.16615850000016508,
+  "cpu_s": 0.171875,
   "peak_mb": 0.06307792663574219,
-  "rss_mb": 122.515625
+  "rss_mb": 128.1796875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -3090,10 +3414,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.15622520000033546,
-  "cpu_s": 0.15625,
+  "wall_s": 0.078961100000015,
+  "cpu_s": 0.078125,
   "peak_mb": 0.06519889831542969,
-  "rss_mb": 122.515625
+  "rss_mb": 128.1796875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -3102,10 +3426,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.5368383000022732,
-  "cpu_s": 0.53125,
+  "wall_s": 0.19404899999972258,
+  "cpu_s": 0.1875,
   "peak_mb": 7.775744438171387,
-  "rss_mb": 125.09375
+  "rss_mb": 128.01953125
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -3114,10 +3438,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.8684915000048932,
-  "cpu_s": 0.875,
+  "wall_s": 0.374761000000035,
+  "cpu_s": 0.359375,
   "peak_mb": 7.758074760437012,
-  "rss_mb": 124.9921875
+  "rss_mb": 123.9140625
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -3126,10 +3450,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.4926722000091104,
-  "cpu_s": 0.484375,
+  "wall_s": 0.47646850000000995,
+  "cpu_s": 0.46875,
   "peak_mb": 7.8019819259643555,
-  "rss_mb": 125.46875
+  "rss_mb": 129.2734375
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -3138,10 +3462,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 0.5320523999980651,
-  "cpu_s": 0.53125,
+  "wall_s": 0.5569360999998025,
+  "cpu_s": 0.546875,
   "peak_mb": 7.741518974304199,
-  "rss_mb": 125.83984375
+  "rss_mb": 127.7265625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 10,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.15630830000009155,
+  "cpu_s": 0.140625,
+  "peak_mb": 9.562583923339844,
+  "rss_mb": 128.40625
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -3150,10 +3486,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 0.00033850000181701034,
+  "wall_s": 0.0002548000002207118,
   "cpu_s": 0.0,
   "peak_mb": 0.9221153259277344,
-  "rss_mb": 125.02734375
+  "rss_mb": 127.09375
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -3162,10 +3498,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 0.0005619000003207475,
+  "wall_s": 0.0008391999999730615,
   "cpu_s": 0.0,
   "peak_mb": 1.6773185729980469,
-  "rss_mb": 125.78515625
+  "rss_mb": 125.81640625
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -3174,10 +3510,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 0.0006633000011788681,
+  "wall_s": 0.0007673000000067987,
   "cpu_s": 0.0,
   "peak_mb": 1.635894775390625,
-  "rss_mb": 125.70703125
+  "rss_mb": 127.37890625
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -3186,10 +3522,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 0.0016678999963914976,
+  "wall_s": 0.0017483999999967637,
   "cpu_s": 0.0,
   "peak_mb": 3.0216217041015625,
-  "rss_mb": 125.70703125
+  "rss_mb": 127.37890625
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -3198,10 +3534,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 0.0005178999999770895,
+  "wall_s": 0.0005780999999842606,
   "cpu_s": 0.0,
   "peak_mb": 1.3403263092041016,
-  "rss_mb": 125.44921875
+  "rss_mb": 127.2578125
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -3210,10 +3546,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 0.0012398999970173463,
+  "wall_s": 0.0014295999999376363,
   "cpu_s": 0.0,
   "peak_mb": 2.4649600982666016,
-  "rss_mb": 125.44921875
+  "rss_mb": 127.2578125
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -3222,10 +3558,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 0.0002649999951245263,
+  "wall_s": 0.00026530000013735844,
   "cpu_s": 0.0,
   "peak_mb": 1.077871322631836,
-  "rss_mb": 126.109375
+  "rss_mb": 127.91796875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -3234,10 +3570,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 0.0006567999953404069,
+  "wall_s": 0.000656899999739835,
   "cpu_s": 0.0,
   "peak_mb": 1.970663070678711,
-  "rss_mb": 127.00390625
+  "rss_mb": 128.8125
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -3246,10 +3582,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 0.00023130000045057386,
+  "wall_s": 0.0002783999998428044,
   "cpu_s": 0.0,
   "peak_mb": 1.06683349609375,
-  "rss_mb": 126.08984375
+  "rss_mb": 127.8984375
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -3258,10 +3594,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 0.0006492000102298334,
+  "wall_s": 0.0006395999998858315,
   "cpu_s": 0.0,
   "peak_mb": 1.9498748779296875,
-  "rss_mb": 126.97265625
+  "rss_mb": 128.78125
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -3270,10 +3606,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 0.00022980000358074903,
+  "wall_s": 0.00024289999964821618,
   "cpu_s": 0.0,
   "peak_mb": 1.0705127716064453,
-  "rss_mb": 126.10546875
+  "rss_mb": 127.9140625
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -3282,10 +3618,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 0.0010245000012218952,
+  "wall_s": 0.0010344000002078246,
   "cpu_s": 0.0,
   "peak_mb": 1.9568042755126953,
-  "rss_mb": 125.20703125
+  "rss_mb": 127.015625
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -3294,10 +3630,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 0.00017929999739862978,
+  "wall_s": 0.00019830000019283034,
   "cpu_s": 0.0,
   "peak_mb": 0.7590007781982422,
-  "rss_mb": 125.234375
+  "rss_mb": 127.015625
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -3306,10 +3642,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 0.0004385999927762896,
+  "wall_s": 0.0006322999997792067,
   "cpu_s": 0.0,
   "peak_mb": 1.3701152801513672,
-  "rss_mb": 125.57421875
+  "rss_mb": 127.35546875
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -3318,10 +3654,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 0.00017109999316744506,
+  "wall_s": 0.00019529999917722307,
   "cpu_s": 0.0,
   "peak_mb": 0.7884349822998047,
-  "rss_mb": 124.98828125
+  "rss_mb": 126.76953125
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -3330,10 +3666,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 0.00043929999810643494,
+  "wall_s": 0.000489699999889126,
   "cpu_s": 0.0,
   "peak_mb": 1.4255504608154297,
-  "rss_mb": 125.625
+  "rss_mb": 127.40625
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 10,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 0.0005367000003388966,
+  "cpu_s": 0.0,
+  "peak_mb": 1.2802314758300781,
+  "rss_mb": 127.2109375
+ },
+ {
+  "dataset": "contraceptive-method-1425",
+  "m": 1425,
+  "fold": 10,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.0012802000001101987,
+  "cpu_s": 0.0,
+  "peak_mb": 2.3517799377441406,
+  "rss_mb": 127.2109375
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -3342,10 +3702,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 0.0007578000077046454,
+  "wall_s": 0.000842499999635038,
   "cpu_s": 0.0,
   "peak_mb": 1.6395740509033203,
-  "rss_mb": 120.08203125
+  "rss_mb": 127.52734375
  },
  {
   "dataset": "contraceptive-method-1425",
@@ -3354,9 +3714,9 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.0015159999893512577,
+  "wall_s": 0.0016833999998198124,
   "cpu_s": 0.0,
   "peak_mb": 3.0285511016845703,
-  "rss_mb": 120.08203125
+  "rss_mb": 127.52734375
  }
 ]

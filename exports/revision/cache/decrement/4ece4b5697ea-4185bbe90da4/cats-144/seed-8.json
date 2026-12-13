@@ -1,0 +1,106 @@
+{
+ "dataset": "cats-144",
+ "seed": 8,
+ "stage": "decrement",
+ "m": 144,
+ "rows": [
+  {
+   "dataset": "cats-144",
+   "seed": 8,
+   "stage": "decrement",
+   "method": "R",
+   "variant": "1111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 1.7104166666666665,
+   "rmse": 2.1992265054382694,
+   "r2": 0.17832821882828243,
+   "train_size": 2.0,
+   "share_kept": 0.01543231961836613,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "cats-144",
+   "seed": 8,
+   "stage": "decrement",
+   "method": "D",
+   "variant": "1111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 1.3379855599647261,
+   "rmse": 1.7080210851521358,
+   "r2": 0.5043844712075083,
+   "train_size": 127.6,
+   "share_kept": 0.9845676803816339,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "cats-144",
+   "seed": 8,
+   "stage": "decrement",
+   "method": "R",
+   "variant": "2111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 1.7666666666666666,
+   "rmse": 2.254378455854789,
+   "r2": 0.13659988752895325,
+   "train_size": 2.0,
+   "share_kept": 0.01543231961836613,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "cats-144",
+   "seed": 8,
+   "stage": "decrement",
+   "method": "D",
+   "variant": "2111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 1.3518620480599646,
+   "rmse": 1.7138109165199653,
+   "r2": 0.5010187119538407,
+   "train_size": 127.6,
+   "share_kept": 0.9845676803816339,
+   "fallbacks": 0
+  }
+ ],
+ "random": [],
+ "events": [],
+ "seconds": {
+  "step0": 0.021923,
+  "eps-cis": 0.122066,
+  "baselines": 1.1e-05,
+  "predict": 0.00273,
+  "random": 7e-06,
+  "total": 0.146736
+ },
+ "arrays": {
+  "predictions": {
+   "D|1111|10|1|average": "p0",
+   "D|2111|10|1|average": "p1",
+   "R|1111|10|1|average": "p2",
+   "R|2111|10|1|average": "p3"
+  },
+  "baselines": {},
+  "folds": [
+   "f0",
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8",
+   "f9"
+  ]
+ },
+ "peak_memory_mb": 48.890625,
+ "worker_seconds": 0.162,
+ "code": "4185bbe90da42b49f618d372892f189a46e672b2f7cd3456a27b03a5eab3b202"
+}

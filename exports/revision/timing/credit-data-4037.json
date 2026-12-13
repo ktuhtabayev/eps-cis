@@ -6,10 +6,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 2.775132399983704,
-  "cpu_s": 2.671875,
+  "wall_s": 1.7359112000003734,
+  "cpu_s": 1.6875,
   "peak_mb": 606.3841562271118,
-  "rss_mb": 364.55859375
+  "rss_mb": 364.8203125
  },
  {
   "dataset": "credit-data-4037",
@@ -18,10 +18,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.33132180001121014,
-  "cpu_s": 0.328125,
+  "wall_s": 0.1631889999998748,
+  "cpu_s": 0.15625,
   "peak_mb": 201.45227813720703,
-  "rss_mb": 506.94140625
+  "rss_mb": 507.41796875
  },
  {
   "dataset": "credit-data-4037",
@@ -30,10 +30,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.5819254999805707,
-  "cpu_s": 0.5625,
+  "wall_s": 0.2332298000001174,
+  "cpu_s": 0.234375,
   "peak_mb": 116.23662948608398,
-  "rss_mb": 510.8359375
+  "rss_mb": 510.95703125
  },
  {
   "dataset": "credit-data-4037",
@@ -42,10 +42,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 1.4213389999931678,
-  "cpu_s": 1.390625,
+  "wall_s": 0.7685467000001154,
+  "cpu_s": 0.75,
   "peak_mb": 0.14684486389160156,
-  "rss_mb": 511.078125
+  "rss_mb": 511.05078125
  },
  {
   "dataset": "credit-data-4037",
@@ -54,10 +54,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 1.590162300009979,
-  "cpu_s": 1.59375,
+  "wall_s": 1.5209926999996242,
+  "cpu_s": 1.515625,
   "peak_mb": 0.17315196990966797,
-  "rss_mb": 511.8203125
+  "rss_mb": 511.3828125
  },
  {
   "dataset": "credit-data-4037",
@@ -66,10 +66,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.6849716999859083,
-  "cpu_s": 0.6875,
+  "wall_s": 0.7213102000005165,
+  "cpu_s": 0.703125,
   "peak_mb": 0.17953777313232422,
-  "rss_mb": 511.828125
+  "rss_mb": 511.38671875
  },
  {
   "dataset": "credit-data-4037",
@@ -78,10 +78,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.9800704999943264,
-  "cpu_s": 0.96875,
+  "wall_s": 1.0480814000002283,
+  "cpu_s": 1.046875,
   "peak_mb": 55.05317783355713,
-  "rss_mb": 520.078125
+  "rss_mb": 520.3984375
  },
  {
   "dataset": "credit-data-4037",
@@ -90,10 +90,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 2.4497151999967173,
-  "cpu_s": 2.4375,
+  "wall_s": 2.6004054000004544,
+  "cpu_s": 2.5625,
   "peak_mb": 54.86330509185791,
-  "rss_mb": 521.265625
+  "rss_mb": 521.70703125
  },
  {
   "dataset": "credit-data-4037",
@@ -102,10 +102,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 2.2399415000109,
-  "cpu_s": 2.234375,
+  "wall_s": 2.376479300000028,
+  "cpu_s": 2.34375,
   "peak_mb": 55.16330051422119,
-  "rss_mb": 521.5234375
+  "rss_mb": 513.72265625
  },
  {
   "dataset": "credit-data-4037",
@@ -114,10 +114,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 2.9987220999901183,
-  "cpu_s": 2.96875,
+  "wall_s": 3.1421080000000075,
+  "cpu_s": 3.09375,
   "peak_mb": 54.648560523986816,
-  "rss_mb": 521.953125
+  "rss_mb": 522.33984375
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 1,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.9847088000005897,
+  "cpu_s": 0.953125,
+  "peak_mb": 75.92402648925781,
+  "rss_mb": 522.56640625
  },
  {
   "dataset": "credit-data-4037",
@@ -126,10 +138,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 0.00371590000577271,
+  "wall_s": 0.003948100000343402,
   "cpu_s": 0.0,
   "peak_mb": 8.95257568359375,
-  "rss_mb": 530.9296875
+  "rss_mb": 531.24609375
  },
  {
   "dataset": "credit-data-4037",
@@ -138,10 +150,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 0.00945859999046661,
+  "wall_s": 0.009696699999949487,
   "cpu_s": 0.015625,
   "peak_mb": 16.827880859375,
-  "rss_mb": 530.96875
+  "rss_mb": 531.28515625
  },
  {
   "dataset": "credit-data-4037",
@@ -150,10 +162,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 0.005962700000964105,
+  "wall_s": 0.005467599999974482,
   "cpu_s": 0.0,
   "peak_mb": 12.650177001953125,
-  "rss_mb": 534.25
+  "rss_mb": 534.56640625
  },
  {
   "dataset": "credit-data-4037",
@@ -162,10 +174,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 0.018849499989300966,
+  "wall_s": 0.01976139999987936,
   "cpu_s": 0.015625,
   "peak_mb": 23.805023193359375,
-  "rss_mb": 534.25
+  "rss_mb": 534.56640625
  },
  {
   "dataset": "credit-data-4037",
@@ -174,10 +186,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 0.004939100006595254,
+  "wall_s": 0.004734900000585185,
   "cpu_s": 0.0,
   "peak_mb": 10.31832504272461,
-  "rss_mb": 532.1796875
+  "rss_mb": 532.49609375
  },
  {
   "dataset": "credit-data-4037",
@@ -186,10 +198,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 0.012582399998791516,
+  "wall_s": 0.014026400000147987,
   "cpu_s": 0.015625,
   "peak_mb": 19.404964447021484,
-  "rss_mb": 532.1796875
+  "rss_mb": 532.49609375
  },
  {
   "dataset": "credit-data-4037",
@@ -198,10 +210,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 0.0036914999946020544,
+  "wall_s": 0.004145799999605515,
   "cpu_s": 0.0,
   "peak_mb": 8.59463119506836,
-  "rss_mb": 531.4765625
+  "rss_mb": 531.78125
  },
  {
   "dataset": "credit-data-4037",
@@ -210,10 +222,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 0.008683200023369864,
-  "cpu_s": 0.0,
+  "wall_s": 0.010202500000559667,
+  "cpu_s": 0.015625,
   "peak_mb": 16.152462005615234,
-  "rss_mb": 531.4765625
+  "rss_mb": 531.78125
  },
  {
   "dataset": "credit-data-4037",
@@ -222,10 +234,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 0.0036001999978907406,
+  "wall_s": 0.004052299999784736,
   "cpu_s": 0.0,
   "peak_mb": 8.973426818847656,
-  "rss_mb": 531.8125
+  "rss_mb": 532.1171875
  },
  {
   "dataset": "credit-data-4037",
@@ -234,10 +246,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 0.009171399986371398,
+  "wall_s": 0.01016650000019581,
   "cpu_s": 0.015625,
   "peak_mb": 16.867225646972656,
-  "rss_mb": 531.8125
+  "rss_mb": 532.1171875
  },
  {
   "dataset": "credit-data-4037",
@@ -246,10 +258,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 0.003826100000878796,
+  "wall_s": 0.0036545000002661254,
   "cpu_s": 0.0,
   "peak_mb": 8.945625305175781,
-  "rss_mb": 531.7890625
+  "rss_mb": 532.09375
  },
  {
   "dataset": "credit-data-4037",
@@ -258,10 +270,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 0.009592799993697554,
+  "wall_s": 0.010018599999966682,
   "cpu_s": 0.015625,
   "peak_mb": 16.81476593017578,
-  "rss_mb": 531.7890625
+  "rss_mb": 532.09765625
  },
  {
   "dataset": "credit-data-4037",
@@ -270,10 +282,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 0.002680400008102879,
+  "wall_s": 0.0026129999996555853,
   "cpu_s": 0.0,
   "peak_mb": 5.665046691894531,
-  "rss_mb": 529.4375
+  "rss_mb": 529.703125
  },
  {
   "dataset": "credit-data-4037",
@@ -282,10 +294,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 0.0062763000023551285,
+  "wall_s": 0.006016700000145647,
   "cpu_s": 0.0,
   "peak_mb": 10.624519348144531,
-  "rss_mb": 529.4375
+  "rss_mb": 529.703125
  },
  {
   "dataset": "credit-data-4037",
@@ -294,10 +306,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 0.0022825000050943345,
+  "wall_s": 0.0022153999998408835,
   "cpu_s": 0.0,
   "peak_mb": 5.668521881103516,
-  "rss_mb": 529.44140625
+  "rss_mb": 529.70703125
  },
  {
   "dataset": "credit-data-4037",
@@ -306,10 +318,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 0.005997200001729652,
+  "wall_s": 0.006238199999643257,
   "cpu_s": 0.0,
   "peak_mb": 10.63107681274414,
-  "rss_mb": 529.44140625
+  "rss_mb": 529.70703125
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 1,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 0.003930799999579904,
+  "cpu_s": 0.0,
+  "peak_mb": 8.747539520263672,
+  "rss_mb": 533.20703125
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 1,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.009482699999352917,
+  "cpu_s": 0.015625,
+  "peak_mb": 16.440990447998047,
+  "rss_mb": 533.20703125
  },
  {
   "dataset": "credit-data-4037",
@@ -318,10 +354,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 0.006030899996403605,
+  "wall_s": 0.005553699999836681,
   "cpu_s": 0.0,
   "peak_mb": 12.695354461669922,
-  "rss_mb": 535.671875
+  "rss_mb": 536.70703125
  },
  {
   "dataset": "credit-data-4037",
@@ -330,10 +366,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.018382600013865158,
+  "wall_s": 0.019393900000068243,
   "cpu_s": 0.015625,
   "peak_mb": 23.890270233154297,
-  "rss_mb": 535.671875
+  "rss_mb": 536.70703125
  },
  {
   "dataset": "credit-data-4037",
@@ -342,10 +378,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 1.7131249000085518,
-  "cpu_s": 1.71875,
-  "peak_mb": 606.3839349746704,
-  "rss_mb": 638.546875
+  "wall_s": 1.8063837999998213,
+  "cpu_s": 1.75,
+  "peak_mb": 606.3834772109985,
+  "rss_mb": 639.171875
  },
  {
   "dataset": "credit-data-4037",
@@ -354,10 +390,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.15452459998778068,
+  "wall_s": 0.17006939999919268,
   "cpu_s": 0.15625,
   "peak_mb": 201.45227813720703,
-  "rss_mb": 531.18359375
+  "rss_mb": 631.64453125
  },
  {
   "dataset": "credit-data-4037",
@@ -366,10 +402,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.21078950000810437,
-  "cpu_s": 0.203125,
+  "wall_s": 0.23529669999970793,
+  "cpu_s": 0.234375,
   "peak_mb": 115.84229755401611,
-  "rss_mb": 535.30859375
+  "rss_mb": 636.0078125
  },
  {
   "dataset": "credit-data-4037",
@@ -378,10 +414,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.7244683000026271,
-  "cpu_s": 0.734375,
+  "wall_s": 0.7967316000003848,
+  "cpu_s": 0.765625,
   "peak_mb": 0.14682960510253906,
-  "rss_mb": 535.32421875
+  "rss_mb": 535.3203125
  },
  {
   "dataset": "credit-data-4037",
@@ -390,10 +426,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 1.4353422000131104,
-  "cpu_s": 1.40625,
+  "wall_s": 1.5732280000001992,
+  "cpu_s": 1.546875,
   "peak_mb": 0.17312908172607422,
-  "rss_mb": 535.37109375
+  "rss_mb": 535.5625
  },
  {
   "dataset": "credit-data-4037",
@@ -402,10 +438,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.6752329999872018,
-  "cpu_s": 0.671875,
+  "wall_s": 0.7352299000003768,
+  "cpu_s": 0.71875,
   "peak_mb": 0.17862224578857422,
-  "rss_mb": 535.37109375
+  "rss_mb": 535.5625
  },
  {
   "dataset": "credit-data-4037",
@@ -414,10 +450,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.9890200000081677,
-  "cpu_s": 0.984375,
+  "wall_s": 1.075867699999435,
+  "cpu_s": 1.046875,
   "peak_mb": 55.052422523498535,
-  "rss_mb": 535.26953125
+  "rss_mb": 534.53515625
  },
  {
   "dataset": "credit-data-4037",
@@ -426,10 +462,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 2.4538290000054985,
-  "cpu_s": 2.421875,
+  "wall_s": 2.629499300000134,
+  "cpu_s": 2.578125,
   "peak_mb": 54.846177101135254,
-  "rss_mb": 535.1953125
+  "rss_mb": 530.0
  },
  {
   "dataset": "credit-data-4037",
@@ -438,10 +474,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 2.263868599984562,
-  "cpu_s": 2.265625,
+  "wall_s": 2.391617899999801,
+  "cpu_s": 2.359375,
   "peak_mb": 55.15339756011963,
-  "rss_mb": 536.2890625
+  "rss_mb": 531.015625
  },
  {
   "dataset": "credit-data-4037",
@@ -450,10 +486,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 3.0095763000135776,
-  "cpu_s": 2.984375,
+  "wall_s": 3.145420099999683,
+  "cpu_s": 3.046875,
   "peak_mb": 54.61756992340088,
-  "rss_mb": 534.54296875
+  "rss_mb": 536.12890625
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 2,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.9785769999998593,
+  "cpu_s": 0.96875,
+  "peak_mb": 75.92422485351562,
+  "rss_mb": 536.70703125
  },
  {
   "dataset": "credit-data-4037",
@@ -462,10 +510,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 0.004655099997762591,
+  "wall_s": 0.0039264999995793914,
   "cpu_s": 0.0,
   "peak_mb": 8.966476440429688,
-  "rss_mb": 532.33203125
+  "rss_mb": 534.40625
  },
  {
   "dataset": "credit-data-4037",
@@ -474,10 +522,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 0.009535999997751787,
+  "wall_s": 0.010341600000174367,
   "cpu_s": 0.015625,
   "peak_mb": 16.854110717773438,
-  "rss_mb": 532.34765625
+  "rss_mb": 534.42578125
  },
  {
   "dataset": "credit-data-4037",
@@ -486,10 +534,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 0.005488199996761978,
-  "cpu_s": 0.015625,
+  "wall_s": 0.005913000000873581,
+  "cpu_s": 0.0,
   "peak_mb": 12.64670181274414,
-  "rss_mb": 535.6328125
+  "rss_mb": 537.6875
  },
  {
   "dataset": "credit-data-4037",
@@ -498,10 +546,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 0.018932999984826893,
+  "wall_s": 0.01941880000049423,
   "cpu_s": 0.015625,
   "peak_mb": 23.798465728759766,
-  "rss_mb": 535.65625
+  "rss_mb": 537.6875
  },
  {
   "dataset": "credit-data-4037",
@@ -510,10 +558,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 0.004472500004339963,
+  "wall_s": 0.004753299999720184,
   "cpu_s": 0.0,
   "peak_mb": 10.307899475097656,
-  "rss_mb": 533.59765625
+  "rss_mb": 535.64453125
  },
  {
   "dataset": "credit-data-4037",
@@ -522,10 +570,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 0.012355799990473315,
+  "wall_s": 0.013896000000386266,
   "cpu_s": 0.015625,
   "peak_mb": 19.385292053222656,
-  "rss_mb": 533.61328125
+  "rss_mb": 535.66015625
  },
  {
   "dataset": "credit-data-4037",
@@ -534,10 +582,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 0.003420900000492111,
+  "wall_s": 0.003959499999837135,
   "cpu_s": 0.0,
   "peak_mb": 8.601581573486328,
-  "rss_mb": 532.1171875
+  "rss_mb": 535.09375
  },
  {
   "dataset": "credit-data-4037",
@@ -546,10 +594,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 0.00918889997410588,
-  "cpu_s": 0.015625,
+  "wall_s": 0.009163599999737926,
+  "cpu_s": 0.0,
   "peak_mb": 16.165576934814453,
-  "rss_mb": 532.1171875
+  "rss_mb": 535.09375
  },
  {
   "dataset": "credit-data-4037",
@@ -558,10 +606,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 0.003996200015535578,
+  "wall_s": 0.003627500000220607,
   "cpu_s": 0.0,
   "peak_mb": 8.92824935913086,
-  "rss_mb": 532.40625
+  "rss_mb": 535.3828125
  },
  {
   "dataset": "credit-data-4037",
@@ -570,10 +618,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 0.009000500023830682,
+  "wall_s": 0.010429300000396324,
   "cpu_s": 0.015625,
   "peak_mb": 16.781978607177734,
-  "rss_mb": 532.40625
+  "rss_mb": 535.3828125
  },
  {
   "dataset": "credit-data-4037",
@@ -582,10 +630,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 0.003925400000298396,
+  "wall_s": 0.004115799998544389,
   "cpu_s": 0.0,
   "peak_mb": 9.070732116699219,
-  "rss_mb": 532.53125
+  "rss_mb": 535.5078125
  },
  {
   "dataset": "credit-data-4037",
@@ -594,10 +642,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 0.009594399976776913,
+  "wall_s": 0.010543000000325264,
   "cpu_s": 0.015625,
   "peak_mb": 17.05083465576172,
-  "rss_mb": 532.53125
+  "rss_mb": 535.5078125
  },
  {
   "dataset": "credit-data-4037",
@@ -606,10 +654,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 0.0021943000028841197,
+  "wall_s": 0.002526700000089477,
   "cpu_s": 0.0,
   "peak_mb": 5.668521881103516,
-  "rss_mb": 530.13671875
+  "rss_mb": 533.0625
  },
  {
   "dataset": "credit-data-4037",
@@ -618,10 +666,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 0.005569600005401298,
+  "wall_s": 0.005636300000332994,
   "cpu_s": 0.0,
   "peak_mb": 10.63107681274414,
-  "rss_mb": 530.13671875
+  "rss_mb": 533.0625
  },
  {
   "dataset": "credit-data-4037",
@@ -630,10 +678,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 0.002247799973702058,
+  "wall_s": 0.0022588000010728138,
   "cpu_s": 0.0,
   "peak_mb": 5.678947448730469,
-  "rss_mb": 530.15625
+  "rss_mb": 533.07421875
  },
  {
   "dataset": "credit-data-4037",
@@ -642,10 +690,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 0.0059779000002890825,
-  "cpu_s": 0.015625,
+  "wall_s": 0.006294000000707456,
+  "cpu_s": 0.0,
   "peak_mb": 10.650749206542969,
-  "rss_mb": 530.16796875
+  "rss_mb": 533.07421875
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 2,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 0.0038877999995747814,
+  "cpu_s": 0.0,
+  "peak_mb": 8.497325897216797,
+  "rss_mb": 536.37109375
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 2,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.009283899998990819,
+  "cpu_s": 0.015625,
+  "peak_mb": 15.968852996826172,
+  "rss_mb": 536.37109375
  },
  {
   "dataset": "credit-data-4037",
@@ -654,10 +726,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 0.005725900002289563,
+  "wall_s": 0.005956599999990431,
   "cpu_s": 0.0,
   "peak_mb": 12.695354461669922,
-  "rss_mb": 536.390625
+  "rss_mb": 540.09375
  },
  {
   "dataset": "credit-data-4037",
@@ -666,10 +738,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.018521199992392212,
+  "wall_s": 0.019531500000084634,
   "cpu_s": 0.015625,
   "peak_mb": 23.890270233154297,
-  "rss_mb": 536.390625
+  "rss_mb": 540.09375
  },
  {
   "dataset": "credit-data-4037",
@@ -678,10 +750,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 1.7373042999824975,
+  "wall_s": 1.7478649000004225,
   "cpu_s": 1.703125,
-  "peak_mb": 606.3837289810181,
-  "rss_mb": 639.75390625
+  "peak_mb": 606.3832712173462,
+  "rss_mb": 642.8515625
  },
  {
   "dataset": "credit-data-4037",
@@ -690,10 +762,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.1564018000208307,
+  "wall_s": 0.16190090000054624,
   "cpu_s": 0.15625,
   "peak_mb": 201.45227813720703,
-  "rss_mb": 523.07421875
+  "rss_mb": 622.71484375
  },
  {
   "dataset": "credit-data-4037",
@@ -702,10 +774,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.18213790000299923,
-  "cpu_s": 0.1875,
+  "wall_s": 0.19822540000131994,
+  "cpu_s": 0.203125,
   "peak_mb": 103.12042617797852,
-  "rss_mb": 523.30859375
+  "rss_mb": 683.3984375
  },
  {
   "dataset": "credit-data-4037",
@@ -714,10 +786,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.719802300009178,
-  "cpu_s": 0.71875,
+  "wall_s": 0.78257929999927,
+  "cpu_s": 0.78125,
   "peak_mb": 0.1468372344970703,
-  "rss_mb": 523.3203125
+  "rss_mb": 581.66015625
  },
  {
   "dataset": "credit-data-4037",
@@ -726,10 +798,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 1.4316246999951545,
-  "cpu_s": 1.4375,
+  "wall_s": 1.544556000000739,
+  "cpu_s": 1.5,
   "peak_mb": 0.17325878143310547,
-  "rss_mb": 523.640625
+  "rss_mb": 581.7890625
  },
  {
   "dataset": "credit-data-4037",
@@ -738,10 +810,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.6812919999938458,
-  "cpu_s": 0.6875,
+  "wall_s": 0.715932299999622,
+  "cpu_s": 0.71875,
   "peak_mb": 0.17955303192138672,
-  "rss_mb": 523.640625
+  "rss_mb": 581.7890625
  },
  {
   "dataset": "credit-data-4037",
@@ -750,10 +822,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.9803020999825094,
-  "cpu_s": 0.96875,
+  "wall_s": 1.0616093000007822,
+  "cpu_s": 1.015625,
   "peak_mb": 55.05640506744385,
-  "rss_mb": 574.3046875
+  "rss_mb": 568.42578125
  },
  {
   "dataset": "credit-data-4037",
@@ -762,10 +834,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 2.448396899999352,
-  "cpu_s": 2.4375,
+  "wall_s": 2.652286299999105,
+  "cpu_s": 2.609375,
   "peak_mb": 54.879212379455566,
-  "rss_mb": 527.34375
+  "rss_mb": 570.63671875
  },
  {
   "dataset": "credit-data-4037",
@@ -774,10 +846,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 2.2249264999991283,
-  "cpu_s": 2.21875,
+  "wall_s": 2.470242399998824,
+  "cpu_s": 2.421875,
   "peak_mb": 55.142945289611816,
-  "rss_mb": 573.96484375
+  "rss_mb": 527.234375
  },
  {
   "dataset": "credit-data-4037",
@@ -786,10 +858,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 2.929144499998074,
-  "cpu_s": 2.921875,
+  "wall_s": 3.15365969999948,
+  "cpu_s": 3.09375,
   "peak_mb": 54.681138038635254,
-  "rss_mb": 573.4375
+  "rss_mb": 571.37890625
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 3,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.9910406999988481,
+  "cpu_s": 0.96875,
+  "peak_mb": 75.92446899414062,
+  "rss_mb": 571.7734375
  },
  {
   "dataset": "credit-data-4037",
@@ -798,10 +882,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 0.003340600000228733,
+  "wall_s": 0.004428599999300786,
   "cpu_s": 0.0,
   "peak_mb": 7.781436920166016,
-  "rss_mb": 569.16015625
+  "rss_mb": 567.53515625
  },
  {
   "dataset": "credit-data-4037",
@@ -810,10 +894,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 0.0076905000023543835,
+  "wall_s": 0.00865459999840823,
   "cpu_s": 0.015625,
   "peak_mb": 14.61801528930664,
-  "rss_mb": 569.16015625
+  "rss_mb": 567.53515625
  },
  {
   "dataset": "credit-data-4037",
@@ -822,10 +906,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 0.006447599997045472,
-  "cpu_s": 0.015625,
+  "wall_s": 0.006081800000174553,
+  "cpu_s": 0.0,
   "peak_mb": 12.65365219116211,
-  "rss_mb": 573.484375
+  "rss_mb": 571.859375
  },
  {
   "dataset": "credit-data-4037",
@@ -834,10 +918,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 0.018476099998224527,
+  "wall_s": 0.019359100000656326,
   "cpu_s": 0.015625,
   "peak_mb": 23.811580657958984,
-  "rss_mb": 573.484375
+  "rss_mb": 571.859375
  },
  {
   "dataset": "credit-data-4037",
@@ -846,10 +930,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 0.004656400007661432,
+  "wall_s": 0.004645600000003469,
   "cpu_s": 0.0,
   "peak_mb": 10.36697769165039,
-  "rss_mb": 571.49609375
+  "rss_mb": 569.84375
  },
  {
   "dataset": "credit-data-4037",
@@ -858,10 +942,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 0.013740099995629862,
+  "wall_s": 0.015434200000527198,
   "cpu_s": 0.015625,
   "peak_mb": 19.496768951416016,
-  "rss_mb": 571.515625
+  "rss_mb": 569.86328125
  },
  {
   "dataset": "credit-data-4037",
@@ -870,10 +954,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 0.0026353999855928123,
+  "wall_s": 0.002824299999701907,
   "cpu_s": 0.0,
   "peak_mb": 6.523418426513672,
-  "rss_mb": 568.34375
+  "rss_mb": 566.6796875
  },
  {
   "dataset": "credit-data-4037",
@@ -882,10 +966,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 0.006743000005371869,
+  "wall_s": 0.0069007000001874985,
   "cpu_s": 0.015625,
   "peak_mb": 12.244213104248047,
-  "rss_mb": 568.34375
+  "rss_mb": 566.6796875
  },
  {
   "dataset": "credit-data-4037",
@@ -894,10 +978,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 0.003993099991930649,
+  "wall_s": 0.003997499999968568,
   "cpu_s": 0.0,
   "peak_mb": 8.973426818847656,
-  "rss_mb": 570.7890625
+  "rss_mb": 569.83984375
  },
  {
   "dataset": "credit-data-4037",
@@ -906,10 +990,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 0.009411999984877184,
-  "cpu_s": 0.0,
+  "wall_s": 0.010413699999844539,
+  "cpu_s": 0.015625,
   "peak_mb": 16.867225646972656,
-  "rss_mb": 570.7890625
+  "rss_mb": 569.83984375
  },
  {
   "dataset": "credit-data-4037",
@@ -918,10 +1002,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 0.004435499984538183,
+  "wall_s": 0.0040646999987075105,
   "cpu_s": 0.0,
   "peak_mb": 8.95257568359375,
-  "rss_mb": 570.76953125
+  "rss_mb": 569.8203125
  },
  {
   "dataset": "credit-data-4037",
@@ -930,10 +1014,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 0.009103599993977696,
-  "cpu_s": 0.0,
+  "wall_s": 0.010395499999503954,
+  "cpu_s": 0.015625,
   "peak_mb": 16.827880859375,
-  "rss_mb": 570.76953125
+  "rss_mb": 569.8203125
  },
  {
   "dataset": "credit-data-4037",
@@ -942,10 +1026,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 0.00242840001010336,
+  "wall_s": 0.0026352000004408183,
   "cpu_s": 0.0,
   "peak_mb": 5.929161071777344,
-  "rss_mb": 568.125
+  "rss_mb": 567.17578125
  },
  {
   "dataset": "credit-data-4037",
@@ -954,10 +1038,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 0.005920900002820417,
+  "wall_s": 0.0064639000011084136,
   "cpu_s": 0.0,
   "peak_mb": 11.122886657714844,
-  "rss_mb": 568.125
+  "rss_mb": 567.17578125
  },
  {
   "dataset": "credit-data-4037",
@@ -966,10 +1050,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 0.00235870000324212,
+  "wall_s": 0.0027615999988483964,
   "cpu_s": 0.0,
   "peak_mb": 5.786678314208984,
-  "rss_mb": 568.0
+  "rss_mb": 567.1328125
  },
  {
   "dataset": "credit-data-4037",
@@ -978,10 +1062,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 0.005823500017868355,
-  "cpu_s": 0.0,
+  "wall_s": 0.006460399999923538,
+  "cpu_s": 0.015625,
   "peak_mb": 10.85403060913086,
-  "rss_mb": 568.0
+  "rss_mb": 567.1328125
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 3,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 0.004410300000017742,
+  "cpu_s": 0.0,
+  "peak_mb": 8.764915466308594,
+  "rss_mb": 570.0078125
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 3,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.010307900000043446,
+  "cpu_s": 0.015625,
+  "peak_mb": 16.473777770996094,
+  "rss_mb": 570.0078125
  },
  {
   "dataset": "credit-data-4037",
@@ -990,10 +1098,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 0.005710199999157339,
+  "wall_s": 0.005874700000276789,
   "cpu_s": 0.0,
   "peak_mb": 12.695354461669922,
-  "rss_mb": 574.125
+  "rss_mb": 573.4921875
  },
  {
   "dataset": "credit-data-4037",
@@ -1002,10 +1110,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.01903419999871403,
+  "wall_s": 0.019912899999326328,
   "cpu_s": 0.015625,
   "peak_mb": 23.890270233154297,
-  "rss_mb": 574.125
+  "rss_mb": 573.4921875
  },
  {
   "dataset": "credit-data-4037",
@@ -1014,10 +1122,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 1.73975700000301,
-  "cpu_s": 1.71875,
-  "peak_mb": 606.3836069107056,
-  "rss_mb": 675.8828125
+  "wall_s": 1.749071799999001,
+  "cpu_s": 1.6875,
+  "peak_mb": 606.3831491470337,
+  "rss_mb": 675.24609375
  },
  {
   "dataset": "credit-data-4037",
@@ -1026,490 +1134,538 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.1625144999998156,
-  "cpu_s": 0.15625,
-  "peak_mb": 201.45227813720703,
-  "rss_mb": 545.46484375
- },
- {
-  "dataset": "credit-data-4037",
-  "m": 4037,
-  "fold": 4,
-  "part": "selection",
-  "method": "ε-CIS Steps 2–7",
-  "k": "",
-  "wall_s": 0.2019846999901347,
-  "cpu_s": 0.203125,
-  "peak_mb": 115.7652235031128,
-  "rss_mb": 553.41796875
- },
- {
-  "dataset": "credit-data-4037",
-  "m": 4037,
-  "fold": 4,
-  "part": "selection",
-  "method": "RegENN",
-  "k": "",
-  "wall_s": 0.7236704000097234,
-  "cpu_s": 0.71875,
-  "peak_mb": 0.14684486389160156,
-  "rss_mb": 553.45703125
- },
- {
-  "dataset": "credit-data-4037",
-  "m": 4037,
-  "fold": 4,
-  "part": "selection",
-  "method": "RegCNN",
-  "k": "",
-  "wall_s": 1.4514980999811087,
-  "cpu_s": 1.453125,
-  "peak_mb": 0.17303752899169922,
-  "rss_mb": 554.21484375
- },
- {
-  "dataset": "credit-data-4037",
-  "m": 4037,
-  "fold": 4,
-  "part": "selection",
-  "method": "DiscENN",
-  "k": "",
-  "wall_s": 0.6863362999865785,
-  "cpu_s": 0.6875,
-  "peak_mb": 0.17863750457763672,
-  "rss_mb": 554.21484375
- },
- {
-  "dataset": "credit-data-4037",
-  "m": 4037,
-  "fold": 4,
-  "part": "selection",
-  "method": "DROP2-RE",
-  "k": "",
-  "wall_s": 0.9778745000076015,
-  "cpu_s": 0.96875,
-  "peak_mb": 55.058892250061035,
-  "rss_mb": 604.13671875
- },
- {
-  "dataset": "credit-data-4037",
-  "m": 4037,
-  "fold": 4,
-  "part": "selection",
-  "method": "DROP3-RE",
-  "k": "",
-  "wall_s": 2.469402999995509,
-  "cpu_s": 2.453125,
-  "peak_mb": 54.924073219299316,
-  "rss_mb": 558.84765625
- },
- {
-  "dataset": "credit-data-4037",
-  "m": 4037,
-  "fold": 4,
-  "part": "selection",
-  "method": "DROP2-RT",
-  "k": "",
-  "wall_s": 2.2174758999899495,
-  "cpu_s": 2.203125,
-  "peak_mb": 55.14236545562744,
-  "rss_mb": 601.61328125
- },
- {
-  "dataset": "credit-data-4037",
-  "m": 4037,
-  "fold": 4,
-  "part": "selection",
-  "method": "DROP3-RT",
-  "k": "",
-  "wall_s": 2.9325878999952693,
-  "cpu_s": 2.90625,
-  "peak_mb": 54.717087745666504,
-  "rss_mb": 602.75
- },
- {
-  "dataset": "credit-data-4037",
-  "m": 4037,
-  "fold": 4,
-  "part": "prediction",
-  "method": "D",
-  "k": 1,
-  "wall_s": 0.006759600015357137,
-  "cpu_s": 0.0,
-  "peak_mb": 8.994277954101562,
-  "rss_mb": 600.2578125
- },
- {
-  "dataset": "credit-data-4037",
-  "m": 4037,
-  "fold": 4,
-  "part": "prediction",
-  "method": "D",
-  "k": 9,
-  "wall_s": 0.01594479999039322,
-  "cpu_s": 0.015625,
-  "peak_mb": 16.906570434570312,
-  "rss_mb": 600.2578125
- },
- {
-  "dataset": "credit-data-4037",
-  "m": 4037,
-  "fold": 4,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 1,
-  "wall_s": 0.008719000004930422,
-  "cpu_s": 0.015625,
-  "peak_mb": 12.664077758789062,
-  "rss_mb": 603.51171875
- },
- {
-  "dataset": "credit-data-4037",
-  "m": 4037,
-  "fold": 4,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 9,
-  "wall_s": 0.029902899987064302,
-  "cpu_s": 0.03125,
-  "peak_mb": 23.831253051757812,
-  "rss_mb": 603.51171875
- },
- {
-  "dataset": "credit-data-4037",
-  "m": 4037,
-  "fold": 4,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 1,
-  "wall_s": 0.006552599981660023,
-  "cpu_s": 0.0,
-  "peak_mb": 10.266197204589844,
-  "rss_mb": 601.38671875
- },
- {
-  "dataset": "credit-data-4037",
-  "m": 4037,
-  "fold": 4,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 9,
-  "wall_s": 0.018822700018063188,
-  "cpu_s": 0.015625,
-  "peak_mb": 19.306602478027344,
-  "rss_mb": 601.38671875
- },
- {
-  "dataset": "credit-data-4037",
-  "m": 4037,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 1,
-  "wall_s": 0.006160699995234609,
-  "cpu_s": 0.0,
-  "peak_mb": 7.2149810791015625,
-  "rss_mb": 598.7421875
- },
- {
-  "dataset": "credit-data-4037",
-  "m": 4037,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 9,
-  "wall_s": 0.010704999993322417,
-  "cpu_s": 0.015625,
-  "peak_mb": 13.549148559570312,
-  "rss_mb": 598.7421875
- },
- {
-  "dataset": "credit-data-4037",
-  "m": 4037,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 1,
-  "wall_s": 0.005030800006352365,
-  "cpu_s": 0.0,
-  "peak_mb": 8.900447845458984,
-  "rss_mb": 600.51171875
- },
- {
-  "dataset": "credit-data-4037",
-  "m": 4037,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 9,
-  "wall_s": 0.012678999977651983,
-  "cpu_s": 0.015625,
-  "peak_mb": 16.72951889038086,
-  "rss_mb": 600.51171875
- },
- {
-  "dataset": "credit-data-4037",
-  "m": 4037,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 1,
-  "wall_s": 0.004771799984155223,
-  "cpu_s": 0.0,
-  "peak_mb": 9.084632873535156,
-  "rss_mb": 600.671875
- },
- {
-  "dataset": "credit-data-4037",
-  "m": 4037,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 9,
-  "wall_s": 0.011550299997907132,
-  "cpu_s": 0.015625,
-  "peak_mb": 17.077064514160156,
-  "rss_mb": 600.671875
- },
- {
-  "dataset": "credit-data-4037",
-  "m": 4037,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 1,
-  "wall_s": 0.0031559000199194998,
-  "cpu_s": 0.0,
-  "peak_mb": 6.005615234375,
-  "rss_mb": 598.11328125
- },
- {
-  "dataset": "credit-data-4037",
-  "m": 4037,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 9,
-  "wall_s": 0.0075690999801736325,
-  "cpu_s": 0.0,
-  "peak_mb": 11.26715087890625,
-  "rss_mb": 598.11328125
- },
- {
-  "dataset": "credit-data-4037",
-  "m": 4037,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 1,
-  "wall_s": 0.002954900002805516,
-  "cpu_s": 0.0,
-  "peak_mb": 5.890933990478516,
-  "rss_mb": 598.11328125
- },
- {
-  "dataset": "credit-data-4037",
-  "m": 4037,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 9,
-  "wall_s": 0.007455499988282099,
-  "cpu_s": 0.015625,
-  "peak_mb": 11.05075454711914,
-  "rss_mb": 598.12109375
- },
- {
-  "dataset": "credit-data-4037",
-  "m": 4037,
-  "fold": 4,
-  "part": "prediction",
-  "method": "T",
-  "k": 1,
-  "wall_s": 0.006616300001041964,
-  "cpu_s": 0.015625,
-  "peak_mb": 12.695354461669922,
-  "rss_mb": 604.15625
- },
- {
-  "dataset": "credit-data-4037",
-  "m": 4037,
-  "fold": 4,
-  "part": "prediction",
-  "method": "T",
-  "k": 9,
-  "wall_s": 0.023398699995595962,
-  "cpu_s": 0.03125,
-  "peak_mb": 23.890270233154297,
-  "rss_mb": 604.15625
- },
- {
-  "dataset": "credit-data-4037",
-  "m": 4037,
-  "fold": 5,
-  "part": "step0",
-  "method": "Step 0",
-  "k": "",
-  "wall_s": 2.0031564999953844,
-  "cpu_s": 1.984375,
-  "peak_mb": 606.3835000991821,
-  "rss_mb": 706.22265625
- },
- {
-  "dataset": "credit-data-4037",
-  "m": 4037,
-  "fold": 5,
-  "part": "selection",
-  "method": "ε-CIS Step 1",
-  "k": "",
-  "wall_s": 0.1638686000078451,
+  "wall_s": 0.17065290000027744,
   "cpu_s": 0.171875,
   "peak_mb": 201.45227813720703,
-  "rss_mb": 610.0703125
+  "rss_mb": 700.85546875
  },
  {
   "dataset": "credit-data-4037",
   "m": 4037,
-  "fold": 5,
+  "fold": 4,
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.22368930000811815,
-  "cpu_s": 0.234375,
-  "peak_mb": 115.95278835296631,
-  "rss_mb": 565.30078125
+  "wall_s": 0.21564299999954528,
+  "cpu_s": 0.21875,
+  "peak_mb": 115.7652235031128,
+  "rss_mb": 713.00390625
  },
  {
   "dataset": "credit-data-4037",
   "m": 4037,
-  "fold": 5,
+  "fold": 4,
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.7519720999989659,
+  "wall_s": 0.7645709000007628,
   "cpu_s": 0.75,
   "peak_mb": 0.14684486389160156,
-  "rss_mb": 565.30859375
+  "rss_mb": 612.3046875
  },
  {
   "dataset": "credit-data-4037",
   "m": 4037,
-  "fold": 5,
+  "fold": 4,
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 1.8230726999754552,
-  "cpu_s": 1.828125,
-  "peak_mb": 0.17319011688232422,
-  "rss_mb": 566.28515625
+  "wall_s": 1.5247530999986338,
+  "cpu_s": 1.5,
+  "peak_mb": 0.17303752899169922,
+  "rss_mb": 612.87890625
  },
  {
   "dataset": "credit-data-4037",
   "m": 4037,
-  "fold": 5,
+  "fold": 4,
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.8985854999918956,
-  "cpu_s": 0.890625,
+  "wall_s": 0.7244052999994892,
+  "cpu_s": 0.703125,
   "peak_mb": 0.17863750457763672,
-  "rss_mb": 566.30859375
+  "rss_mb": 612.87890625
  },
  {
   "dataset": "credit-data-4037",
   "m": 4037,
-  "fold": 5,
+  "fold": 4,
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 1.2511684999917634,
-  "cpu_s": 1.21875,
-  "peak_mb": 55.04549503326416,
-  "rss_mb": 607.35546875
+  "wall_s": 1.038826500000141,
+  "cpu_s": 1.0,
+  "peak_mb": 55.058892250061035,
+  "rss_mb": 591.21875
  },
  {
   "dataset": "credit-data-4037",
   "m": 4037,
-  "fold": 5,
+  "fold": 4,
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 2.9319527000188828,
-  "cpu_s": 2.9375,
-  "peak_mb": 54.9177942276001,
-  "rss_mb": 566.1796875
+  "wall_s": 2.583388000000923,
+  "cpu_s": 2.515625,
+  "peak_mb": 54.924073219299316,
+  "rss_mb": 589.22265625
  },
  {
   "dataset": "credit-data-4037",
   "m": 4037,
-  "fold": 5,
+  "fold": 4,
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 2.6053920999984257,
-  "cpu_s": 2.5625,
-  "peak_mb": 55.137131690979004,
-  "rss_mb": 605.38671875
+  "wall_s": 2.3602778000004037,
+  "cpu_s": 2.3125,
+  "peak_mb": 55.14236545562744,
+  "rss_mb": 549.55078125
  },
  {
   "dataset": "credit-data-4037",
   "m": 4037,
-  "fold": 5,
+  "fold": 4,
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 3.053801200003363,
-  "cpu_s": 3.046875,
-  "peak_mb": 54.74958896636963,
-  "rss_mb": 601.3828125
+  "wall_s": 3.1669314999999187,
+  "cpu_s": 3.125,
+  "peak_mb": 54.717087745666504,
+  "rss_mb": 592.12890625
  },
  {
   "dataset": "credit-data-4037",
   "m": 4037,
-  "fold": 5,
+  "fold": 4,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 1.000964599999861,
+  "cpu_s": 1.0,
+  "peak_mb": 75.92410278320312,
+  "rss_mb": 592.69921875
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 4,
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 0.004198300011921674,
+  "wall_s": 0.004134200000407873,
   "cpu_s": 0.0,
-  "peak_mb": 8.97690200805664,
-  "rss_mb": 599.14453125
+  "peak_mb": 8.994277954101562,
+  "rss_mb": 590.48046875
  },
  {
   "dataset": "credit-data-4037",
   "m": 4037,
-  "fold": 5,
+  "fold": 4,
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 0.009561999992001802,
+  "wall_s": 0.010549300001002848,
   "cpu_s": 0.015625,
-  "peak_mb": 16.873783111572266,
-  "rss_mb": 599.14453125
+  "peak_mb": 16.906570434570312,
+  "rss_mb": 590.5
  },
  {
   "dataset": "credit-data-4037",
   "m": 4037,
-  "fold": 5,
+  "fold": 4,
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 0.005691500002285466,
+  "wall_s": 0.0058131999994657235,
   "cpu_s": 0.0,
   "peak_mb": 12.664077758789062,
-  "rss_mb": 602.4140625
+  "rss_mb": 593.75390625
  },
  {
   "dataset": "credit-data-4037",
   "m": 4037,
-  "fold": 5,
+  "fold": 4,
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 0.01913319999584928,
+  "wall_s": 0.02024399999936577,
   "cpu_s": 0.015625,
   "peak_mb": 23.831253051757812,
-  "rss_mb": 602.4140625
+  "rss_mb": 593.75390625
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 4,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 1,
+  "wall_s": 0.00486070000079053,
+  "cpu_s": 0.0,
+  "peak_mb": 10.266197204589844,
+  "rss_mb": 591.62890625
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 4,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 9,
+  "wall_s": 0.013760800000454765,
+  "cpu_s": 0.015625,
+  "peak_mb": 19.306602478027344,
+  "rss_mb": 591.62890625
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 1,
+  "wall_s": 0.003535700001521036,
+  "cpu_s": 0.0,
+  "peak_mb": 7.2149810791015625,
+  "rss_mb": 588.9921875
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 9,
+  "wall_s": 0.008135000000038417,
+  "cpu_s": 0.0,
+  "peak_mb": 13.549148559570312,
+  "rss_mb": 589.00390625
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 1,
+  "wall_s": 0.004181399999652058,
+  "cpu_s": 0.0,
+  "peak_mb": 8.900447845458984,
+  "rss_mb": 590.75
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 9,
+  "wall_s": 0.009881699999823468,
+  "cpu_s": 0.015625,
+  "peak_mb": 16.72951889038086,
+  "rss_mb": 590.75
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 1,
+  "wall_s": 0.004251699998349068,
+  "cpu_s": 0.0,
+  "peak_mb": 9.084632873535156,
+  "rss_mb": 590.91015625
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 9,
+  "wall_s": 0.01067709999915678,
+  "cpu_s": 0.015625,
+  "peak_mb": 17.077064514160156,
+  "rss_mb": 590.91015625
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 1,
+  "wall_s": 0.0028003999996144557,
+  "cpu_s": 0.0,
+  "peak_mb": 6.005615234375,
+  "rss_mb": 588.3046875
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 9,
+  "wall_s": 0.006655299999692943,
+  "cpu_s": 0.0,
+  "peak_mb": 11.26715087890625,
+  "rss_mb": 588.3046875
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 1,
+  "wall_s": 0.0024912000008043833,
+  "cpu_s": 0.0,
+  "peak_mb": 5.890933990478516,
+  "rss_mb": 588.54296875
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 9,
+  "wall_s": 0.006639900000664056,
+  "cpu_s": 0.0,
+  "peak_mb": 11.05075454711914,
+  "rss_mb": 588.55078125
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 4,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 0.003933199999664794,
+  "cpu_s": 0.0,
+  "peak_mb": 8.737113952636719,
+  "rss_mb": 591.3046875
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 4,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.009285300000556163,
+  "cpu_s": 0.015625,
+  "peak_mb": 16.42131805419922,
+  "rss_mb": 591.3046875
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 4,
+  "part": "prediction",
+  "method": "T",
+  "k": 1,
+  "wall_s": 0.00698509999892849,
+  "cpu_s": 0.0,
+  "peak_mb": 12.695354461669922,
+  "rss_mb": 594.81640625
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 4,
+  "part": "prediction",
+  "method": "T",
+  "k": 9,
+  "wall_s": 0.020814100000279723,
+  "cpu_s": 0.015625,
+  "peak_mb": 23.890270233154297,
+  "rss_mb": 594.81640625
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 5,
+  "part": "step0",
+  "method": "Step 0",
+  "k": "",
+  "wall_s": 1.7446128000010503,
+  "cpu_s": 1.703125,
+  "peak_mb": 606.3830423355103,
+  "rss_mb": 696.58203125
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 5,
+  "part": "selection",
+  "method": "ε-CIS Step 1",
+  "k": "",
+  "wall_s": 0.17327690000092844,
+  "cpu_s": 0.171875,
+  "peak_mb": 201.45227813720703,
+  "rss_mb": 649.98046875
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 5,
+  "part": "selection",
+  "method": "ε-CIS Steps 2–7",
+  "k": "",
+  "wall_s": 0.21565319999899657,
+  "cpu_s": 0.203125,
+  "peak_mb": 115.95278835296631,
+  "rss_mb": 714.5078125
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 5,
+  "part": "selection",
+  "method": "RegENN",
+  "k": "",
+  "wall_s": 0.7754554000002827,
+  "cpu_s": 0.765625,
+  "peak_mb": 0.14684486389160156,
+  "rss_mb": 613.80859375
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 5,
+  "part": "selection",
+  "method": "RegCNN",
+  "k": "",
+  "wall_s": 1.5355640999987372,
+  "cpu_s": 1.5,
+  "peak_mb": 0.17319011688232422,
+  "rss_mb": 614.125
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 5,
+  "part": "selection",
+  "method": "DiscENN",
+  "k": "",
+  "wall_s": 0.730558100000053,
+  "cpu_s": 0.71875,
+  "peak_mb": 0.17863750457763672,
+  "rss_mb": 614.10546875
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 5,
+  "part": "selection",
+  "method": "DROP2-RE",
+  "k": "",
+  "wall_s": 1.0523893000008684,
+  "cpu_s": 1.0625,
+  "peak_mb": 55.04549503326416,
+  "rss_mb": 599.71875
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 5,
+  "part": "selection",
+  "method": "DROP3-RE",
+  "k": "",
+  "wall_s": 2.6573100999994494,
+  "cpu_s": 2.609375,
+  "peak_mb": 54.9177942276001,
+  "rss_mb": 601.3203125
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 5,
+  "part": "selection",
+  "method": "DROP2-RT",
+  "k": "",
+  "wall_s": 2.394320000001244,
+  "cpu_s": 2.359375,
+  "peak_mb": 55.137131690979004,
+  "rss_mb": 553.890625
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 5,
+  "part": "selection",
+  "method": "DROP3-RT",
+  "k": "",
+  "wall_s": 3.138902999999118,
+  "cpu_s": 3.09375,
+  "peak_mb": 54.74958896636963,
+  "rss_mb": 598.9140625
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 5,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.9760115000008227,
+  "cpu_s": 0.953125,
+  "peak_mb": 75.9241943359375,
+  "rss_mb": 599.390625
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 5,
+  "part": "prediction",
+  "method": "D",
+  "k": 1,
+  "wall_s": 0.00413490000028105,
+  "cpu_s": 0.0,
+  "peak_mb": 8.97690200805664,
+  "rss_mb": 597.08203125
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 5,
+  "part": "prediction",
+  "method": "D",
+  "k": 9,
+  "wall_s": 0.01040119999925082,
+  "cpu_s": 0.015625,
+  "peak_mb": 16.873783111572266,
+  "rss_mb": 597.09765625
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 5,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 1,
+  "wall_s": 0.005866100000275765,
+  "cpu_s": 0.0,
+  "peak_mb": 12.664077758789062,
+  "rss_mb": 600.3671875
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 5,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 9,
+  "wall_s": 0.01947400000062771,
+  "cpu_s": 0.015625,
+  "peak_mb": 23.831253051757812,
+  "rss_mb": 600.3671875
  },
  {
   "dataset": "credit-data-4037",
@@ -1518,10 +1674,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 0.004940999991958961,
+  "wall_s": 0.00518019999981334,
   "cpu_s": 0.0,
   "peak_mb": 10.335700988769531,
-  "rss_mb": 600.3828125
+  "rss_mb": 598.33984375
  },
  {
   "dataset": "credit-data-4037",
@@ -1530,10 +1686,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 0.0143093999940902,
+  "wall_s": 0.014093899999352288,
   "cpu_s": 0.015625,
   "peak_mb": 19.43775177001953,
-  "rss_mb": 600.40234375
+  "rss_mb": 598.359375
  },
  {
   "dataset": "credit-data-4037",
@@ -1542,10 +1698,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 0.0033284000237472355,
+  "wall_s": 0.003193900000042049,
   "cpu_s": 0.0,
   "peak_mb": 7.034271240234375,
-  "rss_mb": 597.5234375
+  "rss_mb": 595.48046875
  },
  {
   "dataset": "credit-data-4037",
@@ -1554,10 +1710,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 0.008201299991924316,
-  "cpu_s": 0.015625,
+  "wall_s": 0.007468400001016562,
+  "cpu_s": 0.0,
   "peak_mb": 13.208160400390625,
-  "rss_mb": 597.5234375
+  "rss_mb": 595.48046875
  },
  {
   "dataset": "credit-data-4037",
@@ -1566,10 +1722,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 0.004014300007838756,
+  "wall_s": 0.0041894000005413545,
   "cpu_s": 0.0,
   "peak_mb": 8.969951629638672,
-  "rss_mb": 599.23828125
+  "rss_mb": 597.1953125
  },
  {
   "dataset": "credit-data-4037",
@@ -1578,10 +1734,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 0.009511500014923513,
+  "wall_s": 0.010191899998972076,
   "cpu_s": 0.015625,
   "peak_mb": 16.860668182373047,
-  "rss_mb": 599.23828125
+  "rss_mb": 597.1953125
  },
  {
   "dataset": "credit-data-4037",
@@ -1590,10 +1746,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 0.004522000002907589,
+  "wall_s": 0.004414299999552895,
   "cpu_s": 0.0,
   "peak_mb": 9.091583251953125,
-  "rss_mb": 599.34765625
+  "rss_mb": 597.3046875
  },
  {
   "dataset": "credit-data-4037",
@@ -1602,10 +1758,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 0.010647000017343089,
+  "wall_s": 0.010522900000069058,
   "cpu_s": 0.015625,
   "peak_mb": 17.090179443359375,
-  "rss_mb": 599.34765625
+  "rss_mb": 597.3046875
  },
  {
   "dataset": "credit-data-4037",
@@ -1614,10 +1770,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 0.0025083999789785594,
+  "wall_s": 0.0024076999998214887,
   "cpu_s": 0.0,
   "peak_mb": 5.849231719970703,
-  "rss_mb": 596.8203125
+  "rss_mb": 594.46875
  },
  {
   "dataset": "credit-data-4037",
@@ -1626,10 +1782,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 0.006654800003161654,
-  "cpu_s": 0.0,
+  "wall_s": 0.00618659999963711,
+  "cpu_s": 0.015625,
   "peak_mb": 10.972064971923828,
-  "rss_mb": 596.83203125
+  "rss_mb": 594.4765625
  },
  {
   "dataset": "credit-data-4037",
@@ -1638,10 +1794,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 0.0025495000008959323,
+  "wall_s": 0.002910300001531141,
   "cpu_s": 0.0,
   "peak_mb": 5.800579071044922,
-  "rss_mb": 596.7890625
+  "rss_mb": 594.43359375
  },
  {
   "dataset": "credit-data-4037",
@@ -1650,10 +1806,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 0.006101700011640787,
-  "cpu_s": 0.015625,
+  "wall_s": 0.005979799998385715,
+  "cpu_s": 0.0,
   "peak_mb": 10.880260467529297,
-  "rss_mb": 596.7890625
+  "rss_mb": 594.43359375
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 5,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 0.003914500000973931,
+  "cpu_s": 0.0,
+  "peak_mb": 8.775341033935547,
+  "rss_mb": 597.0703125
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 5,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.009592500000508153,
+  "cpu_s": 0.015625,
+  "peak_mb": 16.493450164794922,
+  "rss_mb": 597.0703125
  },
  {
   "dataset": "credit-data-4037",
@@ -1662,10 +1842,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 0.006023900001309812,
-  "cpu_s": 0.015625,
+  "wall_s": 0.006189300000187359,
+  "cpu_s": 0.0,
   "peak_mb": 12.695354461669922,
-  "rss_mb": 602.90234375
+  "rss_mb": 600.546875
  },
  {
   "dataset": "credit-data-4037",
@@ -1674,10 +1854,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.020510099973762408,
+  "wall_s": 0.019260799999756273,
   "cpu_s": 0.015625,
   "peak_mb": 23.890270233154297,
-  "rss_mb": 602.90234375
+  "rss_mb": 600.546875
  },
  {
   "dataset": "credit-data-4037",
@@ -1686,10 +1866,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 1.7461109000141732,
-  "cpu_s": 1.75,
-  "peak_mb": 606.3835000991821,
-  "rss_mb": 705.2109375
+  "wall_s": 1.7649636000005557,
+  "cpu_s": 1.71875,
+  "peak_mb": 606.3830423355103,
+  "rss_mb": 702.4296875
  },
  {
   "dataset": "credit-data-4037",
@@ -1698,10 +1878,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.15658899999107234,
+  "wall_s": 0.16617840000071737,
   "cpu_s": 0.15625,
   "peak_mb": 201.45227813720703,
-  "rss_mb": 633.23046875
+  "rss_mb": 663.86328125
  },
  {
   "dataset": "credit-data-4037",
@@ -1710,10 +1890,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.19750629999907687,
-  "cpu_s": 0.203125,
+  "wall_s": 0.21605209999870567,
+  "cpu_s": 0.21875,
   "peak_mb": 115.64403820037842,
-  "rss_mb": 640.36328125
+  "rss_mb": 669.5625
  },
  {
   "dataset": "credit-data-4037",
@@ -1722,10 +1902,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.7482602999953087,
-  "cpu_s": 0.75,
+  "wall_s": 0.7655660000000353,
+  "cpu_s": 0.765625,
   "peak_mb": 0.14684486389160156,
-  "rss_mb": 640.36328125
+  "rss_mb": 568.84765625
  },
  {
   "dataset": "credit-data-4037",
@@ -1734,10 +1914,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 1.4907327000109944,
-  "cpu_s": 1.484375,
+  "wall_s": 1.5206634999995003,
+  "cpu_s": 1.5,
   "peak_mb": 0.17308330535888672,
-  "rss_mb": 640.94921875
+  "rss_mb": 569.828125
  },
  {
   "dataset": "credit-data-4037",
@@ -1746,10 +1926,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.8440052999940235,
-  "cpu_s": 0.828125,
+  "wall_s": 0.7254286000006687,
+  "cpu_s": 0.71875,
   "peak_mb": 0.17862224578857422,
-  "rss_mb": 640.94921875
+  "rss_mb": 569.828125
  },
  {
   "dataset": "credit-data-4037",
@@ -1758,10 +1938,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 1.22664999999688,
-  "cpu_s": 1.21875,
+  "wall_s": 1.018661099999008,
+  "cpu_s": 1.0,
   "peak_mb": 55.05269718170166,
-  "rss_mb": 570.48046875
+  "rss_mb": 612.875
  },
  {
   "dataset": "credit-data-4037",
@@ -1770,10 +1950,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 2.968207900004927,
-  "cpu_s": 2.953125,
+  "wall_s": 2.5944952000008925,
+  "cpu_s": 2.53125,
   "peak_mb": 54.961411476135254,
-  "rss_mb": 606.09375
+  "rss_mb": 613.6640625
  },
  {
   "dataset": "credit-data-4037",
@@ -1782,10 +1962,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 2.6110381000034977,
-  "cpu_s": 2.578125,
+  "wall_s": 2.3707475999999588,
+  "cpu_s": 2.328125,
   "peak_mb": 55.144227027893066,
-  "rss_mb": 604.07421875
+  "rss_mb": 613.74609375
  },
  {
   "dataset": "credit-data-4037",
@@ -1794,10 +1974,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 3.4314661000098567,
-  "cpu_s": 3.390625,
+  "wall_s": 3.1462910000009288,
+  "cpu_s": 3.109375,
   "peak_mb": 54.757752418518066,
-  "rss_mb": 603.58984375
+  "rss_mb": 605.4765625
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 6,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.9799676999991789,
+  "cpu_s": 0.96875,
+  "peak_mb": 75.92425537109375,
+  "rss_mb": 605.9375
  },
  {
   "dataset": "credit-data-4037",
@@ -1806,10 +1998,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 0.004903300025034696,
+  "wall_s": 0.004361699999208213,
   "cpu_s": 0.0,
   "peak_mb": 9.0081787109375,
-  "rss_mb": 601.3828125
+  "rss_mb": 602.66796875
  },
  {
   "dataset": "credit-data-4037",
@@ -1818,10 +2010,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 0.012088000017683953,
+  "wall_s": 0.010663600000043516,
   "cpu_s": 0.015625,
   "peak_mb": 16.93280029296875,
-  "rss_mb": 601.3984375
+  "rss_mb": 602.66796875
  },
  {
   "dataset": "credit-data-4037",
@@ -1830,10 +2022,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 0.006841900001745671,
-  "cpu_s": 0.015625,
+  "wall_s": 0.006320700000287616,
+  "cpu_s": 0.0,
   "peak_mb": 12.674503326416016,
-  "rss_mb": 604.6484375
+  "rss_mb": 605.91796875
  },
  {
   "dataset": "credit-data-4037",
@@ -1842,10 +2034,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 0.02404029999161139,
+  "wall_s": 0.020239499999661348,
   "cpu_s": 0.015625,
   "peak_mb": 23.85092544555664,
-  "rss_mb": 604.6484375
+  "rss_mb": 605.91796875
  },
  {
   "dataset": "credit-data-4037",
@@ -1854,10 +2046,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 0.005746800015913323,
+  "wall_s": 0.004535300000497955,
   "cpu_s": 0.0,
   "peak_mb": 10.28704833984375,
-  "rss_mb": 602.5625
+  "rss_mb": 603.83984375
  },
  {
   "dataset": "credit-data-4037",
@@ -1866,10 +2058,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 0.017572300013853237,
+  "wall_s": 0.014880700000503566,
   "cpu_s": 0.015625,
   "peak_mb": 19.345947265625,
-  "rss_mb": 602.58203125
+  "rss_mb": 603.859375
  },
  {
   "dataset": "credit-data-4037",
@@ -1878,10 +2070,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 0.004350500006694347,
+  "wall_s": 0.003951999999117106,
   "cpu_s": 0.0,
   "peak_mb": 8.584205627441406,
-  "rss_mb": 602.0546875
+  "rss_mb": 603.29296875
  },
  {
   "dataset": "credit-data-4037",
@@ -1890,10 +2082,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 0.01122919999761507,
+  "wall_s": 0.009388200000103097,
   "cpu_s": 0.015625,
   "peak_mb": 16.132789611816406,
-  "rss_mb": 602.06640625
+  "rss_mb": 603.29296875
  },
  {
   "dataset": "credit-data-4037",
@@ -1902,10 +2094,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 0.004813499981537461,
+  "wall_s": 0.004352899999503279,
   "cpu_s": 0.0,
   "peak_mb": 9.015129089355469,
-  "rss_mb": 602.44921875
+  "rss_mb": 603.67578125
  },
  {
   "dataset": "credit-data-4037",
@@ -1914,10 +2106,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 0.011634700000286102,
+  "wall_s": 0.009959499999240506,
   "cpu_s": 0.015625,
   "peak_mb": 16.94591522216797,
-  "rss_mb": 602.44921875
+  "rss_mb": 603.67578125
  },
  {
   "dataset": "credit-data-4037",
@@ -1926,10 +2118,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 0.0045295000018086284,
+  "wall_s": 0.004368199999589706,
   "cpu_s": 0.0,
   "peak_mb": 9.046405792236328,
-  "rss_mb": 603.46875
+  "rss_mb": 602.4765625
  },
  {
   "dataset": "credit-data-4037",
@@ -1938,10 +2130,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 0.012113200005842373,
+  "wall_s": 0.010479399999894667,
   "cpu_s": 0.015625,
   "peak_mb": 17.004932403564453,
-  "rss_mb": 603.46875
+  "rss_mb": 602.4765625
  },
  {
   "dataset": "credit-data-4037",
@@ -1950,10 +2142,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 0.002961999998660758,
+  "wall_s": 0.0030637999989266973,
   "cpu_s": 0.0,
   "peak_mb": 5.918735504150391,
-  "rss_mb": 600.74609375
+  "rss_mb": 599.8671875
  },
  {
   "dataset": "credit-data-4037",
@@ -1962,10 +2154,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 0.007389499980490655,
-  "cpu_s": 0.0,
+  "wall_s": 0.006471200000305544,
+  "cpu_s": 0.015625,
   "peak_mb": 11.103214263916016,
-  "rss_mb": 600.74609375
+  "rss_mb": 599.875
  },
  {
   "dataset": "credit-data-4037",
@@ -1974,10 +2166,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 0.0030470999772660434,
+  "wall_s": 0.0033441999985370785,
   "cpu_s": 0.0,
   "peak_mb": 5.887458801269531,
-  "rss_mb": 600.71484375
+  "rss_mb": 599.84375
  },
  {
   "dataset": "credit-data-4037",
@@ -1986,10 +2178,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 0.007313699985388666,
+  "wall_s": 0.0065063999991252786,
   "cpu_s": 0.0,
   "peak_mb": 11.044197082519531,
-  "rss_mb": 600.71484375
+  "rss_mb": 599.84375
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 6,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 0.003897599999618251,
+  "cpu_s": 0.0,
+  "peak_mb": 8.737113952636719,
+  "rss_mb": 602.38671875
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 6,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.00968269999975746,
+  "cpu_s": 0.015625,
+  "peak_mb": 16.42131805419922,
+  "rss_mb": 602.38671875
  },
  {
   "dataset": "credit-data-4037",
@@ -1998,10 +2214,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 0.0068740000133402646,
+  "wall_s": 0.0059755000002041925,
   "cpu_s": 0.0,
   "peak_mb": 12.695354461669922,
-  "rss_mb": 606.75390625
+  "rss_mb": 605.8984375
  },
  {
   "dataset": "credit-data-4037",
@@ -2010,10 +2226,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.023288500000489876,
-  "cpu_s": 0.03125,
+  "wall_s": 0.020356799999717623,
+  "cpu_s": 0.015625,
   "peak_mb": 23.890270233154297,
-  "rss_mb": 606.75390625
+  "rss_mb": 605.8984375
  },
  {
   "dataset": "credit-data-4037",
@@ -2022,10 +2238,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 2.067234100017231,
-  "cpu_s": 2.046875,
-  "peak_mb": 606.3835000991821,
-  "rss_mb": 709.1796875
+  "wall_s": 1.730781799999022,
+  "cpu_s": 1.6875,
+  "peak_mb": 606.3830423355103,
+  "rss_mb": 706.83984375
  },
  {
   "dataset": "credit-data-4037",
@@ -2034,10 +2250,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.18818240001564845,
-  "cpu_s": 0.1875,
+  "wall_s": 0.16040509999947972,
+  "cpu_s": 0.15625,
   "peak_mb": 201.45227813720703,
-  "rss_mb": 622.1875
+  "rss_mb": 673.7265625
  },
  {
   "dataset": "credit-data-4037",
@@ -2046,10 +2262,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.24890889998641796,
-  "cpu_s": 0.25,
+  "wall_s": 0.2070501999987755,
+  "cpu_s": 0.203125,
   "peak_mb": 115.26762008666992,
-  "rss_mb": 626.48828125
+  "rss_mb": 669.07421875
  },
  {
   "dataset": "credit-data-4037",
@@ -2058,10 +2274,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.8622926000098232,
-  "cpu_s": 0.859375,
+  "wall_s": 0.7616181000012148,
+  "cpu_s": 0.765625,
   "peak_mb": 0.1468372344970703,
-  "rss_mb": 626.48828125
+  "rss_mb": 568.390625
  },
  {
   "dataset": "credit-data-4037",
@@ -2070,10 +2286,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 1.7905743999872357,
-  "cpu_s": 1.796875,
+  "wall_s": 1.5190416000004916,
+  "cpu_s": 1.515625,
   "peak_mb": 0.17308330535888672,
-  "rss_mb": 626.8203125
+  "rss_mb": 568.875
  },
  {
   "dataset": "credit-data-4037",
@@ -2082,10 +2298,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.906453200004762,
-  "cpu_s": 0.90625,
+  "wall_s": 0.7184416000000056,
+  "cpu_s": 0.703125,
   "peak_mb": 0.17863750457763672,
-  "rss_mb": 626.8203125
+  "rss_mb": 568.88671875
  },
  {
   "dataset": "credit-data-4037",
@@ -2094,10 +2310,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 1.2442100000043865,
-  "cpu_s": 1.234375,
+  "wall_s": 1.0558235999997123,
+  "cpu_s": 1.03125,
   "peak_mb": 55.048516273498535,
-  "rss_mb": 626.4609375
+  "rss_mb": 608.359375
  },
  {
   "dataset": "credit-data-4037",
@@ -2106,10 +2322,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 3.1370172999741044,
-  "cpu_s": 3.140625,
+  "wall_s": 2.686869700000898,
+  "cpu_s": 2.65625,
   "peak_mb": 54.892868995666504,
-  "rss_mb": 606.66796875
+  "rss_mb": 608.984375
  },
  {
   "dataset": "credit-data-4037",
@@ -2118,10 +2334,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 2.854675300011877,
-  "cpu_s": 2.859375,
+  "wall_s": 2.4157276999994792,
+  "cpu_s": 2.390625,
   "peak_mb": 55.136902809143066,
-  "rss_mb": 606.92578125
+  "rss_mb": 611.7421875
  },
  {
   "dataset": "credit-data-4037",
@@ -2130,10 +2346,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 3.0693682999990415,
-  "cpu_s": 3.0625,
+  "wall_s": 3.181372299999566,
+  "cpu_s": 3.171875,
   "peak_mb": 54.72705936431885,
-  "rss_mb": 574.90625
+  "rss_mb": 608.625
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 7,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.9778339999993477,
+  "cpu_s": 0.96875,
+  "peak_mb": 75.92430114746094,
+  "rss_mb": 609.125
  },
  {
   "dataset": "credit-data-4037",
@@ -2142,10 +2370,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 0.0036748000129591674,
+  "wall_s": 0.004282100000637001,
   "cpu_s": 0.0,
   "peak_mb": 8.956050872802734,
-  "rss_mb": 572.67578125
+  "rss_mb": 606.84765625
  },
  {
   "dataset": "credit-data-4037",
@@ -2154,10 +2382,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 0.00931940000737086,
+  "wall_s": 0.01055620000079216,
   "cpu_s": 0.015625,
   "peak_mb": 16.83443832397461,
-  "rss_mb": 572.69140625
+  "rss_mb": 606.86328125
  },
  {
   "dataset": "credit-data-4037",
@@ -2166,10 +2394,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 0.005531900009373203,
+  "wall_s": 0.005911999998716055,
   "cpu_s": 0.0,
   "peak_mb": 12.657127380371094,
-  "rss_mb": 575.99609375
+  "rss_mb": 610.14453125
  },
  {
   "dataset": "credit-data-4037",
@@ -2178,10 +2406,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 0.01905360000091605,
+  "wall_s": 0.020099299999856157,
   "cpu_s": 0.015625,
   "peak_mb": 23.818138122558594,
-  "rss_mb": 576.0234375
+  "rss_mb": 610.14453125
  },
  {
   "dataset": "credit-data-4037",
@@ -2190,10 +2418,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 0.005080099974293262,
+  "wall_s": 0.005278899998302222,
   "cpu_s": 0.0,
   "peak_mb": 10.28704833984375,
-  "rss_mb": 573.93359375
+  "rss_mb": 608.08203125
  },
  {
   "dataset": "credit-data-4037",
@@ -2202,10 +2430,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 0.014847799990093336,
+  "wall_s": 0.015207200000077137,
   "cpu_s": 0.015625,
   "peak_mb": 19.345947265625,
-  "rss_mb": 573.953125
+  "rss_mb": 608.1015625
  },
  {
   "dataset": "credit-data-4037",
@@ -2214,10 +2442,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 0.0030240000050980598,
+  "wall_s": 0.0029649000007339055,
   "cpu_s": 0.0,
   "peak_mb": 7.041221618652344,
-  "rss_mb": 571.83984375
+  "rss_mb": 605.29296875
  },
  {
   "dataset": "credit-data-4037",
@@ -2226,10 +2454,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 0.007343600009335205,
-  "cpu_s": 0.0,
+  "wall_s": 0.015072500000314903,
+  "cpu_s": 0.015625,
   "peak_mb": 13.221275329589844,
-  "rss_mb": 571.83984375
+  "rss_mb": 605.3046875
  },
  {
   "dataset": "credit-data-4037",
@@ -2238,10 +2466,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 0.0042532999941613525,
+  "wall_s": 0.006485300000349525,
   "cpu_s": 0.0,
   "peak_mb": 9.053356170654297,
-  "rss_mb": 573.60546875
+  "rss_mb": 606.78515625
  },
  {
   "dataset": "credit-data-4037",
@@ -2250,10 +2478,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 0.009988200006773695,
+  "wall_s": 0.010929400001259637,
   "cpu_s": 0.015625,
   "peak_mb": 17.018047332763672,
-  "rss_mb": 573.6015625
+  "rss_mb": 606.78515625
  },
  {
   "dataset": "credit-data-4037",
@@ -2262,10 +2490,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 0.004297700012102723,
+  "wall_s": 0.004353099999207188,
   "cpu_s": 0.0,
   "peak_mb": 9.067256927490234,
-  "rss_mb": 573.61328125
+  "rss_mb": 606.796875
  },
  {
   "dataset": "credit-data-4037",
@@ -2274,10 +2502,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 0.010323199996491894,
+  "wall_s": 0.010662099999535712,
   "cpu_s": 0.015625,
   "peak_mb": 17.04427719116211,
-  "rss_mb": 573.61328125
+  "rss_mb": 606.796875
  },
  {
   "dataset": "credit-data-4037",
@@ -2286,10 +2514,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 0.0026839000056497753,
+  "wall_s": 0.002617299998746603,
   "cpu_s": 0.0,
   "peak_mb": 5.901359558105469,
-  "rss_mb": 571.3203125
+  "rss_mb": 604.26171875
  },
  {
   "dataset": "credit-data-4037",
@@ -2298,10 +2526,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 0.006518800015328452,
+  "wall_s": 0.006515199998830212,
   "cpu_s": 0.0,
   "peak_mb": 11.070426940917969,
-  "rss_mb": 571.3203125
+  "rss_mb": 604.26171875
  },
  {
   "dataset": "credit-data-4037",
@@ -2310,10 +2538,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 0.0026138999965041876,
+  "wall_s": 0.0023355000012088567,
   "cpu_s": 0.0,
   "peak_mb": 5.734550476074219,
-  "rss_mb": 571.7265625
+  "rss_mb": 604.1875
  },
  {
   "dataset": "credit-data-4037",
@@ -2322,10 +2550,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 0.006263199989916757,
+  "wall_s": 0.006219599999894854,
   "cpu_s": 0.0,
   "peak_mb": 10.755668640136719,
-  "rss_mb": 571.7265625
+  "rss_mb": 604.1875
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 7,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 0.003814700001385063,
+  "cpu_s": 0.0,
+  "peak_mb": 8.528602600097656,
+  "rss_mb": 607.6015625
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 7,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.009759900000062771,
+  "cpu_s": 0.015625,
+  "peak_mb": 16.027870178222656,
+  "rss_mb": 607.6015625
  },
  {
   "dataset": "credit-data-4037",
@@ -2334,10 +2586,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 0.005911399988690391,
-  "cpu_s": 0.0,
+  "wall_s": 0.005694399998901645,
+  "cpu_s": 0.015625,
   "peak_mb": 12.695354461669922,
-  "rss_mb": 577.8984375
+  "rss_mb": 611.296875
  },
  {
   "dataset": "credit-data-4037",
@@ -2346,10 +2598,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.019026499998290092,
+  "wall_s": 0.020713800000521587,
   "cpu_s": 0.015625,
   "peak_mb": 23.890270233154297,
-  "rss_mb": 577.8984375
+  "rss_mb": 611.296875
  },
  {
   "dataset": "credit-data-4037",
@@ -2358,10 +2610,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 1.907234599988442,
-  "cpu_s": 1.890625,
-  "peak_mb": 606.7167596817017,
-  "rss_mb": 681.390625
+  "wall_s": 1.7295334000009461,
+  "cpu_s": 1.671875,
+  "peak_mb": 606.7163019180298,
+  "rss_mb": 712.44140625
  },
  {
   "dataset": "credit-data-4037",
@@ -2370,10 +2622,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.16455800001858734,
-  "cpu_s": 0.15625,
+  "wall_s": 0.17027369999959774,
+  "cpu_s": 0.171875,
   "peak_mb": 201.56317901611328,
-  "rss_mb": 564.02734375
+  "rss_mb": 671.2421875
  },
  {
   "dataset": "credit-data-4037",
@@ -2382,10 +2634,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.21639529999811202,
-  "cpu_s": 0.21875,
+  "wall_s": 0.22174580000137212,
+  "cpu_s": 0.203125,
   "peak_mb": 116.27353191375732,
-  "rss_mb": 644.12890625
+  "rss_mb": 670.1796875
  },
  {
   "dataset": "credit-data-4037",
@@ -2394,10 +2646,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.7506290000164881,
-  "cpu_s": 0.75,
+  "wall_s": 0.7915671999999176,
+  "cpu_s": 0.765625,
   "peak_mb": 0.14687728881835938,
-  "rss_mb": 641.6640625
+  "rss_mb": 568.921875
  },
  {
   "dataset": "credit-data-4037",
@@ -2406,10 +2658,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 1.494372499990277,
-  "cpu_s": 1.484375,
+  "wall_s": 1.518909899999926,
+  "cpu_s": 1.46875,
   "peak_mb": 0.1732311248779297,
-  "rss_mb": 641.90625
+  "rss_mb": 569.73828125
  },
  {
   "dataset": "credit-data-4037",
@@ -2418,10 +2670,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.7088702000037301,
+  "wall_s": 0.7178091999994649,
   "cpu_s": 0.703125,
   "peak_mb": 0.17868614196777344,
-  "rss_mb": 641.90625
+  "rss_mb": 569.73828125
  },
  {
   "dataset": "credit-data-4037",
@@ -2430,10 +2682,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 1.0132125999953132,
-  "cpu_s": 1.0,
+  "wall_s": 1.0330819999999221,
+  "cpu_s": 1.015625,
   "peak_mb": 55.08812141418457,
-  "rss_mb": 607.7265625
+  "rss_mb": 607.16015625
  },
  {
   "dataset": "credit-data-4037",
@@ -2442,10 +2694,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 2.5482718000130262,
+  "wall_s": 2.603699500001312,
   "cpu_s": 2.53125,
   "peak_mb": 54.90953254699707,
-  "rss_mb": 605.87109375
+  "rss_mb": 575.61328125
  },
  {
   "dataset": "credit-data-4037",
@@ -2454,10 +2706,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 2.264335600018967,
-  "cpu_s": 2.265625,
+  "wall_s": 2.341552200001388,
+  "cpu_s": 2.3125,
   "peak_mb": 55.16812324523926,
-  "rss_mb": 569.890625
+  "rss_mb": 609.5859375
  },
  {
   "dataset": "credit-data-4037",
@@ -2466,10 +2718,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 3.0093957999779377,
-  "cpu_s": 3.015625,
+  "wall_s": 3.1292388000001665,
+  "cpu_s": 3.078125,
   "peak_mb": 54.72141075134277,
-  "rss_mb": 607.26953125
+  "rss_mb": 610.91015625
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 8,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.967651000000842,
+  "cpu_s": 0.953125,
+  "peak_mb": 75.96611022949219,
+  "rss_mb": 611.1875
  },
  {
   "dataset": "credit-data-4037",
@@ -2478,10 +2742,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 0.004071299976203591,
+  "wall_s": 0.004160399999818765,
   "cpu_s": 0.0,
   "peak_mb": 8.951269149780273,
-  "rss_mb": 605.0390625
+  "rss_mb": 608.515625
  },
  {
   "dataset": "credit-data-4037",
@@ -2490,10 +2754,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 0.009124500007601455,
+  "wall_s": 0.010476199999175151,
   "cpu_s": 0.015625,
   "peak_mb": 16.825529098510742,
-  "rss_mb": 605.0390625
+  "rss_mb": 608.53125
  },
  {
   "dataset": "credit-data-4037",
@@ -2502,10 +2766,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 0.005509099981281906,
+  "wall_s": 0.006012299998474191,
   "cpu_s": 0.0,
   "peak_mb": 12.625871658325195,
-  "rss_mb": 608.296875
+  "rss_mb": 611.7890625
  },
  {
   "dataset": "credit-data-4037",
@@ -2514,10 +2778,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 0.017994800000451505,
+  "wall_s": 0.019383099999686237,
   "cpu_s": 0.015625,
   "peak_mb": 23.75925636291504,
-  "rss_mb": 608.296875
+  "rss_mb": 611.7890625
  },
  {
   "dataset": "credit-data-4037",
@@ -2526,10 +2790,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 0.004758299997774884,
+  "wall_s": 0.004966999998941901,
   "cpu_s": 0.0,
   "peak_mb": 10.310178756713867,
-  "rss_mb": 606.27734375
+  "rss_mb": 609.7734375
  },
  {
   "dataset": "credit-data-4037",
@@ -2538,10 +2802,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 0.014649200020357966,
+  "wall_s": 0.01291510000010021,
   "cpu_s": 0.015625,
   "peak_mb": 19.389699935913086,
-  "rss_mb": 606.296875
+  "rss_mb": 609.79296875
  },
  {
   "dataset": "credit-data-4037",
@@ -2550,10 +2814,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 0.0029251000087242573,
+  "wall_s": 0.0033060999994631857,
   "cpu_s": 0.0,
   "peak_mb": 7.013436317443848,
-  "rss_mb": 603.4140625
+  "rss_mb": 607.14453125
  },
  {
   "dataset": "credit-data-4037",
@@ -2562,10 +2826,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 0.007457999978214502,
+  "wall_s": 0.007964000000356464,
   "cpu_s": 0.0,
   "peak_mb": 13.16896915435791,
-  "rss_mb": 603.4140625
+  "rss_mb": 607.14453125
  },
  {
   "dataset": "credit-data-4037",
@@ -2574,10 +2838,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 0.0038075000047683716,
+  "wall_s": 0.004221799999868381,
   "cpu_s": 0.0,
   "peak_mb": 8.850737571716309,
-  "rss_mb": 606.04296875
+  "rss_mb": 609.0234375
  },
  {
   "dataset": "credit-data-4037",
@@ -2586,10 +2850,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 0.009435299987671897,
+  "wall_s": 0.010361799999373034,
   "cpu_s": 0.015625,
   "peak_mb": 16.63583278656006,
-  "rss_mb": 606.04296875
+  "rss_mb": 609.0234375
  },
  {
   "dataset": "credit-data-4037",
@@ -2598,10 +2862,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 0.003763099986827001,
+  "wall_s": 0.004170800000792951,
   "cpu_s": 0.0,
   "peak_mb": 8.906203269958496,
-  "rss_mb": 606.09375
+  "rss_mb": 609.078125
  },
  {
   "dataset": "credit-data-4037",
@@ -2610,10 +2874,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 0.009813700016820803,
+  "wall_s": 0.010078299999804585,
   "cpu_s": 0.015625,
   "peak_mb": 16.740492820739746,
-  "rss_mb": 606.09375
+  "rss_mb": 609.078125
  },
  {
   "dataset": "credit-data-4037",
@@ -2622,10 +2886,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 0.002559500018833205,
+  "wall_s": 0.0025937999998859596,
   "cpu_s": 0.0,
   "peak_mb": 5.963054656982422,
-  "rss_mb": 603.515625
+  "rss_mb": 606.56640625
  },
  {
   "dataset": "credit-data-4037",
@@ -2634,10 +2898,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 0.006089300004532561,
-  "cpu_s": 0.015625,
+  "wall_s": 0.006263199999011704,
+  "cpu_s": 0.0,
   "peak_mb": 11.186969757080078,
-  "rss_mb": 603.515625
+  "rss_mb": 606.56640625
  },
  {
   "dataset": "credit-data-4037",
@@ -2646,10 +2910,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 0.002361399994697422,
+  "wall_s": 0.002588600000308361,
   "cpu_s": 0.0,
   "peak_mb": 5.668393135070801,
-  "rss_mb": 603.32421875
+  "rss_mb": 606.37109375
  },
  {
   "dataset": "credit-data-4037",
@@ -2658,10 +2922,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 0.006035800004610792,
-  "cpu_s": 0.0,
+  "wall_s": 0.005821700000524288,
+  "cpu_s": 0.015625,
   "peak_mb": 10.630963325500488,
-  "rss_mb": 603.32421875
+  "rss_mb": 606.37109375
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 8,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 0.0038729000007151626,
+  "cpu_s": 0.0,
+  "peak_mb": 8.739806175231934,
+  "rss_mb": 609.328125
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 8,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.009949499999493128,
+  "cpu_s": 0.0,
+  "peak_mb": 16.426512718200684,
+  "rss_mb": 609.328125
  },
  {
   "dataset": "credit-data-4037",
@@ -2670,10 +2958,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 0.00621829999727197,
+  "wall_s": 0.006061199999749078,
   "cpu_s": 0.0,
   "peak_mb": 12.667470932006836,
-  "rss_mb": 609.53125
+  "rss_mb": 612.8125
  },
  {
   "dataset": "credit-data-4037",
@@ -2682,10 +2970,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.019576999999117106,
+  "wall_s": 0.020022200000312296,
   "cpu_s": 0.015625,
   "peak_mb": 23.837751388549805,
-  "rss_mb": 609.5546875
+  "rss_mb": 612.8125
  },
  {
   "dataset": "credit-data-4037",
@@ -2694,10 +2982,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 1.7579159000015352,
-  "cpu_s": 1.75,
-  "peak_mb": 606.7167596817017,
-  "rss_mb": 712.02734375
+  "wall_s": 1.7445056999986264,
+  "cpu_s": 1.703125,
+  "peak_mb": 606.7163019180298,
+  "rss_mb": 715.11328125
  },
  {
   "dataset": "credit-data-4037",
@@ -2706,10 +2994,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.1581925000064075,
+  "wall_s": 0.15607809999892197,
   "cpu_s": 0.15625,
   "peak_mb": 201.56317901611328,
-  "rss_mb": 567.59765625
+  "rss_mb": 731.71484375
  },
  {
   "dataset": "credit-data-4037",
@@ -2718,10 +3006,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.20238649999373592,
-  "cpu_s": 0.1875,
+  "wall_s": 0.21187009999994189,
+  "cpu_s": 0.203125,
   "peak_mb": 116.42021465301514,
-  "rss_mb": 566.25
+  "rss_mb": 669.37109375
  },
  {
   "dataset": "credit-data-4037",
@@ -2730,10 +3018,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.7611481999920215,
+  "wall_s": 0.7732264999995095,
   "cpu_s": 0.75,
   "peak_mb": 0.14687728881835938,
-  "rss_mb": 566.22265625
+  "rss_mb": 568.62109375
  },
  {
   "dataset": "credit-data-4037",
@@ -2742,10 +3030,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 1.474528199993074,
-  "cpu_s": 1.46875,
+  "wall_s": 1.5777293000010104,
+  "cpu_s": 1.5625,
   "peak_mb": 0.17348289489746094,
-  "rss_mb": 566.6796875
+  "rss_mb": 569.078125
  },
  {
   "dataset": "credit-data-4037",
@@ -2754,10 +3042,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.6959488999855239,
-  "cpu_s": 0.6875,
+  "wall_s": 0.7555218000015884,
+  "cpu_s": 0.75,
   "peak_mb": 0.17868614196777344,
-  "rss_mb": 566.6796875
+  "rss_mb": 569.078125
  },
  {
   "dataset": "credit-data-4037",
@@ -2766,10 +3054,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.9876342999923509,
-  "cpu_s": 0.953125,
+  "wall_s": 1.1299999000002572,
+  "cpu_s": 1.140625,
   "peak_mb": 55.084672927856445,
-  "rss_mb": 612.328125
+  "rss_mb": 616.0546875
  },
  {
   "dataset": "credit-data-4037",
@@ -2778,10 +3066,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 2.4886750000005122,
-  "cpu_s": 2.46875,
+  "wall_s": 2.6979002000007313,
+  "cpu_s": 2.6875,
   "peak_mb": 54.902143478393555,
-  "rss_mb": 614.921875
+  "rss_mb": 617.91796875
  },
  {
   "dataset": "credit-data-4037",
@@ -2790,10 +3078,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 2.2720178000163287,
-  "cpu_s": 2.265625,
+  "wall_s": 2.4973377999995137,
+  "cpu_s": 2.421875,
   "peak_mb": 55.18545722961426,
-  "rss_mb": 616.05859375
+  "rss_mb": 614.42578125
  },
  {
   "dataset": "credit-data-4037",
@@ -2802,10 +3090,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 2.988831500028027,
-  "cpu_s": 2.96875,
+  "wall_s": 3.1722871999991185,
+  "cpu_s": 3.140625,
   "peak_mb": 54.707963943481445,
-  "rss_mb": 611.66796875
+  "rss_mb": 613.80078125
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 9,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.9732049000012921,
+  "cpu_s": 0.96875,
+  "peak_mb": 75.96583557128906,
+  "rss_mb": 614.328125
  },
  {
   "dataset": "credit-data-4037",
@@ -2814,10 +3114,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 0.0038477000198327005,
+  "wall_s": 0.00402600000052189,
   "cpu_s": 0.0,
   "peak_mb": 8.951269149780273,
-  "rss_mb": 606.8515625
+  "rss_mb": 611.34375
  },
  {
   "dataset": "credit-data-4037",
@@ -2826,10 +3126,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 0.009253800002625212,
-  "cpu_s": 0.0,
+  "wall_s": 0.010347499999625143,
+  "cpu_s": 0.015625,
   "peak_mb": 16.825529098510742,
-  "rss_mb": 606.8671875
+  "rss_mb": 611.34375
  },
  {
   "dataset": "credit-data-4037",
@@ -2838,10 +3138,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 0.005521300015971065,
-  "cpu_s": 0.0,
+  "wall_s": 0.005957400000625057,
+  "cpu_s": 0.015625,
   "peak_mb": 12.622405052185059,
-  "rss_mb": 610.125
+  "rss_mb": 614.6015625
  },
  {
   "dataset": "credit-data-4037",
@@ -2850,10 +3150,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 0.01783690002048388,
+  "wall_s": 0.01936080000086804,
   "cpu_s": 0.015625,
   "peak_mb": 23.75271511077881,
-  "rss_mb": 610.125
+  "rss_mb": 614.6015625
  },
  {
   "dataset": "credit-data-4037",
@@ -2862,10 +3162,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 0.004388799978187308,
+  "wall_s": 0.0046922999990783865,
   "cpu_s": 0.0,
   "peak_mb": 10.424576759338379,
-  "rss_mb": 608.19140625
+  "rss_mb": 612.68359375
  },
  {
   "dataset": "credit-data-4037",
@@ -2874,10 +3174,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 0.013056499999947846,
+  "wall_s": 0.01393370000005234,
   "cpu_s": 0.015625,
   "peak_mb": 19.60556125640869,
-  "rss_mb": 608.2109375
+  "rss_mb": 612.703125
  },
  {
   "dataset": "credit-data-4037",
@@ -2886,10 +3186,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 0.0029535999929066747,
+  "wall_s": 0.0030368000007001683,
   "cpu_s": 0.0,
   "peak_mb": 7.124367713928223,
-  "rss_mb": 605.33203125
+  "rss_mb": 609.8203125
  },
  {
   "dataset": "credit-data-4037",
@@ -2898,10 +3198,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 0.007138499990105629,
-  "cpu_s": 0.015625,
+  "wall_s": 0.007888199999797507,
+  "cpu_s": 0.0,
   "peak_mb": 13.378289222717285,
-  "rss_mb": 605.33203125
+  "rss_mb": 609.8203125
  },
  {
   "dataset": "credit-data-4037",
@@ -2910,10 +3210,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 0.003734400001121685,
+  "wall_s": 0.004150999999183114,
   "cpu_s": 0.0,
   "peak_mb": 8.958202362060547,
-  "rss_mb": 607.21875
+  "rss_mb": 611.44921875
  },
  {
   "dataset": "credit-data-4037",
@@ -2922,10 +3222,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 0.00928959998418577,
-  "cpu_s": 0.0,
+  "wall_s": 0.010499200001504505,
+  "cpu_s": 0.015625,
   "peak_mb": 16.838611602783203,
-  "rss_mb": 607.21875
+  "rss_mb": 611.44921875
  },
  {
   "dataset": "credit-data-4037",
@@ -2934,10 +3234,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 0.0035521000099834055,
+  "wall_s": 0.004000399998403736,
   "cpu_s": 0.0,
   "peak_mb": 8.930469512939453,
-  "rss_mb": 607.19140625
+  "rss_mb": 611.671875
  },
  {
   "dataset": "credit-data-4037",
@@ -2946,10 +3246,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 0.009364199999254197,
+  "wall_s": 0.010404900000139605,
   "cpu_s": 0.015625,
   "peak_mb": 16.78628158569336,
-  "rss_mb": 607.19140625
+  "rss_mb": 611.671875
  },
  {
   "dataset": "credit-data-4037",
@@ -2958,10 +3258,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 0.0022658999951090664,
+  "wall_s": 0.002389299999776995,
   "cpu_s": 0.0,
   "peak_mb": 5.713459014892578,
-  "rss_mb": 604.37109375
+  "rss_mb": 608.89453125
  },
  {
   "dataset": "credit-data-4037",
@@ -2970,10 +3270,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 0.006363100023008883,
+  "wall_s": 0.006238699999812525,
   "cpu_s": 0.0,
   "peak_mb": 10.715999603271484,
-  "rss_mb": 604.37109375
+  "rss_mb": 608.89453125
  },
  {
   "dataset": "credit-data-4037",
@@ -2982,10 +3282,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 0.0024139999877661467,
+  "wall_s": 0.0025793000004341593,
   "cpu_s": 0.0,
   "peak_mb": 5.588661193847656,
-  "rss_mb": 604.26171875
+  "rss_mb": 608.83984375
  },
  {
   "dataset": "credit-data-4037",
@@ -2994,10 +3294,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 0.005661700008204207,
+  "wall_s": 0.0061814000000595115,
   "cpu_s": 0.0,
   "peak_mb": 10.480514526367188,
-  "rss_mb": 604.26171875
+  "rss_mb": 608.83984375
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 9,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 0.003616100000726874,
+  "cpu_s": 0.0,
+  "peak_mb": 8.771005630493164,
+  "rss_mb": 611.89453125
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 9,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.010139399999388843,
+  "cpu_s": 0.015625,
+  "peak_mb": 16.485383987426758,
+  "rss_mb": 611.89453125
  },
  {
   "dataset": "credit-data-4037",
@@ -3006,10 +3330,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 0.005566200008615851,
+  "wall_s": 0.006298700000115787,
   "cpu_s": 0.0,
   "peak_mb": 12.667470932006836,
-  "rss_mb": 610.5390625
+  "rss_mb": 615.37890625
  },
  {
   "dataset": "credit-data-4037",
@@ -3018,10 +3342,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.01909649997833185,
+  "wall_s": 0.020305300000472926,
   "cpu_s": 0.015625,
   "peak_mb": 23.837751388549805,
-  "rss_mb": 610.5390625
+  "rss_mb": 615.40234375
  },
  {
   "dataset": "credit-data-4037",
@@ -3030,10 +3354,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 1.7105218000069726,
+  "wall_s": 1.730142500000511,
   "cpu_s": 1.703125,
-  "peak_mb": 606.7167596817017,
-  "rss_mb": 711.54296875
+  "peak_mb": 606.7163019180298,
+  "rss_mb": 717.68359375
  },
  {
   "dataset": "credit-data-4037",
@@ -3042,10 +3366,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.16160330001730472,
+  "wall_s": 0.15995870000006107,
   "cpu_s": 0.15625,
   "peak_mb": 201.56317901611328,
-  "rss_mb": 572.37109375
+  "rss_mb": 672.6875
  },
  {
   "dataset": "credit-data-4037",
@@ -3054,10 +3378,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.19688639999367297,
-  "cpu_s": 0.203125,
+  "wall_s": 0.2165803000007145,
+  "cpu_s": 0.21875,
   "peak_mb": 116.02832698822021,
-  "rss_mb": 573.8671875
+  "rss_mb": 751.48828125
  },
  {
   "dataset": "credit-data-4037",
@@ -3066,10 +3390,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.734717899991665,
-  "cpu_s": 0.734375,
+  "wall_s": 0.8344312000008358,
+  "cpu_s": 0.828125,
   "peak_mb": 0.14688491821289062,
-  "rss_mb": 573.8671875
+  "rss_mb": 650.734375
  },
  {
   "dataset": "credit-data-4037",
@@ -3078,10 +3402,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 1.4593647999863606,
-  "cpu_s": 1.453125,
+  "wall_s": 1.5338073000002623,
+  "cpu_s": 1.5,
   "peak_mb": 0.17334556579589844,
-  "rss_mb": 574.45703125
+  "rss_mb": 650.87890625
  },
  {
   "dataset": "credit-data-4037",
@@ -3090,10 +3414,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.6970097000012174,
-  "cpu_s": 0.703125,
+  "wall_s": 0.7240744000009727,
+  "cpu_s": 0.71875,
   "peak_mb": 0.17868614196777344,
-  "rss_mb": 574.48046875
+  "rss_mb": 650.87890625
  },
  {
   "dataset": "credit-data-4037",
@@ -3102,10 +3426,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.9912248000036925,
+  "wall_s": 1.0296206000002712,
   "cpu_s": 0.984375,
   "peak_mb": 55.068803787231445,
-  "rss_mb": 608.3984375
+  "rss_mb": 581.109375
  },
  {
   "dataset": "credit-data-4037",
@@ -3114,10 +3438,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 2.4946866999962367,
-  "cpu_s": 2.484375,
+  "wall_s": 2.6100358000003325,
+  "cpu_s": 2.578125,
   "peak_mb": 54.877084732055664,
-  "rss_mb": 607.91015625
+  "rss_mb": 612.17578125
  },
  {
   "dataset": "credit-data-4037",
@@ -3126,10 +3450,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 2.2715361999871675,
-  "cpu_s": 2.28125,
+  "wall_s": 2.441802399998778,
+  "cpu_s": 2.375,
   "peak_mb": 55.17013740539551,
-  "rss_mb": 609.74609375
+  "rss_mb": 612.64453125
  },
  {
   "dataset": "credit-data-4037",
@@ -3138,10 +3462,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 3.0790412000205833,
-  "cpu_s": 3.078125,
+  "wall_s": 3.2583618000007846,
+  "cpu_s": 3.15625,
   "peak_mb": 54.71381187438965,
-  "rss_mb": 610.359375
+  "rss_mb": 580.20703125
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 10,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.9822196000004624,
+  "cpu_s": 0.953125,
+  "peak_mb": 75.9658432006836,
+  "rss_mb": 580.78125
  },
  {
   "dataset": "credit-data-4037",
@@ -3150,10 +3486,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 0.004198199982056394,
+  "wall_s": 0.004199899998639012,
   "cpu_s": 0.0,
   "peak_mb": 8.95473575592041,
-  "rss_mb": 608.11328125
+  "rss_mb": 578.5703125
  },
  {
   "dataset": "credit-data-4037",
@@ -3162,10 +3498,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 0.010053500009234995,
+  "wall_s": 0.010726900000008754,
   "cpu_s": 0.015625,
   "peak_mb": 16.832070350646973,
-  "rss_mb": 608.11328125
+  "rss_mb": 578.5859375
  },
  {
   "dataset": "credit-data-4037",
@@ -3174,10 +3510,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 0.005594200018094853,
-  "cpu_s": 0.0,
+  "wall_s": 0.006148800001028576,
+  "cpu_s": 0.015625,
   "peak_mb": 12.618938446044922,
-  "rss_mb": 611.36328125
+  "rss_mb": 581.90625
  },
  {
   "dataset": "credit-data-4037",
@@ -3186,10 +3522,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 0.018116199993528426,
+  "wall_s": 0.020319900000686175,
   "cpu_s": 0.015625,
   "peak_mb": 23.746173858642578,
-  "rss_mb": 611.36328125
+  "rss_mb": 581.9296875
  },
  {
   "dataset": "credit-data-4037",
@@ -3198,10 +3534,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 0.004729899985250086,
+  "wall_s": 0.004897299999356619,
   "cpu_s": 0.0,
   "peak_mb": 10.362177848815918,
-  "rss_mb": 609.41015625
+  "rss_mb": 579.9765625
  },
  {
   "dataset": "credit-data-4037",
@@ -3210,10 +3546,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 0.01333159999921918,
+  "wall_s": 0.013971300000775955,
   "cpu_s": 0.015625,
   "peak_mb": 19.487818717956543,
-  "rss_mb": 609.41015625
+  "rss_mb": 579.99609375
  },
  {
   "dataset": "credit-data-4037",
@@ -3222,10 +3558,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 0.0031245999853126705,
+  "wall_s": 0.003417900001295493,
   "cpu_s": 0.0,
   "peak_mb": 7.016902923583984,
-  "rss_mb": 606.7265625
+  "rss_mb": 577.796875
  },
  {
   "dataset": "credit-data-4037",
@@ -3234,10 +3570,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 0.007075400004396215,
-  "cpu_s": 0.0,
+  "wall_s": 0.008079500001258566,
+  "cpu_s": 0.015625,
   "peak_mb": 13.17551040649414,
-  "rss_mb": 606.7265625
+  "rss_mb": 577.796875
  },
  {
   "dataset": "credit-data-4037",
@@ -3246,10 +3582,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 0.004325799993239343,
+  "wall_s": 0.004065199998876778,
   "cpu_s": 0.0,
   "peak_mb": 9.13499927520752,
-  "rss_mb": 608.60546875
+  "rss_mb": 579.70703125
  },
  {
   "dataset": "credit-data-4037",
@@ -3258,10 +3594,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 0.009870599984424189,
+  "wall_s": 0.010143700001208344,
   "cpu_s": 0.015625,
   "peak_mb": 17.172215461730957,
-  "rss_mb": 608.60546875
+  "rss_mb": 579.72265625
  },
  {
   "dataset": "credit-data-4037",
@@ -3270,10 +3606,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 0.003974800027208403,
+  "wall_s": 0.004064000000653323,
   "cpu_s": 0.0,
   "peak_mb": 9.055267333984375,
-  "rss_mb": 608.53515625
+  "rss_mb": 579.65234375
  },
  {
   "dataset": "credit-data-4037",
@@ -3282,10 +3618,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 0.009973199979867786,
+  "wall_s": 0.010937600000033854,
   "cpu_s": 0.015625,
   "peak_mb": 17.021766662597656,
-  "rss_mb": 608.53515625
+  "rss_mb": 579.65234375
  },
  {
   "dataset": "credit-data-4037",
@@ -3294,10 +3630,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 0.0025292000209446996,
+  "wall_s": 0.0029632000005221926,
   "cpu_s": 0.0,
   "peak_mb": 5.692659378051758,
-  "rss_mb": 605.62109375
+  "rss_mb": 577.22265625
  },
  {
   "dataset": "credit-data-4037",
@@ -3306,10 +3642,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 0.005768700008047745,
+  "wall_s": 0.006337299999358947,
   "cpu_s": 0.0,
   "peak_mb": 10.676752090454102,
-  "rss_mb": 605.62109375
+  "rss_mb": 577.22265625
  },
  {
   "dataset": "credit-data-4037",
@@ -3318,10 +3654,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 0.0024295999901369214,
+  "wall_s": 0.002523000001019682,
   "cpu_s": 0.0,
   "peak_mb": 5.682259559631348,
-  "rss_mb": 605.61328125
+  "rss_mb": 577.22265625
  },
  {
   "dataset": "credit-data-4037",
@@ -3330,10 +3666,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 0.005835099989781156,
+  "wall_s": 0.006433599999581929,
   "cpu_s": 0.0,
   "peak_mb": 10.65712833404541,
-  "rss_mb": 605.61328125
+  "rss_mb": 577.23046875
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 10,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 0.0038253999991866294,
+  "cpu_s": 0.0,
+  "peak_mb": 8.777938842773438,
+  "rss_mb": 580.94140625
+ },
+ {
+  "dataset": "credit-data-4037",
+  "m": 4037,
+  "fold": 10,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.009923599998728605,
+  "cpu_s": 0.015625,
+  "peak_mb": 16.49846649169922,
+  "rss_mb": 580.953125
  },
  {
   "dataset": "credit-data-4037",
@@ -3342,10 +3702,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 0.00585089999367483,
+  "wall_s": 0.006083700000090175,
   "cpu_s": 0.0,
   "peak_mb": 12.667470932006836,
-  "rss_mb": 611.80859375
+  "rss_mb": 584.40234375
  },
  {
   "dataset": "credit-data-4037",
@@ -3354,9 +3714,9 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.020350900012999773,
+  "wall_s": 0.019088799999735784,
   "cpu_s": 0.015625,
   "peak_mb": 23.837751388549805,
-  "rss_mb": 611.80859375
+  "rss_mb": 584.42578125
  }
 ]

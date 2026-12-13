@@ -35,7 +35,7 @@ import numpy as np
 from eps_cis.config import ExperimentConfig, plugin
 from eps_cis.core.algorithm import Decrement, EpsCISResult
 from eps_cis.core.arrays import FloatArray, IntArray
-from eps_cis.core.baselines import select_baseline
+from eps_cis.core.baselines import seeded_params, select_baseline
 from eps_cis.core.readings import Readings
 from eps_cis.core.regression import (
     Scores,
@@ -49,6 +49,7 @@ from eps_cis.data import Dataset
 from eps_cis.data.catalog import CatalogEntry
 from eps_cis.data.loaders import LoadOptions
 from eps_cis.services.evaluation import (
+    BASELINE_STREAM,
     _complement,
     _pooled_scores,
     fit_fold,
@@ -64,8 +65,10 @@ BASELINE_LABELS: Mapping[str, str] = {
     "drop3-re": "DROP3-RE",
     "drop2-rt": "DROP2-RT",
     "drop3-rt": "DROP3-RT",
+    "crdisa": "CRDISA",
 }
-"""The seven baselines (registry name → name in the tables), in the order of the tables."""
+"""The eight baselines (registry name → name in the tables), in the order of the tables: the seven
+of the submitted article and CRDISA (ADR-039)."""
 BASELINE_TIES: Mapping[str, str] = {
     "regenn": "its 9 neighbours by (ρ, index): the smaller index wins a tie",
     "regcnn": "its 9 neighbours by (ρ, index): the smaller index wins a tie",
@@ -74,6 +77,7 @@ BASELINE_TIES: Mapping[str, str] = {
     "drop3-re": "neighbour lists by (ρ, index); the 9-NN mean inside",
     "drop2-rt": "neighbour lists by (ρ, index); nearest-enemy order ties by index",
     "drop3-rt": "neighbour lists by (ρ, index); nearest-enemy order ties by index",
+    "crdisa": "the 9 nearest experts and the boundary's 9 neighbours by (ρ, index)",
 }
 """The tie rule inside every baseline, as published (it is not changed by ``tie_rule``)."""
 WHOLE = "T"
@@ -164,7 +168,7 @@ NEIGHBOURS = (1, 3, 5, 9)
 STAGES: Mapping[str, Stage] = {
     "main": Stage(
         "main",
-        "the main grid: 4 variants × 4 divisors, 7 baselines, T, k ∈ {1, 3, 5, 9}",
+        "the main grid: 4 variants × 4 divisors, 8 baselines, T, k ∈ {1, 3, 5, 9}",
         VARIANTS,
         PS,
         NEIGHBOURS,
@@ -351,7 +355,8 @@ def run_cell(
             if cached_baselines is not None and key in cached_baselines:
                 kept = np.asarray(cached_baselines[key], dtype=np.int64)
             else:
-                kept = select_baseline(name, fit.step.matrix, y_t)
+                own = seeded_params(name, rng(BASELINE_STREAM, number))
+                kept = select_baseline(name, fit.step.matrix, y_t, own)
             cell.baseline_subsets[key] = kept
             subsets.append((sample(BASELINE_LABELS[name]), kept, False))
         seconds["baselines"] += clock() - start

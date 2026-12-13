@@ -6,10 +6,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.0036961000005248934,
+  "wall_s": 0.004063099999257247,
   "cpu_s": 0.0,
   "peak_mb": 2.6305904388427734,
-  "rss_mb": 50.29296875
+  "rss_mb": 49.7890625
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -18,10 +18,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.0008231000101659447,
+  "wall_s": 0.0008254999993368983,
   "cpu_s": 0.0,
   "peak_mb": 0.8398818969726562,
-  "rss_mb": 52.14453125
+  "rss_mb": 51.5546875
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -30,10 +30,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.002757399983238429,
+  "wall_s": 0.0030375999995158054,
   "cpu_s": 0.0,
   "peak_mb": 0.6113386154174805,
-  "rss_mb": 52.2734375
+  "rss_mb": 51.68359375
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -42,10 +42,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.004679499979829416,
+  "wall_s": 0.004436100000020815,
   "cpu_s": 0.0,
   "peak_mb": 0.016656875610351562,
-  "rss_mb": 52.3671875
+  "rss_mb": 51.7734375
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -54,10 +54,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.006978000019444153,
-  "cpu_s": 0.015625,
+  "wall_s": 0.0068745999997190665,
+  "cpu_s": 0.0,
   "peak_mb": 0.018703460693359375,
-  "rss_mb": 52.3671875
+  "rss_mb": 51.7734375
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -66,10 +66,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.003152099990984425,
+  "wall_s": 0.003265800000008312,
   "cpu_s": 0.0,
   "peak_mb": 0.020198822021484375,
-  "rss_mb": 52.375
+  "rss_mb": 51.77734375
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -78,10 +78,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.01903709999169223,
+  "wall_s": 0.019957500000600703,
   "cpu_s": 0.015625,
   "peak_mb": 0.35773277282714844,
-  "rss_mb": 52.39453125
+  "rss_mb": 51.80078125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -90,10 +90,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.03924579999875277,
-  "cpu_s": 0.046875,
+  "wall_s": 0.03358490000027814,
+  "cpu_s": 0.03125,
   "peak_mb": 0.35956382751464844,
-  "rss_mb": 52.40625
+  "rss_mb": 51.8125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -102,10 +102,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.05954259997815825,
+  "wall_s": 0.06038269999953627,
   "cpu_s": 0.0625,
   "peak_mb": 0.36647987365722656,
-  "rss_mb": 52.48046875
+  "rss_mb": 51.88671875
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -114,10 +114,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 0.06201819999841973,
+  "wall_s": 0.06649860000106855,
   "cpu_s": 0.0625,
   "peak_mb": 0.36644935607910156,
-  "rss_mb": 52.48046875
+  "rss_mb": 51.88671875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 1,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.016151599998920574,
+  "cpu_s": 0.015625,
+  "peak_mb": 0.34166717529296875,
+  "rss_mb": 52.00390625
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -126,10 +138,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 3.4900003811344504e-05,
+  "wall_s": 3.699999979289714e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.07646369934082031,
-  "rss_mb": 52.484375
+  "rss_mb": 52.0078125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -138,10 +150,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 5.8200006606057286e-05,
+  "wall_s": 4.6299999667098746e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.11054420471191406,
-  "rss_mb": 52.5234375
+  "rss_mb": 52.046875
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -150,10 +162,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 3.15000070258975e-05,
+  "wall_s": 3.3399999665562063e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.10674858093261719,
-  "rss_mb": 52.5234375
+  "rss_mb": 52.046875
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -162,10 +174,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 4.8999994760379195e-05,
+  "wall_s": 6.609999945794698e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.15483665466308594,
-  "rss_mb": 52.5234375
+  "rss_mb": 52.046875
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -174,10 +186,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 2.8300011763349175e-05,
+  "wall_s": 5.160000000614673e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.0902700424194336,
-  "rss_mb": 52.5234375
+  "rss_mb": 52.046875
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -186,10 +198,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 4.509999416768551e-05,
+  "wall_s": 8.990000060293823e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.1307363510131836,
-  "rss_mb": 52.5234375
+  "rss_mb": 52.046875
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -198,10 +210,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 1.7299986211583018e-05,
+  "wall_s": 2.809999932651408e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.032817840576171875,
-  "rss_mb": 52.5234375
+  "rss_mb": 52.046875
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -210,10 +222,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 2.449998282827437e-05,
+  "wall_s": 2.8300000849412754e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.046710968017578125,
-  "rss_mb": 52.5234375
+  "rss_mb": 52.046875
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -222,10 +234,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 2.570002106949687e-05,
+  "wall_s": 3.9599999581696466e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.08002662658691406,
-  "rss_mb": 52.5234375
+  "rss_mb": 52.046875
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -234,10 +246,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 4.129999433644116e-05,
+  "wall_s": 8.179999895219225e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.11575508117675781,
-  "rss_mb": 52.5234375
+  "rss_mb": 52.05078125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -246,10 +258,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 2.5599991204217076e-05,
+  "wall_s": 4.1000001147040166e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.07824516296386719,
-  "rss_mb": 52.5234375
+  "rss_mb": 52.05078125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -258,10 +270,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 4.0799990529194474e-05,
+  "wall_s": 5.3199999456410296e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.11314964294433594,
-  "rss_mb": 52.5234375
+  "rss_mb": 52.05078125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -270,10 +282,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 1.8999999156221747e-05,
+  "wall_s": 2.300000051036477e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.04573345184326172,
-  "rss_mb": 52.5234375
+  "rss_mb": 52.05078125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -282,10 +294,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 2.8400012524798512e-05,
+  "wall_s": 3.239999932702631e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.06560039520263672,
-  "rss_mb": 52.5234375
+  "rss_mb": 52.05078125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -294,10 +306,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 2.0400009816512465e-05,
+  "wall_s": 2.700000004551839e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.04573345184326172,
-  "rss_mb": 52.5234375
+  "rss_mb": 52.05078125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -306,10 +318,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 2.8199981898069382e-05,
+  "wall_s": 3.319999996165279e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.06560039520263672,
-  "rss_mb": 52.5234375
+  "rss_mb": 52.05078125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 1,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 2.809999932651408e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.07111930847167969,
+  "rss_mb": 52.05078125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 1,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 4.330000047048088e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.10272789001464844,
+  "rss_mb": 52.05078125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -318,10 +354,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 3.120000474154949e-05,
+  "wall_s": 3.2899999496294186e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.10674858093261719,
-  "rss_mb": 52.5234375
+  "rss_mb": 52.05078125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -330,10 +366,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 4.8699992476031184e-05,
+  "wall_s": 5.03999999637017e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.15483665466308594,
-  "rss_mb": 52.5234375
+  "rss_mb": 52.05078125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -342,10 +378,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.003095400024903938,
+  "wall_s": 0.0037171999993006466,
   "cpu_s": 0.0,
   "peak_mb": 2.651884078979492,
-  "rss_mb": 52.890625
+  "rss_mb": 52.046875
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -354,10 +390,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.0007866999949328601,
+  "wall_s": 0.0009727000015118392,
   "cpu_s": 0.0,
   "peak_mb": 0.8470535278320312,
-  "rss_mb": 54.3984375
+  "rss_mb": 53.453125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -366,10 +402,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.0030543000029865652,
+  "wall_s": 0.003194200000507408,
   "cpu_s": 0.0,
   "peak_mb": 0.6184253692626953,
-  "rss_mb": 54.56640625
+  "rss_mb": 53.640625
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -378,10 +414,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.004885400005150586,
+  "wall_s": 0.005009099999369937,
   "cpu_s": 0.0,
   "peak_mb": 0.01669597625732422,
-  "rss_mb": 54.5703125
+  "rss_mb": 53.640625
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -390,10 +426,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.006556199979968369,
+  "wall_s": 0.007848100000046543,
   "cpu_s": 0.0,
   "peak_mb": 0.018743515014648438,
-  "rss_mb": 54.5703125
+  "rss_mb": 53.640625
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -402,10 +438,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.003167499991832301,
+  "wall_s": 0.0033738000001903856,
   "cpu_s": 0.0,
   "peak_mb": 0.019323348999023438,
-  "rss_mb": 54.5703125
+  "rss_mb": 53.640625
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -414,10 +450,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.021435400005429983,
+  "wall_s": 0.022617700000409968,
   "cpu_s": 0.015625,
   "peak_mb": 0.36005687713623047,
-  "rss_mb": 54.62109375
+  "rss_mb": 53.7109375
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -426,10 +462,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.031089199997950345,
+  "wall_s": 0.032378500000049826,
   "cpu_s": 0.03125,
   "peak_mb": 0.3629484176635742,
-  "rss_mb": 54.62109375
+  "rss_mb": 53.7109375
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -438,10 +474,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.0580451000132598,
+  "wall_s": 0.059895700000197394,
   "cpu_s": 0.0625,
   "peak_mb": 0.3670682907104492,
-  "rss_mb": 54.62109375
+  "rss_mb": 53.7109375
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -450,10 +486,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 0.06200329997227527,
+  "wall_s": 0.06515729999955511,
   "cpu_s": 0.0625,
   "peak_mb": 0.36576366424560547,
-  "rss_mb": 54.62109375
+  "rss_mb": 53.71484375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 2,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.016235299999607378,
+  "cpu_s": 0.015625,
+  "peak_mb": 0.3444976806640625,
+  "rss_mb": 53.89453125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -462,10 +510,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 3.0800001695752144e-05,
+  "wall_s": 2.9800001357216388e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.074615478515625,
-  "rss_mb": 54.62109375
+  "rss_mb": 53.89453125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -474,10 +522,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 4.270000499673188e-05,
+  "wall_s": 4.5900000259280205e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.1078338623046875,
-  "rss_mb": 54.62109375
+  "rss_mb": 53.89453125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -486,10 +534,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 3.160000778734684e-05,
+  "wall_s": 3.170000127283856e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.10336875915527344,
-  "rss_mb": 54.62109375
+  "rss_mb": 53.89453125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -498,10 +546,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 4.779998562298715e-05,
+  "wall_s": 5.3699999625678174e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.14987754821777344,
-  "rss_mb": 54.62109375
+  "rss_mb": 53.89453125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -510,10 +558,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 2.8000009479001164e-05,
+  "wall_s": 2.9299999368959107e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.08706092834472656,
-  "rss_mb": 54.62109375
+  "rss_mb": 53.89453125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -522,10 +570,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 4.25000034738332e-05,
+  "wall_s": 4.3900001401198097e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.12603187561035156,
-  "rss_mb": 54.62109375
+  "rss_mb": 53.89453125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -534,10 +582,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 1.719998545013368e-05,
+  "wall_s": 1.7300000763498247e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.03384590148925781,
-  "rss_mb": 54.62109375
+  "rss_mb": 53.89453125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -546,10 +594,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 2.5199988158419728e-05,
+  "wall_s": 2.570000106061343e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.04821968078613281,
-  "rss_mb": 54.62109375
+  "rss_mb": 53.89453125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -558,10 +606,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 2.3699976736679673e-05,
+  "wall_s": 2.6699999580159783e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.06903648376464844,
-  "rss_mb": 54.62109375
+  "rss_mb": 53.89453125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -570,10 +618,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 3.7299992982298136e-05,
+  "wall_s": 4.2499999835854396e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.09967613220214844,
-  "rss_mb": 54.62109375
+  "rss_mb": 53.89453125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -582,10 +630,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 2.4999986635521054e-05,
+  "wall_s": 2.5299999833805487e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.06903648376464844,
-  "rss_mb": 54.62109375
+  "rss_mb": 53.89453125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -594,10 +642,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 3.840000135824084e-05,
+  "wall_s": 3.7700001485063694e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.09967613220214844,
-  "rss_mb": 54.62109375
+  "rss_mb": 53.89453125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -606,10 +654,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 2.0599982235580683e-05,
+  "wall_s": 2.0400000721565448e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.04886627197265625,
-  "rss_mb": 54.62109375
+  "rss_mb": 53.89453125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -618,10 +666,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 2.9499991796910763e-05,
+  "wall_s": 3.04000004689442e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.07018280029296875,
-  "rss_mb": 54.62109375
+  "rss_mb": 53.89453125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -630,10 +678,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 1.9700004486367106e-05,
+  "wall_s": 2.1300000298651867e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.04886627197265625,
-  "rss_mb": 54.62109375
+  "rss_mb": 53.89453125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -642,10 +690,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 2.9399991035461426e-05,
+  "wall_s": 3.090000063821208e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.07018280029296875,
-  "rss_mb": 54.62109375
+  "rss_mb": 53.89453125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 2,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 2.5499999537714757e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.07246971130371094,
+  "rss_mb": 53.89453125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 2,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 3.8100000892882235e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.10469627380371094,
+  "rss_mb": 53.89453125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -654,10 +726,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 3.300001844763756e-05,
+  "wall_s": 3.1600000511389226e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.10336875915527344,
-  "rss_mb": 54.62109375
+  "rss_mb": 53.8984375
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -666,10 +738,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 4.879999323748052e-05,
+  "wall_s": 4.8800000513438135e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.14987754821777344,
-  "rss_mb": 54.62109375
+  "rss_mb": 53.8984375
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -678,10 +750,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.0032113000052049756,
+  "wall_s": 0.003947799999878043,
   "cpu_s": 0.0,
   "peak_mb": 2.6516780853271484,
-  "rss_mb": 53.01953125
+  "rss_mb": 52.5546875
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -690,10 +762,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.0007954000029712915,
+  "wall_s": 0.0009212000004481524,
   "cpu_s": 0.0,
   "peak_mb": 0.8470535278320312,
-  "rss_mb": 53.57421875
+  "rss_mb": 53.609375
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -702,10 +774,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.0030814000056125224,
+  "wall_s": 0.003243199998905766,
   "cpu_s": 0.0,
   "peak_mb": 0.6122188568115234,
-  "rss_mb": 53.74609375
+  "rss_mb": 53.69921875
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -714,10 +786,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.004771200008690357,
+  "wall_s": 0.004923399999825051,
   "cpu_s": 0.0,
   "peak_mb": 0.01669597625732422,
-  "rss_mb": 53.74609375
+  "rss_mb": 52.1484375
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -726,10 +798,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.00716209999518469,
+  "wall_s": 0.007910500000434695,
   "cpu_s": 0.0,
   "peak_mb": 0.018697738647460938,
-  "rss_mb": 53.74609375
+  "rss_mb": 52.1484375
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -738,10 +810,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.0031444999913219362,
+  "wall_s": 0.0034101000001101056,
   "cpu_s": 0.0,
   "peak_mb": 0.019330978393554688,
-  "rss_mb": 53.74609375
+  "rss_mb": 52.1484375
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -750,10 +822,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.020606700010830536,
-  "cpu_s": 0.015625,
+  "wall_s": 0.021761899999546586,
+  "cpu_s": 0.03125,
   "peak_mb": 0.36030101776123047,
-  "rss_mb": 53.82421875
+  "rss_mb": 52.45703125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -762,10 +834,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.029783999983919784,
+  "wall_s": 0.03195950000008452,
   "cpu_s": 0.03125,
   "peak_mb": 0.3621854782104492,
-  "rss_mb": 53.82421875
+  "rss_mb": 52.47265625
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -774,10 +846,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.05844360002083704,
+  "wall_s": 0.06325749999996333,
   "cpu_s": 0.0625,
   "peak_mb": 0.3674650192260742,
-  "rss_mb": 53.828125
+  "rss_mb": 52.4765625
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -786,10 +858,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 0.06369820001418702,
-  "cpu_s": 0.0625,
+  "wall_s": 0.0681272000001627,
+  "cpu_s": 0.078125,
   "peak_mb": 0.3674955368041992,
-  "rss_mb": 53.828125
+  "rss_mb": 52.4765625
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 3,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.01658080000015616,
+  "cpu_s": 0.015625,
+  "peak_mb": 0.3444366455078125,
+  "rss_mb": 53.0
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -798,10 +882,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 3.269998705945909e-05,
+  "wall_s": 2.990000029967632e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.07375717163085938,
-  "rss_mb": 53.828125
+  "rss_mb": 53.0
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -810,10 +894,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 3.850000211969018e-05,
+  "wall_s": 3.9999998989515007e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.10657882690429688,
-  "rss_mb": 53.828125
+  "rss_mb": 53.0
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -822,10 +906,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 3.129997639916837e-05,
+  "wall_s": 3.279999873484485e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.10336875915527344,
-  "rss_mb": 53.828125
+  "rss_mb": 53.0078125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -834,10 +918,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 5.040000542066991e-05,
+  "wall_s": 5.980000059935264e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.14987754821777344,
-  "rss_mb": 53.859375
+  "rss_mb": 53.01171875
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -846,526 +930,586 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 2.7400004910305142e-05,
+  "wall_s": 2.8700000257231295e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.0849151611328125,
-  "rss_mb": 53.859375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 3,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 9,
-  "wall_s": 4.119999357499182e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.122894287109375,
-  "rss_mb": 53.859375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 3,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 1,
-  "wall_s": 1.6099977074190974e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.026979446411132812,
-  "rss_mb": 53.8671875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 3,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 9,
-  "wall_s": 2.0499981474131346e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.03817939758300781,
-  "rss_mb": 53.8671875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 3,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 1,
-  "wall_s": 2.549999044276774e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.07761955261230469,
-  "rss_mb": 53.8671875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 3,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 9,
-  "wall_s": 3.950000973418355e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.11222648620605469,
-  "rss_mb": 53.8671875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 3,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 1,
-  "wall_s": 2.549999044276774e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.07933616638183594,
-  "rss_mb": 53.8671875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 3,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 9,
-  "wall_s": 3.980001201853156e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.11473655700683594,
-  "rss_mb": 53.8671875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 3,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 1,
-  "wall_s": 1.8799997633323073e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.047149658203125,
-  "rss_mb": 53.8671875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 3,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 9,
-  "wall_s": 2.720000338740647e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.0676727294921875,
-  "rss_mb": 53.8671875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 3,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 1,
-  "wall_s": 1.8699996871873736e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.047149658203125,
-  "rss_mb": 53.8671875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 3,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 9,
-  "wall_s": 2.720000338740647e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.0676727294921875,
-  "rss_mb": 53.8671875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 3,
-  "part": "prediction",
-  "method": "T",
-  "k": 1,
-  "wall_s": 3.120000474154949e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.10336875915527344,
-  "rss_mb": 53.8671875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 3,
-  "part": "prediction",
-  "method": "T",
-  "k": 9,
-  "wall_s": 4.680000711232424e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.14987754821777344,
-  "rss_mb": 53.8671875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 4,
-  "part": "step0",
-  "method": "Step 0",
-  "k": "",
-  "wall_s": 0.003444600006332621,
-  "cpu_s": 0.0,
-  "peak_mb": 2.6515560150146484,
-  "rss_mb": 53.03515625
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 4,
-  "part": "selection",
-  "method": "ε-CIS Step 1",
-  "k": "",
-  "wall_s": 0.0008160000143107027,
-  "cpu_s": 0.0,
-  "peak_mb": 0.8470535278320312,
-  "rss_mb": 54.0390625
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 4,
-  "part": "selection",
-  "method": "ε-CIS Steps 2–7",
-  "k": "",
-  "wall_s": 0.003054200002225116,
-  "cpu_s": 0.0,
-  "peak_mb": 0.6197872161865234,
-  "rss_mb": 54.19921875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 4,
-  "part": "selection",
-  "method": "RegENN",
-  "k": "",
-  "wall_s": 0.004283200018107891,
-  "cpu_s": 0.0,
-  "peak_mb": 0.01669597625732422,
-  "rss_mb": 54.19921875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 4,
-  "part": "selection",
-  "method": "RegCNN",
-  "k": "",
-  "wall_s": 0.007001699996180832,
-  "cpu_s": 0.015625,
-  "peak_mb": 0.018705368041992188,
-  "rss_mb": 54.19921875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 4,
-  "part": "selection",
-  "method": "DiscENN",
-  "k": "",
-  "wall_s": 0.0030881999991834164,
-  "cpu_s": 0.0,
-  "peak_mb": 0.019330978393554688,
-  "rss_mb": 54.19921875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 4,
-  "part": "selection",
-  "method": "DROP2-RE",
-  "k": "",
-  "wall_s": 0.02124910001293756,
-  "cpu_s": 0.015625,
-  "peak_mb": 0.36011791229248047,
-  "rss_mb": 54.2578125
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 4,
-  "part": "selection",
-  "method": "DROP3-RE",
-  "k": "",
-  "wall_s": 0.03031929998542182,
-  "cpu_s": 0.03125,
-  "peak_mb": 0.3620023727416992,
-  "rss_mb": 54.2578125
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 4,
-  "part": "selection",
-  "method": "DROP2-RT",
-  "k": "",
-  "wall_s": 0.05503300001146272,
-  "cpu_s": 0.0625,
-  "peak_mb": 0.3665952682495117,
-  "rss_mb": 54.2578125
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 4,
-  "part": "selection",
-  "method": "DROP3-RT",
-  "k": "",
-  "wall_s": 0.05984020000323653,
-  "cpu_s": 0.0625,
-  "peak_mb": 0.36541271209716797,
-  "rss_mb": 54.2578125
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 4,
-  "part": "prediction",
-  "method": "D",
-  "k": 1,
-  "wall_s": 3.659998765215278e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.074615478515625,
-  "rss_mb": 54.26171875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 4,
-  "part": "prediction",
-  "method": "D",
-  "k": 9,
-  "wall_s": 4.169999738223851e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.1078338623046875,
-  "rss_mb": 54.26171875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 4,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 1,
-  "wall_s": 3.15000070258975e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.10336875915527344,
-  "rss_mb": 54.27734375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 4,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 9,
-  "wall_s": 4.779998562298715e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.14987754821777344,
-  "rss_mb": 54.27734375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 4,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 1,
-  "wall_s": 2.780000795610249e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.0849151611328125,
-  "rss_mb": 54.27734375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 4,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 9,
-  "wall_s": 4.099999205209315e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.122894287109375,
-  "rss_mb": 54.27734375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 1,
-  "wall_s": 1.689998316578567e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.03127098083496094,
-  "rss_mb": 54.3046875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 9,
-  "wall_s": 2.3500004317611456e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.04445457458496094,
-  "rss_mb": 54.3046875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 1,
-  "wall_s": 2.5599991204217076e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.07504463195800781,
-  "rss_mb": 54.3046875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 9,
-  "wall_s": 3.889997606165707e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.10846138000488281,
-  "rss_mb": 54.3046875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 1,
-  "wall_s": 2.4999986635521054e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.07547378540039062,
-  "rss_mb": 54.3046875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 9,
-  "wall_s": 3.779999678954482e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.10908889770507812,
-  "rss_mb": 54.3046875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 1,
-  "wall_s": 1.9500002963468432e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.04843711853027344,
-  "rss_mb": 54.3046875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 9,
-  "wall_s": 2.889998722821474e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.06955528259277344,
-  "rss_mb": 54.3046875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 1,
-  "wall_s": 1.9400002202019095e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.04843711853027344,
-  "rss_mb": 54.3046875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 9,
-  "wall_s": 2.9000017093494534e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.06955528259277344,
-  "rss_mb": 54.3046875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 4,
-  "part": "prediction",
-  "method": "T",
-  "k": 1,
-  "wall_s": 3.1499977922067046e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.10336875915527344,
-  "rss_mb": 54.3046875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 4,
-  "part": "prediction",
-  "method": "T",
-  "k": 9,
-  "wall_s": 4.749998333863914e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.14987754821777344,
-  "rss_mb": 54.3046875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 5,
-  "part": "step0",
-  "method": "Step 0",
-  "k": "",
-  "wall_s": 0.00324030002229847,
-  "cpu_s": 0.0,
-  "peak_mb": 2.651449203491211,
   "rss_mb": 53.015625
  },
  {
   "dataset": "heart-disease-hungarian-261",
   "m": 261,
+  "fold": 3,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 9,
+  "wall_s": 4.549999903247226e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.122894287109375,
+  "rss_mb": 53.015625
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 3,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 1,
+  "wall_s": 1.720000000204891e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.026979446411132812,
+  "rss_mb": 53.02734375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 3,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 9,
+  "wall_s": 2.1500000002561137e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.03817939758300781,
+  "rss_mb": 53.02734375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 3,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 1,
+  "wall_s": 3.189999915775843e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.07761955261230469,
+  "rss_mb": 53.02734375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 3,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 9,
+  "wall_s": 4.450000051292591e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.11222648620605469,
+  "rss_mb": 53.02734375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 3,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 1,
+  "wall_s": 2.9200000426499173e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.07933616638183594,
+  "rss_mb": 53.02734375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 3,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 9,
+  "wall_s": 4.369999987829942e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.11473655700683594,
+  "rss_mb": 53.02734375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 3,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 1,
+  "wall_s": 2.0500001483014785e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.047149658203125,
+  "rss_mb": 53.02734375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 3,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 9,
+  "wall_s": 3.699999979289714e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.0676727294921875,
+  "rss_mb": 53.02734375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 3,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 1,
+  "wall_s": 3.2500000088475645e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.047149658203125,
+  "rss_mb": 53.02734375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 3,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 9,
+  "wall_s": 3.199999991920777e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.0676727294921875,
+  "rss_mb": 53.02734375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 3,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 2.6100000468431972e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.06860733032226562,
+  "rss_mb": 53.02734375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 3,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 4.0499999158782884e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.09904861450195312,
+  "rss_mb": 53.02734375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 3,
+  "part": "prediction",
+  "method": "T",
+  "k": 1,
+  "wall_s": 3.499999911582563e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.10336875915527344,
+  "rss_mb": 53.02734375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 3,
+  "part": "prediction",
+  "method": "T",
+  "k": 9,
+  "wall_s": 5.160000000614673e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.14987754821777344,
+  "rss_mb": 53.02734375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 4,
+  "part": "step0",
+  "method": "Step 0",
+  "k": "",
+  "wall_s": 0.003515700000207289,
+  "cpu_s": 0.0,
+  "peak_mb": 2.6515560150146484,
+  "rss_mb": 52.734375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 4,
+  "part": "selection",
+  "method": "ε-CIS Step 1",
+  "k": "",
+  "wall_s": 0.0008717000000615371,
+  "cpu_s": 0.0,
+  "peak_mb": 0.8470535278320312,
+  "rss_mb": 53.85546875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 4,
+  "part": "selection",
+  "method": "ε-CIS Steps 2–7",
+  "k": "",
+  "wall_s": 0.0031179999987216434,
+  "cpu_s": 0.0,
+  "peak_mb": 0.6197872161865234,
+  "rss_mb": 54.0
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 4,
+  "part": "selection",
+  "method": "RegENN",
+  "k": "",
+  "wall_s": 0.0050058999986504205,
+  "cpu_s": 0.0,
+  "peak_mb": 0.01669597625732422,
+  "rss_mb": 52.7265625
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 4,
+  "part": "selection",
+  "method": "RegCNN",
+  "k": "",
+  "wall_s": 0.007550099999207305,
+  "cpu_s": 0.015625,
+  "peak_mb": 0.018705368041992188,
+  "rss_mb": 52.7265625
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 4,
+  "part": "selection",
+  "method": "DiscENN",
+  "k": "",
+  "wall_s": 0.003306799999336363,
+  "cpu_s": 0.0,
+  "peak_mb": 0.019330978393554688,
+  "rss_mb": 52.7265625
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 4,
+  "part": "selection",
+  "method": "DROP2-RE",
+  "k": "",
+  "wall_s": 0.022318300001643365,
+  "cpu_s": 0.015625,
+  "peak_mb": 0.36011791229248047,
+  "rss_mb": 52.83203125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 4,
+  "part": "selection",
+  "method": "DROP3-RE",
+  "k": "",
+  "wall_s": 0.032516400000531576,
+  "cpu_s": 0.03125,
+  "peak_mb": 0.3620023727416992,
+  "rss_mb": 52.83203125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 4,
+  "part": "selection",
+  "method": "DROP2-RT",
+  "k": "",
+  "wall_s": 0.05896020000000135,
+  "cpu_s": 0.0625,
+  "peak_mb": 0.3665952682495117,
+  "rss_mb": 52.83203125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 4,
+  "part": "selection",
+  "method": "DROP3-RT",
+  "k": "",
+  "wall_s": 0.0639988999992056,
+  "cpu_s": 0.0625,
+  "peak_mb": 0.36541271209716797,
+  "rss_mb": 52.83203125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 4,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.01626389999910316,
+  "cpu_s": 0.015625,
+  "peak_mb": 0.34436798095703125,
+  "rss_mb": 53.00390625
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 4,
+  "part": "prediction",
+  "method": "D",
+  "k": 1,
+  "wall_s": 3.0299999707494862e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.074615478515625,
+  "rss_mb": 53.00390625
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 4,
+  "part": "prediction",
+  "method": "D",
+  "k": 9,
+  "wall_s": 4.859999899053946e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.1078338623046875,
+  "rss_mb": 53.00390625
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 4,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 1,
+  "wall_s": 3.2500000088475645e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.10336875915527344,
+  "rss_mb": 53.00390625
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 4,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 9,
+  "wall_s": 5.0299999202252366e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.14987754821777344,
+  "rss_mb": 53.01171875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 4,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 1,
+  "wall_s": 2.860000131477136e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.0849151611328125,
+  "rss_mb": 53.01171875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 4,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 9,
+  "wall_s": 4.309999894758221e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.122894287109375,
+  "rss_mb": 53.01171875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 1,
+  "wall_s": 1.7499998648418114e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.03127098083496094,
+  "rss_mb": 53.01953125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 9,
+  "wall_s": 2.4599999960628338e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.04445457458496094,
+  "rss_mb": 53.01953125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 1,
+  "wall_s": 2.6300000172341242e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.07504463195800781,
+  "rss_mb": 53.01953125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 9,
+  "wall_s": 4.160000025876798e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.10846138000488281,
+  "rss_mb": 53.01953125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 1,
+  "wall_s": 2.6499999876250513e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.07547378540039062,
+  "rss_mb": 53.01953125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 9,
+  "wall_s": 3.950000063923653e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.10908889770507812,
+  "rss_mb": 53.01953125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 1,
+  "wall_s": 2.1600000764010474e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.04843711853027344,
+  "rss_mb": 53.01953125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 9,
+  "wall_s": 3.319999996165279e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.06955528259277344,
+  "rss_mb": 53.01953125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 1,
+  "wall_s": 3.000000106112566e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.04843711853027344,
+  "rss_mb": 53.01953125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 9,
+  "wall_s": 3.6299999919719994e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.06955528259277344,
+  "rss_mb": 53.01953125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 4,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 2.5200000891345553e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.06731986999511719,
+  "rss_mb": 53.01953125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 4,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 3.859999924316071e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.09716606140136719,
+  "rss_mb": 53.01953125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 4,
+  "part": "prediction",
+  "method": "T",
+  "k": 1,
+  "wall_s": 4.660000013245735e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.10336875915527344,
+  "rss_mb": 53.01953125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 4,
+  "part": "prediction",
+  "method": "T",
+  "k": 9,
+  "wall_s": 5.889999920327682e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.14987754821777344,
+  "rss_mb": 53.01953125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 5,
+  "part": "step0",
+  "method": "Step 0",
+  "k": "",
+  "wall_s": 0.0034814000009646406,
+  "cpu_s": 0.0,
+  "peak_mb": 2.651449203491211,
+  "rss_mb": 53.23046875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
   "fold": 5,
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.0007534999749623239,
+  "wall_s": 0.0008617999992566183,
   "cpu_s": 0.0,
   "peak_mb": 0.8470535278320312,
-  "rss_mb": 54.20703125
+  "rss_mb": 54.3125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1374,10 +1518,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.0029801000200677663,
+  "wall_s": 0.003156400000079884,
   "cpu_s": 0.0,
   "peak_mb": 0.6205215454101562,
-  "rss_mb": 54.2578125
+  "rss_mb": 54.36328125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1386,10 +1530,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.004713500005891547,
+  "wall_s": 0.004992700000002515,
   "cpu_s": 0.0,
   "peak_mb": 0.01669597625732422,
-  "rss_mb": 54.26171875
+  "rss_mb": 52.30078125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1398,10 +1542,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.00664800000959076,
-  "cpu_s": 0.0,
+  "wall_s": 0.007499600000301143,
+  "cpu_s": 0.015625,
   "peak_mb": 0.018751144409179688,
-  "rss_mb": 54.26171875
+  "rss_mb": 52.30078125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1410,10 +1554,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.003270799992606044,
+  "wall_s": 0.0033143000000563916,
   "cpu_s": 0.0,
   "peak_mb": 0.019330978393554688,
-  "rss_mb": 54.26171875
+  "rss_mb": 52.30078125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1422,10 +1566,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.02021059999242425,
+  "wall_s": 0.02176110000073095,
   "cpu_s": 0.015625,
   "peak_mb": 0.36014842987060547,
-  "rss_mb": 54.40234375
+  "rss_mb": 52.62890625
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1434,10 +1578,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.03013160001137294,
+  "wall_s": 0.03335019999940414,
   "cpu_s": 0.03125,
   "peak_mb": 0.3620328903198242,
-  "rss_mb": 54.41015625
+  "rss_mb": 52.6328125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1446,10 +1590,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.05305639997823164,
-  "cpu_s": 0.046875,
+  "wall_s": 0.05659340000056545,
+  "cpu_s": 0.0625,
   "peak_mb": 0.3646421432495117,
-  "rss_mb": 54.41015625
+  "rss_mb": 52.6640625
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1458,10 +1602,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 0.05801689997315407,
+  "wall_s": 0.0637072999998054,
   "cpu_s": 0.0625,
   "peak_mb": 0.36492443084716797,
-  "rss_mb": 54.41015625
+  "rss_mb": 52.6796875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 5,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.016175299999304116,
+  "cpu_s": 0.015625,
+  "peak_mb": 0.34447479248046875,
+  "rss_mb": 53.0
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1470,10 +1626,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 3.0199997127056122e-05,
+  "wall_s": 3.0499999411404133e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.07547378540039062,
-  "rss_mb": 54.41015625
+  "rss_mb": 53.00390625
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1482,10 +1638,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 4.509999416768551e-05,
+  "wall_s": 4.209999860904645e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.10908889770507812,
-  "rss_mb": 54.41015625
+  "rss_mb": 53.00390625
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1494,10 +1650,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 3.2100011594593525e-05,
+  "wall_s": 3.300000025774352e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.10336875915527344,
-  "rss_mb": 54.41015625
+  "rss_mb": 53.01171875
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1506,10 +1662,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 5.0300004659220576e-05,
+  "wall_s": 5.0699998610070907e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.14987754821777344,
-  "rss_mb": 54.41015625
+  "rss_mb": 53.01171875
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1518,10 +1674,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 2.889998722821474e-05,
+  "wall_s": 2.9599999834317714e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.08791923522949219,
-  "rss_mb": 54.41015625
+  "rss_mb": 53.01171875
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1530,10 +1686,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 4.4199987314641476e-05,
+  "wall_s": 4.580000131682027e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.1272869110107422,
-  "rss_mb": 54.41015625
+  "rss_mb": 53.01171875
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1542,10 +1698,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 1.7000013031065464e-05,
+  "wall_s": 1.759999940986745e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.032558441162109375,
-  "rss_mb": 54.421875
+  "rss_mb": 53.02734375
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1554,10 +1710,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 2.500001573935151e-05,
+  "wall_s": 2.5299999833805487e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.046337127685546875,
-  "rss_mb": 54.421875
+  "rss_mb": 53.0390625
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1566,10 +1722,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 2.61999957729131e-05,
+  "wall_s": 2.7800000680144876e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.07633209228515625,
-  "rss_mb": 54.421875
+  "rss_mb": 53.0390625
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1578,10 +1734,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 4.0399987483397126e-05,
+  "wall_s": 4.11000000895001e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.11034393310546875,
-  "rss_mb": 54.421875
+  "rss_mb": 53.0390625
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1590,10 +1746,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 2.5899993488565087e-05,
+  "wall_s": 2.680000034160912e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.07418632507324219,
-  "rss_mb": 54.421875
+  "rss_mb": 53.0390625
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1602,10 +1758,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 4.049998824484646e-05,
+  "wall_s": 3.97000003431458e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.10720634460449219,
-  "rss_mb": 54.421875
+  "rss_mb": 53.0390625
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1614,10 +1770,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 2.0499981474131346e-05,
+  "wall_s": 2.1300000298651867e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.05015373229980469,
-  "rss_mb": 54.4296875
+  "rss_mb": 53.0390625
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1626,10 +1782,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 3.090000245720148e-05,
+  "wall_s": 3.190000097674783e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.07206535339355469,
-  "rss_mb": 54.4296875
+  "rss_mb": 53.0390625
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1638,10 +1794,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 1.990000600926578e-05,
+  "wall_s": 2.0600000425474718e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.04757881164550781,
-  "rss_mb": 54.4296875
+  "rss_mb": 53.0390625
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1650,10 +1806,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 2.910001785494387e-05,
+  "wall_s": 2.8899999961140566e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.06830024719238281,
-  "rss_mb": 54.4296875
+  "rss_mb": 53.0390625
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 5,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 2.5600000299164094e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.0711822509765625,
+  "rss_mb": 53.0390625
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 5,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 3.870000000461005e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.102813720703125,
+  "rss_mb": 53.0390625
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1662,10 +1842,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 3.170000854879618e-05,
+  "wall_s": 3.2899999496294186e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.10336875915527344,
-  "rss_mb": 54.4296875
+  "rss_mb": 53.0390625
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1674,10 +1854,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 4.889999399892986e-05,
+  "wall_s": 4.960000114806462e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.14987754821777344,
-  "rss_mb": 54.4296875
+  "rss_mb": 53.0390625
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1686,10 +1866,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.0039536999829579145,
+  "wall_s": 0.0032785000003059395,
   "cpu_s": 0.0,
   "peak_mb": 2.651449203491211,
-  "rss_mb": 53.3125
+  "rss_mb": 53.68359375
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1698,10 +1878,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.0007689000049140304,
+  "wall_s": 0.0008627000006526941,
   "cpu_s": 0.0,
   "peak_mb": 0.8470535278320312,
-  "rss_mb": 53.80078125
+  "rss_mb": 54.8046875
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1710,10 +1890,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.003005900012794882,
+  "wall_s": 0.003180600000632694,
   "cpu_s": 0.0,
   "peak_mb": 0.6148920059204102,
-  "rss_mb": 53.9609375
+  "rss_mb": 54.875
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1722,10 +1902,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.004721600009361282,
+  "wall_s": 0.005017899999074871,
   "cpu_s": 0.0,
   "peak_mb": 0.01669597625732422,
-  "rss_mb": 53.9609375
+  "rss_mb": 52.4609375
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1734,10 +1914,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.007078900001943111,
-  "cpu_s": 0.015625,
+  "wall_s": 0.007737399999314221,
+  "cpu_s": 0.0,
   "peak_mb": 0.018720626831054688,
-  "rss_mb": 53.9609375
+  "rss_mb": 52.4609375
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1746,10 +1926,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.0031547999824397266,
+  "wall_s": 0.003299799998785602,
   "cpu_s": 0.0,
   "peak_mb": 0.019330978393554688,
-  "rss_mb": 53.9609375
+  "rss_mb": 52.4609375
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1758,10 +1938,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.020499700010987,
+  "wall_s": 0.023349600000074133,
   "cpu_s": 0.015625,
   "peak_mb": 0.35984325408935547,
-  "rss_mb": 54.0234375
+  "rss_mb": 52.8203125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1770,10 +1950,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.030579600017517805,
+  "wall_s": 0.03289289999884204,
   "cpu_s": 0.03125,
   "peak_mb": 0.3617277145385742,
-  "rss_mb": 54.0234375
+  "rss_mb": 52.8515625
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1782,10 +1962,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.05761359998723492,
+  "wall_s": 0.0614449999993667,
   "cpu_s": 0.0625,
   "peak_mb": 0.36806774139404297,
-  "rss_mb": 54.02734375
+  "rss_mb": 52.86328125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1794,10 +1974,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 0.06232399999862537,
+  "wall_s": 0.06651130000136618,
   "cpu_s": 0.0625,
   "peak_mb": 0.36809825897216797,
-  "rss_mb": 54.02734375
+  "rss_mb": 52.86328125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 6,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.01699440000083996,
+  "cpu_s": 0.015625,
+  "peak_mb": 0.344390869140625,
+  "rss_mb": 53.0625
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1806,10 +1998,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 2.920001861639321e-05,
+  "wall_s": 3.3399999665562063e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.07375717163085938,
-  "rss_mb": 54.03125
+  "rss_mb": 53.0625
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1818,10 +2010,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 4.220000118948519e-05,
+  "wall_s": 4.0800001443130895e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.10657882690429688,
-  "rss_mb": 54.03125
+  "rss_mb": 53.0625
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1830,10 +2022,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 3.060000017285347e-05,
+  "wall_s": 3.2699999792384915e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.10336875915527344,
-  "rss_mb": 54.046875
+  "rss_mb": 53.06640625
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1842,10 +2034,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 4.709998029284179e-05,
+  "wall_s": 4.969999827153515e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.14987754821777344,
-  "rss_mb": 54.046875
+  "rss_mb": 53.06640625
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1854,10 +2046,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 2.6399997295811772e-05,
+  "wall_s": 2.8800001018680632e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.08577346801757812,
-  "rss_mb": 54.046875
+  "rss_mb": 53.06640625
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1866,10 +2058,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 4.159999662078917e-05,
+  "wall_s": 4.5700000555370934e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.12414932250976562,
-  "rss_mb": 54.046875
+  "rss_mb": 53.06640625
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1878,10 +2070,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 1.5900004655122757e-05,
+  "wall_s": 1.7299998944508843e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.029125213623046875,
-  "rss_mb": 54.06640625
+  "rss_mb": 53.0703125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1890,10 +2082,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 2.0499981474131346e-05,
+  "wall_s": 2.2300000637187622e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.041316986083984375,
-  "rss_mb": 54.078125
+  "rss_mb": 53.08203125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1902,10 +2094,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 2.3600005079060793e-05,
+  "wall_s": 2.6499999876250513e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.07289886474609375,
-  "rss_mb": 54.078125
+  "rss_mb": 53.08203125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1914,10 +2106,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 3.5200006095692515e-05,
+  "wall_s": 3.849999848171137e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.10532379150390625,
-  "rss_mb": 54.078125
+  "rss_mb": 53.08203125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1926,10 +2118,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 2.4200009647756815e-05,
+  "wall_s": 2.9200000426499173e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.07418632507324219,
-  "rss_mb": 54.078125
+  "rss_mb": 53.08203125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1938,10 +2130,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 3.710002056322992e-05,
+  "wall_s": 3.9399999877787195e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.10720634460449219,
-  "rss_mb": 54.078125
+  "rss_mb": 53.08203125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1950,10 +2142,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 1.7700018361210823e-05,
+  "wall_s": 1.9400000383029692e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.04242897033691406,
-  "rss_mb": 54.09375
+  "rss_mb": 53.08203125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1962,10 +2154,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 2.6299996534362435e-05,
+  "wall_s": 2.8899999961140566e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.06077003479003906,
-  "rss_mb": 54.09375
+  "rss_mb": 53.08203125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1974,10 +2166,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 1.7200014553964138e-05,
+  "wall_s": 1.9299999621580355e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.04242897033691406,
-  "rss_mb": 54.09375
+  "rss_mb": 53.08203125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1986,10 +2178,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 2.5899993488565087e-05,
+  "wall_s": 2.8199998268974014e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.06077003479003906,
-  "rss_mb": 54.09375
+  "rss_mb": 53.08203125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 6,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 2.719999974942766e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.06817817687988281,
+  "rss_mb": 53.08203125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 6,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 3.960000140068587e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.09842109680175781,
+  "rss_mb": 53.08203125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -1998,10 +2214,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 2.9700022423639894e-05,
+  "wall_s": 3.240000114601571e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.10336875915527344,
-  "rss_mb": 54.09375
+  "rss_mb": 53.08203125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -2010,10 +2226,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 4.640000406652689e-05,
+  "wall_s": 5.469999996421393e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.14987754821777344,
-  "rss_mb": 54.09375
+  "rss_mb": 53.08203125
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -2022,9 +2238,33 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.0030758999928366393,
+  "wall_s": 0.003647100000307546,
   "cpu_s": 0.0,
   "peak_mb": 2.651449203491211,
+  "rss_mb": 53.0234375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 7,
+  "part": "selection",
+  "method": "ε-CIS Step 1",
+  "k": "",
+  "wall_s": 0.000853899999128771,
+  "cpu_s": 0.0,
+  "peak_mb": 0.8470535278320312,
+  "rss_mb": 54.078125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 7,
+  "part": "selection",
+  "method": "ε-CIS Steps 2–7",
+  "k": "",
+  "wall_s": 0.0031655000002501765,
+  "cpu_s": 0.0,
+  "peak_mb": 0.613525390625,
   "rss_mb": 54.12109375
  },
  {
@@ -2032,36 +2272,12 @@
   "m": 261,
   "fold": 7,
   "part": "selection",
-  "method": "ε-CIS Step 1",
-  "k": "",
-  "wall_s": 0.0007633999921381474,
-  "cpu_s": 0.0,
-  "peak_mb": 0.8470535278320312,
-  "rss_mb": 54.18359375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 7,
-  "part": "selection",
-  "method": "ε-CIS Steps 2–7",
-  "k": "",
-  "wall_s": 0.0030257999897003174,
-  "cpu_s": 0.0,
-  "peak_mb": 0.613525390625,
-  "rss_mb": 54.265625
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 7,
-  "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.0048245000070892274,
+  "wall_s": 0.0050045999996655155,
   "cpu_s": 0.0,
   "peak_mb": 0.01669597625732422,
-  "rss_mb": 54.265625
+  "rss_mb": 52.4765625
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -2070,10 +2286,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.007025200000498444,
-  "cpu_s": 0.015625,
+  "wall_s": 0.007863900000302237,
+  "cpu_s": 0.0,
   "peak_mb": 0.018766403198242188,
-  "rss_mb": 54.265625
+  "rss_mb": 52.4765625
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -2082,10 +2298,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.0031199000077322125,
+  "wall_s": 0.0033155000000988366,
   "cpu_s": 0.0,
   "peak_mb": 0.019330978393554688,
-  "rss_mb": 54.265625
+  "rss_mb": 52.4765625
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -2094,10 +2310,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.02004900001338683,
+  "wall_s": 0.021253799999612966,
   "cpu_s": 0.015625,
   "peak_mb": 0.36011791229248047,
-  "rss_mb": 54.328125
+  "rss_mb": 52.7421875
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -2106,10 +2322,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.029960500018205494,
+  "wall_s": 0.03219610000087414,
   "cpu_s": 0.03125,
   "peak_mb": 0.3620023727416992,
-  "rss_mb": 54.328125
+  "rss_mb": 52.7421875
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -2118,10 +2334,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.05510179998236708,
-  "cpu_s": 0.046875,
+  "wall_s": 0.058426600000530016,
+  "cpu_s": 0.0625,
   "peak_mb": 0.3660001754760742,
-  "rss_mb": 54.328125
+  "rss_mb": 52.7421875
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -2130,694 +2346,778 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 0.05902909999713302,
+  "wall_s": 0.06344540000100096,
   "cpu_s": 0.0625,
   "peak_mb": 0.3660306930541992,
-  "rss_mb": 54.328125
+  "rss_mb": 52.7421875
  },
  {
   "dataset": "heart-disease-hungarian-261",
   "m": 261,
   "fold": 7,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.015936200001306133,
+  "cpu_s": 0.015625,
+  "peak_mb": 0.34442138671875,
+  "rss_mb": 53.19140625
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 7,
+  "part": "prediction",
+  "method": "D",
+  "k": 1,
+  "wall_s": 3.060000017285347e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.074615478515625,
+  "rss_mb": 53.19921875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 7,
+  "part": "prediction",
+  "method": "D",
+  "k": 9,
+  "wall_s": 4.199999966658652e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.1078338623046875,
+  "rss_mb": 53.19921875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 7,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 1,
+  "wall_s": 3.319999996165279e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.10336875915527344,
+  "rss_mb": 53.22265625
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 7,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 9,
+  "wall_s": 5.5199998314492404e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.14987754821777344,
+  "rss_mb": 53.22265625
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 7,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 1,
+  "wall_s": 2.9799999538226984e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.08877754211425781,
+  "rss_mb": 53.22265625
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 7,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 9,
+  "wall_s": 4.530000114755239e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.1285419464111328,
+  "rss_mb": 53.22265625
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 7,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 1,
+  "wall_s": 1.759999940986745e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.03170013427734375,
+  "rss_mb": 53.234375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 7,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 9,
+  "wall_s": 2.479999966453761e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.04508209228515625,
+  "rss_mb": 53.234375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 7,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 1,
+  "wall_s": 2.660000063769985e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.07504463195800781,
+  "rss_mb": 53.234375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 7,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 9,
+  "wall_s": 4.4600001274375245e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.10846138000488281,
+  "rss_mb": 53.234375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 7,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 1,
+  "wall_s": 2.6499999876250513e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.07590293884277344,
+  "rss_mb": 53.234375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 7,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 9,
+  "wall_s": 3.9799999285605736e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.10971641540527344,
+  "rss_mb": 53.234375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 7,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 1,
+  "wall_s": 2.1800000467919745e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.05229949951171875,
+  "rss_mb": 53.2578125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 7,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 9,
+  "wall_s": 3.1800000215298496e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.07520294189453125,
+  "rss_mb": 53.2578125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 7,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 1,
+  "wall_s": 2.3100001271814108e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.05229949951171875,
+  "rss_mb": 53.2578125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 7,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 9,
+  "wall_s": 3.079999987676274e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.07520294189453125,
+  "rss_mb": 53.2578125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 7,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 2.5499999537714757e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.0711822509765625,
+  "rss_mb": 53.2578125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 7,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 3.909999941242859e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.102813720703125,
+  "rss_mb": 53.2578125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 7,
+  "part": "prediction",
+  "method": "T",
+  "k": 1,
+  "wall_s": 3.2699999792384915e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.10336875915527344,
+  "rss_mb": 53.2578125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 7,
+  "part": "prediction",
+  "method": "T",
+  "k": 9,
+  "wall_s": 5.500000042957254e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.14987754821777344,
+  "rss_mb": 53.2578125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 8,
+  "part": "step0",
+  "method": "Step 0",
+  "k": "",
+  "wall_s": 0.003573399999368121,
+  "cpu_s": 0.0,
+  "peak_mb": 2.651449203491211,
+  "rss_mb": 53.13671875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 8,
+  "part": "selection",
+  "method": "ε-CIS Step 1",
+  "k": "",
+  "wall_s": 0.0008508999999321532,
+  "cpu_s": 0.0,
+  "peak_mb": 0.8470535278320312,
+  "rss_mb": 54.13671875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 8,
+  "part": "selection",
+  "method": "ε-CIS Steps 2–7",
+  "k": "",
+  "wall_s": 0.0031749999998282874,
+  "cpu_s": 0.0,
+  "peak_mb": 0.617009162902832,
+  "rss_mb": 54.19921875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 8,
+  "part": "selection",
+  "method": "RegENN",
+  "k": "",
+  "wall_s": 0.004993300000933232,
+  "cpu_s": 0.0,
+  "peak_mb": 0.01669597625732422,
+  "rss_mb": 54.19921875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 8,
+  "part": "selection",
+  "method": "RegCNN",
+  "k": "",
+  "wall_s": 0.007966899998791632,
+  "cpu_s": 0.015625,
+  "peak_mb": 0.018743515014648438,
+  "rss_mb": 54.19921875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 8,
+  "part": "selection",
+  "method": "DiscENN",
+  "k": "",
+  "wall_s": 0.003357200001119054,
+  "cpu_s": 0.0,
+  "peak_mb": 0.019323348999023438,
+  "rss_mb": 54.19921875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 8,
+  "part": "selection",
+  "method": "DROP2-RE",
+  "k": "",
+  "wall_s": 0.021614399998725276,
+  "cpu_s": 0.015625,
+  "peak_mb": 0.36027050018310547,
+  "rss_mb": 54.34765625
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 8,
+  "part": "selection",
+  "method": "DROP3-RE",
+  "k": "",
+  "wall_s": 0.032027700000980985,
+  "cpu_s": 0.03125,
+  "peak_mb": 0.3621549606323242,
+  "rss_mb": 54.34765625
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 8,
+  "part": "selection",
+  "method": "DROP2-RT",
+  "k": "",
+  "wall_s": 0.060299500000837725,
+  "cpu_s": 0.0625,
+  "peak_mb": 0.3671751022338867,
+  "rss_mb": 54.3515625
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 8,
+  "part": "selection",
+  "method": "DROP3-RT",
+  "k": "",
+  "wall_s": 0.06602550000025076,
+  "cpu_s": 0.0625,
+  "peak_mb": 0.36689281463623047,
+  "rss_mb": 54.35546875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 8,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.016418199998952332,
+  "cpu_s": 0.015625,
+  "peak_mb": 0.34442138671875,
+  "rss_mb": 54.5234375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 8,
+  "part": "prediction",
+  "method": "D",
+  "k": 1,
+  "wall_s": 3.280000055383425e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.074615478515625,
+  "rss_mb": 54.53125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 8,
+  "part": "prediction",
+  "method": "D",
+  "k": 9,
+  "wall_s": 4.1099998270510696e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.1078338623046875,
+  "rss_mb": 54.53125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 8,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 1,
+  "wall_s": 3.259999903093558e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.10336875915527344,
+  "rss_mb": 54.546875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 8,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 9,
+  "wall_s": 4.949999856762588e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.14987754821777344,
+  "rss_mb": 54.546875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 8,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 1,
+  "wall_s": 2.9200000426499173e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.08706092834472656,
+  "rss_mb": 54.546875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 8,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 9,
+  "wall_s": 4.540000009001233e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.12603187561035156,
+  "rss_mb": 54.546875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 1,
+  "wall_s": 1.8400000044493936e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.034275054931640625,
+  "rss_mb": 54.546875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 9,
+  "wall_s": 2.6399999114801176e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.048847198486328125,
+  "rss_mb": 54.546875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 1,
+  "wall_s": 2.7300000510876998e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.07847785949707031,
+  "rss_mb": 54.546875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 9,
+  "wall_s": 4.140000055485871e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.11348152160644531,
+  "rss_mb": 54.546875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 1,
+  "wall_s": 2.8700000257231295e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.0780487060546875,
+  "rss_mb": 54.546875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 9,
+  "wall_s": 4.179999996267725e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.11285400390625,
+  "rss_mb": 54.546875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 1,
+  "wall_s": 2.010000025620684e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.04672050476074219,
+  "rss_mb": 54.546875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 9,
+  "wall_s": 2.89999989036005e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.06704521179199219,
+  "rss_mb": 54.546875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 1,
+  "wall_s": 1.9099999917671084e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.044574737548828125,
+  "rss_mb": 54.546875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 9,
+  "wall_s": 2.970000059576705e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.06390762329101562,
+  "rss_mb": 54.546875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 8,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 2.9400000130408444e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.07161140441894531,
+  "rss_mb": 54.546875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 8,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 3.8500000300700776e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.10344123840332031,
+  "rss_mb": 54.546875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 8,
+  "part": "prediction",
+  "method": "T",
+  "k": 1,
+  "wall_s": 3.35000004270114e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.10336875915527344,
+  "rss_mb": 54.546875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 8,
+  "part": "prediction",
+  "method": "T",
+  "k": 9,
+  "wall_s": 7.820000064384658e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.14987754821777344,
+  "rss_mb": 54.546875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 9,
+  "part": "step0",
+  "method": "Step 0",
+  "k": "",
+  "wall_s": 0.0035524999984772876,
+  "cpu_s": 0.0,
+  "peak_mb": 2.651449203491211,
+  "rss_mb": 53.109375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 9,
+  "part": "selection",
+  "method": "ε-CIS Step 1",
+  "k": "",
+  "wall_s": 0.0008484999998472631,
+  "cpu_s": 0.0,
+  "peak_mb": 0.8470535278320312,
+  "rss_mb": 54.1796875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 9,
+  "part": "selection",
+  "method": "ε-CIS Steps 2–7",
+  "k": "",
+  "wall_s": 0.0032422999993286794,
+  "cpu_s": 0.0,
+  "peak_mb": 0.6053323745727539,
+  "rss_mb": 54.29296875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 9,
+  "part": "selection",
+  "method": "RegENN",
+  "k": "",
+  "wall_s": 0.004980899999281974,
+  "cpu_s": 0.0,
+  "peak_mb": 0.01669597625732422,
+  "rss_mb": 54.29296875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 9,
+  "part": "selection",
+  "method": "RegCNN",
+  "k": "",
+  "wall_s": 0.007520999999542255,
+  "cpu_s": 0.0,
+  "peak_mb": 0.018766403198242188,
+  "rss_mb": 54.29296875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 9,
+  "part": "selection",
+  "method": "DiscENN",
+  "k": "",
+  "wall_s": 0.003296599999885075,
+  "cpu_s": 0.0,
+  "peak_mb": 0.019330978393554688,
+  "rss_mb": 54.29296875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 9,
+  "part": "selection",
+  "method": "DROP2-RE",
+  "k": "",
+  "wall_s": 0.022006400000464055,
+  "cpu_s": 0.03125,
+  "peak_mb": 0.36020946502685547,
+  "rss_mb": 54.41015625
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 9,
+  "part": "selection",
+  "method": "DROP3-RE",
+  "k": "",
+  "wall_s": 0.032939700000497396,
+  "cpu_s": 0.03125,
+  "peak_mb": 0.3620939254760742,
+  "rss_mb": 54.41015625
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 9,
+  "part": "selection",
+  "method": "DROP2-RT",
+  "k": "",
+  "wall_s": 0.059670700000424404,
+  "cpu_s": 0.0625,
+  "peak_mb": 0.3672666549682617,
+  "rss_mb": 54.41015625
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 9,
+  "part": "selection",
+  "method": "DROP3-RT",
+  "k": "",
+  "wall_s": 0.06547800000043935,
+  "cpu_s": 0.0625,
+  "peak_mb": 0.3672971725463867,
+  "rss_mb": 54.41015625
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 9,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.016332000001057168,
+  "cpu_s": 0.015625,
+  "peak_mb": 0.34436798095703125,
+  "rss_mb": 54.5234375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 9,
   "part": "prediction",
   "method": "D",
   "k": 1,
   "wall_s": 3.0499999411404133e-05,
   "cpu_s": 0.0,
-  "peak_mb": 0.074615478515625,
-  "rss_mb": 54.33203125
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 7,
-  "part": "prediction",
-  "method": "D",
-  "k": 9,
-  "wall_s": 4.369998350739479e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.1078338623046875,
-  "rss_mb": 54.33203125
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 7,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 1,
-  "wall_s": 3.1400006264448166e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.10336875915527344,
-  "rss_mb": 54.34375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 7,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 9,
-  "wall_s": 4.849999095313251e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.14987754821777344,
-  "rss_mb": 54.34375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 7,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 1,
-  "wall_s": 2.8000009479001164e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.08877754211425781,
-  "rss_mb": 54.34375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 7,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 9,
-  "wall_s": 4.3100008042529225e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.1285419464111328,
-  "rss_mb": 54.34375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 7,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 1,
-  "wall_s": 1.659998088143766e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.03170013427734375,
-  "rss_mb": 54.375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 7,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 9,
-  "wall_s": 2.400000812485814e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.04508209228515625,
-  "rss_mb": 54.375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 7,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 1,
-  "wall_s": 2.5199988158419728e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.07504463195800781,
-  "rss_mb": 54.375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 7,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 9,
-  "wall_s": 4.3400010326877236e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.10846138000488281,
-  "rss_mb": 54.375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 7,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 1,
-  "wall_s": 2.5500019546598196e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.07590293884277344,
-  "rss_mb": 54.375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 7,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 9,
-  "wall_s": 3.9000005926936865e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.10971641540527344,
-  "rss_mb": 54.375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 7,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 1,
-  "wall_s": 2.060001133941114e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.05229949951171875,
-  "rss_mb": 54.375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 7,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 9,
-  "wall_s": 3.0199997127056122e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.07520294189453125,
-  "rss_mb": 54.375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 7,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 1,
-  "wall_s": 2.060001133941114e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.05229949951171875,
-  "rss_mb": 54.375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 7,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 9,
-  "wall_s": 2.9900023946538568e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.07520294189453125,
-  "rss_mb": 54.375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 7,
-  "part": "prediction",
-  "method": "T",
-  "k": 1,
-  "wall_s": 3.1100003980100155e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.10336875915527344,
-  "rss_mb": 54.375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 7,
-  "part": "prediction",
-  "method": "T",
-  "k": 9,
-  "wall_s": 4.980000085197389e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.14987754821777344,
-  "rss_mb": 54.375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 8,
-  "part": "step0",
-  "method": "Step 0",
-  "k": "",
-  "wall_s": 0.0034186999837402254,
-  "cpu_s": 0.0,
-  "peak_mb": 2.651449203491211,
-  "rss_mb": 54.015625
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 8,
-  "part": "selection",
-  "method": "ε-CIS Step 1",
-  "k": "",
-  "wall_s": 0.0008407999994233251,
-  "cpu_s": 0.0,
-  "peak_mb": 0.8470535278320312,
-  "rss_mb": 53.75
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 8,
-  "part": "selection",
-  "method": "ε-CIS Steps 2–7",
-  "k": "",
-  "wall_s": 0.0030595000134781003,
-  "cpu_s": 0.0,
-  "peak_mb": 0.617009162902832,
-  "rss_mb": 53.85546875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 8,
-  "part": "selection",
-  "method": "RegENN",
-  "k": "",
-  "wall_s": 0.004596400016453117,
-  "cpu_s": 0.0,
-  "peak_mb": 0.01669597625732422,
-  "rss_mb": 53.85546875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 8,
-  "part": "selection",
-  "method": "RegCNN",
-  "k": "",
-  "wall_s": 0.0070300000079441816,
-  "cpu_s": 0.015625,
-  "peak_mb": 0.018743515014648438,
-  "rss_mb": 53.85546875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 8,
-  "part": "selection",
-  "method": "DiscENN",
-  "k": "",
-  "wall_s": 0.003190100018400699,
-  "cpu_s": 0.0,
-  "peak_mb": 0.019323348999023438,
-  "rss_mb": 53.85546875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 8,
-  "part": "selection",
-  "method": "DROP2-RE",
-  "k": "",
-  "wall_s": 0.02020909998100251,
-  "cpu_s": 0.015625,
-  "peak_mb": 0.36027050018310547,
-  "rss_mb": 53.90625
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 8,
-  "part": "selection",
-  "method": "DROP3-RE",
-  "k": "",
-  "wall_s": 0.030062800011364743,
-  "cpu_s": 0.03125,
-  "peak_mb": 0.3621549606323242,
-  "rss_mb": 53.91796875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 8,
-  "part": "selection",
-  "method": "DROP2-RT",
-  "k": "",
-  "wall_s": 0.05648339999606833,
-  "cpu_s": 0.0625,
-  "peak_mb": 0.3671751022338867,
-  "rss_mb": 53.91796875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 8,
-  "part": "selection",
-  "method": "DROP3-RT",
-  "k": "",
-  "wall_s": 0.06247020000591874,
-  "cpu_s": 0.0625,
-  "peak_mb": 0.36689281463623047,
-  "rss_mb": 53.98046875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 8,
-  "part": "prediction",
-  "method": "D",
-  "k": 1,
-  "wall_s": 3.0899973353371024e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.074615478515625,
-  "rss_mb": 53.984375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 8,
-  "part": "prediction",
-  "method": "D",
-  "k": 9,
-  "wall_s": 4.3400010326877236e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.1078338623046875,
-  "rss_mb": 53.984375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 8,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 1,
-  "wall_s": 3.100000321865082e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.10336875915527344,
-  "rss_mb": 53.9921875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 8,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 9,
-  "wall_s": 4.8699992476031184e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.14987754821777344,
-  "rss_mb": 53.9921875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 8,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 1,
-  "wall_s": 2.820001100189984e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.08706092834472656,
-  "rss_mb": 53.9921875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 8,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 9,
-  "wall_s": 4.260000423528254e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.12603187561035156,
-  "rss_mb": 53.9921875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 1,
-  "wall_s": 1.6999983927235007e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.034275054931640625,
-  "rss_mb": 54.0234375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 9,
-  "wall_s": 2.5900022592395544e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.048847198486328125,
-  "rss_mb": 54.03515625
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 1,
-  "wall_s": 2.6599998818710446e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.07847785949707031,
-  "rss_mb": 54.03515625
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 9,
-  "wall_s": 4.199999966658652e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.11348152160644531,
-  "rss_mb": 54.03515625
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 1,
-  "wall_s": 2.6299996534362435e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.0780487060546875,
-  "rss_mb": 54.03515625
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 9,
-  "wall_s": 4.0700018871575594e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.11285400390625,
-  "rss_mb": 54.03515625
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 1,
-  "wall_s": 1.9500002963468432e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.04672050476074219,
-  "rss_mb": 54.05859375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 9,
-  "wall_s": 2.820001100189984e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.06704521179199219,
-  "rss_mb": 54.05859375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 1,
-  "wall_s": 1.8799997633323073e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.044574737548828125,
-  "rss_mb": 54.05859375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 9,
-  "wall_s": 2.9499991796910763e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.06390762329101562,
-  "rss_mb": 54.05859375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 8,
-  "part": "prediction",
-  "method": "T",
-  "k": 1,
-  "wall_s": 3.090000245720148e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.10336875915527344,
-  "rss_mb": 54.05859375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 8,
-  "part": "prediction",
-  "method": "T",
-  "k": 9,
-  "wall_s": 4.6900007873773575e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.14987754821777344,
-  "rss_mb": 54.05859375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 9,
-  "part": "step0",
-  "method": "Step 0",
-  "k": "",
-  "wall_s": 0.003154200006974861,
-  "cpu_s": 0.0,
-  "peak_mb": 2.651449203491211,
-  "rss_mb": 54.17578125
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 9,
-  "part": "selection",
-  "method": "ε-CIS Step 1",
-  "k": "",
-  "wall_s": 0.0007369999948423356,
-  "cpu_s": 0.0,
-  "peak_mb": 0.8470535278320312,
-  "rss_mb": 53.859375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 9,
-  "part": "selection",
-  "method": "ε-CIS Steps 2–7",
-  "k": "",
-  "wall_s": 0.003072600025916472,
-  "cpu_s": 0.0,
-  "peak_mb": 0.6053323745727539,
-  "rss_mb": 53.9453125
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 9,
-  "part": "selection",
-  "method": "RegENN",
-  "k": "",
-  "wall_s": 0.004616799997165799,
-  "cpu_s": 0.0,
-  "peak_mb": 0.01669597625732422,
-  "rss_mb": 53.94921875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 9,
-  "part": "selection",
-  "method": "RegCNN",
-  "k": "",
-  "wall_s": 0.007061600015731528,
-  "cpu_s": 0.0,
-  "peak_mb": 0.018766403198242188,
-  "rss_mb": 53.94921875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 9,
-  "part": "selection",
-  "method": "DiscENN",
-  "k": "",
-  "wall_s": 0.003202899999450892,
-  "cpu_s": 0.0,
-  "peak_mb": 0.019330978393554688,
-  "rss_mb": 53.94921875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 9,
-  "part": "selection",
-  "method": "DROP2-RE",
-  "k": "",
-  "wall_s": 0.020894599991152063,
-  "cpu_s": 0.015625,
-  "peak_mb": 0.36020946502685547,
-  "rss_mb": 54.015625
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 9,
-  "part": "selection",
-  "method": "DROP3-RE",
-  "k": "",
-  "wall_s": 0.030858499987516552,
-  "cpu_s": 0.03125,
-  "peak_mb": 0.3620939254760742,
-  "rss_mb": 54.0234375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 9,
-  "part": "selection",
-  "method": "DROP2-RT",
-  "k": "",
-  "wall_s": 0.05655000000842847,
-  "cpu_s": 0.0625,
-  "peak_mb": 0.3672666549682617,
-  "rss_mb": 54.0234375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 9,
-  "part": "selection",
-  "method": "DROP3-RT",
-  "k": "",
-  "wall_s": 0.059288499993272126,
-  "cpu_s": 0.0625,
-  "peak_mb": 0.3672971725463867,
-  "rss_mb": 54.0546875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 9,
-  "part": "prediction",
-  "method": "D",
-  "k": 1,
-  "wall_s": 2.9399991035461426e-05,
-  "cpu_s": 0.0,
   "peak_mb": 0.07332801818847656,
-  "rss_mb": 54.0546875
+  "rss_mb": 54.52734375
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -2826,10 +3126,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 4.409998655319214e-05,
+  "wall_s": 4.160000025876798e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.10595130920410156,
-  "rss_mb": 54.0546875
+  "rss_mb": 54.52734375
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -2838,10 +3138,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 3.5900011425837874e-05,
+  "wall_s": 3.169999945384916e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.10336875915527344,
-  "rss_mb": 54.0546875
+  "rss_mb": 54.54296875
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -2850,10 +3150,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 4.919999628327787e-05,
+  "wall_s": 4.889999945589807e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.14987754821777344,
-  "rss_mb": 54.0546875
+  "rss_mb": 54.54296875
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -2862,10 +3162,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 2.6699999580159783e-05,
+  "wall_s": 2.860000131477136e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.088348388671875,
-  "rss_mb": 54.0546875
+  "rss_mb": 54.54296875
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -2874,10 +3174,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 4.1099992813542485e-05,
+  "wall_s": 4.3199999709031545e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.1279144287109375,
-  "rss_mb": 54.0546875
+  "rss_mb": 54.54296875
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -2886,10 +3186,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 1.5700003132224083e-05,
+  "wall_s": 1.6600000890321098e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.030841827392578125,
-  "rss_mb": 54.078125
+  "rss_mb": 54.54296875
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -2898,10 +3198,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 2.3100001271814108e-05,
+  "wall_s": 2.499999936844688e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.043827056884765625,
-  "rss_mb": 54.08984375
+  "rss_mb": 54.5546875
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -2910,10 +3210,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 2.47000134550035e-05,
+  "wall_s": 2.5999999706982635e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.07633209228515625,
-  "rss_mb": 54.08984375
+  "rss_mb": 54.5546875
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -2922,10 +3222,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 3.789999755099416e-05,
+  "wall_s": 4.050000097777229e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.11034393310546875,
-  "rss_mb": 54.08984375
+  "rss_mb": 54.5546875
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -2934,10 +3234,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 2.4300010409206152e-05,
+  "wall_s": 3.49000001733657e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.07547378540039062,
-  "rss_mb": 54.08984375
+  "rss_mb": 54.5546875
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -2946,10 +3246,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 3.8700003642588854e-05,
+  "wall_s": 7.010000081209e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.10908889770507812,
-  "rss_mb": 54.08984375
+  "rss_mb": 54.5546875
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -2957,383 +3257,443 @@
   "fold": 9,
   "part": "prediction",
   "method": "DROP2-RT",
+  "k": 1,
+  "wall_s": 6.570000005012844e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.05015373229980469,
+  "rss_mb": 54.5546875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 9,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 9,
+  "wall_s": 0.0001049999991664663,
+  "cpu_s": 0.0,
+  "peak_mb": 0.07206535339355469,
+  "rss_mb": 54.5546875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 9,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 1,
+  "wall_s": 2.300000051036477e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.05015373229980469,
+  "rss_mb": 54.5546875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 9,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 9,
+  "wall_s": 3.1600000511389226e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.07206535339355469,
+  "rss_mb": 54.5546875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 9,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 2.5299999833805487e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.06817817687988281,
+  "rss_mb": 54.5546875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 9,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 4.2499999835854396e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.09842109680175781,
+  "rss_mb": 54.5546875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 9,
+  "part": "prediction",
+  "method": "T",
+  "k": 1,
+  "wall_s": 3.200000173819717e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.10336875915527344,
+  "rss_mb": 54.5546875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 9,
+  "part": "prediction",
+  "method": "T",
+  "k": 9,
+  "wall_s": 4.8800000513438135e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.14987754821777344,
+  "rss_mb": 54.5546875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 10,
+  "part": "step0",
+  "method": "Step 0",
+  "k": "",
+  "wall_s": 0.003590700000131619,
+  "cpu_s": 0.0,
+  "peak_mb": 2.651449203491211,
+  "rss_mb": 53.2890625
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 10,
+  "part": "selection",
+  "method": "ε-CIS Step 1",
+  "k": "",
+  "wall_s": 0.0008510000006936025,
+  "cpu_s": 0.0,
+  "peak_mb": 0.8470535278320312,
+  "rss_mb": 54.30859375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 10,
+  "part": "selection",
+  "method": "ε-CIS Steps 2–7",
+  "k": "",
+  "wall_s": 0.0031190999998216284,
+  "cpu_s": 0.0,
+  "peak_mb": 0.6038064956665039,
+  "rss_mb": 54.375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 10,
+  "part": "selection",
+  "method": "RegENN",
+  "k": "",
+  "wall_s": 0.004952100000082282,
+  "cpu_s": 0.0,
+  "peak_mb": 0.01669597625732422,
+  "rss_mb": 52.6953125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 10,
+  "part": "selection",
+  "method": "RegCNN",
+  "k": "",
+  "wall_s": 0.007547000001068227,
+  "cpu_s": 0.015625,
+  "peak_mb": 0.018751144409179688,
+  "rss_mb": 52.6953125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 10,
+  "part": "selection",
+  "method": "DiscENN",
+  "k": "",
+  "wall_s": 0.003305600001112907,
+  "cpu_s": 0.0,
+  "peak_mb": 0.019323348999023438,
+  "rss_mb": 52.6953125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 10,
+  "part": "selection",
+  "method": "DROP2-RE",
+  "k": "",
+  "wall_s": 0.02336239999931422,
+  "cpu_s": 0.03125,
+  "peak_mb": 0.36039257049560547,
+  "rss_mb": 52.92578125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 10,
+  "part": "selection",
+  "method": "DROP3-RE",
+  "k": "",
+  "wall_s": 0.032014700000218,
+  "cpu_s": 0.03125,
+  "peak_mb": 0.3620328903198242,
+  "rss_mb": 52.92578125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 10,
+  "part": "selection",
+  "method": "DROP2-RT",
+  "k": "",
+  "wall_s": 0.0625982000001386,
+  "cpu_s": 0.0625,
+  "peak_mb": 0.36977672576904297,
+  "rss_mb": 52.98828125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 10,
+  "part": "selection",
+  "method": "DROP3-RT",
+  "k": "",
+  "wall_s": 0.06917859999884968,
+  "cpu_s": 0.0625,
+  "peak_mb": 0.36980724334716797,
+  "rss_mb": 52.98828125
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 10,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.01614969999900495,
+  "cpu_s": 0.015625,
+  "peak_mb": 0.34444427490234375,
+  "rss_mb": 53.4609375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 10,
+  "part": "prediction",
+  "method": "D",
+  "k": 1,
+  "wall_s": 2.9600001653307118e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.07418632507324219,
+  "rss_mb": 53.46484375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 10,
+  "part": "prediction",
+  "method": "D",
+  "k": 9,
+  "wall_s": 4.260000059730373e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.10720634460449219,
+  "rss_mb": 53.46484375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 10,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 1,
+  "wall_s": 3.240000114601571e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.10336875915527344,
+  "rss_mb": 53.48046875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 10,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 9,
+  "wall_s": 5.199999941396527e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.14987754821777344,
+  "rss_mb": 53.48046875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 10,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 1,
+  "wall_s": 2.879999919969123e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.08791923522949219,
+  "rss_mb": 53.48046875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 10,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 9,
+  "wall_s": 4.289999924367294e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.1272869110107422,
+  "rss_mb": 53.48046875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 10,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 1,
+  "wall_s": 1.5800000255694613e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.02826690673828125,
+  "rss_mb": 53.48046875
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 10,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 9,
+  "wall_s": 2.119999953720253e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.04006195068359375,
+  "rss_mb": 53.484375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 10,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 1,
+  "wall_s": 2.990000029967632e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.07204055786132812,
+  "rss_mb": 53.484375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 10,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 9,
+  "wall_s": 7.9100000220933e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.10406875610351562,
+  "rss_mb": 53.484375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 10,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 1,
+  "wall_s": 3.319999996165279e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.07418632507324219,
+  "rss_mb": 53.484375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 10,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 9,
+  "wall_s": 4.799999987881165e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.10720634460449219,
+  "rss_mb": 53.484375
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 10,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 1,
+  "wall_s": 1.9699999029398896e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.04199981689453125,
+  "rss_mb": 53.5390625
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 10,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 9,
+  "wall_s": 2.9400000130408444e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.06014251708984375,
+  "rss_mb": 53.5390625
+ },
+ {
+  "dataset": "heart-disease-hungarian-261",
+  "m": 261,
+  "fold": 10,
+  "part": "prediction",
+  "method": "DROP3-RT",
   "k": 1,
   "wall_s": 1.930000144056976e-05,
   "cpu_s": 0.0,
-  "peak_mb": 0.05015373229980469,
-  "rss_mb": 54.08984375
+  "peak_mb": 0.04199981689453125,
+  "rss_mb": 53.5390625
  },
  {
   "dataset": "heart-disease-hungarian-261",
   "m": 261,
-  "fold": 9,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 9,
-  "wall_s": 2.7700007194653153e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.07206535339355469,
-  "rss_mb": 54.08984375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 9,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 1,
-  "wall_s": 1.8999999156221747e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.05015373229980469,
-  "rss_mb": 54.08984375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 9,
+  "fold": 10,
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 2.8300011763349175e-05,
+  "wall_s": 3.680000008898787e-05,
   "cpu_s": 0.0,
-  "peak_mb": 0.07206535339355469,
-  "rss_mb": 54.08984375
+  "peak_mb": 0.06014251708984375,
+  "rss_mb": 53.5390625
  },
  {
   "dataset": "heart-disease-hungarian-261",
   "m": 261,
-  "fold": 9,
+  "fold": 10,
   "part": "prediction",
-  "method": "T",
+  "method": "CRDISA",
   "k": 1,
-  "wall_s": 2.9499991796910763e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.10336875915527344,
-  "rss_mb": 54.08984375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 9,
-  "part": "prediction",
-  "method": "T",
-  "k": 9,
-  "wall_s": 4.539999645203352e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.14987754821777344,
-  "rss_mb": 54.08984375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 10,
-  "part": "step0",
-  "method": "Step 0",
-  "k": "",
-  "wall_s": 0.003320000017993152,
-  "cpu_s": 0.0,
-  "peak_mb": 2.651449203491211,
-  "rss_mb": 53.3125
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 10,
-  "part": "selection",
-  "method": "ε-CIS Step 1",
-  "k": "",
-  "wall_s": 0.0007354000117629766,
-  "cpu_s": 0.0,
-  "peak_mb": 0.8470535278320312,
-  "rss_mb": 53.796875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 10,
-  "part": "selection",
-  "method": "ε-CIS Steps 2–7",
-  "k": "",
-  "wall_s": 0.003037999995285645,
-  "cpu_s": 0.0,
-  "peak_mb": 0.6038064956665039,
-  "rss_mb": 53.98046875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 10,
-  "part": "selection",
-  "method": "RegENN",
-  "k": "",
-  "wall_s": 0.004791799990925938,
-  "cpu_s": 0.0,
-  "peak_mb": 0.01669597625732422,
-  "rss_mb": 53.98046875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 10,
-  "part": "selection",
-  "method": "RegCNN",
-  "k": "",
-  "wall_s": 0.007148500008042902,
-  "cpu_s": 0.0,
-  "peak_mb": 0.018751144409179688,
-  "rss_mb": 53.98046875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 10,
-  "part": "selection",
-  "method": "DiscENN",
-  "k": "",
-  "wall_s": 0.003243600018322468,
-  "cpu_s": 0.0,
-  "peak_mb": 0.019323348999023438,
-  "rss_mb": 53.98046875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 10,
-  "part": "selection",
-  "method": "DROP2-RE",
-  "k": "",
-  "wall_s": 0.021679800003767014,
-  "cpu_s": 0.015625,
-  "peak_mb": 0.36039257049560547,
-  "rss_mb": 54.02734375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 10,
-  "part": "selection",
-  "method": "DROP3-RE",
-  "k": "",
-  "wall_s": 0.030646400002297014,
-  "cpu_s": 0.03125,
-  "peak_mb": 0.3620328903198242,
-  "rss_mb": 54.02734375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 10,
-  "part": "selection",
-  "method": "DROP2-RT",
-  "k": "",
-  "wall_s": 0.05998690001433715,
-  "cpu_s": 0.0625,
-  "peak_mb": 0.36977672576904297,
-  "rss_mb": 54.04296875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 10,
-  "part": "selection",
-  "method": "DROP3-RT",
-  "k": "",
-  "wall_s": 0.06413990000146441,
-  "cpu_s": 0.0625,
-  "peak_mb": 0.36980724334716797,
-  "rss_mb": 54.0625
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 10,
-  "part": "prediction",
-  "method": "D",
-  "k": 1,
-  "wall_s": 3.0199997127056122e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.07418632507324219,
-  "rss_mb": 54.06640625
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 10,
-  "part": "prediction",
-  "method": "D",
-  "k": 9,
-  "wall_s": 4.579999949783087e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.10720634460449219,
-  "rss_mb": 54.06640625
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 10,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 1,
-  "wall_s": 3.190001007169485e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.10336875915527344,
-  "rss_mb": 54.07421875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 10,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 9,
-  "wall_s": 4.939999780617654e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.14987754821777344,
-  "rss_mb": 54.07421875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 10,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 1,
-  "wall_s": 2.829998265951872e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.08791923522949219,
-  "rss_mb": 54.07421875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 10,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 9,
-  "wall_s": 4.270000499673188e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.1272869110107422,
-  "rss_mb": 54.07421875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 10,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 1,
-  "wall_s": 1.5700003132224083e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.02826690673828125,
-  "rss_mb": 54.07421875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 10,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 9,
-  "wall_s": 2.13000166695565e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.04006195068359375,
-  "rss_mb": 54.0859375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 10,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 1,
-  "wall_s": 2.4999986635521054e-05,
+  "wall_s": 2.5600000299164094e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.07204055786132812,
-  "rss_mb": 54.0859375
+  "rss_mb": 53.5390625
  },
  {
   "dataset": "heart-disease-hungarian-261",
   "m": 261,
   "fold": 10,
   "part": "prediction",
-  "method": "DROP2-RE",
+  "method": "CRDISA",
   "k": 9,
-  "wall_s": 3.859997377730906e-05,
+  "wall_s": 4.369999987829942e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.10406875610351562,
-  "rss_mb": 54.0859375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 10,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 1,
-  "wall_s": 2.5299988919869065e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.07418632507324219,
-  "rss_mb": 54.0859375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 10,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 9,
-  "wall_s": 3.850000211969018e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.10720634460449219,
-  "rss_mb": 54.0859375
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 10,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 1,
-  "wall_s": 1.819999306462705e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.04199981689453125,
-  "rss_mb": 54.10546875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 10,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 9,
-  "wall_s": 2.8000009479001164e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.06014251708984375,
-  "rss_mb": 54.10546875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 10,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 1,
-  "wall_s": 1.819999306462705e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.04199981689453125,
-  "rss_mb": 54.10546875
- },
- {
-  "dataset": "heart-disease-hungarian-261",
-  "m": 261,
-  "fold": 10,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 9,
-  "wall_s": 2.7399975806474686e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.06014251708984375,
-  "rss_mb": 54.10546875
+  "rss_mb": 53.5390625
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -3342,10 +3702,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 3.15000070258975e-05,
+  "wall_s": 3.1800000215298496e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.10336875915527344,
-  "rss_mb": 54.10546875
+  "rss_mb": 53.54296875
  },
  {
   "dataset": "heart-disease-hungarian-261",
@@ -3354,9 +3714,9 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 4.8299989430233836e-05,
+  "wall_s": 4.929999886371661e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.14987754821777344,
-  "rss_mb": 54.10546875
+  "rss_mb": 53.54296875
  }
 ]

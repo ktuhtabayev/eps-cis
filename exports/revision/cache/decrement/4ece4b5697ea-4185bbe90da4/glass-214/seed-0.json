@@ -1,0 +1,106 @@
+{
+ "dataset": "glass-214",
+ "seed": 0,
+ "stage": "decrement",
+ "m": 214,
+ "rows": [
+  {
+   "dataset": "glass-214",
+   "seed": 0,
+   "stage": "decrement",
+   "method": "R",
+   "variant": "1111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 0.006854766355140193,
+   "rmse": 0.007639706164531065,
+   "r2": -5.35823928784325,
+   "train_size": 2.0,
+   "share_kept": 0.010384283246977547,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "glass-214",
+   "seed": 0,
+   "stage": "decrement",
+   "method": "D",
+   "variant": "1111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 0.0011225233644859755,
+   "rmse": 0.001944761235134601,
+   "r2": 0.5879820508191602,
+   "train_size": 190.6,
+   "share_kept": 0.9896157167530225,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "glass-214",
+   "seed": 0,
+   "stage": "decrement",
+   "method": "R",
+   "variant": "2111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 0.003101728971962629,
+   "rmse": 0.004367032023192502,
+   "r2": -1.0775730879217238,
+   "train_size": 2.0,
+   "share_kept": 0.010384283246977547,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "glass-214",
+   "seed": 0,
+   "stage": "decrement",
+   "method": "D",
+   "variant": "2111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 0.0011290186915887794,
+   "rmse": 0.001964053718548912,
+   "r2": 0.5797668760989088,
+   "train_size": 190.6,
+   "share_kept": 0.9896157167530225,
+   "fallbacks": 0
+  }
+ ],
+ "random": [],
+ "events": [],
+ "seconds": {
+  "step0": 0.040196,
+  "eps-cis": 0.149232,
+  "baselines": 9e-06,
+  "predict": 0.002206,
+  "random": 7e-06,
+  "total": 0.191651
+ },
+ "arrays": {
+  "predictions": {
+   "D|1111|10|1|average": "p0",
+   "D|2111|10|1|average": "p1",
+   "R|1111|10|1|average": "p2",
+   "R|2111|10|1|average": "p3"
+  },
+  "baselines": {},
+  "folds": [
+   "f0",
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8",
+   "f9"
+  ]
+ },
+ "peak_memory_mb": 49.85546875,
+ "worker_seconds": 0.213,
+ "code": "4185bbe90da42b49f618d372892f189a46e672b2f7cd3456a27b03a5eab3b202"
+}

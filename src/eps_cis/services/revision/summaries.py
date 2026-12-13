@@ -9,7 +9,7 @@ Conventions of every summary:
 * ε-CIS is variant 1111 (A1) or 2111 (A2) at p = 10 unless a table says otherwise; the main
   results use k = 1 and the tie rule ``average``;
 * "lowest" counts the datasets where a method's per-dataset ratio is the minimum among the
-  compared methods (D of 1111 and 2111, the seven baselines, T); ties count for every method
+  compared methods (D of 1111 and 2111, the eight baselines, T); ties count for every method
   tied.
 """
 
@@ -23,12 +23,15 @@ from typing import Any
 
 import numpy as np
 
+from eps_cis.core.baselines import SUBMITTED
 from eps_cis.services.revision import stats
 from eps_cis.services.revision.grid import BASELINE_LABELS, BASELINE_TIES, NEIGHBOURS, PS
 from eps_cis.services.revision.material import SEEN_AT_SEED_0, Material
 
 BASELINES = tuple(BASELINE_LABELS.values())
 """The baselines' names, in the order of the tables."""
+SUBMITTED_BASELINES = tuple(BASELINE_LABELS[name] for name in SUBMITTED)
+"""The seven baselines of the submitted article: the legacy check compares only these."""
 COMPARED = ("D (1111)", "D (2111)", *BASELINES, "T")
 """The methods of the statistical comparison."""
 SUMMARY_METHODS = ("D (1111)", "D (2111)", "R (1111)", "R (2111)", *BASELINES, "T")
@@ -299,9 +302,9 @@ def r2_summary(material: Material, numbers: Numbers) -> tuple[RTable, Comparison
         "(1-NN, ties averaged; {seeds} × 10-fold cross-validation, {seed_range}). Ratio: "
         "per-dataset "
         "mean over the seeds; median over the datasets. Lowest: datasets where the method has "
-        "the lowest ratio of the ten compared methods. Mean rank: Friedman average rank (1 = "
-        "best). p: two-sided Wilcoxon signed-rank test against D, Holm-adjusted over the 16 "
-        "comparisons.",
+        f"the lowest ratio of the {len(COMPARED)} compared methods. Mean rank: Friedman average "
+        "rank (1 = best). p: two-sided Wilcoxon signed-rank test against D, Holm-adjusted over "
+        f"the {len(EPS_CIS) * (len(COMPARED) - len(EPS_CIS))} comparisons.",
         SUMMARY_COLUMNS,
         SUMMARY_KINDS,
         summary_rows(material, result, numbers),
@@ -1078,12 +1081,13 @@ def legacy_check(material: Material, numbers: Numbers) -> RTable:
     table = RTable(
         "s7_legacy",
         "Table S7. The setting of the submitted article (seed 0, 1-NN, ties by index, 1111, p = "
-        "10) rebuilt from the grid: median ratio, datasets with ratio < 1, lowest, median share.",
+        "10) rebuilt from the grid with its seven baselines: median ratio, datasets with ratio "
+        "< 1, lowest, median share.",
         ["Method", "Median ratio", "Ratio < 1", "Lowest", "Median share"],
         ["text", "ratio", "int", "int", "share"],
         width="column",
     )
-    methods = ("D (1111)", "R (1111)", *BASELINES)
+    methods = ("D (1111)", "R (1111)", *SUBMITTED_BASELINES)
     ratios: dict[str, list[float]] = {}
     shares: dict[str, list[float]] = {}
     for method in methods:
@@ -1091,12 +1095,11 @@ def legacy_check(material: Material, numbers: Numbers) -> RTable:
         ratios[method] = [found[d][0] if found.get(d) else float("nan") for d in datasets]
         share = per_dataset(material, rule="index", value="share_kept").get(method, {})
         shares[method] = [share[d][0] if share.get(d) else float("nan") for d in datasets]
-    compared = np.array([ratios[m] for m in ("D (1111)", *BASELINES)])
+    contenders = ("D (1111)", *SUBMITTED_BASELINES)
+    compared = np.array([ratios[m] for m in contenders])
     lowest = np.isclose(compared, np.nanmin(compared, axis=0)[None, :], rtol=0, atol=1e-12)
     for method in methods:
-        wins = (
-            int(lowest[("D (1111)", *BASELINES).index(method)].sum()) if method != "R (1111)" else 0
-        )
+        wins = int(lowest[contenders.index(method)].sum()) if method != "R (1111)" else 0
         row = [method.replace(" (1111)", ""), _median(ratios[method]),
                sum(v < 1 for v in ratios[method]), wins, _median(shares[method])]  # fmt: skip
         table.rows.append(row)
@@ -1172,6 +1175,7 @@ def build(material: Material) -> Built:
 __all__ = [
     "BASELINES",
     "COMPARED",
+    "SUBMITTED_BASELINES",
     "SUMMARY_METHODS",
     "Built",
     "Comparison",

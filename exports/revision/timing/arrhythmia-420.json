@@ -6,10 +6,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.2957968999980949,
-  "cpu_s": 0.296875,
+  "wall_s": 0.31805440000061935,
+  "cpu_s": 0.3125,
   "peak_mb": 10.650602340698242,
-  "rss_mb": 56.3125
+  "rss_mb": 55.921875
  },
  {
   "dataset": "arrhythmia-420",
@@ -18,10 +18,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.0025597000058041885,
+  "wall_s": 0.00259490000007645,
   "cpu_s": 0.0,
   "peak_mb": 2.1868362426757812,
-  "rss_mb": 58.9453125
+  "rss_mb": 58.421875
  },
  {
   "dataset": "arrhythmia-420",
@@ -30,10 +30,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.008154900002409704,
-  "cpu_s": 0.0,
+  "wall_s": 0.0073686000005181995,
+  "cpu_s": 0.015625,
   "peak_mb": 1.7686147689819336,
-  "rss_mb": 59.7109375
+  "rss_mb": 59.39453125
  },
  {
   "dataset": "arrhythmia-420",
@@ -42,10 +42,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.01049559999955818,
+  "wall_s": 0.011243900000408757,
   "cpu_s": 0.015625,
   "peak_mb": 0.021722793579101562,
-  "rss_mb": 59.79296875
+  "rss_mb": 59.5078125
  },
  {
   "dataset": "arrhythmia-420",
@@ -54,10 +54,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.016684399990481324,
+  "wall_s": 0.017792200000258163,
   "cpu_s": 0.015625,
   "peak_mb": 0.024875640869140625,
-  "rss_mb": 59.79296875
+  "rss_mb": 59.5078125
  },
  {
   "dataset": "arrhythmia-420",
@@ -66,10 +66,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.007503999993787147,
+  "wall_s": 0.007384599999568309,
   "cpu_s": 0.0,
   "peak_mb": 0.026500701904296875,
-  "rss_mb": 59.80078125
+  "rss_mb": 59.51171875
  },
  {
   "dataset": "arrhythmia-420",
@@ -78,10 +78,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.03603480001038406,
+  "wall_s": 0.039039799999954994,
   "cpu_s": 0.03125,
   "peak_mb": 0.8771228790283203,
-  "rss_mb": 60.6171875
+  "rss_mb": 60.33984375
  },
  {
   "dataset": "arrhythmia-420",
@@ -90,10 +90,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.05824189999839291,
+  "wall_s": 0.06113290000030247,
   "cpu_s": 0.0625,
   "peak_mb": 0.8668498992919922,
-  "rss_mb": 60.65625
+  "rss_mb": 60.55078125
  },
  {
   "dataset": "arrhythmia-420",
@@ -102,10 +102,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.1048261999967508,
+  "wall_s": 0.10957700000017212,
   "cpu_s": 0.109375,
   "peak_mb": 0.8921451568603516,
-  "rss_mb": 60.69921875
+  "rss_mb": 60.56640625
  },
  {
   "dataset": "arrhythmia-420",
@@ -114,10 +114,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 0.10773030000564177,
+  "wall_s": 0.11052959999960876,
   "cpu_s": 0.109375,
   "peak_mb": 0.8660030364990234,
-  "rss_mb": 60.703125
+  "rss_mb": 60.56640625
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 1,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.029166799999984505,
+  "cpu_s": 0.03125,
+  "peak_mb": 0.8618392944335938,
+  "rss_mb": 60.51953125
  },
  {
   "dataset": "arrhythmia-420",
@@ -126,10 +138,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 6.989999383222312e-05,
+  "wall_s": 6.52999997328152e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.19411849975585938,
-  "rss_mb": 60.70703125
+  "rss_mb": 60.5234375
  },
  {
   "dataset": "arrhythmia-420",
@@ -138,10 +150,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 9.020000288728625e-05,
+  "wall_s": 9.159999990515644e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.3060417175292969,
-  "rss_mb": 60.74609375
+  "rss_mb": 60.5625
  },
  {
   "dataset": "arrhythmia-420",
@@ -150,10 +162,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 5.1399998483248055e-05,
+  "wall_s": 5.220000002736924e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.20258522033691406,
-  "rss_mb": 60.74609375
+  "rss_mb": 60.5625
  },
  {
   "dataset": "arrhythmia-420",
@@ -162,10 +174,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 8.800000068731606e-05,
+  "wall_s": 9.219999992637895e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.32187843322753906,
-  "rss_mb": 60.74609375
+  "rss_mb": 60.5625
  },
  {
   "dataset": "arrhythmia-420",
@@ -174,10 +186,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 5.0700007705017924e-05,
+  "wall_s": 4.6099999963189475e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.18197059631347656,
-  "rss_mb": 60.74609375
+  "rss_mb": 60.5625
  },
  {
   "dataset": "arrhythmia-420",
@@ -186,10 +198,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 7.789999654050916e-05,
+  "wall_s": 7.879999975557439e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.28331947326660156,
-  "rss_mb": 60.74609375
+  "rss_mb": 60.5625
  },
  {
   "dataset": "arrhythmia-420",
@@ -198,10 +210,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 4.0400002035312355e-05,
+  "wall_s": 4.150000040681334e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.16172409057617188,
-  "rss_mb": 60.74609375
+  "rss_mb": 60.5625
  },
  {
   "dataset": "arrhythmia-420",
@@ -210,10 +222,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 7.179999374784529e-05,
+  "wall_s": 7.470000036846614e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.24544906616210938,
-  "rss_mb": 60.74609375
+  "rss_mb": 60.5625
  },
  {
   "dataset": "arrhythmia-420",
@@ -222,10 +234,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 3.640000068116933e-05,
+  "wall_s": 3.7400000110210385e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.15249061584472656,
-  "rss_mb": 60.74609375
+  "rss_mb": 60.5625
  },
  {
   "dataset": "arrhythmia-420",
@@ -234,10 +246,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 6.199999188538641e-05,
+  "wall_s": 6.470000062108738e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.22820472717285156,
-  "rss_mb": 60.74609375
+  "rss_mb": 60.56640625
  },
  {
   "dataset": "arrhythmia-420",
@@ -246,10 +258,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 3.5600009141489863e-05,
+  "wall_s": 3.699999979289714e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.15138626098632812,
-  "rss_mb": 60.74609375
+  "rss_mb": 60.56640625
  },
  {
   "dataset": "arrhythmia-420",
@@ -258,10 +270,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 6.419999408535659e-05,
+  "wall_s": 6.470000062108738e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.22613906860351562,
-  "rss_mb": 60.74609375
+  "rss_mb": 60.56640625
  },
  {
   "dataset": "arrhythmia-420",
@@ -270,10 +282,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 2.5000001187436283e-05,
+  "wall_s": 2.880000010918593e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.0908966064453125,
-  "rss_mb": 60.74609375
+  "rss_mb": 60.5703125
  },
  {
   "dataset": "arrhythmia-420",
@@ -282,10 +294,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 4.25000034738332e-05,
+  "wall_s": 4.9899999794433825e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.131683349609375,
-  "rss_mb": 60.74609375
+  "rss_mb": 60.5703125
  },
  {
   "dataset": "arrhythmia-420",
@@ -294,10 +306,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 2.6299996534362435e-05,
+  "wall_s": 2.8899999961140566e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.09502792358398438,
-  "rss_mb": 60.74609375
+  "rss_mb": 60.5703125
  },
  {
   "dataset": "arrhythmia-420",
@@ -306,10 +318,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 4.359999729786068e-05,
+  "wall_s": 4.619999981514411e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.13773727416992188,
-  "rss_mb": 60.74609375
+  "rss_mb": 60.5703125
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 1,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 4.0500000068277586e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.1628284454345703,
+  "rss_mb": 60.57421875
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 1,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 7.110000024113106e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.2475147247314453,
+  "rss_mb": 60.57421875
  },
  {
   "dataset": "arrhythmia-420",
@@ -318,10 +354,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 5.050000618211925e-05,
+  "wall_s": 5.249999958323315e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.20442581176757812,
-  "rss_mb": 60.74609375
+  "rss_mb": 60.57421875
  },
  {
   "dataset": "arrhythmia-420",
@@ -330,10 +366,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 8.759999764151871e-05,
+  "wall_s": 9.039999986271141e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.3253211975097656,
-  "rss_mb": 60.74609375
+  "rss_mb": 60.57421875
  },
  {
   "dataset": "arrhythmia-420",
@@ -342,10 +378,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.29381679999642074,
-  "cpu_s": 0.28125,
+  "wall_s": 0.30059409999921627,
+  "cpu_s": 0.296875,
   "peak_mb": 10.649923324584961,
-  "rss_mb": 60.9609375
+  "rss_mb": 60.03515625
  },
  {
   "dataset": "arrhythmia-420",
@@ -354,10 +390,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.002504400006728247,
+  "wall_s": 0.0025725999994392623,
   "cpu_s": 0.0,
   "peak_mb": 2.1868362426757812,
-  "rss_mb": 61.68359375
+  "rss_mb": 61.92578125
  },
  {
   "dataset": "arrhythmia-420",
@@ -366,10 +402,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.00705089999246411,
+  "wall_s": 0.007292999999663152,
   "cpu_s": 0.015625,
   "peak_mb": 1.7706642150878906,
-  "rss_mb": 61.8046875
+  "rss_mb": 62.1484375
  },
  {
   "dataset": "arrhythmia-420",
@@ -378,10 +414,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.010390100011136383,
+  "wall_s": 0.011094000000412052,
   "cpu_s": 0.015625,
   "peak_mb": 0.021730422973632812,
-  "rss_mb": 61.8046875
+  "rss_mb": 61.0546875
  },
  {
   "dataset": "arrhythmia-420",
@@ -390,10 +426,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.01648949999071192,
+  "wall_s": 0.0169530000002851,
   "cpu_s": 0.015625,
   "peak_mb": 0.024875640869140625,
-  "rss_mb": 61.8046875
+  "rss_mb": 61.0546875
  },
  {
   "dataset": "arrhythmia-420",
@@ -402,10 +438,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.007620000003953464,
-  "cpu_s": 0.015625,
+  "wall_s": 0.007662799999707204,
+  "cpu_s": 0.0,
   "peak_mb": 0.025585174560546875,
-  "rss_mb": 61.8046875
+  "rss_mb": 61.0546875
  },
  {
   "dataset": "arrhythmia-420",
@@ -414,10 +450,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.04062020000128541,
+  "wall_s": 0.04124790000059875,
   "cpu_s": 0.046875,
   "peak_mb": 0.8800983428955078,
-  "rss_mb": 61.96484375
+  "rss_mb": 61.17578125
  },
  {
   "dataset": "arrhythmia-420",
@@ -426,10 +462,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.05998590000672266,
+  "wall_s": 0.06069050000041898,
   "cpu_s": 0.0625,
   "peak_mb": 0.8670101165771484,
-  "rss_mb": 61.96484375
+  "rss_mb": 61.17578125
  },
  {
   "dataset": "arrhythmia-420",
@@ -438,10 +474,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.10786030000599567,
+  "wall_s": 0.10452189999978145,
   "cpu_s": 0.109375,
   "peak_mb": 0.8771839141845703,
-  "rss_mb": 61.96484375
+  "rss_mb": 61.17578125
  },
  {
   "dataset": "arrhythmia-420",
@@ -450,10 +486,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 0.11413529999845196,
+  "wall_s": 0.11445139999977982,
   "cpu_s": 0.109375,
   "peak_mb": 0.8626384735107422,
-  "rss_mb": 61.96875
+  "rss_mb": 61.17578125
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 2,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.028161199999885866,
+  "cpu_s": 0.03125,
+  "peak_mb": 0.8622283935546875,
+  "rss_mb": 61.8671875
  },
  {
   "dataset": "arrhythmia-420",
@@ -462,10 +510,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 6.27999979769811e-05,
+  "wall_s": 5.49000005776179e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.1952228546142578,
-  "rss_mb": 61.96875
+  "rss_mb": 61.8671875
  },
  {
   "dataset": "arrhythmia-420",
@@ -474,10 +522,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 0.00010210000618826598,
+  "wall_s": 9.309999950346537e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.3081073760986328,
-  "rss_mb": 61.96875
+  "rss_mb": 61.87109375
  },
  {
   "dataset": "arrhythmia-420",
@@ -486,10 +534,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 5.390000296756625e-05,
+  "wall_s": 5.6799999583745375e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.20258522033691406,
-  "rss_mb": 61.96875
+  "rss_mb": 61.87109375
  },
  {
   "dataset": "arrhythmia-420",
@@ -498,10 +546,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 9.460000728722662e-05,
+  "wall_s": 9.099999988393392e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.32187843322753906,
-  "rss_mb": 61.96875
+  "rss_mb": 61.87109375
  },
  {
   "dataset": "arrhythmia-420",
@@ -510,10 +558,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 4.7600013203918934e-05,
+  "wall_s": 4.830000034417026e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.18197059631347656,
-  "rss_mb": 61.96875
+  "rss_mb": 61.87109375
  },
  {
   "dataset": "arrhythmia-420",
@@ -522,10 +570,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 8.290000550914556e-05,
+  "wall_s": 8.419999994657701e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.28331947326660156,
-  "rss_mb": 61.96875
+  "rss_mb": 61.87109375
  },
  {
   "dataset": "arrhythmia-420",
@@ -534,10 +582,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 3.979999746661633e-05,
+  "wall_s": 3.930000002583256e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.1598834991455078,
-  "rss_mb": 61.96875
+  "rss_mb": 61.87109375
  },
  {
   "dataset": "arrhythmia-420",
@@ -546,10 +594,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 7.019999611657113e-05,
+  "wall_s": 9.110000064538326e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2420063018798828,
-  "rss_mb": 61.96875
+  "rss_mb": 61.87109375
  },
  {
   "dataset": "arrhythmia-420",
@@ -558,10 +606,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 3.7999998312443495e-05,
+  "wall_s": 3.8099999983387534e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.15285873413085938,
-  "rss_mb": 61.96875
+  "rss_mb": 61.87109375
  },
  {
   "dataset": "arrhythmia-420",
@@ -570,10 +618,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 6.539998867083341e-05,
+  "wall_s": 6.610000036744168e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.22889328002929688,
-  "rss_mb": 61.96875
+  "rss_mb": 61.87109375
  },
  {
   "dataset": "arrhythmia-420",
@@ -582,10 +630,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 3.819999983534217e-05,
+  "wall_s": 4.360000002634479e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.1569080352783203,
-  "rss_mb": 61.96875
+  "rss_mb": 61.87109375
  },
  {
   "dataset": "arrhythmia-420",
@@ -594,10 +642,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 7.049999840091914e-05,
+  "wall_s": 0.00011379999978089472,
   "cpu_s": 0.0,
   "peak_mb": 0.2364673614501953,
-  "rss_mb": 61.96875
+  "rss_mb": 61.87109375
  },
  {
   "dataset": "arrhythmia-420",
@@ -606,10 +654,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 2.6900001103058457e-05,
+  "wall_s": 2.89999998130952e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.09296226501464844,
-  "rss_mb": 61.96875
+  "rss_mb": 61.87109375
  },
  {
   "dataset": "arrhythmia-420",
@@ -618,10 +666,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 4.469999112188816e-05,
+  "wall_s": 5.580000015470432e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.13471031188964844,
-  "rss_mb": 61.96875
+  "rss_mb": 61.87109375
  },
  {
   "dataset": "arrhythmia-420",
@@ -630,10 +678,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 2.4100008886307478e-05,
+  "wall_s": 2.5899999855028e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.08332252502441406,
-  "rss_mb": 61.96875
+  "rss_mb": 61.87109375
  },
  {
   "dataset": "arrhythmia-420",
@@ -642,10 +690,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 4.2100000428035855e-05,
+  "wall_s": 5.020000025979243e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.12058448791503906,
-  "rss_mb": 61.96875
+  "rss_mb": 61.87109375
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 2,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 4.1000000237545464e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.1620922088623047,
+  "rss_mb": 61.87109375
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 2,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 7.069999992381781e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.2461376190185547,
+  "rss_mb": 61.87109375
  },
  {
   "dataset": "arrhythmia-420",
@@ -654,10 +726,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 5.2799994591623545e-05,
+  "wall_s": 5.5499999689345714e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.20442581176757812,
-  "rss_mb": 61.96875
+  "rss_mb": 61.87109375
  },
  {
   "dataset": "arrhythmia-420",
@@ -666,10 +738,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 9.679999493528157e-05,
+  "wall_s": 9.979999958886765e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.3253211975097656,
-  "rss_mb": 61.96875
+  "rss_mb": 61.87109375
  },
  {
   "dataset": "arrhythmia-420",
@@ -678,10 +750,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.2840116000006674,
+  "wall_s": 0.3133791000000201,
   "cpu_s": 0.296875,
-  "peak_mb": 10.650175094604492,
-  "rss_mb": 61.71875
+  "peak_mb": 10.649717330932617,
+  "rss_mb": 60.9453125
  },
  {
   "dataset": "arrhythmia-420",
@@ -690,10 +762,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.0025151000008918345,
+  "wall_s": 0.0027597000007517636,
   "cpu_s": 0.0,
   "peak_mb": 2.1868362426757812,
-  "rss_mb": 61.671875
+  "rss_mb": 62.25390625
  },
  {
   "dataset": "arrhythmia-420",
@@ -702,10 +774,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.006897200000821613,
-  "cpu_s": 0.015625,
+  "wall_s": 0.007171899999775633,
+  "cpu_s": 0.0,
   "peak_mb": 1.760136604309082,
-  "rss_mb": 61.82421875
+  "rss_mb": 62.32421875
  },
  {
   "dataset": "arrhythmia-420",
@@ -714,10 +786,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.010370999996666797,
+  "wall_s": 0.011035399999855144,
   "cpu_s": 0.015625,
   "peak_mb": 0.021745681762695312,
-  "rss_mb": 61.82421875
+  "rss_mb": 61.23046875
  },
  {
   "dataset": "arrhythmia-420",
@@ -726,10 +798,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.016596599991316907,
+  "wall_s": 0.017616900000575697,
   "cpu_s": 0.015625,
   "peak_mb": 0.024875640869140625,
-  "rss_mb": 61.82421875
+  "rss_mb": 61.23046875
  },
  {
   "dataset": "arrhythmia-420",
@@ -738,10 +810,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.007426399999530986,
-  "cpu_s": 0.0,
+  "wall_s": 0.007384600000477803,
+  "cpu_s": 0.015625,
   "peak_mb": 0.025585174560546875,
-  "rss_mb": 61.82421875
+  "rss_mb": 61.23046875
  },
  {
   "dataset": "arrhythmia-420",
@@ -750,10 +822,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.040629399998579174,
+  "wall_s": 0.03962760000013077,
   "cpu_s": 0.046875,
   "peak_mb": 0.8801975250244141,
-  "rss_mb": 62.09375
+  "rss_mb": 61.5546875
  },
  {
   "dataset": "arrhythmia-420",
@@ -762,10 +834,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.059582900008535944,
+  "wall_s": 0.06192210000062914,
   "cpu_s": 0.0625,
   "peak_mb": 0.8632411956787109,
-  "rss_mb": 62.09375
+  "rss_mb": 61.5546875
  },
  {
   "dataset": "arrhythmia-420",
@@ -774,10 +846,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.10336249999818392,
+  "wall_s": 0.10290900000018155,
   "cpu_s": 0.109375,
   "peak_mb": 0.8798007965087891,
-  "rss_mb": 62.11328125
+  "rss_mb": 61.55859375
  },
  {
   "dataset": "arrhythmia-420",
@@ -786,10 +858,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 0.11301490000914782,
+  "wall_s": 0.11234050000075513,
   "cpu_s": 0.109375,
   "peak_mb": 0.8660526275634766,
-  "rss_mb": 62.12109375
+  "rss_mb": 61.55859375
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 3,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.027393299999857845,
+  "cpu_s": 0.03125,
+  "peak_mb": 0.8617706298828125,
+  "rss_mb": 62.03125
  },
  {
   "dataset": "arrhythmia-420",
@@ -798,10 +882,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 5.439999222289771e-05,
+  "wall_s": 5.609999971056823e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.19338226318359375,
-  "rss_mb": 62.12109375
+  "rss_mb": 61.22265625
  },
  {
   "dataset": "arrhythmia-420",
@@ -810,10 +894,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 8.889999298844486e-05,
+  "wall_s": 9.899999986373587e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.30466461181640625,
-  "rss_mb": 62.12109375
+  "rss_mb": 61.22265625
  },
  {
   "dataset": "arrhythmia-420",
@@ -822,10 +906,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 4.949999856762588e-05,
+  "wall_s": 5.300000066199573e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.20295333862304688,
-  "rss_mb": 62.12109375
+  "rss_mb": 61.22265625
  },
  {
   "dataset": "arrhythmia-420",
@@ -834,10 +918,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 8.360001083929092e-05,
+  "wall_s": 9.520000003249152e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.3225669860839844,
-  "rss_mb": 62.12109375
+  "rss_mb": 61.22265625
  },
  {
   "dataset": "arrhythmia-420",
@@ -846,10 +930,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 4.1099992813542485e-05,
+  "wall_s": 5.229999987932388e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.18197059631347656,
-  "rss_mb": 62.125
+  "rss_mb": 61.22265625
  },
  {
   "dataset": "arrhythmia-420",
@@ -858,10 +942,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 7.350000669248402e-05,
+  "wall_s": 8.590000015828991e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.28331947326660156,
-  "rss_mb": 62.125
+  "rss_mb": 61.22265625
  },
  {
   "dataset": "arrhythmia-420",
@@ -870,10 +954,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 3.530000685714185e-05,
+  "wall_s": 4.040000021632295e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.1598834991455078,
-  "rss_mb": 62.125
+  "rss_mb": 61.2421875
  },
  {
   "dataset": "arrhythmia-420",
@@ -882,10 +966,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 6.229999416973442e-05,
+  "wall_s": 6.960000064282212e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2420063018798828,
-  "rss_mb": 62.125
+  "rss_mb": 61.2421875
  },
  {
   "dataset": "arrhythmia-420",
@@ -894,10 +978,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 3.2800002372823656e-05,
+  "wall_s": 3.639999977167463e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.147705078125,
-  "rss_mb": 62.125
+  "rss_mb": 61.2421875
  },
  {
   "dataset": "arrhythmia-420",
@@ -906,10 +990,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 5.840000812895596e-05,
+  "wall_s": 6.56000001981738e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2192535400390625,
-  "rss_mb": 62.125
+  "rss_mb": 61.2421875
  },
  {
   "dataset": "arrhythmia-420",
@@ -918,10 +1002,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 3.470000228844583e-05,
+  "wall_s": 4.169999920122791e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.15249061584472656,
-  "rss_mb": 62.125
+  "rss_mb": 61.2421875
  },
  {
   "dataset": "arrhythmia-420",
@@ -930,10 +1014,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 6.330000178422779e-05,
+  "wall_s": 6.639999992330559e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.22820472717285156,
-  "rss_mb": 62.125
+  "rss_mb": 61.2421875
  },
  {
   "dataset": "arrhythmia-420",
@@ -942,10 +1026,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 2.230000973213464e-05,
+  "wall_s": 2.5600000299164094e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.09020805358886719,
-  "rss_mb": 62.125
+  "rss_mb": 61.25
  },
  {
   "dataset": "arrhythmia-420",
@@ -954,10 +1038,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 3.859998832922429e-05,
+  "wall_s": 4.369999987829942e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.1306743621826172,
-  "rss_mb": 62.125
+  "rss_mb": 61.25
  },
  {
   "dataset": "arrhythmia-420",
@@ -966,10 +1050,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 2.269999822601676e-05,
+  "wall_s": 2.5899999855028e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.09158515930175781,
-  "rss_mb": 62.125
+  "rss_mb": 61.25
  },
  {
   "dataset": "arrhythmia-420",
@@ -978,10 +1062,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 3.929999365936965e-05,
+  "wall_s": 4.3900000491703395e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.1326923370361328,
-  "rss_mb": 62.125
+  "rss_mb": 61.25
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 3,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 4.1000000237545464e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.16319656372070312,
+  "rss_mb": 61.25
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 3,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 7.720000030531082e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.24820327758789062,
+  "rss_mb": 61.25
  },
  {
   "dataset": "arrhythmia-420",
@@ -990,10 +1098,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 4.700000863522291e-05,
+  "wall_s": 5.2800000048591755e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.20442581176757812,
-  "rss_mb": 62.125
+  "rss_mb": 61.25
  },
  {
   "dataset": "arrhythmia-420",
@@ -1002,10 +1110,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 8.339999476447701e-05,
+  "wall_s": 9.399999999004649e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.3253211975097656,
-  "rss_mb": 62.125
+  "rss_mb": 61.25
  },
  {
   "dataset": "arrhythmia-420",
@@ -1014,10 +1122,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.2830314000020735,
-  "cpu_s": 0.28125,
+  "wall_s": 0.30674180000005435,
+  "cpu_s": 0.296875,
   "peak_mb": 10.649595260620117,
-  "rss_mb": 62.26953125
+  "rss_mb": 61.54296875
  },
  {
   "dataset": "arrhythmia-420",
@@ -1026,10 +1134,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.0025270000041928142,
+  "wall_s": 0.0026584999995975522,
   "cpu_s": 0.0,
   "peak_mb": 2.1868362426757812,
-  "rss_mb": 62.01953125
+  "rss_mb": 62.27734375
  },
  {
   "dataset": "arrhythmia-420",
@@ -1038,10 +1146,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.007252299998071976,
-  "cpu_s": 0.015625,
+  "wall_s": 0.00694519999979093,
+  "cpu_s": 0.0,
   "peak_mb": 1.7424755096435547,
-  "rss_mb": 62.22265625
+  "rss_mb": 62.32421875
  },
  {
   "dataset": "arrhythmia-420",
@@ -1050,10 +1158,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.010022900009062141,
-  "cpu_s": 0.0,
+  "wall_s": 0.011172799999258132,
+  "cpu_s": 0.015625,
   "peak_mb": 0.021722793579101562,
-  "rss_mb": 62.22265625
+  "rss_mb": 61.23046875
  },
  {
   "dataset": "arrhythmia-420",
@@ -1062,10 +1170,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.016511000008904375,
+  "wall_s": 0.01717480000024807,
   "cpu_s": 0.015625,
   "peak_mb": 0.024959564208984375,
-  "rss_mb": 62.22265625
+  "rss_mb": 61.23046875
  },
  {
   "dataset": "arrhythmia-420",
@@ -1074,10 +1182,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.007731699995929375,
+  "wall_s": 0.008180499999980384,
   "cpu_s": 0.0,
   "peak_mb": 0.025585174560546875,
-  "rss_mb": 62.22265625
+  "rss_mb": 61.23046875
  },
  {
   "dataset": "arrhythmia-420",
@@ -1086,10 +1194,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.03893439999956172,
-  "cpu_s": 0.03125,
+  "wall_s": 0.0384834000005867,
+  "cpu_s": 0.046875,
   "peak_mb": 0.8740558624267578,
-  "rss_mb": 62.46484375
+  "rss_mb": 61.578125
  },
  {
   "dataset": "arrhythmia-420",
@@ -1098,10 +1206,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.06066090000967961,
+  "wall_s": 0.0626391000005242,
   "cpu_s": 0.0625,
   "peak_mb": 0.8605823516845703,
-  "rss_mb": 62.46484375
+  "rss_mb": 61.640625
  },
  {
   "dataset": "arrhythmia-420",
@@ -1110,10 +1218,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.10311569999612402,
-  "cpu_s": 0.109375,
+  "wall_s": 0.10102029999961815,
+  "cpu_s": 0.09375,
   "peak_mb": 0.8831653594970703,
-  "rss_mb": 62.46484375
+  "rss_mb": 61.640625
  },
  {
   "dataset": "arrhythmia-420",
@@ -1122,598 +1230,670 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 0.10275779999210499,
-  "cpu_s": 0.09375,
-  "peak_mb": 0.8495197296142578,
-  "rss_mb": 62.46484375
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 4,
-  "part": "prediction",
-  "method": "D",
-  "k": 1,
-  "wall_s": 5.460000829771161e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.1922779083251953,
-  "rss_mb": 62.46484375
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 4,
-  "part": "prediction",
-  "method": "D",
-  "k": 9,
-  "wall_s": 9.719999798107892e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.3025989532470703,
-  "rss_mb": 62.46484375
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 4,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 1,
-  "wall_s": 5.18000015290454e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.20184898376464844,
-  "rss_mb": 62.46484375
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 4,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 9,
-  "wall_s": 9.630000567995012e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.32050132751464844,
-  "rss_mb": 62.46484375
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 4,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 1,
-  "wall_s": 4.719999560620636e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.1860198974609375,
-  "rss_mb": 62.46484375
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 4,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 9,
-  "wall_s": 8.170001092366874e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.2908935546875,
-  "rss_mb": 62.46484375
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 1,
-  "wall_s": 4.089999129064381e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.16430091857910156,
-  "rss_mb": 62.46484375
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 9,
-  "wall_s": 7.940000796224922e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.25026893615722656,
-  "rss_mb": 62.46484375
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 1,
-  "wall_s": 3.809999907389283e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.1532268524169922,
-  "rss_mb": 62.46484375
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 9,
-  "wall_s": 7.12000037310645e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.2295818328857422,
-  "rss_mb": 62.46484375
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 1,
-  "wall_s": 3.700000524986535e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.15249061584472656,
-  "rss_mb": 62.46484375
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 9,
-  "wall_s": 6.260001100599766e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.22820472717285156,
-  "rss_mb": 62.46484375
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 1,
-  "wall_s": 2.8299997211433947e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.0908966064453125,
-  "rss_mb": 62.50390625
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 9,
-  "wall_s": 4.769999941345304e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.131683349609375,
-  "rss_mb": 62.50390625
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 1,
-  "wall_s": 2.5900008040480316e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.09847068786621094,
-  "rss_mb": 62.50390625
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 9,
-  "wall_s": 4.6599991037510335e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.14278221130371094,
-  "rss_mb": 62.50390625
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 4,
-  "part": "prediction",
-  "method": "T",
-  "k": 1,
-  "wall_s": 5.119999696034938e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.20442581176757812,
-  "rss_mb": 62.50390625
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 4,
-  "part": "prediction",
-  "method": "T",
-  "k": 9,
-  "wall_s": 9.009998757392168e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.3253211975097656,
-  "rss_mb": 62.50390625
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 5,
-  "part": "step0",
-  "method": "Step 0",
-  "k": "",
-  "wall_s": 0.2999854000081541,
-  "cpu_s": 0.28125,
-  "peak_mb": 10.64948844909668,
-  "rss_mb": 62.39453125
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 5,
-  "part": "selection",
-  "method": "ε-CIS Step 1",
-  "k": "",
-  "wall_s": 0.0026100999966729432,
-  "cpu_s": 0.0,
-  "peak_mb": 2.1868362426757812,
-  "rss_mb": 61.86328125
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 5,
-  "part": "selection",
-  "method": "ε-CIS Steps 2–7",
-  "k": "",
-  "wall_s": 0.007032399997115135,
-  "cpu_s": 0.0,
-  "peak_mb": 1.7131586074829102,
-  "rss_mb": 62.2109375
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 5,
-  "part": "selection",
-  "method": "RegENN",
-  "k": "",
-  "wall_s": 0.011092100001405925,
-  "cpu_s": 0.015625,
-  "peak_mb": 0.021745681762695312,
-  "rss_mb": 62.2109375
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 5,
-  "part": "selection",
-  "method": "RegCNN",
-  "k": "",
-  "wall_s": 0.02042250000522472,
-  "cpu_s": 0.015625,
-  "peak_mb": 0.024906158447265625,
-  "rss_mb": 62.2109375
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 5,
-  "part": "selection",
-  "method": "DiscENN",
-  "k": "",
-  "wall_s": 0.007512800002587028,
-  "cpu_s": 0.015625,
-  "peak_mb": 0.025623321533203125,
-  "rss_mb": 62.2109375
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 5,
-  "part": "selection",
-  "method": "DROP2-RE",
-  "k": "",
-  "wall_s": 0.03866150000249036,
-  "cpu_s": 0.03125,
-  "peak_mb": 0.8758182525634766,
-  "rss_mb": 62.33984375
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 5,
-  "part": "selection",
-  "method": "DROP3-RE",
-  "k": "",
-  "wall_s": 0.05818310000177007,
-  "cpu_s": 0.0625,
-  "peak_mb": 0.8701305389404297,
-  "rss_mb": 62.33984375
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 5,
-  "part": "selection",
-  "method": "DROP2-RT",
-  "k": "",
-  "wall_s": 0.10059620000538416,
-  "cpu_s": 0.09375,
-  "peak_mb": 0.8754062652587891,
-  "rss_mb": 62.33984375
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 5,
-  "part": "selection",
-  "method": "DROP3-RT",
-  "k": "",
-  "wall_s": 0.11340079999354202,
+  "wall_s": 0.10339119999935065,
   "cpu_s": 0.109375,
-  "peak_mb": 0.8695392608642578,
-  "rss_mb": 62.33984375
+  "peak_mb": 0.8495197296142578,
+  "rss_mb": 61.640625
  },
  {
   "dataset": "arrhythmia-420",
   "m": 420,
-  "fold": 5,
-  "part": "prediction",
-  "method": "D",
-  "k": 1,
-  "wall_s": 5.529999907594174e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.19117355346679688,
-  "rss_mb": 62.33984375
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 5,
-  "part": "prediction",
-  "method": "D",
-  "k": 9,
-  "wall_s": 9.549999958835542e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.3005332946777344,
-  "rss_mb": 62.3828125
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 5,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 1,
-  "wall_s": 5.360000068321824e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.2033214569091797,
-  "rss_mb": 62.42578125
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 5,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 9,
-  "wall_s": 9.450000652577728e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.3232555389404297,
-  "rss_mb": 62.42578125
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 5,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 1,
-  "wall_s": 4.719999560620636e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.1834430694580078,
-  "rss_mb": 62.42578125
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 5,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 9,
-  "wall_s": 9.229998977389187e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.2860736846923828,
-  "rss_mb": 62.42578125
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 5,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 1,
-  "wall_s": 2.8700000257231295e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.107421875,
-  "rss_mb": 62.42578125
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 5,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 9,
-  "wall_s": 5.299999611452222e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.1558990478515625,
-  "rss_mb": 62.42578125
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 5,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 1,
-  "wall_s": 3.780001134146005e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.1532268524169922,
-  "rss_mb": 62.42578125
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 5,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 9,
-  "wall_s": 6.500000017695129e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.2295818328857422,
-  "rss_mb": 62.42578125
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 5,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 1,
-  "wall_s": 3.7999998312443495e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.15433120727539062,
-  "rss_mb": 62.4296875
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 5,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 9,
-  "wall_s": 6.819999543949962e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.23164749145507812,
-  "rss_mb": 62.4296875
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 5,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 1,
-  "wall_s": 2.649999805726111e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.09709358215332031,
-  "rss_mb": 62.4375
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 5,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 9,
-  "wall_s": 5.199998850002885e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.1407642364501953,
-  "rss_mb": 62.4375
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 5,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 1,
-  "wall_s": 2.4600012693554163e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.08607673645019531,
-  "rss_mb": 62.4375
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 5,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 9,
-  "wall_s": 4.329999501351267e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.12462043762207031,
-  "rss_mb": 62.4375
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 5,
-  "part": "prediction",
-  "method": "T",
-  "k": 1,
-  "wall_s": 5.329999839887023e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.20442581176757812,
-  "rss_mb": 62.4375
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 5,
-  "part": "prediction",
-  "method": "T",
-  "k": 9,
-  "wall_s": 9.770000178832561e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.3253211975097656,
-  "rss_mb": 62.4375
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 6,
-  "part": "step0",
-  "method": "Step 0",
-  "k": "",
-  "wall_s": 0.2950447000039276,
-  "cpu_s": 0.28125,
-  "peak_mb": 10.64948844909668,
-  "rss_mb": 62.61328125
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 6,
+  "fold": 4,
   "part": "selection",
-  "method": "ε-CIS Step 1",
+  "method": "CRDISA",
   "k": "",
-  "wall_s": 0.0033648000098764896,
-  "cpu_s": 0.0,
-  "peak_mb": 2.1868362426757812,
+  "wall_s": 0.034052900000460795,
+  "cpu_s": 0.03125,
+  "peak_mb": 0.8618240356445312,
   "rss_mb": 62.10546875
  },
  {
   "dataset": "arrhythmia-420",
   "m": 420,
+  "fold": 4,
+  "part": "prediction",
+  "method": "D",
+  "k": 1,
+  "wall_s": 5.529999998543644e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.1922779083251953,
+  "rss_mb": 62.10546875
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 4,
+  "part": "prediction",
+  "method": "D",
+  "k": 9,
+  "wall_s": 9.230000068782829e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.3025989532470703,
+  "rss_mb": 62.10546875
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 4,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 1,
+  "wall_s": 5.359999977372354e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.20184898376464844,
+  "rss_mb": 62.10546875
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 4,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 9,
+  "wall_s": 9.760000011738157e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.32050132751464844,
+  "rss_mb": 62.10546875
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 4,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 1,
+  "wall_s": 4.7900000026857015e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.1860198974609375,
+  "rss_mb": 62.10546875
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 4,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 9,
+  "wall_s": 8.370000068680383e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.2908935546875,
+  "rss_mb": 62.10546875
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 1,
+  "wall_s": 4.0500000068277586e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.16430091857910156,
+  "rss_mb": 62.10546875
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 9,
+  "wall_s": 7.249999998748535e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.25026893615722656,
+  "rss_mb": 62.10546875
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 1,
+  "wall_s": 3.790000027947826e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.1532268524169922,
+  "rss_mb": 62.10546875
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 9,
+  "wall_s": 7.430000005115289e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.2295818328857422,
+  "rss_mb": 62.10546875
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 1,
+  "wall_s": 3.8500000300700776e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.15249061584472656,
+  "rss_mb": 62.10546875
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 9,
+  "wall_s": 6.41999995423248e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.22820472717285156,
+  "rss_mb": 62.10546875
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 1,
+  "wall_s": 2.59000007645227e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.0908966064453125,
+  "rss_mb": 62.13671875
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 9,
+  "wall_s": 4.9700000090524554e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.131683349609375,
+  "rss_mb": 62.13671875
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 1,
+  "wall_s": 2.5699999241624027e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.09847068786621094,
+  "rss_mb": 62.140625
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 9,
+  "wall_s": 4.579999949783087e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.14278221130371094,
+  "rss_mb": 62.140625
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 4,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 4.0299999454873614e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.16393280029296875,
+  "rss_mb": 62.140625
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 4,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 6.850000045233173e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.24958038330078125,
+  "rss_mb": 62.140625
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 4,
+  "part": "prediction",
+  "method": "T",
+  "k": 1,
+  "wall_s": 5.0999999984924216e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.20442581176757812,
+  "rss_mb": 62.140625
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 4,
+  "part": "prediction",
+  "method": "T",
+  "k": 9,
+  "wall_s": 9.440000030735973e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.3253211975097656,
+  "rss_mb": 62.140625
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 5,
+  "part": "step0",
+  "method": "Step 0",
+  "k": "",
+  "wall_s": 0.2911517000002277,
+  "cpu_s": 0.28125,
+  "peak_mb": 10.64948844909668,
+  "rss_mb": 61.73046875
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 5,
+  "part": "selection",
+  "method": "ε-CIS Step 1",
+  "k": "",
+  "wall_s": 0.0026957000000038533,
+  "cpu_s": 0.0,
+  "peak_mb": 2.1868362426757812,
+  "rss_mb": 62.16015625
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 5,
+  "part": "selection",
+  "method": "ε-CIS Steps 2–7",
+  "k": "",
+  "wall_s": 0.006771600000320177,
+  "cpu_s": 0.015625,
+  "peak_mb": 1.7131586074829102,
+  "rss_mb": 62.23046875
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 5,
+  "part": "selection",
+  "method": "RegENN",
+  "k": "",
+  "wall_s": 0.010820999999850756,
+  "cpu_s": 0.015625,
+  "peak_mb": 0.021745681762695312,
+  "rss_mb": 61.13671875
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 5,
+  "part": "selection",
+  "method": "RegCNN",
+  "k": "",
+  "wall_s": 0.017191599999932805,
+  "cpu_s": 0.015625,
+  "peak_mb": 0.024906158447265625,
+  "rss_mb": 61.13671875
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 5,
+  "part": "selection",
+  "method": "DiscENN",
+  "k": "",
+  "wall_s": 0.007957299999361567,
+  "cpu_s": 0.015625,
+  "peak_mb": 0.025623321533203125,
+  "rss_mb": 61.13671875
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 5,
+  "part": "selection",
+  "method": "DROP2-RE",
+  "k": "",
+  "wall_s": 0.03937020000012126,
+  "cpu_s": 0.046875,
+  "peak_mb": 0.8758182525634766,
+  "rss_mb": 61.4453125
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 5,
+  "part": "selection",
+  "method": "DROP3-RE",
+  "k": "",
+  "wall_s": 0.0587878999995155,
+  "cpu_s": 0.0625,
+  "peak_mb": 0.8701305389404297,
+  "rss_mb": 61.57421875
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 5,
+  "part": "selection",
+  "method": "DROP2-RT",
+  "k": "",
+  "wall_s": 0.10053239999979269,
+  "cpu_s": 0.09375,
+  "peak_mb": 0.8754062652587891,
+  "rss_mb": 61.57421875
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 5,
+  "part": "selection",
+  "method": "DROP3-RT",
+  "k": "",
+  "wall_s": 0.11198269999931654,
+  "cpu_s": 0.09375,
+  "peak_mb": 0.8695392608642578,
+  "rss_mb": 61.57421875
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 5,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.028311699999903794,
+  "cpu_s": 0.03125,
+  "peak_mb": 0.8618621826171875,
+  "rss_mb": 62.2265625
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 5,
+  "part": "prediction",
+  "method": "D",
+  "k": 1,
+  "wall_s": 5.450000026030466e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.19117355346679688,
+  "rss_mb": 62.2265625
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 5,
+  "part": "prediction",
+  "method": "D",
+  "k": 9,
+  "wall_s": 9.800000043469481e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.3005332946777344,
+  "rss_mb": 62.2265625
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 5,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 1,
+  "wall_s": 5.459999920276459e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.2033214569091797,
+  "rss_mb": 62.2265625
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 5,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 9,
+  "wall_s": 0.00010650000058376463,
+  "cpu_s": 0.0,
+  "peak_mb": 0.3232555389404297,
+  "rss_mb": 62.2265625
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 5,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 1,
+  "wall_s": 5.6400000175926834e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.1834430694580078,
+  "rss_mb": 62.2265625
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 5,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 9,
+  "wall_s": 8.829999933368526e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.2860736846923828,
+  "rss_mb": 62.2265625
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 5,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 1,
+  "wall_s": 2.969999968627235e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.107421875,
+  "rss_mb": 62.24609375
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 5,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 9,
+  "wall_s": 5.700000019714935e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.1558990478515625,
+  "rss_mb": 62.24609375
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 5,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 1,
+  "wall_s": 3.870000000461005e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.1532268524169922,
+  "rss_mb": 62.25
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 5,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 9,
+  "wall_s": 6.649999977526022e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.2295818328857422,
+  "rss_mb": 62.25
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 5,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 1,
+  "wall_s": 3.910000032192329e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.15433120727539062,
+  "rss_mb": 62.25
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 5,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 9,
+  "wall_s": 7.589999950141646e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.23164749145507812,
+  "rss_mb": 62.25
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 5,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 1,
+  "wall_s": 2.789999962260481e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.09709358215332031,
+  "rss_mb": 62.25
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 5,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 9,
+  "wall_s": 4.910000006930204e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.1407642364501953,
+  "rss_mb": 62.25
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 5,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 1,
+  "wall_s": 2.550000044720946e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.08607673645019531,
+  "rss_mb": 62.25
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 5,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 9,
+  "wall_s": 4.4999999772699084e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.12462043762207031,
+  "rss_mb": 62.25
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 5,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 4.400000034365803e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.16393280029296875,
+  "rss_mb": 62.25
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 5,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 8.230000003095483e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.24958038330078125,
+  "rss_mb": 62.25
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 5,
+  "part": "prediction",
+  "method": "T",
+  "k": 1,
+  "wall_s": 6.0399999711080454e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.20442581176757812,
+  "rss_mb": 62.25
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 5,
+  "part": "prediction",
+  "method": "T",
+  "k": 9,
+  "wall_s": 0.00012369999967631884,
+  "cpu_s": 0.0,
+  "peak_mb": 0.3253211975097656,
+  "rss_mb": 62.25
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 6,
+  "part": "step0",
+  "method": "Step 0",
+  "k": "",
+  "wall_s": 0.30338359999950626,
+  "cpu_s": 0.296875,
+  "peak_mb": 10.64948844909668,
+  "rss_mb": 61.82421875
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 6,
+  "part": "selection",
+  "method": "ε-CIS Step 1",
+  "k": "",
+  "wall_s": 0.0028088999997635256,
+  "cpu_s": 0.0,
+  "peak_mb": 2.1868362426757812,
+  "rss_mb": 62.36328125
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
   "fold": 6,
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.009262499996111728,
-  "cpu_s": 0.015625,
+  "wall_s": 0.007913400000688853,
+  "cpu_s": 0.0,
   "peak_mb": 1.7561683654785156,
-  "rss_mb": 62.35546875
+  "rss_mb": 62.58984375
  },
  {
   "dataset": "arrhythmia-420",
@@ -1722,10 +1902,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.010731799993664026,
+  "wall_s": 0.010107699999934994,
   "cpu_s": 0.015625,
   "peak_mb": 0.021745681762695312,
-  "rss_mb": 62.35546875
+  "rss_mb": 61.49609375
  },
  {
   "dataset": "arrhythmia-420",
@@ -1734,10 +1914,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.01651480000873562,
+  "wall_s": 0.01728819999971165,
   "cpu_s": 0.015625,
   "peak_mb": 0.024822235107421875,
-  "rss_mb": 62.35546875
+  "rss_mb": 61.49609375
  },
  {
   "dataset": "arrhythmia-420",
@@ -1746,10 +1926,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.007652400003280491,
+  "wall_s": 0.007339299999330251,
   "cpu_s": 0.0,
   "peak_mb": 0.025585174560546875,
-  "rss_mb": 62.35546875
+  "rss_mb": 61.49609375
  },
  {
   "dataset": "arrhythmia-420",
@@ -1758,10 +1938,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.03881119999277871,
+  "wall_s": 0.038440600000285485,
   "cpu_s": 0.03125,
   "peak_mb": 0.8774051666259766,
-  "rss_mb": 62.60546875
+  "rss_mb": 61.765625
  },
  {
   "dataset": "arrhythmia-420",
@@ -1770,10 +1950,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.058477600003243424,
+  "wall_s": 0.058017999999719905,
   "cpu_s": 0.0625,
   "peak_mb": 0.8673572540283203,
-  "rss_mb": 62.60546875
+  "rss_mb": 61.765625
  },
  {
   "dataset": "arrhythmia-420",
@@ -1782,10 +1962,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.10302479998790659,
+  "wall_s": 0.10010379999948782,
   "cpu_s": 0.09375,
   "peak_mb": 0.8821964263916016,
-  "rss_mb": 62.60546875
+  "rss_mb": 61.765625
  },
  {
   "dataset": "arrhythmia-420",
@@ -1794,10 +1974,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 0.11030299999401905,
+  "wall_s": 0.11022550000052433,
   "cpu_s": 0.109375,
   "peak_mb": 0.8689746856689453,
-  "rss_mb": 62.60546875
+  "rss_mb": 61.765625
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 6,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.02737079999951675,
+  "cpu_s": 0.03125,
+  "peak_mb": 0.8617706298828125,
+  "rss_mb": 62.375
  },
  {
   "dataset": "arrhythmia-420",
@@ -1806,10 +1998,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 5.7600002037361264e-05,
+  "wall_s": 5.450000026030466e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.19411849975585938,
-  "rss_mb": 62.60546875
+  "rss_mb": 62.375
  },
  {
   "dataset": "arrhythmia-420",
@@ -1818,10 +2010,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 9.620000491850078e-05,
+  "wall_s": 9.200000022246968e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.3060417175292969,
-  "rss_mb": 62.71875
+  "rss_mb": 62.375
  },
  {
   "dataset": "arrhythmia-420",
@@ -1830,10 +2022,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 5.4100004490464926e-05,
+  "wall_s": 5.330000021785963e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2033214569091797,
-  "rss_mb": 62.7265625
+  "rss_mb": 62.375
  },
  {
   "dataset": "arrhythmia-420",
@@ -1842,10 +2034,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 9.82999918051064e-05,
+  "wall_s": 0.00010540000039327424,
   "cpu_s": 0.0,
   "peak_mb": 0.3232555389404297,
-  "rss_mb": 62.84375
+  "rss_mb": 62.375
  },
  {
   "dataset": "arrhythmia-420",
@@ -1854,10 +2046,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 4.569999873638153e-05,
+  "wall_s": 4.639999951905338e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.17939376831054688,
-  "rss_mb": 62.84375
+  "rss_mb": 62.375
  },
  {
   "dataset": "arrhythmia-420",
@@ -1866,10 +2058,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 8.100000559352338e-05,
+  "wall_s": 8.179999986168696e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2784996032714844,
-  "rss_mb": 62.90234375
+  "rss_mb": 62.375
  },
  {
   "dataset": "arrhythmia-420",
@@ -1878,10 +2070,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 4.029998672194779e-05,
+  "wall_s": 4.11000000895001e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.16172409057617188,
-  "rss_mb": 62.92578125
+  "rss_mb": 62.39453125
  },
  {
   "dataset": "arrhythmia-420",
@@ -1890,10 +2082,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 7.780001033097506e-05,
+  "wall_s": 7.45999996070168e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.24544906616210938,
-  "rss_mb": 62.92578125
+  "rss_mb": 62.39453125
  },
  {
   "dataset": "arrhythmia-420",
@@ -1902,10 +2094,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 3.840000135824084e-05,
+  "wall_s": 3.699999979289714e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.1532268524169922,
-  "rss_mb": 62.92578125
+  "rss_mb": 62.39453125
  },
  {
   "dataset": "arrhythmia-420",
@@ -1914,10 +2106,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 6.839999696239829e-05,
+  "wall_s": 6.120000034570694e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2295818328857422,
-  "rss_mb": 62.92578125
+  "rss_mb": 62.39453125
  },
  {
   "dataset": "arrhythmia-420",
@@ -1926,10 +2118,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 3.850000211969018e-05,
+  "wall_s": 3.459999970800709e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.15469932556152344,
-  "rss_mb": 62.92578125
+  "rss_mb": 62.39453125
  },
  {
   "dataset": "arrhythmia-420",
@@ -1938,10 +2130,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 7.110000296961516e-05,
+  "wall_s": 7.069999992381781e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.23233604431152344,
-  "rss_mb": 62.92578125
+  "rss_mb": 62.39453125
  },
  {
   "dataset": "arrhythmia-420",
@@ -1950,10 +2142,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 2.61999957729131e-05,
+  "wall_s": 2.4199999643315095e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.09778213500976562,
-  "rss_mb": 62.92578125
+  "rss_mb": 62.453125
  },
  {
   "dataset": "arrhythmia-420",
@@ -1962,10 +2154,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 4.5500011765398085e-05,
+  "wall_s": 5.340000006981427e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.14177322387695312,
-  "rss_mb": 62.92578125
+  "rss_mb": 62.46875
  },
  {
   "dataset": "arrhythmia-420",
@@ -1974,10 +2166,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 2.5600005756132305e-05,
+  "wall_s": 2.429999949526973e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.096405029296875,
-  "rss_mb": 62.92578125
+  "rss_mb": 62.46875
  },
  {
   "dataset": "arrhythmia-420",
@@ -1986,10 +2178,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 4.539999645203352e-05,
+  "wall_s": 4.4100000195612665e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.1397552490234375,
-  "rss_mb": 62.92578125
+  "rss_mb": 62.46875
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 6,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 3.910000032192329e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.16172409057617188,
+  "rss_mb": 62.46875
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 6,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 6.510000002890592e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.24544906616210938,
+  "rss_mb": 62.46875
  },
  {
   "dataset": "arrhythmia-420",
@@ -1998,10 +2214,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 5.18000015290454e-05,
+  "wall_s": 5.7300000662507955e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.20442581176757812,
-  "rss_mb": 62.92578125
+  "rss_mb": 62.46875
  },
  {
   "dataset": "arrhythmia-420",
@@ -2010,10 +2226,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 9.280000813305378e-05,
+  "wall_s": 8.38999994812184e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.3253211975097656,
-  "rss_mb": 62.92578125
+  "rss_mb": 62.46875
  },
  {
   "dataset": "arrhythmia-420",
@@ -2022,166 +2238,178 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.2955355000012787,
+  "wall_s": 0.29975370000011026,
   "cpu_s": 0.296875,
   "peak_mb": 10.64948844909668,
+  "rss_mb": 62.046875
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 7,
+  "part": "selection",
+  "method": "ε-CIS Step 1",
+  "k": "",
+  "wall_s": 0.0024252000002888963,
+  "cpu_s": 0.0,
+  "peak_mb": 2.1868362426757812,
+  "rss_mb": 62.5625
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 7,
+  "part": "selection",
+  "method": "ε-CIS Steps 2–7",
+  "k": "",
+  "wall_s": 0.007147699999222823,
+  "cpu_s": 0.0,
+  "peak_mb": 1.760716438293457,
+  "rss_mb": 62.8828125
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 7,
+  "part": "selection",
+  "method": "RegENN",
+  "k": "",
+  "wall_s": 0.010610399999677611,
+  "cpu_s": 0.015625,
+  "peak_mb": 0.021738052368164062,
+  "rss_mb": 61.7890625
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 7,
+  "part": "selection",
+  "method": "RegCNN",
+  "k": "",
+  "wall_s": 0.01815859999987879,
+  "cpu_s": 0.015625,
+  "peak_mb": 0.024921417236328125,
+  "rss_mb": 61.7890625
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 7,
+  "part": "selection",
+  "method": "DiscENN",
+  "k": "",
+  "wall_s": 0.007788300000356685,
+  "cpu_s": 0.0,
+  "peak_mb": 0.025585174560546875,
+  "rss_mb": 61.7890625
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 7,
+  "part": "selection",
+  "method": "DROP2-RE",
+  "k": "",
+  "wall_s": 0.039212200000292796,
+  "cpu_s": 0.03125,
+  "peak_mb": 0.8771076202392578,
+  "rss_mb": 61.94140625
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 7,
+  "part": "selection",
+  "method": "DROP3-RE",
+  "k": "",
+  "wall_s": 0.06208940000033181,
+  "cpu_s": 0.0625,
+  "peak_mb": 0.8690280914306641,
+  "rss_mb": 62.01171875
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 7,
+  "part": "selection",
+  "method": "DROP2-RT",
+  "k": "",
+  "wall_s": 0.10527660000025207,
+  "cpu_s": 0.09375,
+  "peak_mb": 0.8843250274658203,
+  "rss_mb": 62.140625
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 7,
+  "part": "selection",
+  "method": "DROP3-RT",
+  "k": "",
+  "wall_s": 0.1133945000001404,
+  "cpu_s": 0.109375,
+  "peak_mb": 0.8717212677001953,
+  "rss_mb": 62.140625
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 7,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.026791299999786133,
+  "cpu_s": 0.03125,
+  "peak_mb": 0.8618545532226562,
+  "rss_mb": 62.83203125
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 7,
+  "part": "prediction",
+  "method": "D",
+  "k": 1,
+  "wall_s": 5.3200000365905e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.19375038146972656,
+  "rss_mb": 62.83203125
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 7,
+  "part": "prediction",
+  "method": "D",
+  "k": 9,
+  "wall_s": 9.750000026542693e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.30535316467285156,
+  "rss_mb": 62.89453125
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 7,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 1,
+  "wall_s": 5.270000019663712e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.20295333862304688,
   "rss_mb": 62.90625
  },
  {
   "dataset": "arrhythmia-420",
   "m": 420,
   "fold": 7,
-  "part": "selection",
-  "method": "ε-CIS Step 1",
-  "k": "",
-  "wall_s": 0.0024205999943660572,
-  "cpu_s": 0.0,
-  "peak_mb": 2.1868362426757812,
-  "rss_mb": 62.41015625
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 7,
-  "part": "selection",
-  "method": "ε-CIS Steps 2–7",
-  "k": "",
-  "wall_s": 0.006754799993359484,
-  "cpu_s": 0.0,
-  "peak_mb": 1.760716438293457,
-  "rss_mb": 62.72265625
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 7,
-  "part": "selection",
-  "method": "RegENN",
-  "k": "",
-  "wall_s": 0.010515999994822778,
-  "cpu_s": 0.015625,
-  "peak_mb": 0.021738052368164062,
-  "rss_mb": 62.72265625
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 7,
-  "part": "selection",
-  "method": "RegCNN",
-  "k": "",
-  "wall_s": 0.016595900000538677,
-  "cpu_s": 0.015625,
-  "peak_mb": 0.024921417236328125,
-  "rss_mb": 62.72265625
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 7,
-  "part": "selection",
-  "method": "DiscENN",
-  "k": "",
-  "wall_s": 0.007612300003529526,
-  "cpu_s": 0.0,
-  "peak_mb": 0.025585174560546875,
-  "rss_mb": 62.72265625
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 7,
-  "part": "selection",
-  "method": "DROP2-RE",
-  "k": "",
-  "wall_s": 0.038543799993931316,
-  "cpu_s": 0.03125,
-  "peak_mb": 0.8771076202392578,
-  "rss_mb": 62.73828125
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 7,
-  "part": "selection",
-  "method": "DROP3-RE",
-  "k": "",
-  "wall_s": 0.06282050001027528,
-  "cpu_s": 0.0625,
-  "peak_mb": 0.8690280914306641,
-  "rss_mb": 62.73828125
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 7,
-  "part": "selection",
-  "method": "DROP2-RT",
-  "k": "",
-  "wall_s": 0.11183960000926163,
-  "cpu_s": 0.109375,
-  "peak_mb": 0.8843250274658203,
-  "rss_mb": 62.73828125
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 7,
-  "part": "selection",
-  "method": "DROP3-RT",
-  "k": "",
-  "wall_s": 0.11785880000388715,
-  "cpu_s": 0.109375,
-  "peak_mb": 0.8717212677001953,
-  "rss_mb": 62.8359375
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 7,
-  "part": "prediction",
-  "method": "D",
-  "k": 1,
-  "wall_s": 5.5500000598840415e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.19375038146972656,
-  "rss_mb": 62.890625
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 7,
-  "part": "prediction",
-  "method": "D",
-  "k": 9,
-  "wall_s": 9.520001185592264e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.30535316467285156,
-  "rss_mb": 62.890625
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 7,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 1,
-  "wall_s": 5.200000305194408e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.20295333862304688,
-  "rss_mb": 62.890625
- },
- {
-  "dataset": "arrhythmia-420",
-  "m": 420,
-  "fold": 7,
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 0.00010010000551119447,
+  "wall_s": 0.000105000000075961,
   "cpu_s": 0.0,
   "peak_mb": 0.3225669860839844,
-  "rss_mb": 62.890625
+  "rss_mb": 62.921875
  },
  {
   "dataset": "arrhythmia-420",
@@ -2190,10 +2418,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 4.910001007374376e-05,
+  "wall_s": 4.630000057659345e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.18417930603027344,
-  "rss_mb": 62.890625
+  "rss_mb": 62.921875
  },
  {
   "dataset": "arrhythmia-420",
@@ -2202,10 +2430,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 8.489999163430184e-05,
+  "wall_s": 8.52999992275727e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.28745079040527344,
-  "rss_mb": 62.890625
+  "rss_mb": 62.921875
  },
  {
   "dataset": "arrhythmia-420",
@@ -2214,10 +2442,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 4.030000127386302e-05,
+  "wall_s": 4.1199999941454735e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.16135597229003906,
-  "rss_mb": 62.89453125
+  "rss_mb": 62.921875
  },
  {
   "dataset": "arrhythmia-420",
@@ -2226,10 +2454,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 7.149999146349728e-05,
+  "wall_s": 7.159999950090423e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.24476051330566406,
-  "rss_mb": 62.89453125
+  "rss_mb": 62.921875
  },
  {
   "dataset": "arrhythmia-420",
@@ -2241,7 +2469,7 @@
   "wall_s": 3.8300000596791506e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.1539630889892578,
-  "rss_mb": 62.89453125
+  "rss_mb": 62.92578125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2250,10 +2478,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 6.910000229254365e-05,
+  "wall_s": 7.14999996489496e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2309589385986328,
-  "rss_mb": 62.89453125
+  "rss_mb": 62.92578125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2262,10 +2490,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 3.71999922208488e-05,
+  "wall_s": 3.7200000406301115e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.15175437927246094,
-  "rss_mb": 62.89453125
+  "rss_mb": 62.92578125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2274,10 +2502,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 6.9500005338341e-05,
+  "wall_s": 7.390000064333435e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.22682762145996094,
-  "rss_mb": 62.89453125
+  "rss_mb": 62.92578125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2286,10 +2514,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 2.9799994081258774e-05,
+  "wall_s": 2.6699999580159783e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.096405029296875,
-  "rss_mb": 62.9375
+  "rss_mb": 62.92578125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2298,10 +2526,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 4.749999789055437e-05,
+  "wall_s": 5.120000059832819e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.1397552490234375,
-  "rss_mb": 62.9375
+  "rss_mb": 62.92578125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2310,10 +2538,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 2.6299996534362435e-05,
+  "wall_s": 2.699999913602369e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.09502792358398438,
-  "rss_mb": 62.9375
+  "rss_mb": 62.92578125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2322,10 +2550,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 4.749999789055437e-05,
+  "wall_s": 4.660000013245735e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.13773727416992188,
-  "rss_mb": 62.9375
+  "rss_mb": 62.92578125
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 7,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 4.150000040681334e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.16393280029296875,
+  "rss_mb": 62.92578125
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 7,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.00011839999933727086,
+  "cpu_s": 0.0,
+  "peak_mb": 0.24958038330078125,
+  "rss_mb": 62.92578125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2334,10 +2586,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 5.339999916031957e-05,
+  "wall_s": 5.300000066199573e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.20442581176757812,
-  "rss_mb": 62.9375
+  "rss_mb": 62.92578125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2346,10 +2598,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 9.819999104365706e-05,
+  "wall_s": 9.049999971466605e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.3253211975097656,
-  "rss_mb": 62.9375
+  "rss_mb": 62.92578125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2358,10 +2610,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.29658110000309534,
+  "wall_s": 0.29967190000024857,
   "cpu_s": 0.296875,
   "peak_mb": 10.64948844909668,
-  "rss_mb": 63.25390625
+  "rss_mb": 62.4453125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2370,10 +2622,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.0025018999876920134,
+  "wall_s": 0.002520399999411893,
   "cpu_s": 0.0,
   "peak_mb": 2.1868362426757812,
-  "rss_mb": 62.48046875
+  "rss_mb": 62.8046875
  },
  {
   "dataset": "arrhythmia-420",
@@ -2382,10 +2634,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.007397900000796653,
+  "wall_s": 0.006921799999872746,
   "cpu_s": 0.0,
   "peak_mb": 1.7505617141723633,
-  "rss_mb": 62.6953125
+  "rss_mb": 63.015625
  },
  {
   "dataset": "arrhythmia-420",
@@ -2394,10 +2646,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.010220600001048297,
+  "wall_s": 0.013097499999275897,
   "cpu_s": 0.015625,
   "peak_mb": 0.021738052368164062,
-  "rss_mb": 62.6953125
+  "rss_mb": 61.921875
  },
  {
   "dataset": "arrhythmia-420",
@@ -2406,10 +2658,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.016681499997503124,
+  "wall_s": 0.019046300000809424,
   "cpu_s": 0.015625,
   "peak_mb": 0.024883270263671875,
-  "rss_mb": 62.6953125
+  "rss_mb": 61.921875
  },
  {
   "dataset": "arrhythmia-420",
@@ -2418,10 +2670,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.007418299996061251,
+  "wall_s": 0.007785300000250572,
   "cpu_s": 0.0,
   "peak_mb": 0.025585174560546875,
-  "rss_mb": 62.6953125
+  "rss_mb": 61.921875
  },
  {
   "dataset": "arrhythmia-420",
@@ -2430,10 +2682,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.03948359999048989,
-  "cpu_s": 0.03125,
+  "wall_s": 0.04415320000043721,
+  "cpu_s": 0.046875,
   "peak_mb": 0.8807468414306641,
-  "rss_mb": 62.80078125
+  "rss_mb": 62.29296875
  },
  {
   "dataset": "arrhythmia-420",
@@ -2442,10 +2694,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.06179960000736173,
+  "wall_s": 0.06532859999970242,
   "cpu_s": 0.0625,
   "peak_mb": 0.8708324432373047,
-  "rss_mb": 62.80078125
+  "rss_mb": 62.3046875
  },
  {
   "dataset": "arrhythmia-420",
@@ -2454,10 +2706,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.10539329999301117,
+  "wall_s": 0.10751080000045476,
   "cpu_s": 0.109375,
   "peak_mb": 0.8805942535400391,
-  "rss_mb": 62.80078125
+  "rss_mb": 62.30859375
  },
  {
   "dataset": "arrhythmia-420",
@@ -2466,10 +2718,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 0.1105284999939613,
+  "wall_s": 0.11931039999944915,
   "cpu_s": 0.109375,
   "peak_mb": 0.8761386871337891,
-  "rss_mb": 62.80078125
+  "rss_mb": 62.30859375
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 8,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.03087390000018786,
+  "cpu_s": 0.03125,
+  "peak_mb": 0.8617935180664062,
+  "rss_mb": 63.12109375
  },
  {
   "dataset": "arrhythmia-420",
@@ -2478,10 +2742,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 6.289999873843044e-05,
+  "wall_s": 5.510000028152717e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.19375038146972656,
-  "rss_mb": 62.80078125
+  "rss_mb": 63.12109375
  },
  {
   "dataset": "arrhythmia-420",
@@ -2490,10 +2754,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 9.799998952075839e-05,
+  "wall_s": 9.59999997576233e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.30535316467285156,
-  "rss_mb": 62.9609375
+  "rss_mb": 63.12109375
  },
  {
   "dataset": "arrhythmia-420",
@@ -2502,10 +2766,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 5.429999146144837e-05,
+  "wall_s": 5.469999996421393e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2033214569091797,
-  "rss_mb": 62.9609375
+  "rss_mb": 63.1328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2514,10 +2778,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 9.770000178832561e-05,
+  "wall_s": 0.0001005000003715395,
   "cpu_s": 0.0,
   "peak_mb": 0.3232555389404297,
-  "rss_mb": 62.96875
+  "rss_mb": 63.1328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2526,10 +2790,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 4.84000047435984e-05,
+  "wall_s": 4.820000049221562e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.18233871459960938,
-  "rss_mb": 62.96875
+  "rss_mb": 63.1328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2538,10 +2802,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 8.620000153314322e-05,
+  "wall_s": 8.750000051804818e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2840080261230469,
-  "rss_mb": 62.96875
+  "rss_mb": 63.1328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2550,10 +2814,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 4.050000279676169e-05,
+  "wall_s": 4.1199999941454735e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.1620922088623047,
-  "rss_mb": 62.96875
+  "rss_mb": 63.1328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2562,10 +2826,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 7.590001041535288e-05,
+  "wall_s": 8.260000049631344e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2461376190185547,
-  "rss_mb": 62.96875
+  "rss_mb": 63.1328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2574,10 +2838,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 3.840000135824084e-05,
+  "wall_s": 3.9000000469968654e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.15212249755859375,
-  "rss_mb": 62.96875
+  "rss_mb": 63.1328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2586,10 +2850,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 6.880000000819564e-05,
+  "wall_s": 6.910000047355425e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.22751617431640625,
-  "rss_mb": 62.96875
+  "rss_mb": 63.1328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2598,10 +2862,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 3.819999983534217e-05,
+  "wall_s": 3.980000019510044e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.15580368041992188,
-  "rss_mb": 62.96875
+  "rss_mb": 63.1328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2610,10 +2874,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 6.810000922996551e-05,
+  "wall_s": 6.909999956405954e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.23440170288085938,
-  "rss_mb": 62.96875
+  "rss_mb": 63.1328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2622,10 +2886,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 2.5600005756132305e-05,
+  "wall_s": 2.5800000003073364e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.08745384216308594,
-  "rss_mb": 62.9765625
+  "rss_mb": 63.1328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2634,10 +2898,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 4.490000719670206e-05,
+  "wall_s": 4.460000036488054e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.12663841247558594,
-  "rss_mb": 62.9765625
+  "rss_mb": 63.1328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2646,10 +2910,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 2.5200002710334957e-05,
+  "wall_s": 2.5999999706982635e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.08951950073242188,
-  "rss_mb": 62.9765625
+  "rss_mb": 63.1328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2658,10 +2922,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 4.389999958220869e-05,
+  "wall_s": 4.910000006930204e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.12966537475585938,
-  "rss_mb": 62.9765625
+  "rss_mb": 63.1328125
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 8,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 4.5900000259280205e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.16135597229003906,
+  "rss_mb": 63.1328125
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 8,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 7.430000005115289e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.24476051330566406,
+  "rss_mb": 63.1328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2670,10 +2958,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 5.390000296756625e-05,
+  "wall_s": 5.700000019714935e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.20442581176757812,
-  "rss_mb": 62.9765625
+  "rss_mb": 63.1328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2682,10 +2970,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 9.640000644139946e-05,
+  "wall_s": 9.720000070956303e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.3253211975097656,
-  "rss_mb": 62.98046875
+  "rss_mb": 63.1328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2694,10 +2982,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.28095739999844227,
-  "cpu_s": 0.28125,
+  "wall_s": 0.29654519999985496,
+  "cpu_s": 0.296875,
   "peak_mb": 10.64948844909668,
-  "rss_mb": 63.08984375
+  "rss_mb": 62.36328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2706,10 +2994,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.002764400007436052,
+  "wall_s": 0.0027111999997941894,
   "cpu_s": 0.0,
   "peak_mb": 2.1868362426757812,
-  "rss_mb": 62.5625
+  "rss_mb": 63.0859375
  },
  {
   "dataset": "arrhythmia-420",
@@ -2718,10 +3006,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.007686099997954443,
+  "wall_s": 0.006924500000422995,
   "cpu_s": 0.015625,
   "peak_mb": 1.752206802368164,
-  "rss_mb": 62.74609375
+  "rss_mb": 63.1171875
  },
  {
   "dataset": "arrhythmia-420",
@@ -2730,10 +3018,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.011462000009487383,
+  "wall_s": 0.011410100000830425,
   "cpu_s": 0.015625,
   "peak_mb": 0.021730422973632812,
-  "rss_mb": 62.74609375
+  "rss_mb": 62.0234375
  },
  {
   "dataset": "arrhythmia-420",
@@ -2742,10 +3030,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.017440700001316145,
+  "wall_s": 0.01606569999967178,
   "cpu_s": 0.015625,
   "peak_mb": 0.024883270263671875,
-  "rss_mb": 62.74609375
+  "rss_mb": 62.0234375
  },
  {
   "dataset": "arrhythmia-420",
@@ -2754,10 +3042,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.007934299996122718,
-  "cpu_s": 0.015625,
+  "wall_s": 0.007987199999661243,
+  "cpu_s": 0.0,
   "peak_mb": 0.025585174560546875,
-  "rss_mb": 62.74609375
+  "rss_mb": 62.0234375
  },
  {
   "dataset": "arrhythmia-420",
@@ -2766,10 +3054,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.040258100008941256,
-  "cpu_s": 0.046875,
+  "wall_s": 0.03963420000036422,
+  "cpu_s": 0.03125,
   "peak_mb": 0.8774662017822266,
-  "rss_mb": 62.87890625
+  "rss_mb": 62.375
  },
  {
   "dataset": "arrhythmia-420",
@@ -2778,10 +3066,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.0617908999993233,
+  "wall_s": 0.060702199999468576,
   "cpu_s": 0.0625,
   "peak_mb": 0.8632297515869141,
-  "rss_mb": 62.89453125
+  "rss_mb": 62.375
  },
  {
   "dataset": "arrhythmia-420",
@@ -2790,10 +3078,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.10625989999971353,
-  "cpu_s": 0.109375,
+  "wall_s": 0.10572019999926852,
+  "cpu_s": 0.09375,
   "peak_mb": 0.8826694488525391,
-  "rss_mb": 62.89453125
+  "rss_mb": 62.375
  },
  {
   "dataset": "arrhythmia-420",
@@ -2802,10 +3090,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 0.10888609998801257,
+  "wall_s": 0.11333009999998467,
   "cpu_s": 0.109375,
   "peak_mb": 0.8595905303955078,
-  "rss_mb": 62.89453125
+  "rss_mb": 62.4375
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 9,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.028504699999757577,
+  "cpu_s": 0.03125,
+  "peak_mb": 0.86212158203125,
+  "rss_mb": 63.11328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2814,10 +3114,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 6.120000034570694e-05,
+  "wall_s": 6.169999960548012e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.19338226318359375,
-  "rss_mb": 62.91796875
+  "rss_mb": 63.11328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2826,10 +3126,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 9.760000102687627e-05,
+  "wall_s": 0.00011140000060549937,
   "cpu_s": 0.0,
   "peak_mb": 0.30466461181640625,
-  "rss_mb": 62.91796875
+  "rss_mb": 63.11328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2838,10 +3138,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 5.2499992307275534e-05,
+  "wall_s": 5.380000038712751e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.20258522033691406,
-  "rss_mb": 62.91796875
+  "rss_mb": 63.11328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2850,10 +3150,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 9.689999569673091e-05,
+  "wall_s": 0.00010199999996984843,
   "cpu_s": 0.0,
   "peak_mb": 0.32187843322753906,
-  "rss_mb": 62.91796875
+  "rss_mb": 63.11328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2862,10 +3162,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 4.680000711232424e-05,
+  "wall_s": 4.739999985758914e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.18233871459960938,
-  "rss_mb": 62.91796875
+  "rss_mb": 63.11328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2874,10 +3174,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 8.240000170189887e-05,
+  "wall_s": 8.309999975608662e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2840080261230469,
-  "rss_mb": 62.91796875
+  "rss_mb": 63.11328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2886,10 +3186,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 3.949999518226832e-05,
+  "wall_s": 4.460000036488054e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.16025161743164062,
-  "rss_mb": 62.91796875
+  "rss_mb": 63.11328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2898,10 +3198,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 7.690000347793102e-05,
+  "wall_s": 7.170000026235357e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.24269485473632812,
-  "rss_mb": 62.91796875
+  "rss_mb": 63.11328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2910,10 +3210,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 3.71999922208488e-05,
+  "wall_s": 3.780000042752363e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.1502819061279297,
-  "rss_mb": 62.91796875
+  "rss_mb": 63.11328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2922,10 +3222,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 6.47000124445185e-05,
+  "wall_s": 6.469999971159268e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2240734100341797,
-  "rss_mb": 62.91796875
+  "rss_mb": 63.11328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2934,10 +3234,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 3.779999678954482e-05,
+  "wall_s": 4.349999926489545e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.1532268524169922,
-  "rss_mb": 62.91796875
+  "rss_mb": 63.11328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2946,10 +3246,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 7.12000037310645e-05,
+  "wall_s": 7.060000007186318e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2295818328857422,
-  "rss_mb": 62.91796875
+  "rss_mb": 63.11328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2958,10 +3258,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 2.6599998818710446e-05,
+  "wall_s": 2.6699999580159783e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.09571647644042969,
-  "rss_mb": 62.91796875
+  "rss_mb": 63.11328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2970,10 +3270,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 4.539999645203352e-05,
+  "wall_s": 5.740000051446259e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.1387462615966797,
-  "rss_mb": 62.91796875
+  "rss_mb": 63.11328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2982,10 +3282,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 2.680000034160912e-05,
+  "wall_s": 3.1800000215298496e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.09709358215332031,
-  "rss_mb": 62.91796875
+  "rss_mb": 63.11328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -2994,10 +3294,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 4.4899992644786835e-05,
+  "wall_s": 4.530000023805769e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.1407642364501953,
-  "rss_mb": 62.91796875
+  "rss_mb": 63.11328125
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 9,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 4.129999979340937e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.16356468200683594,
+  "rss_mb": 63.11328125
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 9,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 8.489999981975416e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.24889183044433594,
+  "rss_mb": 63.11328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -3006,10 +3330,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 5.4199990699999034e-05,
+  "wall_s": 6.589999975403771e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.20442581176757812,
-  "rss_mb": 62.91796875
+  "rss_mb": 63.11328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -3018,10 +3342,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 9.440000576432794e-05,
+  "wall_s": 0.00016330000016751,
   "cpu_s": 0.0,
   "peak_mb": 0.3253211975097656,
-  "rss_mb": 62.91796875
+  "rss_mb": 63.11328125
  },
  {
   "dataset": "arrhythmia-420",
@@ -3030,10 +3354,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.2983842000103323,
+  "wall_s": 0.30448209999940445,
   "cpu_s": 0.296875,
-  "peak_mb": 10.649946212768555,
-  "rss_mb": 63.1640625
+  "peak_mb": 10.64948844909668,
+  "rss_mb": 62.5
  },
  {
   "dataset": "arrhythmia-420",
@@ -3042,10 +3366,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.002694000009796582,
+  "wall_s": 0.002434500000163098,
   "cpu_s": 0.0,
   "peak_mb": 2.1868362426757812,
-  "rss_mb": 62.59765625
+  "rss_mb": 62.90625
  },
  {
   "dataset": "arrhythmia-420",
@@ -3054,10 +3378,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.007111200000508688,
-  "cpu_s": 0.015625,
+  "wall_s": 0.00678779999998369,
+  "cpu_s": 0.0,
   "peak_mb": 1.7508296966552734,
-  "rss_mb": 62.703125
+  "rss_mb": 63.27734375
  },
  {
   "dataset": "arrhythmia-420",
@@ -3066,10 +3390,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.010622900008456782,
+  "wall_s": 0.011249299999690265,
   "cpu_s": 0.015625,
   "peak_mb": 0.021730422973632812,
-  "rss_mb": 62.703125
+  "rss_mb": 62.18359375
  },
  {
   "dataset": "arrhythmia-420",
@@ -3078,10 +3402,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.017010600000503473,
+  "wall_s": 0.01771920000010141,
   "cpu_s": 0.015625,
   "peak_mb": 0.024860382080078125,
-  "rss_mb": 62.703125
+  "rss_mb": 62.18359375
  },
  {
   "dataset": "arrhythmia-420",
@@ -3090,10 +3414,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.00813909999851603,
-  "cpu_s": 0.015625,
+  "wall_s": 0.007843599999432627,
+  "cpu_s": 0.0,
   "peak_mb": 0.025585174560546875,
-  "rss_mb": 62.703125
+  "rss_mb": 62.18359375
  },
  {
   "dataset": "arrhythmia-420",
@@ -3102,10 +3426,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.040609899995615706,
+  "wall_s": 0.04170849999991333,
   "cpu_s": 0.03125,
   "peak_mb": 0.8825473785400391,
-  "rss_mb": 62.7578125
+  "rss_mb": 62.3828125
  },
  {
   "dataset": "arrhythmia-420",
@@ -3114,10 +3438,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.06062249999376945,
+  "wall_s": 0.061542000000372354,
   "cpu_s": 0.0625,
   "peak_mb": 0.8696384429931641,
-  "rss_mb": 62.77734375
+  "rss_mb": 62.3828125
  },
  {
   "dataset": "arrhythmia-420",
@@ -3126,10 +3450,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.1023810000042431,
+  "wall_s": 0.10245779999968363,
   "cpu_s": 0.109375,
   "peak_mb": 0.8845157623291016,
-  "rss_mb": 62.77734375
+  "rss_mb": 62.3828125
  },
  {
   "dataset": "arrhythmia-420",
@@ -3138,10 +3462,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 0.11211319999711122,
+  "wall_s": 0.11303859999952692,
   "cpu_s": 0.109375,
   "peak_mb": 0.8695545196533203,
-  "rss_mb": 62.77734375
+  "rss_mb": 62.3828125
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 10,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.028505799999948067,
+  "cpu_s": 0.03125,
+  "peak_mb": 0.861785888671875,
+  "rss_mb": 63.25
  },
  {
   "dataset": "arrhythmia-420",
@@ -3150,10 +3486,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 6.570000550709665e-05,
+  "wall_s": 5.739999960496789e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.19375038146972656,
-  "rss_mb": 62.78515625
+  "rss_mb": 63.25
  },
  {
   "dataset": "arrhythmia-420",
@@ -3162,10 +3498,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 9.810000483412296e-05,
+  "wall_s": 0.00010030000066763023,
   "cpu_s": 0.0,
   "peak_mb": 0.30535316467285156,
-  "rss_mb": 62.78515625
+  "rss_mb": 63.3046875
  },
  {
   "dataset": "arrhythmia-420",
@@ -3174,10 +3510,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 5.750000127591193e-05,
+  "wall_s": 5.6400000175926834e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.20295333862304688,
-  "rss_mb": 62.78515625
+  "rss_mb": 63.3046875
  },
  {
   "dataset": "arrhythmia-420",
@@ -3186,10 +3522,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 0.00010730000212788582,
+  "wall_s": 0.00010969999948429177,
   "cpu_s": 0.0,
   "peak_mb": 0.3225669860839844,
-  "rss_mb": 62.78515625
+  "rss_mb": 63.3046875
  },
  {
   "dataset": "arrhythmia-420",
@@ -3198,10 +3534,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 5.329999839887023e-05,
+  "wall_s": 6.08000000283937e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.18123435974121094,
-  "rss_mb": 62.78515625
+  "rss_mb": 63.3046875
  },
  {
   "dataset": "arrhythmia-420",
@@ -3210,10 +3546,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 8.92000098247081e-05,
+  "wall_s": 8.989999969344353e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.28194236755371094,
-  "rss_mb": 62.78515625
+  "rss_mb": 63.3046875
  },
  {
   "dataset": "arrhythmia-420",
@@ -3222,10 +3558,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 4.359999729786068e-05,
+  "wall_s": 4.850000004807953e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.16098785400390625,
-  "rss_mb": 62.78515625
+  "rss_mb": 63.3046875
  },
  {
   "dataset": "arrhythmia-420",
@@ -3234,10 +3570,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 7.539999205619097e-05,
+  "wall_s": 8.98000007509836e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.24407196044921875,
-  "rss_mb": 62.78515625
+  "rss_mb": 63.3046875
  },
  {
   "dataset": "arrhythmia-420",
@@ -3246,10 +3582,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 3.9099992136470973e-05,
+  "wall_s": 3.9200000173877925e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.14991378784179688,
-  "rss_mb": 62.78515625
+  "rss_mb": 63.3046875
  },
  {
   "dataset": "arrhythmia-420",
@@ -3258,10 +3594,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 7.520000508520752e-05,
+  "wall_s": 6.98000003467314e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.22338485717773438,
-  "rss_mb": 62.78515625
+  "rss_mb": 63.3046875
  },
  {
   "dataset": "arrhythmia-420",
@@ -3270,10 +3606,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 4.0400002035312355e-05,
+  "wall_s": 3.8099999983387534e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.14954566955566406,
-  "rss_mb": 62.78515625
+  "rss_mb": 63.3046875
  },
  {
   "dataset": "arrhythmia-420",
@@ -3282,10 +3618,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 7.679998816456646e-05,
+  "wall_s": 6.789999952161452e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.22269630432128906,
-  "rss_mb": 62.78515625
+  "rss_mb": 63.3046875
  },
  {
   "dataset": "arrhythmia-420",
@@ -3294,10 +3630,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 3.0199997127056122e-05,
+  "wall_s": 2.769999991869554e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.09778213500976562,
-  "rss_mb": 62.78515625
+  "rss_mb": 63.3046875
  },
  {
   "dataset": "arrhythmia-420",
@@ -3306,10 +3642,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 5.189998773857951e-05,
+  "wall_s": 4.710000030172523e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.14177322387695312,
-  "rss_mb": 62.78515625
+  "rss_mb": 63.3046875
  },
  {
   "dataset": "arrhythmia-420",
@@ -3318,10 +3654,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 2.7300004148855805e-05,
+  "wall_s": 2.8899999961140566e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.09502792358398438,
-  "rss_mb": 62.78515625
+  "rss_mb": 63.3046875
  },
  {
   "dataset": "arrhythmia-420",
@@ -3330,10 +3666,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 5.0699993153102696e-05,
+  "wall_s": 5.049999981565634e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.13773727416992188,
-  "rss_mb": 62.78515625
+  "rss_mb": 63.3046875
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 10,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 4.1199999941454735e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.1620922088623047,
+  "rss_mb": 63.3046875
+ },
+ {
+  "dataset": "arrhythmia-420",
+  "m": 420,
+  "fold": 10,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 7.400000049528899e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.2461376190185547,
+  "rss_mb": 63.3046875
  },
  {
   "dataset": "arrhythmia-420",
@@ -3342,10 +3702,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 5.779998900834471e-05,
+  "wall_s": 5.539999983739108e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.20442581176757812,
-  "rss_mb": 62.78515625
+  "rss_mb": 63.3046875
  },
  {
   "dataset": "arrhythmia-420",
@@ -3354,9 +3714,9 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.00010280001151841134,
+  "wall_s": 9.59999997576233e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.3253211975097656,
-  "rss_mb": 62.78515625
+  "rss_mb": 63.3046875
  }
 ]

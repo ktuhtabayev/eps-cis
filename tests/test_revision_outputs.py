@@ -358,6 +358,10 @@ def test_the_numbers_match_the_cells(written: Path):
     assert numbers["gower.identical_datasets"] == 2
     assert numbers["six_objects.pi.T1"] == "S₂ → S₆ → S₃ → S₁ → S₄"
     assert numbers["fallbacks.total_folds"] == 0
+    # the legacy check compares the submitted article's seven baselines only (ADR-039)
+    assert "legacy.seed0.DiscENN.lowest" in numbers
+    assert not any(key.startswith("legacy.seed0.CRDISA") for key in numbers)
+    assert "summary.k1.CRDISA.lowest" in numbers
 
 
 @pytest.mark.fetched

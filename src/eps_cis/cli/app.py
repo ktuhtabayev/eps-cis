@@ -40,7 +40,7 @@ from eps_cis.config import (
     save_config,
 )
 from eps_cis.config.presets import project_configs
-from eps_cis.core.baselines import BASELINES
+from eps_cis.core.baselines import BASELINES, SUBMITTED
 from eps_cis.core.characteristics import check_p
 from eps_cis.core.metrics import METRICS, traits_of
 from eps_cis.core.normalizers import NORMALIZERS
@@ -628,9 +628,7 @@ def article(
     from eps_cis.services.evaluation import EvaluationSettings
 
     settings = ArticleSettings(
-        EvaluationSettings(
-            draws=draws, baselines=tuple(BASELINES.names()), tie_rule=LEGACY_TIE_RULE
-        ),
+        EvaluationSettings(draws=draws, baselines=SUBMITTED, tie_rule=LEGACY_TIE_RULE),
         tuple(d.strip() for d in datasets.split(",")) if datasets else (),
     )
     try:

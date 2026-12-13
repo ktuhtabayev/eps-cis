@@ -66,5 +66,6 @@ Iteration 2: S₆; S₂ is blocked (dotted); S₃ and S₄ fall to g = 1 and mov
 ![The evaluation](images/figures/evaluation.png)
 
 Cross-validated MAE of R and D as k-NN training samples relative to all objects (log scale), with
-the 5–95 % band of random subsets of the same sizes and the seven baselines as one series, a tick
-per method (`eps-cis evaluate penguins-333 --baselines all`; ADR-028, ADR-030).
+the 5–95 % band of random subsets of the same sizes and the seven baselines of the article as one
+series, a tick per method (`eps-cis evaluate penguins-333 --baselines all` before CRDISA joined;
+ADR-028, ADR-030, ADR-039).

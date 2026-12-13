@@ -37,7 +37,7 @@ from eps_cis import __version__
 from eps_cis.config.io import config_hash
 from eps_cis.config.models import DatasetConfig
 from eps_cis.config.presets import project_configs
-from eps_cis.core.baselines import BASELINES
+from eps_cis.core.baselines import SUBMITTED
 from eps_cis.core.readings import LITERAL
 from eps_cis.core.regression import LEGACY_TIE_RULE, MEASURES
 from eps_cis.data.catalog import CatalogEntry, project_catalog
@@ -401,13 +401,12 @@ class ArticleSettings:
     """The fixed settings of the article's material."""
 
     evaluation: EvaluationSettings = field(
-        default_factory=lambda: EvaluationSettings(
-            baselines=tuple(BASELINES.names()), tie_rule=LEGACY_TIE_RULE
-        )
+        default_factory=lambda: EvaluationSettings(baselines=SUBMITTED, tie_rule=LEGACY_TIE_RULE)
     )
-    """k-NN with one neighbour, 10 folds, 100 draws, seed 0, every baseline and the tie rule of
-    release 0.1.0 (equal distances to the smaller index): the settings of the submitted article,
-    whose ``numbers.json`` this command reproduces (the revision: ``eps-cis revision``)."""
+    """k-NN with one neighbour, 10 folds, 100 draws, seed 0, the seven baselines of the submitted
+    article and the tie rule of release 0.1.0 (equal distances to the smaller index): the settings
+    of the submitted article, whose ``numbers.json`` this command reproduces (the revision:
+    ``eps-cis revision``)."""
     datasets: tuple[str, ...] = ()
     """Only these dataset ids (all of the folder when empty)."""
 

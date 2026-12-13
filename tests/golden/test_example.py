@@ -8,7 +8,17 @@ import pytest
 
 from eps_cis.config.models import EpsCISConfig, ExperimentConfig, ReadingsConfig
 from eps_cis.core.readings import Readings
-from eps_cis.services.validation import ValidationReport, same, validate_example
+from eps_cis.data import resolve_dataset
+from eps_cis.services.example import read_cells
+from eps_cis.services.experiment import run_experiment
+from eps_cis.services.validation import (
+    Collector,
+    Context,
+    ValidationReport,
+    checkers,
+    same,
+    validate_example,
+)
 
 from ..conftest import EXAMPLE
 
@@ -42,6 +52,19 @@ SHEETS = (
 @cache
 def report() -> ValidationReport:
     return validate_example(EXAMPLE)
+
+
+def test_the_built_in_datasets_rebuild_the_example_as_its_own_sheets_do():
+    """The context of tests/test_validation_checkers.py passes every check of the file."""
+    assert EXAMPLE is not None
+    cells = read_cells(EXAMPLE)
+    run = run_experiment(dataset=resolve_dataset("default"))
+    context = Context(cells, run, resolve_dataset("penguins-333"))
+    out = Collector(cells)
+    for sheet, checker, exempt in checkers(list(cells.sheets())):
+        out.compare(sheet, checker(context), exempt=exempt)
+    assert len(out.checks) == len(report().checks)
+    assert all(check.passed for check in out.checks)
 
 
 @pytest.mark.parametrize("sheet", SHEETS)

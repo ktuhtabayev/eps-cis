@@ -271,18 +271,19 @@ editable install with extras (`gui`, `release`, `docs`, `dev`). ruff (lint and f
 100), mypy strict, pytest with hypothesis and pytest-qt, coverage ≥ 90 %, pre-commit, GitHub Actions
 on Windows, MkDocs Material, Conventional Commits, Keep a Changelog, Semantic Versioning, MIT.
 Names: distribution and repository `eps-cis`, package `eps_cis`, command `eps-cis`, GUI script
-`eps-cis-gui`, environment variable `EPS_CIS_DATASETS`, display name "ε-CIS". The public
-repository is github.com/ktuhtabayev/eps-cis, built from an allow-list export (ADR-037).
+`eps-cis-gui`, environment variable `EPS_CIS_DATASETS`, display name "ε-CIS". The repository is
+github.com/ktuhtabayev/eps-cis, public and the same as the local project (ADR-038).
 
 ## ADR-015 — The unpublished material stays local
 
 *Accepted, 2026-11-28.*
 
-The six-object example, the guide, the title note and the datasets are committed. The author's
-other material in `resources/` — the first written definition, the article in preparation and
-`resources/AI Agent/` (the build instructions) — is listed in `.gitignore` and stays on disk
-unchanged. None of `resources/` is part of the public repository (ADR-037). `resources/` and the
-datasets are stored byte for byte (`-text`); other text files use LF.
+`resources/` holds the author's material: the six-object example, the step-by-step guide, the
+title note, the first written definition, the article in preparation and `resources/AI Agent/`
+(the build instructions). It is listed in `.gitignore`, stays on disk unchanged and is not part of
+the repository; the example, the guide and the title note were committed until release 1.0.0 and
+were then removed from the history (ADR-038). The datasets are committed, except the six of
+ADR-036. The datasets are stored byte for byte (`-text`); other text files use LF.
 
 ## ADR-016 — Independence
 
@@ -299,7 +300,8 @@ procedure "the procedure", "the definition" or «Алгоритм селекци
 file does not contain them), and searches, case-insensitively, the project's files (tracked and
 untracked, not ignored), the generated outputs (`exports/`, `runs/`, `site/`) and
 `git log --all --format=%B`. Numbers are matched as whole tokens (`327.2727` is not a match). Only
-the git-ignored material of `resources/` — the author's, never modified — is exempt. Generated
+`resources/` — the author's material: the six-object example, the guide, the first written
+definition and `resources/AI Agent/`, git-ignored and never modified — is exempt. Generated
 files store paths relative to the project, never absolute ones. The check runs before every
 release; a hit in a commit message is reported to the author, and the local history is rewritten
 only with the author's consent.
@@ -757,8 +759,8 @@ the code. The licence of each dataset was read at its source (DATASETS.md):
   - Credit, Scat and SA-Heart: they carry only the licence of the R package that ships them, and
     the original source states nothing.
 
-The package's built-in copies (ADR-009) follow the folder: the public repository holds the
-built-in copies of the ten datasets and of the default dataset only. The code fingerprint of the
+The package's built-in copies (ADR-009) follow the folder: the repository holds the built-in
+copies of the ten datasets and of the default dataset only. The code fingerprint of the
 revision's cache (ADR-035) covers the built-in copies, so a clone shows the recorded fingerprint
 once the script below has run.
 
@@ -798,11 +800,37 @@ The rename reaches the identifiers too, because a public reader sees them:
 The Excel files are opened with `openpyxl.open`. The only remaining use of the old term is the
 name of openpyxl's own class, imported once in `eps_cis.export.excel` as `Book`.
 
-The code finds the example and the step-by-step guide in `resources/` by a file-name pattern. The
-public repository does not hold `resources/`, so the tests that need those files carry the marker
-`resources` and are skipped without them (as the tests marked `fetched` are skipped without the
-six fetched datasets, ADR-036).
+The code finds the example and the step-by-step guide in `resources/` by their file names. The
+repository does not hold `resources/` (ADR-015), so the tests that need those files carry the
+marker `resources` and are skipped without them (as the tests marked `fetched` are skipped without
+the six fetched datasets, ADR-036), and CI runs `eps-cis validate` only where the example is
+present. The tests of `tests/test_validation_checkers.py` run every checker of `eps-cis validate`
+on the built-in six objects without the file.
 
 No number changes: the rename changes names, texts and messages only. It changes the code
 fingerprint of the revision's cache (ADR-035), so the grid of `eps-cis revision` is run again on
 the renamed code, and its cells are compared with those of the run before the rename.
+
+## ADR-038 — The GitHub repository is the local project
+
+*Accepted, 2026-12-13 (release 1.0.0).*
+
+The repository github.com/ktuhtabayev/eps-cis is public and is this project as it is, like the
+author's other repositories: its real history with every commit message and trailer, CLAUDE.md,
+the AI-related files and their wording. There is no separate clean copy and no squashed history;
+the allow-list export planned for the revision (`publish/`) is withdrawn.
+
+Git keeps out only what may not be published: `resources/`, the author's material (ADR-015), and,
+for their licences, the six fetched datasets, their built-in copies and their cells in
+`exports/revision/cache/` (ADR-036). The cells hold per-object predictions; with 1-NN a prediction
+is the target value of a training object, so the cells of those six datasets would publish most
+of their target column. Every other output of `exports/revision/` is committed: the revision's
+tables, figures, `numbers.json`, report, timing and the grid cells of the ten datasets the
+repository holds. `scripts/reproduce.py` downloads the six datasets and computes their cells.
+
+Before the repository was made public, the six datasets and the files of `resources/` had been
+committed from the start. To publish the history without them, it was rewritten once with
+`git filter-repo`, which removed exactly those files from every commit: the commits, their
+messages and their trailers are kept, their IDs changed. Release 0.1.0 and its tag were removed,
+because the commit they named no longer exists. Nothing else on GitHub is rewritten, deleted or
+force-pushed without the author's consent.

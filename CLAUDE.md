@@ -24,13 +24,13 @@ Non-negotiables (details in docs/DECISIONS.md):
   that would change those numbers is asked of the author first. The submitted article's material,
   `exports/article/` from `eps-cis article`, stays as it was (ADR-029; the legacy setting
   reproduces it, `tests/golden/test_legacy.py`). Generated files are never edited by hand.
-- **The public repository** (github.com/ktuhtabayev/eps-cis) is built only from the allow-list
-  export (`publish/`), never from this folder: it never contains CLAUDE.md, `.claude/`,
-  AGENTS.md, `.github/copilot-instructions.md`, `.junie/`, `.codex/`, `.cursor/` or any similar
-  file, nor `resources/`, `publish/`, `exports/article/`, the six fetched datasets or their
-  built-in copies. To update it, rebuild the export (`python publish/export_public.py`), check it,
-  and commit and push from `D:\PhD\CODING\eps-cis-public`. AI-tool wording may stay in local
-  files; the export removes it, and its search must find nothing.
+- **The GitHub repository** (github.com/ktuhtabayev/eps-cis, public) is this project, pushed as it
+  is with its real history (ADR-038): CLAUDE.md, the AI-related files and wording and the commits'
+  trailers included; no separate clean copy, no squash. Git keeps out only what may not be
+  published: `resources/` (the author's material) and, for their licences, the six fetched
+  datasets, their built-in copies and their cells in `exports/revision/cache/` (`.gitignore`;
+  DATASETS.md, ADR-036). Never rewrite, delete or force-push anything on GitHub without showing
+  the author first and getting a yes.
 - Specification = the six-object example,
   `resources/Experiments/ε-CIS algorithm Penguins (6, 6) - Opus 5.5.xlsx`; `eps-cis validate` must
   reproduce every computed sheet (tolerance 1e-9). The step-by-step guide
@@ -55,8 +55,7 @@ Non-negotiables (details in docs/DECISIONS.md):
   ties by reading T (default: smaller index); Sᵢ is always in its own L, so |L| ≥ 1.
 - `datasets/default.*` = rows 134, 135, 223, 242, 260, 322 of Penguins (333, 6, 3), target x₅
   (body mass), byte for byte; dataset files are written in the author's exact .csv/.dat conventions.
-- Never modify `resources/`. `resources/Problem Statement/`, `resources/Articles/` and
-  `resources/AI Agent/` stay out of Git.
+- Never modify `resources/`; it stays out of Git (ADR-015).
 - The core performs no I/O; the GUI computes nothing; CLI and GUI share the services.
 - Record decisions in `docs/DECISIONS.md`; ask the author before changing anything that alters
   numerical results.

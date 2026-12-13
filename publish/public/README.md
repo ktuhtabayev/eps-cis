@@ -35,11 +35,22 @@ checks every file by SHA-256, see [DATASETS.md](DATASETS.md)), then runs `eps-ci
 cross-validated grid (16 datasets × 10 seeds × 10 folds, three stages), the timing and the outputs
 into `exports/revision/`.
 
-Expected run time: ⟨RUNTIME⟩
+Expected run time: about 2.5 hours on the laptop that produced the results (Intel Core i7-1255U,
+10 cores / 12 threads, 8 GB RAM, Windows 11):
+
+| Part | Wall-clock time |
+|---|---|
+| the grid, 11 worker processes (6.3 CPU-hours in all) | 1 h 45 min |
+| the timing, one thread, nothing else running | 38 min |
+| the tables, figures, numbers and report | under 1 min |
+
+A worker needs up to 1.1 GB of memory on Credit-Data. With less free memory, use fewer workers
+(`python scripts/reproduce.py --workers 2`): the run takes longer and gives the same numbers;
+only the measured times depend on the machine.
 
 The grid is resumable: a second run skips every cell already saved, so `eps-cis revision --parts
 outputs` rebuilds the tables, figures and numbers from the saved cells in `exports/revision/cache/`
-in a few minutes. Every output records the command, the git commit, the source fingerprint, the
+in under a minute. Every output records the command, the git commit, the source fingerprint, the
 package versions, the settings and the seeds (`exports/revision/provenance.json`).
 
 ## Use

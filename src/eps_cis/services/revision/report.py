@@ -187,12 +187,22 @@ def table1_check(n: Values) -> tuple[int, int, list[str]]:
 LINE = re.compile(r"^(\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d) (.*)$")
 
 
+GRID_START = re.compile(r"grid: (\d+) cells to run, \d+ saved · .* · (\d+) workers · code (\w+)$")
+GRID_CELL = re.compile(r"\[(\d+)/\d+\] .* · elapsed ([\d.]+) min$")
+
+
 def run_times(out: Path) -> dict[str, Any]:
-    """The wall-clock times in ``logs/revision.log``: grid runs, timing, the starts."""
+    """The wall-clock times in ``logs/revision.log``: grid runs, timing, the starts.
+
+    Every grid run is listed with the code fingerprint it ran (12 characters), its workers, the
+    cells it had to run and finished, and its minutes: those of its ``grid: done`` line, or, for a
+    run stopped before it, the elapsed time of its last finished cell.
+    """
     path = out / "logs" / "revision.log"
-    found: dict[str, Any] = {"grid_minutes": [], "timing_seconds": {}, "starts": []}
+    found: dict[str, Any] = {"grid_runs": [], "timing_seconds": {}, "starts": []}
     if not path.is_file():
         return found
+    run: dict[str, Any] | None = None
     for line in path.read_text(encoding="utf-8").splitlines():
         match = LINE.match(line)
         if not match:
@@ -200,11 +210,36 @@ def run_times(out: Path) -> dict[str, Any]:
         stamp, text = match.groups()
         if text.startswith("start: "):
             found["starts"].append(f"{stamp} {text[7:]}")
-        elif done := re.match(r"grid: done in ([\d.]+) min", text):
-            found["grid_minutes"].append(float(done.group(1)))
+            run = None
+        elif grid := GRID_START.match(text):
+            run = {
+                "code": grid.group(3),
+                "workers": int(grid.group(2)),
+                "cells": int(grid.group(1)),
+                "finished": 0,
+                "minutes": 0.0,
+                "complete": False,
+            }
+            found["grid_runs"].append(run)
+        elif run is not None and (cell := GRID_CELL.search(text)):
+            run["finished"] = int(cell.group(1))
+            run["minutes"] = float(cell.group(2))
+        elif run is not None and (done := re.match(r"grid: done in ([\d.]+) min", text)):
+            run["minutes"] = float(done.group(1))
+            run["complete"] = True
         elif timed := re.match(r"timing: (\S+) in (\d+) s", text):
             found["timing_seconds"][timed.group(1)] = int(timed.group(2))
     return found
+
+
+def _grid_run_text(run: Mapping[str, Any]) -> str:
+    workers = f"{run['workers']} worker{'s' if run['workers'] != 1 else ''}"
+    cells = (
+        f"{run['cells']} cells"
+        if run["complete"]
+        else f"stopped after {run['finished']} of {run['cells']} cells"
+    )
+    return f"{run['minutes']:.1f} min, {workers}, {cells}"
 
 
 # ---------------------------------------------------------------------- sections
@@ -221,11 +256,17 @@ def _summary(material: Material, built: Built, n: Values, times: Mapping[str, An
         f"* Cells read (dataset × seed): {cells}; code fingerprint `{material.code[:12]}`.",
         f"* Named numbers in `numbers.json`: {len(built.numbers)}.",
     ]
-    if times["grid_minutes"]:
-        total = sum(times["grid_minutes"])
+    runs = [
+        run
+        for run in times["grid_runs"]
+        if run["code"] == material.code[:12] and run["cells"] and run["minutes"]
+    ]
+    if runs:
+        total = sum(run["minutes"] for run in runs)
         lines.append(
-            f"* Wall-clock time of the grid runs in the log: {total:.1f} min "
-            f"({', '.join(f'{m:.1f}' for m in times['grid_minutes'])} min)."
+            f"* Wall-clock time of the grid on this code (from the log): {total:.1f} min in "
+            f"{len(runs)} run{'s' if len(runs) != 1 else ''} "
+            f"({'; '.join(_grid_run_text(run) for run in runs)})."
         )
     for stage, cost in material.cost.items():
         if cost.get("cells"):

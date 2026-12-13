@@ -240,16 +240,44 @@ def test_run_times_are_read_from_the_log(tmp_path: Path):
     log.parent.mkdir()
     log.write_text(
         "2026-01-01T00:00:00 start: eps-cis revision · parts grid\n"
-        "2026-01-01T01:00:00 grid: done in 60.5 min\n"
+        "2026-01-01T00:00:01 grid: 3 cells to run, 0 saved · stages main · 2 datasets · "
+        "seeds 0–1 · 2 workers · code aaaaaaaaaaaa\n"
+        "2026-01-01T00:30:00 [1/3] main · cats-144 · seed 0: 1.0 s, peak 9 MB · elapsed 30.0 min\n"
+        "2026-01-01T00:40:00 start: eps-cis revision · parts grid\n"
+        "2026-01-01T00:40:01 grid: 2 cells to run, 1 saved · stages main · 2 datasets · "
+        "seeds 0–1 · 1 workers · code aaaaaaaaaaaa\n"
+        "2026-01-01T00:50:00 [1/2] main · cats-144 · seed 1: 1.0 s, peak 9 MB · elapsed 10.0 min\n"
+        "2026-01-01T01:00:00 [2/2] main · scat-91 · seed 0: 1.0 s, peak 9 MB · elapsed 20.0 min\n"
+        "2026-01-01T01:00:01 grid: done in 20.5 min\n"
         "2026-01-01T02:00:00 timing: cats-144 in 12 s\n"
         "not a log line\n",
         encoding="utf-8",
     )
     found = run_times(tmp_path)
-    assert found["grid_minutes"] == [60.5]
+    assert found["grid_runs"] == [
+        {
+            "code": "aaaaaaaaaaaa",
+            "workers": 2,
+            "cells": 3,
+            "finished": 1,
+            "minutes": 30.0,
+            "complete": False,
+        },
+        {
+            "code": "aaaaaaaaaaaa",
+            "workers": 1,
+            "cells": 2,
+            "finished": 2,
+            "minutes": 20.5,
+            "complete": True,
+        },
+    ]
     assert found["timing_seconds"] == {"cats-144": 12}
-    assert found["starts"] == ["2026-01-01T00:00:00 eps-cis revision · parts grid"]
-    assert run_times(tmp_path / "none")["grid_minutes"] == []
+    assert found["starts"] == [
+        "2026-01-01T00:00:00 eps-cis revision · parts grid",
+        "2026-01-01T00:40:00 eps-cis revision · parts grid",
+    ]
+    assert run_times(tmp_path / "none")["grid_runs"] == []
 
 
 # ---------------------------------------------------------------------- end to end
@@ -276,6 +304,22 @@ def written(revision_folder: Path) -> Path:
         output=revision_folder, datasets=("cats-144", "scat-91"), seeds=(0,), root=ROOT,
         command="eps-cis revision --parts outputs",
     )  # fmt: skip
+    code = code_fingerprint()[:12]
+    log = revision_folder / "logs" / "revision.log"
+    log.parent.mkdir(exist_ok=True)
+    log.write_text(
+        "2026-01-01T00:00:01 grid: 2 cells to run, 0 saved · stages main · 2 datasets · "
+        "seeds 0–0 · 1 workers · code 000000000000\n"
+        "2026-01-01T00:09:00 grid: done in 9.0 min\n"
+        "2026-01-01T00:10:01 grid: 4 cells to run, 0 saved · stages main, decrement · "
+        f"2 datasets · seeds 0–0 · 2 workers · code {code}\n"
+        "2026-01-01T00:12:00 [1/4] main · cats-144 · seed 0: 1.0 s, peak 9 MB · elapsed 2.0 min\n"
+        "2026-01-01T00:13:00 start: eps-cis revision --parts grid · parts grid\n"
+        "2026-01-01T00:13:01 grid: 3 cells to run, 1 saved · stages main, decrement · "
+        f"2 datasets · seeds 0–0 · 1 workers · code {code}\n"
+        "2026-01-01T00:14:00 grid: done in 1.0 min\n",
+        encoding="utf-8",
+    )
     lines: list[str] = []
     write_outputs(settings, lines.append)
     assert any(line.startswith("outputs:") and "files" in line for line in lines)
@@ -339,6 +383,10 @@ def test_the_tables_figures_and_report_are_written(written: Path):
                     "## 9. Results for the reply letter"):  # fmt: skip
         assert heading in report
     assert "`summary.k1.D_1111.median_ratio`" in report
+    assert (
+        "* Wall-clock time of the grid on this code (from the log): 3.0 min in 2 runs "
+        "(2.0 min, 2 workers, stopped after 1 of 4 cells; 1.0 min, 1 worker, 3 cells)."
+    ) in report
     provenance = json.loads((written / "provenance.json").read_text(encoding="utf-8"))
     assert provenance["settings"]["seeds"]["main"] == [0]
 

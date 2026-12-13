@@ -5,6 +5,8 @@ and [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-13
+
 ### Added
 
 - **Tie rule** of the k-NN regression: `average` (default) predicts the mean target of every
@@ -29,6 +31,12 @@ and [Semantic Versioning](https://semver.org/).
   dataset, and the data statement; `scripts/fetch_datasets.py` downloads the six datasets whose
   licences do not clearly allow redistribution from pinned sources and rebuilds their files,
   checked by SHA-256 (ADR-036).
+- `scripts/reproduce.py`: one command downloads the six datasets and runs `eps-cis revision`.
+- `exports/revision/` is part of the repository: the revision's tables, figures, `numbers.json`,
+  report and timing, and the grid cells of the ten datasets the repository holds (ADR-038).
+- `CITATION.cff` and `.zenodo.json`: the four authors with their ORCIDs and affiliations.
+- Tests of every `eps-cis validate` checker on the built-in six objects, without the example's
+  file.
 
 ### Changed
 
@@ -41,6 +49,16 @@ and [Semantic Versioning](https://semver.org/).
   format `eps-cis-example`, `Readings.example_code`, `eps-cis validate --example` (`-e`), the
   Excel export `tables.xlsx`. The tests that need the local `resources/` files are marked
   `resources` and skipped without them (ADR-037).
+- The repository on GitHub is public and the same as the local project. `resources/`, the six
+  fetched datasets, their built-in copies and their grid cells stay out of Git, and were removed
+  from the history before it was published; release 0.1.0 is withdrawn (ADR-038).
+- CI runs `eps-cis validate` only where the six-object example is present, and every release
+  carries a zip of `exports/revision/` besides the Windows executable.
+
+### Fixed
+
+- `REVISION_REPORT.md` counts the grid's wall-clock time over the runs on the cells' code only,
+  including a run stopped before its end.
 
 ## [0.1.0] - 2026-11-28
 

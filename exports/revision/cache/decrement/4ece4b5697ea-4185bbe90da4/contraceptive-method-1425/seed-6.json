@@ -1,0 +1,106 @@
+{
+ "dataset": "contraceptive-method-1425",
+ "seed": 6,
+ "stage": "decrement",
+ "m": 1425,
+ "rows": [
+  {
+   "dataset": "contraceptive-method-1425",
+   "seed": 6,
+   "stage": "decrement",
+   "method": "R",
+   "variant": "1111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 2.336842105263158,
+   "rmse": 3.2028496084011016,
+   "r2": -0.81582717281829,
+   "train_size": 1.9,
+   "share_kept": 0.001481451307935404,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "contraceptive-method-1425",
+   "seed": 6,
+   "stage": "decrement",
+   "method": "D",
+   "variant": "1111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 1.8876374269005847,
+   "rmse": 2.5574912704524615,
+   "r2": -0.15778984908735771,
+   "train_size": 1280.6,
+   "share_kept": 0.9985185486920644,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "contraceptive-method-1425",
+   "seed": 6,
+   "stage": "decrement",
+   "method": "R",
+   "variant": "2111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 2.336842105263158,
+   "rmse": 3.2028496084011016,
+   "r2": -0.81582717281829,
+   "train_size": 1.9,
+   "share_kept": 0.001481451307935404,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "contraceptive-method-1425",
+   "seed": 6,
+   "stage": "decrement",
+   "method": "D",
+   "variant": "2111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 1.8876374269005847,
+   "rmse": 2.5574912704524615,
+   "r2": -0.15778984908735771,
+   "train_size": 1280.6,
+   "share_kept": 0.9985185486920644,
+   "fallbacks": 0
+  }
+ ],
+ "random": [],
+ "events": [],
+ "seconds": {
+  "step0": 2.822553,
+  "eps-cis": 4.192861,
+  "baselines": 1.6e-05,
+  "predict": 0.058781,
+  "random": 1.9e-05,
+  "total": 7.074231
+ },
+ "arrays": {
+  "predictions": {
+   "D|1111|10|1|average": "p0",
+   "D|2111|10|1|average": "p1",
+   "R|1111|10|1|average": "p2",
+   "R|2111|10|1|average": "p3"
+  },
+  "baselines": {},
+  "folds": [
+   "f0",
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8",
+   "f9"
+  ]
+ },
+ "peak_memory_mb": 167.40625,
+ "worker_seconds": 7.123,
+ "code": "4185bbe90da42b49f618d372892f189a46e672b2f7cd3456a27b03a5eab3b202"
+}

@@ -1,0 +1,106 @@
+{
+ "dataset": "auto-mpg-origin-392",
+ "seed": 4,
+ "stage": "decrement",
+ "m": 392,
+ "rows": [
+  {
+   "dataset": "auto-mpg-origin-392",
+   "seed": 4,
+   "stage": "decrement",
+   "method": "R",
+   "variant": "1111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 6.542857142857144,
+   "rmse": 8.85223654432792,
+   "r2": -0.2896405567883795,
+   "train_size": 2.0,
+   "share_kept": 0.005668941540046357,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "auto-mpg-origin-392",
+   "seed": 4,
+   "stage": "decrement",
+   "method": "D",
+   "variant": "1111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 2.3229591836734693,
+   "rmse": 3.32452236864062,
+   "r2": 0.8181048243886452,
+   "train_size": 350.8,
+   "share_kept": 0.9943310584599535,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "auto-mpg-origin-392",
+   "seed": 4,
+   "stage": "decrement",
+   "method": "R",
+   "variant": "2111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 7.051530612244897,
+   "rmse": 9.327671691460493,
+   "r2": -0.4318883811708212,
+   "train_size": 2.0,
+   "share_kept": 0.005668941540046357,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "auto-mpg-origin-392",
+   "seed": 4,
+   "stage": "decrement",
+   "method": "D",
+   "variant": "2111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 2.3255102040816324,
+   "rmse": 3.3295063064811816,
+   "r2": 0.81755904146055,
+   "train_size": 350.8,
+   "share_kept": 0.9943310584599535,
+   "fallbacks": 0
+  }
+ ],
+ "random": [],
+ "events": [],
+ "seconds": {
+  "step0": 0.26198,
+  "eps-cis": 0.478896,
+  "baselines": 1.2e-05,
+  "predict": 0.009675,
+  "random": 1.2e-05,
+  "total": 0.750576
+ },
+ "arrays": {
+  "predictions": {
+   "D|1111|10|1|average": "p0",
+   "D|2111|10|1|average": "p1",
+   "R|1111|10|1|average": "p2",
+   "R|2111|10|1|average": "p3"
+  },
+  "baselines": {},
+  "folds": [
+   "f0",
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8",
+   "f9"
+  ]
+ },
+ "peak_memory_mb": 56.24609375,
+ "worker_seconds": 0.77,
+ "code": "4185bbe90da42b49f618d372892f189a46e672b2f7cd3456a27b03a5eab3b202"
+}

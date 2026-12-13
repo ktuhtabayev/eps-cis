@@ -1,0 +1,106 @@
+{
+ "dataset": "automobile-159",
+ "seed": 2,
+ "stage": "decrement",
+ "m": 159,
+ "rows": [
+  {
+   "dataset": "automobile-159",
+   "seed": 2,
+   "stage": "decrement",
+   "method": "R",
+   "variant": "1111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 4615.748427672956,
+   "rmse": 6175.40976462342,
+   "r2": -0.1107944072382907,
+   "train_size": 2.0,
+   "share_kept": 0.013976301476301477,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "automobile-159",
+   "seed": 2,
+   "stage": "decrement",
+   "method": "D",
+   "variant": "1111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 1878.1352201257862,
+   "rmse": 3074.7124488448935,
+   "r2": 0.7246334797339519,
+   "train_size": 141.1,
+   "share_kept": 0.9860236985236984,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "automobile-159",
+   "seed": 2,
+   "stage": "decrement",
+   "method": "R",
+   "variant": "2111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 7535.534591194969,
+   "rmse": 8396.939137596697,
+   "r2": -1.0537337248887422,
+   "train_size": 2.0,
+   "share_kept": 0.013976301476301477,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "automobile-159",
+   "seed": 2,
+   "stage": "decrement",
+   "method": "D",
+   "variant": "2111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 1895.4308176100628,
+   "rmse": 3019.7106219911266,
+   "r2": 0.7343971215346938,
+   "train_size": 141.1,
+   "share_kept": 0.9860236985236984,
+   "fallbacks": 0
+  }
+ ],
+ "random": [],
+ "events": [],
+ "seconds": {
+  "step0": 0.044817,
+  "eps-cis": 0.126083,
+  "baselines": 8e-06,
+  "predict": 0.002103,
+  "random": 6e-06,
+  "total": 0.173017
+ },
+ "arrays": {
+  "predictions": {
+   "D|1111|10|1|average": "p0",
+   "D|2111|10|1|average": "p1",
+   "R|1111|10|1|average": "p2",
+   "R|2111|10|1|average": "p3"
+  },
+  "baselines": {},
+  "folds": [
+   "f0",
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8",
+   "f9"
+  ]
+ },
+ "peak_memory_mb": 48.796875,
+ "worker_seconds": 0.191,
+ "code": "4185bbe90da42b49f618d372892f189a46e672b2f7cd3456a27b03a5eab3b202"
+}

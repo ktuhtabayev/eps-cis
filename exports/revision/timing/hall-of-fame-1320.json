@@ -6,10 +6,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.2686942000000272,
-  "cpu_s": 0.265625,
+  "wall_s": 0.2801271000007546,
+  "cpu_s": 0.25,
   "peak_mb": 65.41040992736816,
-  "rss_mb": 83.48828125
+  "rss_mb": 83.3046875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -18,10 +18,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.018294500012416393,
+  "wall_s": 0.022039700001187157,
   "cpu_s": 0.015625,
   "peak_mb": 21.554359436035156,
-  "rss_mb": 96.2578125
+  "rss_mb": 96.0234375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -30,10 +30,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.020024299999931827,
+  "wall_s": 0.02212380000128178,
   "cpu_s": 0.015625,
   "peak_mb": 9.257015228271484,
-  "rss_mb": 97.91015625
+  "rss_mb": 97.85546875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -42,10 +42,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.07799630000954494,
+  "wall_s": 0.08039849999840953,
   "cpu_s": 0.078125,
   "peak_mb": 0.050251007080078125,
-  "rss_mb": 98.01953125
+  "rss_mb": 97.92578125
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -54,10 +54,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.14777199999662116,
+  "wall_s": 0.15415690000008908,
   "cpu_s": 0.15625,
   "peak_mb": 0.05893707275390625,
-  "rss_mb": 98.42578125
+  "rss_mb": 98.2265625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -66,10 +66,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.06697169999824837,
-  "cpu_s": 0.0625,
+  "wall_s": 0.07134619999851566,
+  "cpu_s": 0.078125,
   "peak_mb": 0.06198883056640625,
-  "rss_mb": 98.43359375
+  "rss_mb": 98.234375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -78,10 +78,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.1714773999992758,
+  "wall_s": 0.17458780000015395,
   "cpu_s": 0.171875,
   "peak_mb": 6.776554107666016,
-  "rss_mb": 99.7734375
+  "rss_mb": 99.04296875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -90,10 +90,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.33458369999425486,
-  "cpu_s": 0.34375,
+  "wall_s": 0.34789959999943676,
+  "cpu_s": 0.359375,
   "peak_mb": 6.771533966064453,
-  "rss_mb": 99.93359375
+  "rss_mb": 100.6640625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -102,10 +102,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.4139959000167437,
+  "wall_s": 0.4314833999997063,
   "cpu_s": 0.421875,
   "peak_mb": 6.791454315185547,
-  "rss_mb": 99.99609375
+  "rss_mb": 99.38671875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -114,10 +114,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 0.49330850000842474,
-  "cpu_s": 0.484375,
+  "wall_s": 0.5274021999994147,
+  "cpu_s": 0.515625,
   "peak_mb": 6.776542663574219,
-  "rss_mb": 100.0859375
+  "rss_mb": 99.21875
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 1,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.14184860000023036,
+  "cpu_s": 0.140625,
+  "peak_mb": 8.208175659179688,
+  "rss_mb": 99.87109375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -126,10 +138,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 0.0001976999919861555,
+  "wall_s": 0.00020390000099723693,
   "cpu_s": 0.0,
   "peak_mb": 0.7486801147460938,
-  "rss_mb": 101.42578125
+  "rss_mb": 101.19921875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -138,10 +150,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 0.00044720000005327165,
+  "wall_s": 0.00047589999849151354,
   "cpu_s": 0.0,
   "peak_mb": 1.3499984741210938,
-  "rss_mb": 102.06640625
+  "rss_mb": 101.8515625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -150,10 +162,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 0.0005787000118289143,
+  "wall_s": 0.0006078999995224876,
   "cpu_s": 0.0,
   "peak_mb": 1.421630859375,
-  "rss_mb": 101.328125
+  "rss_mb": 100.68359375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -162,10 +174,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 0.001362200011499226,
+  "wall_s": 0.0014906999986123992,
   "cpu_s": 0.0,
   "peak_mb": 2.61712646484375,
-  "rss_mb": 101.328125
+  "rss_mb": 100.68359375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -174,10 +186,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 0.0004133999755140394,
+  "wall_s": 0.00029129999893484637,
   "cpu_s": 0.0,
   "peak_mb": 1.1444664001464844,
-  "rss_mb": 102.16796875
+  "rss_mb": 101.53125
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -186,10 +198,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 0.0011461999965831637,
+  "wall_s": 0.001118599999244907,
   "cpu_s": 0.0,
   "peak_mb": 2.0952415466308594,
-  "rss_mb": 101.0078125
+  "rss_mb": 100.3671875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -198,10 +210,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 0.00024789999588392675,
+  "wall_s": 0.00024200000007112976,
   "cpu_s": 0.0,
   "peak_mb": 0.992767333984375,
-  "rss_mb": 101.84765625
+  "rss_mb": 101.109375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -210,10 +222,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 0.0010304000170435756,
+  "wall_s": 0.0013792999998258892,
   "cpu_s": 0.0,
   "peak_mb": 1.809600830078125,
-  "rss_mb": 100.75390625
+  "rss_mb": 100.1171875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -222,10 +234,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 0.0002496000088285655,
+  "wall_s": 0.0002530999990995042,
   "cpu_s": 0.0,
   "peak_mb": 1.0326881408691406,
-  "rss_mb": 101.81640625
+  "rss_mb": 101.17578125
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -234,10 +246,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 0.0012439000129234046,
+  "wall_s": 0.0010413999989395961,
   "cpu_s": 0.0,
   "peak_mb": 1.8847694396972656,
-  "rss_mb": 100.90234375
+  "rss_mb": 100.25
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -246,10 +258,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 0.0002806999837048352,
+  "wall_s": 0.00023349999901256524,
   "cpu_s": 0.0,
   "peak_mb": 1.0269851684570312,
-  "rss_mb": 102.76171875
+  "rss_mb": 101.15625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -258,10 +270,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 0.001120400003856048,
+  "wall_s": 0.0010722000006353483,
   "cpu_s": 0.0,
   "peak_mb": 1.8740310668945312,
-  "rss_mb": 100.76953125
+  "rss_mb": 100.12109375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -270,10 +282,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 0.0001765000051818788,
+  "wall_s": 0.0001722999986668583,
   "cpu_s": 0.0,
   "peak_mb": 0.7338523864746094,
-  "rss_mb": 102.0859375
+  "rss_mb": 101.5
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -282,10 +294,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 0.00039000000106170774,
+  "wall_s": 0.0006516000012197765,
   "cpu_s": 0.0,
   "peak_mb": 1.3220787048339844,
-  "rss_mb": 102.75
+  "rss_mb": 102.09375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -294,10 +306,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 0.0001584000128787011,
+  "wall_s": 0.00018110000019078143,
   "cpu_s": 0.0,
   "peak_mb": 0.7315711975097656,
-  "rss_mb": 102.75
+  "rss_mb": 102.09375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -306,10 +318,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 0.00038819998735561967,
+  "wall_s": 0.00044749999869964086,
   "cpu_s": 0.0,
   "peak_mb": 1.3177833557128906,
-  "rss_mb": 102.75
+  "rss_mb": 102.1015625
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 1,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 0.0001888999995571794,
+  "cpu_s": 0.0,
+  "peak_mb": 0.7794761657714844,
+  "rss_mb": 102.25390625
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 1,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.0005215000001044245,
+  "cpu_s": 0.0,
+  "peak_mb": 1.4079856872558594,
+  "rss_mb": 102.88671875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -318,10 +354,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 0.000558799976715818,
+  "wall_s": 0.0005643000004056375,
   "cpu_s": 0.0,
   "peak_mb": 1.421630859375,
-  "rss_mb": 101.328125
+  "rss_mb": 100.68359375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -330,10 +366,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.001350500009721145,
+  "wall_s": 0.0014852000003884314,
   "cpu_s": 0.0,
   "peak_mb": 2.61712646484375,
-  "rss_mb": 101.328125
+  "rss_mb": 100.68359375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -342,10 +378,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.26172540002153255,
-  "cpu_s": 0.25,
-  "peak_mb": 65.41018867492676,
-  "rss_mb": 113.11328125
+  "wall_s": 0.26195450000159326,
+  "cpu_s": 0.265625,
+  "peak_mb": 65.40973091125488,
+  "rss_mb": 112.40625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -354,10 +390,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.019123899983242154,
+  "wall_s": 0.020285799999328447,
   "cpu_s": 0.015625,
   "peak_mb": 21.554359436035156,
-  "rss_mb": 102.3984375
+  "rss_mb": 112.6015625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -366,10 +402,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.020469299983233213,
+  "wall_s": 0.022104900001068017,
   "cpu_s": 0.015625,
   "peak_mb": 9.19199275970459,
-  "rss_mb": 103.171875
+  "rss_mb": 113.4921875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -378,10 +414,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.07929890000377782,
+  "wall_s": 0.08238600000004226,
   "cpu_s": 0.078125,
   "peak_mb": 0.050251007080078125,
-  "rss_mb": 103.171875
+  "rss_mb": 102.72265625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -390,10 +426,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.14772339997580275,
-  "cpu_s": 0.140625,
+  "wall_s": 0.15532129999883182,
+  "cpu_s": 0.15625,
   "peak_mb": 0.05899810791015625,
-  "rss_mb": 103.18359375
+  "rss_mb": 102.73046875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -402,10 +438,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.06763910001609474,
-  "cpu_s": 0.0625,
+  "wall_s": 0.07172739999987243,
+  "cpu_s": 0.078125,
   "peak_mb": 0.06107330322265625,
-  "rss_mb": 103.18359375
+  "rss_mb": 102.73046875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -414,10 +450,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.17041819999576546,
+  "wall_s": 0.17985240000052727,
   "cpu_s": 0.171875,
   "peak_mb": 6.772838592529297,
-  "rss_mb": 104.0
+  "rss_mb": 103.4609375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -426,10 +462,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.3352211000164971,
-  "cpu_s": 0.328125,
+  "wall_s": 0.35111329999926966,
+  "cpu_s": 0.34375,
   "peak_mb": 6.769863128662109,
-  "rss_mb": 104.18359375
+  "rss_mb": 103.5546875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -438,10 +474,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.41543280001496896,
-  "cpu_s": 0.40625,
+  "wall_s": 0.44675920000008773,
+  "cpu_s": 0.4375,
   "peak_mb": 6.786815643310547,
-  "rss_mb": 104.23046875
+  "rss_mb": 103.57421875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -450,10 +486,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 0.49050280000665225,
-  "cpu_s": 0.484375,
+  "wall_s": 0.5274425000006886,
+  "cpu_s": 0.53125,
   "peak_mb": 6.774864196777344,
-  "rss_mb": 103.96484375
+  "rss_mb": 103.44140625
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 2,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.14539870000044175,
+  "cpu_s": 0.140625,
+  "peak_mb": 8.207931518554688,
+  "rss_mb": 104.203125
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -462,10 +510,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 0.00017939999816007912,
+  "wall_s": 0.00019629999951575883,
   "cpu_s": 0.0,
   "peak_mb": 0.7418365478515625,
-  "rss_mb": 104.0859375
+  "rss_mb": 104.203125
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -474,10 +522,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 0.00039420000393874943,
+  "wall_s": 0.0005933000011282274,
   "cpu_s": 0.0,
   "peak_mb": 1.3371124267578125,
-  "rss_mb": 104.6796875
+  "rss_mb": 104.8046875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -486,10 +534,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 0.0005775999743491411,
+  "wall_s": 0.0006749999993189704,
   "cpu_s": 0.0,
   "peak_mb": 1.421630859375,
-  "rss_mb": 104.03515625
+  "rss_mb": 103.1015625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -498,10 +546,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 0.0013544000103138387,
+  "wall_s": 0.0014590999999199994,
   "cpu_s": 0.0,
   "peak_mb": 2.61712646484375,
-  "rss_mb": 104.03515625
+  "rss_mb": 103.1015625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -510,10 +558,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 0.00039370000013150275,
+  "wall_s": 0.0005454999991343357,
   "cpu_s": 0.0,
   "peak_mb": 1.1547317504882812,
-  "rss_mb": 104.87109375
+  "rss_mb": 103.9296875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -522,10 +570,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 0.0011359999771229923,
+  "wall_s": 0.0013188999982958194,
   "cpu_s": 0.0,
   "peak_mb": 2.1145706176757812,
-  "rss_mb": 103.71484375
+  "rss_mb": 102.76953125
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -534,10 +582,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 0.00023400000645779073,
+  "wall_s": 0.00026979999893228523,
   "cpu_s": 0.0,
   "peak_mb": 0.992767333984375,
-  "rss_mb": 104.54296875
+  "rss_mb": 103.59765625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -546,10 +594,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 0.0005746999813709408,
+  "wall_s": 0.0006391000006260583,
   "cpu_s": 0.0,
   "peak_mb": 1.809600830078125,
-  "rss_mb": 105.36328125
+  "rss_mb": 104.41796875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -558,10 +606,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 0.0002271000121254474,
+  "wall_s": 0.0002514000007067807,
   "cpu_s": 0.0,
   "peak_mb": 1.0304069519042969,
-  "rss_mb": 104.62109375
+  "rss_mb": 103.67578125
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -570,10 +618,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 0.0010212000051978976,
+  "wall_s": 0.0011510000003909227,
   "cpu_s": 0.0,
   "peak_mb": 1.8804740905761719,
-  "rss_mb": 103.75390625
+  "rss_mb": 102.52734375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -582,10 +630,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 0.00023269999655894935,
+  "wall_s": 0.000262999999904423,
   "cpu_s": 0.0,
   "peak_mb": 1.0212821960449219,
-  "rss_mb": 104.60546875
+  "rss_mb": 103.53125
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -594,10 +642,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 0.001002399978460744,
+  "wall_s": 0.0012443000014172867,
   "cpu_s": 0.0,
   "peak_mb": 1.8632926940917969,
-  "rss_mb": 103.75390625
+  "rss_mb": 102.6796875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -606,10 +654,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 0.00017159999697469175,
+  "wall_s": 0.00018819999968400225,
   "cpu_s": 0.0,
   "peak_mb": 0.7156028747558594,
-  "rss_mb": 103.90625
+  "rss_mb": 102.95703125
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -618,10 +666,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 0.00038240000139921904,
+  "wall_s": 0.0006980000016483245,
   "cpu_s": 0.0,
   "peak_mb": 1.2877159118652344,
-  "rss_mb": 104.48046875
+  "rss_mb": 102.37890625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -630,10 +678,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 0.000152900000102818,
+  "wall_s": 0.00017659999866737053,
   "cpu_s": 0.0,
   "peak_mb": 0.7053375244140625,
-  "rss_mb": 104.546875
+  "rss_mb": 102.9453125
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -642,10 +690,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 0.00036070001078769565,
+  "wall_s": 0.0006923999990249285,
   "cpu_s": 0.0,
   "peak_mb": 1.2683868408203125,
-  "rss_mb": 104.546875
+  "rss_mb": 102.375
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 2,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 0.00020169999879726674,
+  "cpu_s": 0.0,
+  "peak_mb": 0.7771949768066406,
+  "rss_mb": 103.70703125
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 2,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.0004825000014534453,
+  "cpu_s": 0.0,
+  "peak_mb": 1.4036903381347656,
+  "rss_mb": 103.78125
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -654,10 +726,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 0.0005505000008270144,
+  "wall_s": 0.0008455000006506452,
   "cpu_s": 0.0,
   "peak_mb": 1.421630859375,
-  "rss_mb": 104.03515625
+  "rss_mb": 103.09375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -666,10 +738,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.0013433999847620726,
+  "wall_s": 0.0014401999997062376,
   "cpu_s": 0.0,
   "peak_mb": 2.61712646484375,
-  "rss_mb": 104.03515625
+  "rss_mb": 103.09375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -678,10 +750,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.25760519999312237,
+  "wall_s": 0.2645274000005884,
   "cpu_s": 0.265625,
   "peak_mb": 65.40952491760254,
-  "rss_mb": 116.20703125
+  "rss_mb": 114.98046875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -690,10 +762,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.01933350000763312,
+  "wall_s": 0.02095489999919664,
   "cpu_s": 0.015625,
   "peak_mb": 21.554359436035156,
-  "rss_mb": 104.55078125
+  "rss_mb": 116.92578125
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -702,10 +774,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.017667400010395795,
+  "wall_s": 0.02137390000098094,
   "cpu_s": 0.015625,
   "peak_mb": 9.298163414001465,
-  "rss_mb": 106.52734375
+  "rss_mb": 117.49609375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -714,10 +786,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.07791449999785982,
-  "cpu_s": 0.078125,
+  "wall_s": 0.08398770000167133,
+  "cpu_s": 0.09375,
   "peak_mb": 0.050251007080078125,
-  "rss_mb": 106.52734375
+  "rss_mb": 106.7265625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -726,802 +798,886 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.1478732000105083,
-  "cpu_s": 0.140625,
-  "peak_mb": 0.05886077880859375,
-  "rss_mb": 106.6484375
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 3,
-  "part": "selection",
-  "method": "DiscENN",
-  "k": "",
-  "wall_s": 0.06831849997979589,
-  "cpu_s": 0.0625,
-  "peak_mb": 0.06107330322265625,
-  "rss_mb": 106.6484375
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 3,
-  "part": "selection",
-  "method": "DROP2-RE",
-  "k": "",
-  "wall_s": 0.17079989999183454,
-  "cpu_s": 0.171875,
-  "peak_mb": 6.771816253662109,
-  "rss_mb": 107.24609375
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 3,
-  "part": "selection",
-  "method": "DROP3-RE",
-  "k": "",
-  "wall_s": 0.33294890000252053,
-  "cpu_s": 0.328125,
-  "peak_mb": 6.770488739013672,
-  "rss_mb": 107.28125
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 3,
-  "part": "selection",
-  "method": "DROP2-RT",
-  "k": "",
-  "wall_s": 0.4151347999868449,
-  "cpu_s": 0.421875,
-  "peak_mb": 6.790889739990234,
-  "rss_mb": 107.921875
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 3,
-  "part": "selection",
-  "method": "DROP3-RT",
-  "k": "",
-  "wall_s": 0.4920321000099648,
-  "cpu_s": 0.5,
-  "peak_mb": 6.777091979980469,
-  "rss_mb": 107.5390625
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 3,
-  "part": "prediction",
-  "method": "D",
-  "k": 1,
-  "wall_s": 0.0002043000131379813,
-  "cpu_s": 0.0,
-  "peak_mb": 0.7498207092285156,
-  "rss_mb": 107.55859375
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 3,
-  "part": "prediction",
-  "method": "D",
-  "k": 9,
-  "wall_s": 0.0005803999956697226,
-  "cpu_s": 0.0,
-  "peak_mb": 1.3521461486816406,
-  "rss_mb": 108.16015625
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 3,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 1,
-  "wall_s": 0.0005926000012550503,
-  "cpu_s": 0.0,
-  "peak_mb": 1.421630859375,
-  "rss_mb": 109.5078125
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 3,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 9,
-  "wall_s": 0.0014128000184427947,
-  "cpu_s": 0.0,
-  "peak_mb": 2.61712646484375,
-  "rss_mb": 109.5078125
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 3,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 1,
-  "wall_s": 0.0004487999831326306,
-  "cpu_s": 0.0,
-  "peak_mb": 1.1330604553222656,
-  "rss_mb": 110.30859375
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 3,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 9,
-  "wall_s": 0.0008170999935828149,
-  "cpu_s": 0.0,
-  "peak_mb": 2.0737648010253906,
-  "rss_mb": 111.25
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 3,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 1,
-  "wall_s": 0.00040439999429509044,
-  "cpu_s": 0.0,
-  "peak_mb": 0.9813613891601562,
-  "rss_mb": 107.71484375
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 3,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 9,
-  "wall_s": 0.0006506000063382089,
-  "cpu_s": 0.0,
-  "peak_mb": 1.7881240844726562,
-  "rss_mb": 108.5234375
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 3,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 1,
-  "wall_s": 0.0002565999748185277,
-  "cpu_s": 0.0,
-  "peak_mb": 1.0201416015625,
-  "rss_mb": 107.90625
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 3,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 9,
-  "wall_s": 0.001106200012145564,
-  "cpu_s": 0.0,
-  "peak_mb": 1.86114501953125,
-  "rss_mb": 107.046875
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 3,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 1,
-  "wall_s": 0.0002601999731268734,
-  "cpu_s": 0.0,
-  "peak_mb": 1.0406723022460938,
-  "rss_mb": 108.76953125
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 3,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 9,
-  "wall_s": 0.0008001999813131988,
-  "cpu_s": 0.0,
-  "peak_mb": 1.8998031616210938,
-  "rss_mb": 108.80078125
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 3,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 1,
-  "wall_s": 0.00019610000890679657,
-  "cpu_s": 0.0,
-  "peak_mb": 0.7144622802734375,
-  "rss_mb": 107.23046875
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 3,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 9,
-  "wall_s": 0.000450699997600168,
-  "cpu_s": 0.0,
-  "peak_mb": 1.2855682373046875,
-  "rss_mb": 107.87109375
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 3,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 1,
-  "wall_s": 0.0001829999964684248,
-  "cpu_s": 0.0,
-  "peak_mb": 0.737274169921875,
-  "rss_mb": 107.890625
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 3,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 9,
-  "wall_s": 0.0004462999932002276,
-  "cpu_s": 0.0,
-  "peak_mb": 1.328521728515625,
-  "rss_mb": 107.91015625
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 3,
-  "part": "prediction",
-  "method": "T",
-  "k": 1,
-  "wall_s": 0.000598999991780147,
-  "cpu_s": 0.0,
-  "peak_mb": 1.421630859375,
-  "rss_mb": 109.2578125
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 3,
-  "part": "prediction",
-  "method": "T",
-  "k": 9,
-  "wall_s": 0.001346899982308969,
-  "cpu_s": 0.0,
-  "peak_mb": 2.61712646484375,
-  "rss_mb": 109.2578125
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 4,
-  "part": "step0",
-  "method": "Step 0",
-  "k": "",
-  "wall_s": 0.26317869999911636,
-  "cpu_s": 0.265625,
-  "peak_mb": 65.40986061096191,
-  "rss_mb": 119.0703125
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 4,
-  "part": "selection",
-  "method": "ε-CIS Step 1",
-  "k": "",
-  "wall_s": 0.01959730000817217,
-  "cpu_s": 0.015625,
-  "peak_mb": 21.554359436035156,
-  "rss_mb": 107.3984375
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 4,
-  "part": "selection",
-  "method": "ε-CIS Steps 2–7",
-  "k": "",
-  "wall_s": 0.01780909998342395,
-  "cpu_s": 0.015625,
-  "peak_mb": 9.271495819091797,
-  "rss_mb": 109.1796875
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 4,
-  "part": "selection",
-  "method": "RegENN",
-  "k": "",
-  "wall_s": 0.07778490000055172,
-  "cpu_s": 0.078125,
-  "peak_mb": 0.050251007080078125,
-  "rss_mb": 109.1796875
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 4,
-  "part": "selection",
-  "method": "RegCNN",
-  "k": "",
-  "wall_s": 0.14688260000548325,
-  "cpu_s": 0.140625,
-  "peak_mb": 0.05889892578125,
-  "rss_mb": 109.1796875
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 4,
-  "part": "selection",
-  "method": "DiscENN",
-  "k": "",
-  "wall_s": 0.06842150000738911,
-  "cpu_s": 0.0625,
-  "peak_mb": 0.061065673828125,
-  "rss_mb": 109.1796875
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 4,
-  "part": "selection",
-  "method": "DROP2-RE",
-  "k": "",
-  "wall_s": 0.16694290001760237,
-  "cpu_s": 0.171875,
-  "peak_mb": 6.772304534912109,
-  "rss_mb": 108.40234375
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 4,
-  "part": "selection",
-  "method": "DROP3-RE",
-  "k": "",
-  "wall_s": 0.3287588999955915,
-  "cpu_s": 0.328125,
-  "peak_mb": 6.752048492431641,
-  "rss_mb": 108.34765625
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 4,
-  "part": "selection",
-  "method": "DROP2-RT",
-  "k": "",
-  "wall_s": 0.40755090001039207,
-  "cpu_s": 0.40625,
-  "peak_mb": 6.791576385498047,
-  "rss_mb": 108.78125
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 4,
-  "part": "selection",
-  "method": "DROP3-RT",
-  "k": "",
-  "wall_s": 0.4879775999870617,
-  "cpu_s": 0.484375,
-  "peak_mb": 6.76593017578125,
-  "rss_mb": 110.62890625
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 4,
-  "part": "prediction",
-  "method": "D",
-  "k": 1,
-  "wall_s": 0.00018799997633323073,
-  "cpu_s": 0.0,
-  "peak_mb": 0.7406959533691406,
-  "rss_mb": 110.12890625
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 4,
-  "part": "prediction",
-  "method": "D",
-  "k": 9,
-  "wall_s": 0.0005536999960895628,
-  "cpu_s": 0.0,
-  "peak_mb": 1.3349647521972656,
-  "rss_mb": 110.38671875
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 4,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 1,
-  "wall_s": 0.000544899987289682,
-  "cpu_s": 0.0,
-  "peak_mb": 1.4193496704101562,
-  "rss_mb": 111.58203125
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 4,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 9,
-  "wall_s": 0.001351700018858537,
-  "cpu_s": 0.0,
-  "peak_mb": 2.6128311157226562,
-  "rss_mb": 111.58203125
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 4,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 1,
-  "wall_s": 0.0003683999821078032,
-  "cpu_s": 0.0,
-  "peak_mb": 1.138763427734375,
-  "rss_mb": 111.69140625
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 4,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 9,
-  "wall_s": 0.0007046000100672245,
-  "cpu_s": 0.0,
-  "peak_mb": 2.084503173828125,
-  "rss_mb": 112.640625
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 1,
-  "wall_s": 0.00038109999150037766,
-  "cpu_s": 0.0,
-  "peak_mb": 1.056640625,
-  "rss_mb": 109.00390625
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 9,
-  "wall_s": 0.0006133000133559108,
-  "cpu_s": 0.0,
-  "peak_mb": 1.92987060546875,
-  "rss_mb": 109.87890625
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 1,
-  "wall_s": 0.00023209999199025333,
-  "cpu_s": 0.0,
-  "peak_mb": 1.0520782470703125,
-  "rss_mb": 108.99609375
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 9,
-  "wall_s": 0.0006126000080257654,
-  "cpu_s": 0.0,
-  "peak_mb": 1.9212799072265625,
-  "rss_mb": 109.8671875
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 1,
-  "wall_s": 0.00021779999951831996,
-  "cpu_s": 0.0,
-  "peak_mb": 1.0440940856933594,
-  "rss_mb": 109.01953125
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 9,
-  "wall_s": 0.0006164000078570098,
-  "cpu_s": 0.0,
-  "peak_mb": 1.9062461853027344,
-  "rss_mb": 109.8828125
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 1,
-  "wall_s": 0.0002997000119648874,
-  "cpu_s": 0.0,
-  "peak_mb": 0.7361335754394531,
-  "rss_mb": 108.40234375
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 9,
-  "wall_s": 0.00039909998304210603,
-  "cpu_s": 0.0,
-  "peak_mb": 1.3263740539550781,
-  "rss_mb": 108.99609375
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 1,
-  "wall_s": 0.000148899998748675,
-  "cpu_s": 0.0,
-  "peak_mb": 0.70989990234375,
-  "rss_mb": 108.99609375
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 9,
-  "wall_s": 0.000374700000975281,
-  "cpu_s": 0.0,
-  "peak_mb": 1.2769775390625,
-  "rss_mb": 108.99609375
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 4,
-  "part": "prediction",
-  "method": "T",
-  "k": 1,
-  "wall_s": 0.0005671000108122826,
-  "cpu_s": 0.0,
-  "peak_mb": 1.421630859375,
-  "rss_mb": 110.34765625
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 4,
-  "part": "prediction",
-  "method": "T",
-  "k": 9,
-  "wall_s": 0.0013716999965254217,
-  "cpu_s": 0.0,
-  "peak_mb": 2.61712646484375,
-  "rss_mb": 110.34765625
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 5,
-  "part": "step0",
-  "method": "Step 0",
-  "k": "",
-  "wall_s": 0.250619700003881,
-  "cpu_s": 0.25,
-  "peak_mb": 65.4092960357666,
-  "rss_mb": 122.28515625
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 5,
-  "part": "selection",
-  "method": "ε-CIS Step 1",
-  "k": "",
-  "wall_s": 0.018969500000821427,
-  "cpu_s": 0.015625,
-  "peak_mb": 21.554359436035156,
-  "rss_mb": 109.7109375
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 5,
-  "part": "selection",
-  "method": "ε-CIS Steps 2–7",
-  "k": "",
-  "wall_s": 0.01712160001625307,
-  "cpu_s": 0.015625,
-  "peak_mb": 9.280753135681152,
-  "rss_mb": 109.78515625
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 5,
-  "part": "selection",
-  "method": "RegENN",
-  "k": "",
-  "wall_s": 0.07802090002223849,
-  "cpu_s": 0.078125,
-  "peak_mb": 0.050251007080078125,
-  "rss_mb": 109.7890625
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 5,
-  "part": "selection",
-  "method": "RegCNN",
-  "k": "",
-  "wall_s": 0.1462885999935679,
+  "wall_s": 0.1531871000006504,
   "cpu_s": 0.15625,
   "peak_mb": 0.05886077880859375,
-  "rss_mb": 109.8046875
+  "rss_mb": 106.73828125
  },
  {
   "dataset": "hall-of-fame-1320",
   "m": 1320,
-  "fold": 5,
+  "fold": 3,
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.06750639999518171,
-  "cpu_s": 0.078125,
-  "peak_mb": 0.061065673828125,
-  "rss_mb": 109.8046875
+  "wall_s": 0.07108639999933075,
+  "cpu_s": 0.0625,
+  "peak_mb": 0.06107330322265625,
+  "rss_mb": 106.73828125
  },
  {
   "dataset": "hall-of-fame-1320",
   "m": 1320,
-  "fold": 5,
+  "fold": 3,
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.168907900020713,
+  "wall_s": 0.17882250000002387,
   "cpu_s": 0.171875,
-  "peak_mb": 6.767391204833984,
-  "rss_mb": 112.51953125
+  "peak_mb": 6.771816253662109,
+  "rss_mb": 107.59375
  },
  {
   "dataset": "hall-of-fame-1320",
   "m": 1320,
-  "fold": 5,
+  "fold": 3,
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.3326791999861598,
-  "cpu_s": 0.328125,
-  "peak_mb": 6.774990081787109,
-  "rss_mb": 112.49609375
+  "wall_s": 0.351842599999145,
+  "cpu_s": 0.34375,
+  "peak_mb": 6.770488739013672,
+  "rss_mb": 108.05859375
  },
  {
   "dataset": "hall-of-fame-1320",
   "m": 1320,
-  "fold": 5,
+  "fold": 3,
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.4135463999991771,
-  "cpu_s": 0.40625,
-  "peak_mb": 6.790172576904297,
-  "rss_mb": 112.2421875
+  "wall_s": 0.4517507000000478,
+  "cpu_s": 0.4375,
+  "peak_mb": 6.790889739990234,
+  "rss_mb": 108.07421875
  },
  {
   "dataset": "hall-of-fame-1320",
   "m": 1320,
-  "fold": 5,
+  "fold": 3,
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 0.4915092999872286,
-  "cpu_s": 0.484375,
-  "peak_mb": 6.775653839111328,
-  "rss_mb": 112.23828125
+  "wall_s": 0.5316201999994519,
+  "cpu_s": 0.5,
+  "peak_mb": 6.777091979980469,
+  "rss_mb": 107.53515625
  },
  {
   "dataset": "hall-of-fame-1320",
   "m": 1320,
-  "fold": 5,
+  "fold": 3,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.15207729999929143,
+  "cpu_s": 0.15625,
+  "peak_mb": 8.208282470703125,
+  "rss_mb": 108.25
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 3,
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 0.00039010000182315707,
+  "wall_s": 0.0002162000000680564,
   "cpu_s": 0.0,
-  "peak_mb": 0.7521018981933594,
-  "rss_mb": 112.16796875
+  "peak_mb": 0.7498207092285156,
+  "rss_mb": 108.265625
  },
  {
   "dataset": "hall-of-fame-1320",
   "m": 1320,
-  "fold": 5,
+  "fold": 3,
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 0.0007643999997526407,
+  "wall_s": 0.0008711999998922693,
   "cpu_s": 0.0,
-  "peak_mb": 1.3564414978027344,
-  "rss_mb": 112.42578125
+  "peak_mb": 1.3521461486816406,
+  "rss_mb": 108.87109375
  },
  {
   "dataset": "hall-of-fame-1320",
   "m": 1320,
-  "fold": 5,
+  "fold": 3,
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 0.0006074999982956797,
+  "wall_s": 0.0006231000006664544,
   "cpu_s": 0.0,
   "peak_mb": 1.421630859375,
-  "rss_mb": 113.7734375
+  "rss_mb": 108.40625
  },
  {
   "dataset": "hall-of-fame-1320",
   "m": 1320,
-  "fold": 5,
+  "fold": 3,
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 0.001437900005839765,
+  "wall_s": 0.0014762999999220483,
   "cpu_s": 0.0,
   "peak_mb": 2.61712646484375,
-  "rss_mb": 113.7734375
+  "rss_mb": 108.40625
  },
  {
   "dataset": "hall-of-fame-1320",
   "m": 1320,
-  "fold": 5,
+  "fold": 3,
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 0.00042130000656470656,
+  "wall_s": 0.0003338999995321501,
   "cpu_s": 0.0,
   "peak_mb": 1.1330604553222656,
-  "rss_mb": 113.6875
+  "rss_mb": 109.21484375
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 3,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 9,
+  "wall_s": 0.001025100000333623,
+  "cpu_s": 0.0,
+  "peak_mb": 2.0737648010253906,
+  "rss_mb": 110.1640625
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 3,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 1,
+  "wall_s": 0.0004291000004741363,
+  "cpu_s": 0.0,
+  "peak_mb": 0.9813613891601562,
+  "rss_mb": 107.90234375
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 3,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 9,
+  "wall_s": 0.0010539999984757742,
+  "cpu_s": 0.0,
+  "peak_mb": 1.7881240844726562,
+  "rss_mb": 107.09765625
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 3,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 1,
+  "wall_s": 0.00026760000037029386,
+  "cpu_s": 0.0,
+  "peak_mb": 1.0201416015625,
+  "rss_mb": 107.98046875
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 3,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 9,
+  "wall_s": 0.0010873999999603257,
+  "cpu_s": 0.0,
+  "peak_mb": 1.86114501953125,
+  "rss_mb": 107.13671875
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 3,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 1,
+  "wall_s": 0.0003166999995301012,
+  "cpu_s": 0.0,
+  "peak_mb": 1.0406723022460938,
+  "rss_mb": 108.1328125
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 3,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 9,
+  "wall_s": 0.0012227000006532762,
+  "cpu_s": 0.0,
+  "peak_mb": 1.8998031616210938,
+  "rss_mb": 107.375
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 3,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 1,
+  "wall_s": 0.0001886000009108102,
+  "cpu_s": 0.0,
+  "peak_mb": 0.7144622802734375,
+  "rss_mb": 107.4140625
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 3,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 9,
+  "wall_s": 0.0007452999998349696,
+  "cpu_s": 0.0,
+  "peak_mb": 1.2855682373046875,
+  "rss_mb": 106.83984375
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 3,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 1,
+  "wall_s": 0.00019240000074205454,
+  "cpu_s": 0.0,
+  "peak_mb": 0.737274169921875,
+  "rss_mb": 107.453125
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 3,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 9,
+  "wall_s": 0.0007468000003427733,
+  "cpu_s": 0.0,
+  "peak_mb": 1.328521728515625,
+  "rss_mb": 106.859375
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 3,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 0.00020960000074410345,
+  "cpu_s": 0.0,
+  "peak_mb": 0.7943038940429688,
+  "rss_mb": 107.5625
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 3,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.0007924000001366949,
+  "cpu_s": 0.0,
+  "peak_mb": 1.4359054565429688,
+  "rss_mb": 106.91796875
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 3,
+  "part": "prediction",
+  "method": "T",
+  "k": 1,
+  "wall_s": 0.0006929999999556458,
+  "cpu_s": 0.0,
+  "peak_mb": 1.421630859375,
+  "rss_mb": 108.265625
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 3,
+  "part": "prediction",
+  "method": "T",
+  "k": 9,
+  "wall_s": 0.0014824000008957228,
+  "cpu_s": 0.0,
+  "peak_mb": 2.61712646484375,
+  "rss_mb": 108.265625
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 4,
+  "part": "step0",
+  "method": "Step 0",
+  "k": "",
+  "wall_s": 0.30013099999996484,
+  "cpu_s": 0.3125,
+  "peak_mb": 65.40940284729004,
+  "rss_mb": 120.08984375
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 4,
+  "part": "selection",
+  "method": "ε-CIS Step 1",
+  "k": "",
+  "wall_s": 0.021106199999849196,
+  "cpu_s": 0.015625,
+  "peak_mb": 21.554359436035156,
+  "rss_mb": 118.14453125
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 4,
+  "part": "selection",
+  "method": "ε-CIS Steps 2–7",
+  "k": "",
+  "wall_s": 0.021237799999653362,
+  "cpu_s": 0.015625,
+  "peak_mb": 9.271495819091797,
+  "rss_mb": 119.984375
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 4,
+  "part": "selection",
+  "method": "RegENN",
+  "k": "",
+  "wall_s": 0.08523319999949308,
+  "cpu_s": 0.078125,
+  "peak_mb": 0.050251007080078125,
+  "rss_mb": 109.21484375
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 4,
+  "part": "selection",
+  "method": "RegCNN",
+  "k": "",
+  "wall_s": 0.15894959999968705,
+  "cpu_s": 0.15625,
+  "peak_mb": 0.05889892578125,
+  "rss_mb": 109.2265625
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 4,
+  "part": "selection",
+  "method": "DiscENN",
+  "k": "",
+  "wall_s": 0.07331949999934295,
+  "cpu_s": 0.078125,
+  "peak_mb": 0.061065673828125,
+  "rss_mb": 109.2265625
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 4,
+  "part": "selection",
+  "method": "DROP2-RE",
+  "k": "",
+  "wall_s": 0.1825611000003846,
+  "cpu_s": 0.171875,
+  "peak_mb": 6.772304534912109,
+  "rss_mb": 108.73046875
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 4,
+  "part": "selection",
+  "method": "DROP3-RE",
+  "k": "",
+  "wall_s": 0.3553641999988031,
+  "cpu_s": 0.359375,
+  "peak_mb": 6.752048492431641,
+  "rss_mb": 108.67578125
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 4,
+  "part": "selection",
+  "method": "DROP2-RT",
+  "k": "",
+  "wall_s": 0.44077809999907913,
+  "cpu_s": 0.4375,
+  "peak_mb": 6.791576385498047,
+  "rss_mb": 110.72265625
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 4,
+  "part": "selection",
+  "method": "DROP3-RT",
+  "k": "",
+  "wall_s": 0.5320711000003939,
+  "cpu_s": 0.515625,
+  "peak_mb": 6.76593017578125,
+  "rss_mb": 108.65234375
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 4,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.1460704999990412,
+  "cpu_s": 0.140625,
+  "peak_mb": 8.208839416503906,
+  "rss_mb": 109.37109375
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 4,
+  "part": "prediction",
+  "method": "D",
+  "k": 1,
+  "wall_s": 0.000453800001196214,
+  "cpu_s": 0.0,
+  "peak_mb": 0.7406959533691406,
+  "rss_mb": 109.37109375
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 4,
+  "part": "prediction",
+  "method": "D",
+  "k": 9,
+  "wall_s": 0.00048459999925398733,
+  "cpu_s": 0.0,
+  "peak_mb": 1.3349647521972656,
+  "rss_mb": 109.96875
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 4,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 1,
+  "wall_s": 0.0006182999986776849,
+  "cpu_s": 0.0,
+  "peak_mb": 1.4193496704101562,
+  "rss_mb": 111.3125
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 4,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 9,
+  "wall_s": 0.0014230999986466486,
+  "cpu_s": 0.0,
+  "peak_mb": 2.6128311157226562,
+  "rss_mb": 111.3125
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 4,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 1,
+  "wall_s": 0.00044069999967177864,
+  "cpu_s": 0.0,
+  "peak_mb": 1.138763427734375,
+  "rss_mb": 111.53125
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 4,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 9,
+  "wall_s": 0.0008931000011216383,
+  "cpu_s": 0.0,
+  "peak_mb": 2.084503173828125,
+  "rss_mb": 112.48046875
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 1,
+  "wall_s": 0.00025690000074973796,
+  "cpu_s": 0.0,
+  "peak_mb": 1.056640625,
+  "rss_mb": 111.3828125
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 9,
+  "wall_s": 0.0007015999999566702,
+  "cpu_s": 0.0,
+  "peak_mb": 1.92987060546875,
+  "rss_mb": 112.2578125
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 1,
+  "wall_s": 0.00025439999990339857,
+  "cpu_s": 0.0,
+  "peak_mb": 1.0520782470703125,
+  "rss_mb": 111.375
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 9,
+  "wall_s": 0.0007243000000016764,
+  "cpu_s": 0.0,
+  "peak_mb": 1.9212799072265625,
+  "rss_mb": 112.24609375
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 1,
+  "wall_s": 0.00026590000015858095,
+  "cpu_s": 0.0,
+  "peak_mb": 1.0440940856933594,
+  "rss_mb": 111.359375
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 9,
+  "wall_s": 0.0006987000015215017,
+  "cpu_s": 0.0,
+  "peak_mb": 1.9062461853027344,
+  "rss_mb": 112.22265625
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 1,
+  "wall_s": 0.0005100999987917021,
+  "cpu_s": 0.0,
+  "peak_mb": 0.7361335754394531,
+  "rss_mb": 108.62890625
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 9,
+  "wall_s": 0.00045850000060454477,
+  "cpu_s": 0.0,
+  "peak_mb": 1.3263740539550781,
+  "rss_mb": 109.22265625
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 1,
+  "wall_s": 0.00017870000010589138,
+  "cpu_s": 0.0,
+  "peak_mb": 0.70989990234375,
+  "rss_mb": 109.2265625
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 4,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 9,
+  "wall_s": 0.0004353000003902707,
+  "cpu_s": 0.0,
+  "peak_mb": 1.2769775390625,
+  "rss_mb": 109.23046875
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 4,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 0.000349899999491754,
+  "cpu_s": 0.0,
+  "peak_mb": 0.9631118774414062,
+  "rss_mb": 110.31640625
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 4,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.0006450000000768341,
+  "cpu_s": 0.0,
+  "peak_mb": 1.7537612915039062,
+  "rss_mb": 111.109375
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 4,
+  "part": "prediction",
+  "method": "T",
+  "k": 1,
+  "wall_s": 0.0006021999997756211,
+  "cpu_s": 0.0,
+  "peak_mb": 1.421630859375,
+  "rss_mb": 108.71875
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 4,
+  "part": "prediction",
+  "method": "T",
+  "k": 9,
+  "wall_s": 0.0016307999994751299,
+  "cpu_s": 0.0,
+  "peak_mb": 2.61712646484375,
+  "rss_mb": 108.71875
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 5,
+  "part": "step0",
+  "method": "Step 0",
+  "k": "",
+  "wall_s": 0.26982459999999264,
+  "cpu_s": 0.265625,
+  "peak_mb": 65.4092960357666,
+  "rss_mb": 120.69140625
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 5,
+  "part": "selection",
+  "method": "ε-CIS Step 1",
+  "k": "",
+  "wall_s": 0.02070330000060494,
+  "cpu_s": 0.015625,
+  "peak_mb": 21.554359436035156,
+  "rss_mb": 120.50390625
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 5,
+  "part": "selection",
+  "method": "ε-CIS Steps 2–7",
+  "k": "",
+  "wall_s": 0.01991210000051069,
+  "cpu_s": 0.015625,
+  "peak_mb": 9.280753135681152,
+  "rss_mb": 123.14453125
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 5,
+  "part": "selection",
+  "method": "RegENN",
+  "k": "",
+  "wall_s": 0.08271280000008119,
+  "cpu_s": 0.078125,
+  "peak_mb": 0.050251007080078125,
+  "rss_mb": 112.375
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 5,
+  "part": "selection",
+  "method": "RegCNN",
+  "k": "",
+  "wall_s": 0.15951349999886588,
+  "cpu_s": 0.140625,
+  "peak_mb": 0.05886077880859375,
+  "rss_mb": 112.375
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 5,
+  "part": "selection",
+  "method": "DiscENN",
+  "k": "",
+  "wall_s": 0.07435199999963515,
+  "cpu_s": 0.078125,
+  "peak_mb": 0.061065673828125,
+  "rss_mb": 112.375
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 5,
+  "part": "selection",
+  "method": "DROP2-RE",
+  "k": "",
+  "wall_s": 0.1819988999995985,
+  "cpu_s": 0.171875,
+  "peak_mb": 6.767391204833984,
+  "rss_mb": 112.4296875
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 5,
+  "part": "selection",
+  "method": "DROP3-RE",
+  "k": "",
+  "wall_s": 0.3541823999985354,
+  "cpu_s": 0.34375,
+  "peak_mb": 6.774990081787109,
+  "rss_mb": 112.4140625
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 5,
+  "part": "selection",
+  "method": "DROP2-RT",
+  "k": "",
+  "wall_s": 0.4378465999998298,
+  "cpu_s": 0.4375,
+  "peak_mb": 6.790172576904297,
+  "rss_mb": 112.65625
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 5,
+  "part": "selection",
+  "method": "DROP3-RT",
+  "k": "",
+  "wall_s": 0.5213579999999638,
+  "cpu_s": 0.5,
+  "peak_mb": 6.775653839111328,
+  "rss_mb": 112.40234375
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 5,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.1449257000003854,
+  "cpu_s": 0.140625,
+  "peak_mb": 8.207199096679688,
+  "rss_mb": 113.09765625
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 5,
+  "part": "prediction",
+  "method": "D",
+  "k": 1,
+  "wall_s": 0.00021560000095632859,
+  "cpu_s": 0.0,
+  "peak_mb": 0.7521018981933594,
+  "rss_mb": 112.58984375
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 5,
+  "part": "prediction",
+  "method": "D",
+  "k": 9,
+  "wall_s": 0.0004931999992550118,
+  "cpu_s": 0.0,
+  "peak_mb": 1.3564414978027344,
+  "rss_mb": 113.05859375
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 5,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 1,
+  "wall_s": 0.000598599999648286,
+  "cpu_s": 0.0,
+  "peak_mb": 1.421630859375,
+  "rss_mb": 113.04296875
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 5,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 9,
+  "wall_s": 0.0014684000016131904,
+  "cpu_s": 0.0,
+  "peak_mb": 2.61712646484375,
+  "rss_mb": 113.04296875
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 5,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 1,
+  "wall_s": 0.0004504999997152481,
+  "cpu_s": 0.0,
+  "peak_mb": 1.1330604553222656,
+  "rss_mb": 113.2265625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -1530,10 +1686,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 0.0007946999976411462,
+  "wall_s": 0.0007624000008945586,
   "cpu_s": 0.0,
   "peak_mb": 2.0737648010253906,
-  "rss_mb": 114.62890625
+  "rss_mb": 114.16796875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -1542,10 +1698,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 0.0002728999825194478,
+  "wall_s": 0.0002635000000736909,
   "cpu_s": 0.0,
   "peak_mb": 0.992767333984375,
-  "rss_mb": 113.46484375
+  "rss_mb": 112.9765625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -1554,10 +1710,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 0.0005947000172454864,
+  "wall_s": 0.0006583000013051787,
   "cpu_s": 0.0,
   "peak_mb": 1.809600830078125,
-  "rss_mb": 114.28515625
+  "rss_mb": 113.796875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -1566,10 +1722,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 0.00033519999124109745,
+  "wall_s": 0.00046750000001338776,
   "cpu_s": 0.0,
   "peak_mb": 1.0269851684570312,
-  "rss_mb": 113.52734375
+  "rss_mb": 113.03515625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -1578,10 +1734,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 0.0006279000081121922,
+  "wall_s": 0.0008526000001438661,
   "cpu_s": 0.0,
   "peak_mb": 1.8740310668945312,
-  "rss_mb": 114.375
+  "rss_mb": 113.8828125
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -1590,10 +1746,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 0.00022560000070370734,
+  "wall_s": 0.0002455000012560049,
   "cpu_s": 0.0,
   "peak_mb": 1.0053138732910156,
-  "rss_mb": 113.51953125
+  "rss_mb": 113.02734375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -1602,10 +1758,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 0.0005997999978717417,
+  "wall_s": 0.0007235000011860393,
   "cpu_s": 0.0,
   "peak_mb": 1.8332252502441406,
-  "rss_mb": 114.3515625
+  "rss_mb": 113.859375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -1614,10 +1770,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 0.00018930001533590257,
+  "wall_s": 0.000320099999953527,
   "cpu_s": 0.0,
   "peak_mb": 0.7156028747558594,
-  "rss_mb": 109.9765625
+  "rss_mb": 110.64453125
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -1626,10 +1782,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 0.000371300004189834,
+  "wall_s": 0.00045089999912306666,
   "cpu_s": 0.0,
   "peak_mb": 1.2877159118652344,
-  "rss_mb": 110.546875
+  "rss_mb": 111.2890625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -1638,10 +1794,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 0.00015279999934136868,
+  "wall_s": 0.00017329999900539406,
   "cpu_s": 0.0,
   "peak_mb": 0.7156028747558594,
-  "rss_mb": 110.546875
+  "rss_mb": 111.2890625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -1650,10 +1806,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 0.00036769997677765787,
+  "wall_s": 0.0004215000008116476,
   "cpu_s": 0.0,
   "peak_mb": 1.2877159118652344,
-  "rss_mb": 110.546875
+  "rss_mb": 111.2890625
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 5,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 0.00017239999942830764,
+  "cpu_s": 0.0,
+  "peak_mb": 0.7258682250976562,
+  "rss_mb": 111.30078125
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 5,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.0005405000010796357,
+  "cpu_s": 0.0,
+  "peak_mb": 1.3070449829101562,
+  "rss_mb": 111.3203125
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -1662,10 +1842,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 0.0005627000064123422,
+  "wall_s": 0.0007052999990264652,
   "cpu_s": 0.0,
   "peak_mb": 1.421630859375,
-  "rss_mb": 111.89453125
+  "rss_mb": 112.59765625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -1674,10 +1854,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.0013051999849267304,
+  "wall_s": 0.0014551000003848458,
   "cpu_s": 0.0,
   "peak_mb": 2.61712646484375,
-  "rss_mb": 111.89453125
+  "rss_mb": 112.59765625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -1686,10 +1866,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.2586814000096638,
-  "cpu_s": 0.25,
+  "wall_s": 0.26494869999987714,
+  "cpu_s": 0.265625,
   "peak_mb": 65.4092960357666,
-  "rss_mb": 123.80078125
+  "rss_mb": 124.61328125
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -1698,10 +1878,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.019181800016667694,
+  "wall_s": 0.020472600001085084,
   "cpu_s": 0.015625,
   "peak_mb": 21.554359436035156,
-  "rss_mb": 109.82421875
+  "rss_mb": 120.91015625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -1710,10 +1890,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.01696449998416938,
+  "wall_s": 0.019785800001045573,
   "cpu_s": 0.015625,
   "peak_mb": 9.18709945678711,
-  "rss_mb": 112.546875
+  "rss_mb": 122.75390625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -1722,10 +1902,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.0779542000091169,
+  "wall_s": 0.08327880000069854,
   "cpu_s": 0.078125,
   "peak_mb": 0.050251007080078125,
-  "rss_mb": 112.546875
+  "rss_mb": 111.984375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -1734,10 +1914,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.14624349999940023,
-  "cpu_s": 0.140625,
+  "wall_s": 0.1571349999994709,
+  "cpu_s": 0.15625,
   "peak_mb": 0.05892181396484375,
-  "rss_mb": 112.546875
+  "rss_mb": 111.984375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -1746,10 +1926,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.06726270000217482,
-  "cpu_s": 0.0625,
+  "wall_s": 0.07193480000023555,
+  "cpu_s": 0.078125,
   "peak_mb": 0.06107330322265625,
-  "rss_mb": 112.546875
+  "rss_mb": 111.984375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -1758,10 +1938,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.16712379999808036,
+  "wall_s": 0.17725740000059886,
   "cpu_s": 0.171875,
   "peak_mb": 6.772670745849609,
-  "rss_mb": 112.671875
+  "rss_mb": 112.15625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -1770,10 +1950,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.33151039999211207,
-  "cpu_s": 0.328125,
+  "wall_s": 0.3460747999997693,
+  "cpu_s": 0.34375,
   "peak_mb": 6.768154144287109,
-  "rss_mb": 111.671875
+  "rss_mb": 111.8984375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -1782,10 +1962,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.40391590000945143,
-  "cpu_s": 0.390625,
+  "wall_s": 0.42959329999939655,
+  "cpu_s": 0.40625,
   "peak_mb": 6.791606903076172,
-  "rss_mb": 112.79296875
+  "rss_mb": 112.43359375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -1794,10 +1974,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 0.4899845999898389,
-  "cpu_s": 0.484375,
+  "wall_s": 0.5860859000003984,
+  "cpu_s": 0.578125,
   "peak_mb": 6.779453277587891,
-  "rss_mb": 112.55859375
+  "rss_mb": 112.66796875
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 6,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.14381610000054934,
+  "cpu_s": 0.140625,
+  "peak_mb": 8.208206176757812,
+  "rss_mb": 113.0078125
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -1806,9 +1998,225 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 0.0002038000093307346,
+  "wall_s": 0.0002069000001938548,
   "cpu_s": 0.0,
   "peak_mb": 0.7349929809570312,
+  "rss_mb": 112.6484375
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 6,
+  "part": "prediction",
+  "method": "D",
+  "k": 9,
+  "wall_s": 0.0004369999987829942,
+  "cpu_s": 0.0,
+  "peak_mb": 1.3242263793945312,
+  "rss_mb": 113.23828125
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 6,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 1,
+  "wall_s": 0.0005946000001131324,
+  "cpu_s": 0.0,
+  "peak_mb": 1.421630859375,
+  "rss_mb": 114.4375
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 6,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 9,
+  "wall_s": 0.0014783999995415797,
+  "cpu_s": 0.0,
+  "peak_mb": 2.61712646484375,
+  "rss_mb": 114.4375
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 6,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 1,
+  "wall_s": 0.00032730000020819716,
+  "cpu_s": 0.0,
+  "peak_mb": 1.1433258056640625,
+  "rss_mb": 114.55859375
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 6,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 9,
+  "wall_s": 0.001293800001803902,
+  "cpu_s": 0.0,
+  "peak_mb": 2.0930938720703125,
+  "rss_mb": 113.6015625
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 6,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 1,
+  "wall_s": 0.00025100000129896216,
+  "cpu_s": 0.0,
+  "peak_mb": 0.9961891174316406,
+  "rss_mb": 114.42578125
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 6,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 9,
+  "wall_s": 0.0009981999992305646,
+  "cpu_s": 0.0,
+  "peak_mb": 1.8160438537597656,
+  "rss_mb": 113.6015625
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 6,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 1,
+  "wall_s": 0.00028030000066792127,
+  "cpu_s": 0.0,
+  "peak_mb": 1.0703277587890625,
+  "rss_mb": 114.48828125
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 6,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 9,
+  "wall_s": 0.0010827999994944548,
+  "cpu_s": 0.0,
+  "peak_mb": 1.9556427001953125,
+  "rss_mb": 113.6015625
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 6,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 1,
+  "wall_s": 0.0003383999992365716,
+  "cpu_s": 0.0,
+  "peak_mb": 1.0532188415527344,
+  "rss_mb": 114.4765625
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 6,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 9,
+  "wall_s": 0.0011334999999235151,
+  "cpu_s": 0.0,
+  "peak_mb": 1.9234275817871094,
+  "rss_mb": 113.6015625
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 6,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 1,
+  "wall_s": 0.00020539999968605116,
+  "cpu_s": 0.0,
+  "peak_mb": 0.7429771423339844,
+  "rss_mb": 110.453125
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 6,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 9,
+  "wall_s": 0.0004970000009052455,
+  "cpu_s": 0.0,
+  "peak_mb": 1.3392601013183594,
+  "rss_mb": 111.046875
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 6,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 1,
+  "wall_s": 0.00018039999849861488,
+  "cpu_s": 0.0,
+  "peak_mb": 0.7395553588867188,
+  "rss_mb": 111.05078125
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 6,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 9,
+  "wall_s": 0.0004695000006904593,
+  "cpu_s": 0.0,
+  "peak_mb": 1.3328170776367188,
+  "rss_mb": 111.05078125
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 6,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 0.00019799999972747173,
+  "cpu_s": 0.0,
+  "peak_mb": 0.7897415161132812,
+  "rss_mb": 111.21484375
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 6,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.0006167000010464108,
+  "cpu_s": 0.0,
+  "peak_mb": 1.4273147583007812,
+  "rss_mb": 111.2578125
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 6,
+  "part": "prediction",
+  "method": "T",
+  "k": 1,
+  "wall_s": 0.0006071999996493105,
+  "cpu_s": 0.0,
+  "peak_mb": 1.421630859375,
   "rss_mb": 112.60546875
  },
  {
@@ -1816,204 +2224,12 @@
   "m": 1320,
   "fold": 6,
   "part": "prediction",
-  "method": "D",
-  "k": 9,
-  "wall_s": 0.0004414999857544899,
-  "cpu_s": 0.0,
-  "peak_mb": 1.3242263793945312,
-  "rss_mb": 112.6953125
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 6,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 1,
-  "wall_s": 0.0005672000115737319,
-  "cpu_s": 0.0,
-  "peak_mb": 1.421630859375,
-  "rss_mb": 113.89453125
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 6,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 9,
-  "wall_s": 0.0014113999786786735,
-  "cpu_s": 0.0,
-  "peak_mb": 2.61712646484375,
-  "rss_mb": 113.89453125
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 6,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 1,
-  "wall_s": 0.0003994999860879034,
-  "cpu_s": 0.0,
-  "peak_mb": 1.1433258056640625,
-  "rss_mb": 114.0078125
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 6,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 9,
-  "wall_s": 0.0006902999884914607,
-  "cpu_s": 0.0,
-  "peak_mb": 2.0930938720703125,
-  "rss_mb": 114.9609375
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 6,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 1,
-  "wall_s": 0.0005156999977771193,
-  "cpu_s": 0.0,
-  "peak_mb": 0.9961891174316406,
-  "rss_mb": 113.8515625
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 6,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 9,
-  "wall_s": 0.0006648999988101423,
-  "cpu_s": 0.0,
-  "peak_mb": 1.8160438537597656,
-  "rss_mb": 114.671875
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 6,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 1,
-  "wall_s": 0.0002906999725382775,
-  "cpu_s": 0.0,
-  "peak_mb": 1.0703277587890625,
-  "rss_mb": 113.9921875
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 6,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 9,
-  "wall_s": 0.0007238000107463449,
-  "cpu_s": 0.0,
-  "peak_mb": 1.9556427001953125,
-  "rss_mb": 114.87890625
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 6,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 1,
-  "wall_s": 0.0002823999966494739,
-  "cpu_s": 0.0,
-  "peak_mb": 1.0532188415527344,
-  "rss_mb": 113.98046875
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 6,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 9,
-  "wall_s": 0.0006999000033829361,
-  "cpu_s": 0.0,
-  "peak_mb": 1.9234275817871094,
-  "rss_mb": 114.8515625
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 6,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 1,
-  "wall_s": 0.0002091999922413379,
-  "cpu_s": 0.0,
-  "peak_mb": 0.7429771423339844,
-  "rss_mb": 110.69921875
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 6,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 9,
-  "wall_s": 0.0004220000118948519,
-  "cpu_s": 0.0,
-  "peak_mb": 1.3392601013183594,
-  "rss_mb": 111.29296875
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 6,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 1,
-  "wall_s": 0.0001582999830134213,
-  "cpu_s": 0.0,
-  "peak_mb": 0.7395553588867188,
-  "rss_mb": 111.29296875
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 6,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 9,
-  "wall_s": 0.0004147999861743301,
-  "cpu_s": 0.0,
-  "peak_mb": 1.3328170776367188,
-  "rss_mb": 111.29296875
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 6,
-  "part": "prediction",
-  "method": "T",
-  "k": 1,
-  "wall_s": 0.0005716999876312912,
-  "cpu_s": 0.0,
-  "peak_mb": 1.421630859375,
-  "rss_mb": 112.640625
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 6,
-  "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.0014451000024564564,
+  "wall_s": 0.0015002000000094995,
   "cpu_s": 0.0,
   "peak_mb": 2.61712646484375,
-  "rss_mb": 112.640625
+  "rss_mb": 112.60546875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2022,10 +2238,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.2662619999900926,
+  "wall_s": 0.26829840000027616,
   "cpu_s": 0.265625,
-  "peak_mb": 65.40975379943848,
-  "rss_mb": 124.50390625
+  "peak_mb": 65.4092960357666,
+  "rss_mb": 124.58203125
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2034,10 +2250,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.01944730000104755,
+  "wall_s": 0.021504899999854388,
   "cpu_s": 0.015625,
   "peak_mb": 21.554359436035156,
-  "rss_mb": 113.4296875
+  "rss_mb": 125.4921875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2046,10 +2262,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.016987499984679744,
+  "wall_s": 0.018915000000561122,
   "cpu_s": 0.015625,
   "peak_mb": 9.170482635498047,
-  "rss_mb": 114.0703125
+  "rss_mb": 127.15625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2058,10 +2274,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.07799310001428239,
+  "wall_s": 0.0832892999987962,
   "cpu_s": 0.078125,
   "peak_mb": 0.050251007080078125,
-  "rss_mb": 114.0703125
+  "rss_mb": 116.38671875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2070,10 +2286,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.14798850001534447,
+  "wall_s": 0.153414000000339,
   "cpu_s": 0.15625,
   "peak_mb": 0.0587310791015625,
-  "rss_mb": 114.0703125
+  "rss_mb": 116.38671875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2082,10 +2298,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.06645310000749305,
-  "cpu_s": 0.0625,
+  "wall_s": 0.07224600000154169,
+  "cpu_s": 0.078125,
   "peak_mb": 0.06107330322265625,
-  "rss_mb": 114.0703125
+  "rss_mb": 116.38671875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2094,10 +2310,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.16777239998918958,
+  "wall_s": 0.17422369999985676,
   "cpu_s": 0.171875,
   "peak_mb": 6.772747039794922,
-  "rss_mb": 113.8203125
+  "rss_mb": 112.57421875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2106,10 +2322,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.33322720002615824,
-  "cpu_s": 0.328125,
+  "wall_s": 0.3468403999995644,
+  "cpu_s": 0.34375,
   "peak_mb": 6.766780853271484,
-  "rss_mb": 113.05859375
+  "rss_mb": 113.3359375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2118,142 +2334,154 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.4140029000118375,
-  "cpu_s": 0.40625,
+  "wall_s": 0.4224945999994816,
+  "cpu_s": 0.421875,
   "peak_mb": 6.790782928466797,
+  "rss_mb": 113.32421875
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 7,
+  "part": "selection",
+  "method": "DROP3-RT",
+  "k": "",
+  "wall_s": 0.5083928999993077,
+  "cpu_s": 0.5,
+  "peak_mb": 6.773582458496094,
+  "rss_mb": 112.015625
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 7,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.13952699999936158,
+  "cpu_s": 0.140625,
+  "peak_mb": 8.2078857421875,
+  "rss_mb": 112.765625
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 7,
+  "part": "prediction",
+  "method": "D",
+  "k": 1,
+  "wall_s": 0.000296499998512445,
+  "cpu_s": 0.0,
+  "peak_mb": 0.7361335754394531,
+  "rss_mb": 112.484375
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 7,
+  "part": "prediction",
+  "method": "D",
+  "k": 9,
+  "wall_s": 0.0004985999985365197,
+  "cpu_s": 0.0,
+  "peak_mb": 1.3263740539550781,
+  "rss_mb": 113.07421875
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 7,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 1,
+  "wall_s": 0.0005965999989712145,
+  "cpu_s": 0.0,
+  "peak_mb": 1.421630859375,
+  "rss_mb": 113.23828125
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 7,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 9,
+  "wall_s": 0.0014950999993743608,
+  "cpu_s": 0.0,
+  "peak_mb": 2.61712646484375,
+  "rss_mb": 113.23828125
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 7,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 1,
+  "wall_s": 0.0002877000006265007,
+  "cpu_s": 0.0,
+  "peak_mb": 1.1136703491210938,
+  "rss_mb": 113.93359375
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 7,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 9,
+  "wall_s": 0.0008223000004363712,
+  "cpu_s": 0.0,
+  "peak_mb": 2.0372543334960938,
+  "rss_mb": 114.859375
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 7,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 1,
+  "wall_s": 0.0002612999996927101,
+  "cpu_s": 0.0,
+  "peak_mb": 0.9802207946777344,
+  "rss_mb": 113.6953125
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 7,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 9,
+  "wall_s": 0.0006343000004562782,
+  "cpu_s": 0.0,
+  "peak_mb": 1.7859764099121094,
+  "rss_mb": 114.50390625
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 7,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 1,
+  "wall_s": 0.00023979999969014898,
+  "cpu_s": 0.0,
+  "peak_mb": 1.0486564636230469,
   "rss_mb": 113.828125
  },
  {
   "dataset": "hall-of-fame-1320",
   "m": 1320,
   "fold": 7,
-  "part": "selection",
-  "method": "DROP3-RT",
-  "k": "",
-  "wall_s": 0.4879384000087157,
-  "cpu_s": 0.484375,
-  "peak_mb": 6.773582458496094,
-  "rss_mb": 113.84375
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 7,
-  "part": "prediction",
-  "method": "D",
-  "k": 1,
-  "wall_s": 0.00019489999976940453,
-  "cpu_s": 0.0,
-  "peak_mb": 0.7361335754394531,
-  "rss_mb": 113.70703125
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 7,
-  "part": "prediction",
-  "method": "D",
-  "k": 9,
-  "wall_s": 0.0004762000171467662,
-  "cpu_s": 0.0,
-  "peak_mb": 1.3263740539550781,
-  "rss_mb": 113.796875
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 7,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 1,
-  "wall_s": 0.0005701000045519322,
-  "cpu_s": 0.0,
-  "peak_mb": 1.421630859375,
-  "rss_mb": 114.99609375
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 7,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 9,
-  "wall_s": 0.0014647000061813742,
-  "cpu_s": 0.0,
-  "peak_mb": 2.61712646484375,
-  "rss_mb": 114.99609375
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 7,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 1,
-  "wall_s": 0.0002818999928422272,
-  "cpu_s": 0.0,
-  "peak_mb": 1.1136703491210938,
-  "rss_mb": 115.640625
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 7,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 9,
-  "wall_s": 0.0007872999995015562,
-  "cpu_s": 0.0,
-  "peak_mb": 2.0372543334960938,
-  "rss_mb": 116.56640625
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 7,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 1,
-  "wall_s": 0.00021800000104121864,
-  "cpu_s": 0.0,
-  "peak_mb": 0.9802207946777344,
-  "rss_mb": 115.5234375
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 7,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 9,
-  "wall_s": 0.0005815000040456653,
-  "cpu_s": 0.0,
-  "peak_mb": 1.7859764099121094,
-  "rss_mb": 116.33203125
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 7,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 1,
-  "wall_s": 0.00023010000586509705,
-  "cpu_s": 0.0,
-  "peak_mb": 1.0486564636230469,
-  "rss_mb": 115.58203125
- },
- {
-  "dataset": "hall-of-fame-1320",
-  "m": 1320,
-  "fold": 7,
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 0.0007056000176817179,
+  "wall_s": 0.0010797999984788476,
   "cpu_s": 0.0,
   "peak_mb": 1.9148368835449219,
-  "rss_mb": 116.44921875
+  "rss_mb": 112.9453125
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2262,10 +2490,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 0.00022509999689646065,
+  "wall_s": 0.0002421000008325791,
   "cpu_s": 0.0,
   "peak_mb": 1.0235633850097656,
-  "rss_mb": 116.44921875
+  "rss_mb": 113.79296875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2274,10 +2502,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 0.0006556000153068453,
+  "wall_s": 0.000992499999483698,
   "cpu_s": 0.0,
   "peak_mb": 1.8675880432128906,
-  "rss_mb": 116.44921875
+  "rss_mb": 112.92578125
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2286,10 +2514,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 0.00018969998927786946,
+  "wall_s": 0.0001787999990483513,
   "cpu_s": 0.0,
   "peak_mb": 0.7589454650878906,
-  "rss_mb": 114.7578125
+  "rss_mb": 113.5390625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2298,10 +2526,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 0.0004420999903231859,
+  "wall_s": 0.0007229000002553221,
   "cpu_s": 0.0,
   "peak_mb": 1.3693275451660156,
-  "rss_mb": 114.77734375
+  "rss_mb": 112.69140625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2310,10 +2538,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 0.0001677999971434474,
+  "wall_s": 0.00018079999972542282,
   "cpu_s": 0.0,
   "peak_mb": 0.7509613037109375,
-  "rss_mb": 114.77734375
+  "rss_mb": 113.296875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2322,10 +2550,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 0.00045170000521466136,
+  "wall_s": 0.0006986999997025123,
   "cpu_s": 0.0,
   "peak_mb": 1.3542938232421875,
-  "rss_mb": 114.77734375
+  "rss_mb": 112.68359375
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 7,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 0.0006967000008444302,
+  "cpu_s": 0.0,
+  "peak_mb": 0.7669296264648438,
+  "rss_mb": 113.92578125
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 7,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.0005811000009998679,
+  "cpu_s": 0.0,
+  "peak_mb": 1.3843612670898438,
+  "rss_mb": 113.94921875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2334,10 +2586,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 0.0006073999975342304,
+  "wall_s": 0.0006695000010950025,
   "cpu_s": 0.0,
   "peak_mb": 1.421630859375,
-  "rss_mb": 111.9296875
+  "rss_mb": 111.96875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2346,10 +2598,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.0015542000182904303,
+  "wall_s": 0.0018359000005148118,
   "cpu_s": 0.0,
   "peak_mb": 2.61712646484375,
-  "rss_mb": 111.9296875
+  "rss_mb": 111.96875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2358,10 +2610,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.26389660002314486,
-  "cpu_s": 0.265625,
+  "wall_s": 0.26748399999996764,
+  "cpu_s": 0.25,
   "peak_mb": 65.4092960357666,
-  "rss_mb": 123.84375
+  "rss_mb": 124.42578125
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2370,10 +2622,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.020094000006793067,
+  "wall_s": 0.019930700000259094,
   "cpu_s": 0.015625,
   "peak_mb": 21.554359436035156,
-  "rss_mb": 113.7734375
+  "rss_mb": 125.1171875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2382,10 +2634,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.016603199997916818,
+  "wall_s": 0.018577900000309455,
   "cpu_s": 0.015625,
   "peak_mb": 9.083635330200195,
-  "rss_mb": 114.2265625
+  "rss_mb": 122.828125
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2394,10 +2646,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.07819480000762269,
+  "wall_s": 0.08296700000028068,
   "cpu_s": 0.078125,
   "peak_mb": 0.050243377685546875,
-  "rss_mb": 114.2265625
+  "rss_mb": 112.05859375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2406,10 +2658,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.14703529997495934,
-  "cpu_s": 0.140625,
+  "wall_s": 0.15166529999987688,
+  "cpu_s": 0.15625,
   "peak_mb": 0.05879974365234375,
-  "rss_mb": 114.2265625
+  "rss_mb": 112.05859375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2418,10 +2670,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.06822879999526776,
+  "wall_s": 0.07032119999894348,
   "cpu_s": 0.078125,
   "peak_mb": 0.06107330322265625,
-  "rss_mb": 114.2265625
+  "rss_mb": 112.05859375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2430,10 +2682,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.1683472000004258,
+  "wall_s": 0.1749809999982972,
   "cpu_s": 0.171875,
   "peak_mb": 6.769191741943359,
-  "rss_mb": 113.84375
+  "rss_mb": 115.94921875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2442,10 +2694,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.3309861999878194,
-  "cpu_s": 0.328125,
+  "wall_s": 0.34640029999900435,
+  "cpu_s": 0.34375,
   "peak_mb": 6.7538299560546875,
-  "rss_mb": 114.85546875
+  "rss_mb": 115.953125
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2454,10 +2706,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.41229250002652407,
+  "wall_s": 0.4348797000002378,
   "cpu_s": 0.421875,
   "peak_mb": 6.791759490966797,
-  "rss_mb": 113.1015625
+  "rss_mb": 112.85546875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2466,10 +2718,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 0.48858420000760816,
+  "wall_s": 0.5050837999988289,
   "cpu_s": 0.484375,
   "peak_mb": 6.763214111328125,
-  "rss_mb": 114.359375
+  "rss_mb": 111.28515625
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 8,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.14061000000037893,
+  "cpu_s": 0.140625,
+  "peak_mb": 8.20831298828125,
+  "rss_mb": 111.984375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2478,10 +2742,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 0.00019660001271404326,
+  "wall_s": 0.00023049999981594738,
   "cpu_s": 0.0,
   "peak_mb": 0.737274169921875,
-  "rss_mb": 114.078125
+  "rss_mb": 111.8359375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2490,10 +2754,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 0.0004531000158749521,
+  "wall_s": 0.0004890999989584088,
   "cpu_s": 0.0,
   "peak_mb": 1.328521728515625,
-  "rss_mb": 114.66796875
+  "rss_mb": 112.08984375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2502,10 +2766,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 0.0006473000103142112,
+  "wall_s": 0.0007464999998774147,
   "cpu_s": 0.0,
   "peak_mb": 1.4204902648925781,
-  "rss_mb": 116.015625
+  "rss_mb": 113.4375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2514,10 +2778,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 0.0014665000198874623,
+  "wall_s": 0.0014753999985259725,
   "cpu_s": 0.0,
   "peak_mb": 2.614978790283203,
-  "rss_mb": 116.015625
+  "rss_mb": 113.4375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2526,10 +2790,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 0.00041360000614076853,
+  "wall_s": 0.0003131000012217555,
   "cpu_s": 0.0,
   "peak_mb": 1.1239356994628906,
-  "rss_mb": 116.6796875
+  "rss_mb": 113.6328125
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2538,10 +2802,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 0.0007619000098202378,
+  "wall_s": 0.0007482000000891276,
   "cpu_s": 0.0,
   "peak_mb": 2.0565834045410156,
-  "rss_mb": 117.61328125
+  "rss_mb": 114.5625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2550,10 +2814,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 0.00021559998276643455,
+  "wall_s": 0.0002519999998185085,
   "cpu_s": 0.0,
   "peak_mb": 1.0132980346679688,
-  "rss_mb": 116.5859375
+  "rss_mb": 113.53515625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2562,10 +2826,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 0.0006126999796833843,
+  "wall_s": 0.0008620999997219769,
   "cpu_s": 0.0,
   "peak_mb": 1.8482589721679688,
-  "rss_mb": 117.421875
+  "rss_mb": 114.37109375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2574,10 +2838,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 0.0002319000195711851,
+  "wall_s": 0.00027320000117470045,
   "cpu_s": 0.0,
   "peak_mb": 1.0406723022460938,
-  "rss_mb": 116.65625
+  "rss_mb": 113.609375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2586,10 +2850,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 0.0010329000069759786,
+  "wall_s": 0.0010949000006803544,
   "cpu_s": 0.0,
   "peak_mb": 1.8998031616210938,
-  "rss_mb": 115.77734375
+  "rss_mb": 112.734375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2598,10 +2862,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 0.00025419998564757407,
+  "wall_s": 0.0003034999990632059,
   "cpu_s": 0.0,
   "peak_mb": 1.0429534912109375,
-  "rss_mb": 117.50390625
+  "rss_mb": 113.59765625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2610,10 +2874,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 0.0006226999976206571,
+  "wall_s": 0.0010968000005959766,
   "cpu_s": 0.0,
   "peak_mb": 1.9040985107421875,
-  "rss_mb": 117.515625
+  "rss_mb": 112.73046875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2622,10 +2886,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 0.00017019998631440103,
+  "wall_s": 0.0001995999991777353,
   "cpu_s": 0.0,
   "peak_mb": 0.7224464416503906,
-  "rss_mb": 115.78515625
+  "rss_mb": 112.73046875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2634,10 +2898,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 0.00037780002458021045,
+  "wall_s": 0.0005866999999852851,
   "cpu_s": 0.0,
   "peak_mb": 1.3006019592285156,
-  "rss_mb": 115.78515625
+  "rss_mb": 112.73046875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2646,10 +2910,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 0.00016650001634843647,
+  "wall_s": 0.00018389999968349002,
   "cpu_s": 0.0,
   "peak_mb": 0.7327117919921875,
-  "rss_mb": 115.78515625
+  "rss_mb": 112.73046875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2658,10 +2922,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 0.0003793999785557389,
+  "wall_s": 0.0004638999998860527,
   "cpu_s": 0.0,
   "peak_mb": 1.3199310302734375,
-  "rss_mb": 115.78515625
+  "rss_mb": 112.73046875
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 8,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 0.00021240000023681205,
+  "cpu_s": 0.0,
+  "peak_mb": 0.8410682678222656,
+  "rss_mb": 113.0
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 8,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.0005911999996897066,
+  "cpu_s": 0.0,
+  "peak_mb": 1.5239601135253906,
+  "rss_mb": 113.0
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2670,10 +2958,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 0.0005880999960936606,
+  "wall_s": 0.0006149000000732485,
   "cpu_s": 0.0,
   "peak_mb": 1.421630859375,
-  "rss_mb": 112.9921875
+  "rss_mb": 111.234375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2682,10 +2970,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.0014364000235218555,
+  "wall_s": 0.001473799999075709,
   "cpu_s": 0.0,
   "peak_mb": 2.61712646484375,
-  "rss_mb": 112.9921875
+  "rss_mb": 111.234375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2694,10 +2982,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.24850669997977093,
-  "cpu_s": 0.25,
-  "peak_mb": 65.40975379943848,
-  "rss_mb": 125.1484375
+  "wall_s": 0.2686322999998083,
+  "cpu_s": 0.265625,
+  "peak_mb": 65.4092960357666,
+  "rss_mb": 123.43359375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2706,10 +2994,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.018926700024167076,
+  "wall_s": 0.02103949999946053,
   "cpu_s": 0.015625,
   "peak_mb": 21.554359436035156,
-  "rss_mb": 114.19921875
+  "rss_mb": 123.99609375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2718,10 +3006,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.017378399992594495,
+  "wall_s": 0.01972589999968477,
   "cpu_s": 0.015625,
   "peak_mb": 9.325255393981934,
-  "rss_mb": 114.3125
+  "rss_mb": 125.0703125
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2730,10 +3018,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.07853289999184199,
+  "wall_s": 0.08289869999862276,
   "cpu_s": 0.078125,
   "peak_mb": 0.050251007080078125,
-  "rss_mb": 114.3125
+  "rss_mb": 114.30078125
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2742,10 +3030,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.14680010001757182,
-  "cpu_s": 0.15625,
+  "wall_s": 0.15779090000069118,
+  "cpu_s": 0.140625,
   "peak_mb": 0.05890655517578125,
-  "rss_mb": 114.3125
+  "rss_mb": 114.30078125
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2754,10 +3042,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.06744340001023374,
-  "cpu_s": 0.0625,
+  "wall_s": 0.07100380000156292,
+  "cpu_s": 0.078125,
   "peak_mb": 0.06107330322265625,
-  "rss_mb": 114.3125
+  "rss_mb": 114.30078125
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2766,10 +3054,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.16619509999873117,
+  "wall_s": 0.17124350000085542,
   "cpu_s": 0.171875,
   "peak_mb": 6.764965057373047,
-  "rss_mb": 114.140625
+  "rss_mb": 117.20703125
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2778,10 +3066,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.32981029999791645,
+  "wall_s": 0.34256189999905473,
   "cpu_s": 0.328125,
   "peak_mb": 6.75872802734375,
-  "rss_mb": 114.13671875
+  "rss_mb": 117.546875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2790,10 +3078,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.4128441000066232,
-  "cpu_s": 0.40625,
+  "wall_s": 0.42990180000015243,
+  "cpu_s": 0.421875,
   "peak_mb": 6.788311004638672,
-  "rss_mb": 112.31640625
+  "rss_mb": 117.48046875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2802,10 +3090,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 0.4864131999784149,
+  "wall_s": 0.503338900000017,
   "cpu_s": 0.484375,
   "peak_mb": 6.771827697753906,
-  "rss_mb": 112.66015625
+  "rss_mb": 114.3046875
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 9,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.13990339999872958,
+  "cpu_s": 0.140625,
+  "peak_mb": 8.208175659179688,
+  "rss_mb": 115.015625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2814,10 +3114,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 0.00019660001271404326,
+  "wall_s": 0.00019439999960013665,
   "cpu_s": 0.0,
   "peak_mb": 0.74639892578125,
-  "rss_mb": 112.7890625
+  "rss_mb": 114.1875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2826,10 +3126,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 0.00042039999971166253,
+  "wall_s": 0.0004478999999264488,
   "cpu_s": 0.0,
   "peak_mb": 1.345703125,
-  "rss_mb": 112.90625
+  "rss_mb": 114.859375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2838,10 +3138,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 0.0005767999973613769,
+  "wall_s": 0.000568899999052519,
   "cpu_s": 0.0,
   "peak_mb": 1.4204902648925781,
-  "rss_mb": 114.25390625
+  "rss_mb": 116.05859375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2850,10 +3150,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 0.0013266000023577362,
+  "wall_s": 0.0016071999998530373,
   "cpu_s": 0.0,
   "peak_mb": 2.614978790283203,
-  "rss_mb": 114.25390625
+  "rss_mb": 116.05859375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2862,10 +3162,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 0.00028940002084709704,
+  "wall_s": 0.0004470999992918223,
   "cpu_s": 0.0,
   "peak_mb": 1.1399040222167969,
-  "rss_mb": 115.0703125
+  "rss_mb": 116.15234375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2874,10 +3174,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 0.0007016000163275748,
+  "wall_s": 0.0007620000014867401,
   "cpu_s": 0.0,
   "peak_mb": 2.086650848388672,
-  "rss_mb": 116.015625
+  "rss_mb": 117.1015625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2886,10 +3186,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 0.00023269999655894935,
+  "wall_s": 0.0002452000007906463,
   "cpu_s": 0.0,
   "peak_mb": 1.0075950622558594,
-  "rss_mb": 114.83203125
+  "rss_mb": 115.91796875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2898,10 +3198,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 0.0006919000006746501,
+  "wall_s": 0.0006768999992345925,
   "cpu_s": 0.0,
   "peak_mb": 1.8375205993652344,
-  "rss_mb": 115.6640625
+  "rss_mb": 116.75
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2910,10 +3210,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 0.0002707999956328422,
+  "wall_s": 0.00026759999855130445,
   "cpu_s": 0.0,
   "peak_mb": 1.0623435974121094,
-  "rss_mb": 114.9453125
+  "rss_mb": 116.03125
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2922,10 +3222,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 0.001038500020513311,
+  "wall_s": 0.001356599999780883,
   "cpu_s": 0.0,
   "peak_mb": 1.9406089782714844,
-  "rss_mb": 114.05078125
+  "rss_mb": 115.13671875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2934,10 +3234,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 0.0002440999960526824,
+  "wall_s": 0.00030190000143193174,
   "cpu_s": 0.0,
   "peak_mb": 1.0418128967285156,
-  "rss_mb": 114.9140625
+  "rss_mb": 116.0078125
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2946,10 +3246,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 0.0010130000009667128,
+  "wall_s": 0.001042300000335672,
   "cpu_s": 0.0,
   "peak_mb": 1.9019508361816406,
-  "rss_mb": 114.03125
+  "rss_mb": 115.12890625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2958,10 +3258,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 0.00018010000349022448,
+  "wall_s": 0.00018559999989520293,
   "cpu_s": 0.0,
   "peak_mb": 0.7384147644042969,
-  "rss_mb": 114.03125
+  "rss_mb": 115.19921875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2970,10 +3270,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 0.0004976000054739416,
+  "wall_s": 0.0004341000003478257,
   "cpu_s": 0.0,
   "peak_mb": 1.3306694030761719,
-  "rss_mb": 114.03125
+  "rss_mb": 115.19921875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2982,10 +3282,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 0.0001613000058569014,
+  "wall_s": 0.00016419999883510172,
   "cpu_s": 0.0,
   "peak_mb": 0.7384147644042969,
-  "rss_mb": 114.03125
+  "rss_mb": 115.19921875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -2994,10 +3294,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 0.00039900001138448715,
+  "wall_s": 0.00042749999920488335,
   "cpu_s": 0.0,
   "peak_mb": 1.3306694030761719,
-  "rss_mb": 114.03125
+  "rss_mb": 115.19921875
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 9,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 0.00016320000031555537,
+  "cpu_s": 0.0,
+  "peak_mb": 0.7087593078613281,
+  "rss_mb": 115.19921875
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 9,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.000575399999434012,
+  "cpu_s": 0.0,
+  "peak_mb": 1.2748298645019531,
+  "rss_mb": 115.19921875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -3006,10 +3330,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 0.0005663000047206879,
+  "wall_s": 0.0005970000001980225,
   "cpu_s": 0.0,
   "peak_mb": 1.421630859375,
-  "rss_mb": 112.26953125
+  "rss_mb": 112.4140625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -3018,10 +3342,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.0013828999944962561,
+  "wall_s": 0.001398299998982111,
   "cpu_s": 0.0,
   "peak_mb": 2.61712646484375,
-  "rss_mb": 112.26953125
+  "rss_mb": 112.4140625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -3030,10 +3354,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.24890259999665432,
-  "cpu_s": 0.25,
+  "wall_s": 0.2688821000010648,
+  "cpu_s": 0.265625,
   "peak_mb": 65.4092960357666,
-  "rss_mb": 124.30078125
+  "rss_mb": 124.34375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -3042,10 +3366,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.020824199978960678,
-  "cpu_s": 0.015625,
+  "wall_s": 0.022463500001322245,
+  "cpu_s": 0.03125,
   "peak_mb": 21.554359436035156,
-  "rss_mb": 113.7265625
+  "rss_mb": 124.69140625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -3054,10 +3378,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.01721200000611134,
-  "cpu_s": 0.015625,
+  "wall_s": 0.024306699999215198,
+  "cpu_s": 0.03125,
   "peak_mb": 9.244126319885254,
-  "rss_mb": 114.4609375
+  "rss_mb": 124.859375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -3066,10 +3390,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.07771799998590723,
+  "wall_s": 0.08198600000105216,
   "cpu_s": 0.078125,
   "peak_mb": 0.050251007080078125,
-  "rss_mb": 114.4609375
+  "rss_mb": 114.08984375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -3078,10 +3402,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.14548899998771958,
-  "cpu_s": 0.140625,
+  "wall_s": 0.15439580000020214,
+  "cpu_s": 0.15625,
   "peak_mb": 0.05898284912109375,
-  "rss_mb": 114.4609375
+  "rss_mb": 114.08984375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -3090,10 +3414,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.06765769998310134,
+  "wall_s": 0.07198649999918416,
   "cpu_s": 0.078125,
   "peak_mb": 0.06107330322265625,
-  "rss_mb": 114.4609375
+  "rss_mb": 114.08984375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -3102,10 +3426,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.16723689998616464,
+  "wall_s": 0.1719476999987819,
   "cpu_s": 0.171875,
   "peak_mb": 6.767360687255859,
-  "rss_mb": 112.96484375
+  "rss_mb": 117.47265625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -3114,10 +3438,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.3279123999818694,
-  "cpu_s": 0.328125,
+  "wall_s": 0.33821720000014466,
+  "cpu_s": 0.34375,
   "peak_mb": 6.762828826904297,
-  "rss_mb": 112.87109375
+  "rss_mb": 117.5234375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -3126,10 +3450,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.4102921999874525,
-  "cpu_s": 0.40625,
+  "wall_s": 0.43102490000092075,
+  "cpu_s": 0.421875,
   "peak_mb": 6.790477752685547,
-  "rss_mb": 112.63671875
+  "rss_mb": 112.82421875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -3138,10 +3462,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 0.4864386999979615,
-  "cpu_s": 0.484375,
+  "wall_s": 0.5043640000003506,
+  "cpu_s": 0.5,
   "peak_mb": 6.772834777832031,
-  "rss_mb": 112.63671875
+  "rss_mb": 117.73046875
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 10,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.1414370999991661,
+  "cpu_s": 0.140625,
+  "peak_mb": 8.208198547363281,
+  "rss_mb": 118.234375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -3150,10 +3486,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 0.00021459997515194118,
+  "wall_s": 0.00019109999993816018,
   "cpu_s": 0.0,
   "peak_mb": 0.7543830871582031,
-  "rss_mb": 112.78125
+  "rss_mb": 117.21484375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -3162,10 +3498,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 0.00046789998305030167,
+  "wall_s": 0.0004504000007727882,
   "cpu_s": 0.0,
   "peak_mb": 1.3607368469238281,
-  "rss_mb": 113.46875
+  "rss_mb": 117.33984375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -3174,10 +3510,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 0.0005806999979540706,
+  "wall_s": 0.0005959000009170268,
   "cpu_s": 0.0,
   "peak_mb": 1.421630859375,
-  "rss_mb": 114.81640625
+  "rss_mb": 118.6875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -3186,10 +3522,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 0.0013921000063419342,
+  "wall_s": 0.001739100000122562,
   "cpu_s": 0.0,
   "peak_mb": 2.61712646484375,
-  "rss_mb": 114.81640625
+  "rss_mb": 118.6875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -3198,10 +3534,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 0.00039829997695051134,
+  "wall_s": 0.00040580000131740235,
   "cpu_s": 0.0,
   "peak_mb": 1.1513099670410156,
-  "rss_mb": 115.046875
+  "rss_mb": 118.796875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -3210,10 +3546,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 0.0008144000021275133,
+  "wall_s": 0.0008376999994652579,
   "cpu_s": 0.0,
   "peak_mb": 2.1081275939941406,
-  "rss_mb": 116.00390625
+  "rss_mb": 119.75390625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -3222,10 +3558,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 0.00022730001364834607,
+  "wall_s": 0.00025889999960782006,
   "cpu_s": 0.0,
   "peak_mb": 1.0132980346679688,
-  "rss_mb": 114.82421875
+  "rss_mb": 118.578125
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -3234,10 +3570,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 0.0005993000231683254,
+  "wall_s": 0.0007932999997137813,
   "cpu_s": 0.0,
   "peak_mb": 1.8482589721679688,
-  "rss_mb": 115.66015625
+  "rss_mb": 119.4140625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -3246,10 +3582,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 0.00022680000984109938,
+  "wall_s": 0.00023529999998572748,
   "cpu_s": 0.0,
   "peak_mb": 1.0361099243164062,
-  "rss_mb": 114.88671875
+  "rss_mb": 118.640625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -3258,10 +3594,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 0.0010141000093426555,
+  "wall_s": 0.0012576999997691019,
   "cpu_s": 0.0,
   "peak_mb": 1.8912124633789062,
-  "rss_mb": 114.015625
+  "rss_mb": 117.765625
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -3270,10 +3606,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 0.00031049997778609395,
+  "wall_s": 0.0002945000014733523,
   "cpu_s": 0.0,
   "peak_mb": 1.0726089477539062,
-  "rss_mb": 115.90234375
+  "rss_mb": 119.54296875
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -3282,10 +3618,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 0.0006778999813832343,
+  "wall_s": 0.0007761000015307218,
   "cpu_s": 0.0,
   "peak_mb": 1.9599380493164062,
-  "rss_mb": 115.94140625
+  "rss_mb": 119.5859375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -3294,10 +3630,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 0.00034440000308677554,
+  "wall_s": 0.00019360000078449957,
   "cpu_s": 0.0,
   "peak_mb": 0.7292900085449219,
-  "rss_mb": 112.74609375
+  "rss_mb": 117.87109375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -3306,10 +3642,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 0.00041310000233352184,
+  "wall_s": 0.0004440000011527445,
   "cpu_s": 0.0,
   "peak_mb": 1.3134880065917969,
-  "rss_mb": 113.33203125
+  "rss_mb": 117.87109375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -3318,10 +3654,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 0.00015860001440159976,
+  "wall_s": 0.00018009999985224567,
   "cpu_s": 0.0,
   "peak_mb": 0.7270088195800781,
-  "rss_mb": 113.33203125
+  "rss_mb": 117.87109375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -3330,10 +3666,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 0.00041310000233352184,
+  "wall_s": 0.000457500000266009,
   "cpu_s": 0.0,
   "peak_mb": 1.3091926574707031,
-  "rss_mb": 113.33203125
+  "rss_mb": 117.87109375
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 10,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 0.00023119999968912452,
+  "cpu_s": 0.0,
+  "peak_mb": 0.7646484375,
+  "rss_mb": 117.87890625
+ },
+ {
+  "dataset": "hall-of-fame-1320",
+  "m": 1320,
+  "fold": 10,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.0004642000003514113,
+  "cpu_s": 0.0,
+  "peak_mb": 1.38006591796875,
+  "rss_mb": 117.8828125
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -3342,10 +3702,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 0.0005770999996457249,
+  "wall_s": 0.000635300000794814,
   "cpu_s": 0.0,
   "peak_mb": 1.421630859375,
-  "rss_mb": 114.6796875
+  "rss_mb": 112.77734375
  },
  {
   "dataset": "hall-of-fame-1320",
@@ -3354,9 +3714,9 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.001404000009642914,
+  "wall_s": 0.001388000000588363,
   "cpu_s": 0.0,
   "peak_mb": 2.61712646484375,
-  "rss_mb": 114.6796875
+  "rss_mb": 112.77734375
  }
 ]

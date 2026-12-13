@@ -1,0 +1,106 @@
+{
+ "dataset": "heart-disease-hungarian-261",
+ "seed": 8,
+ "stage": "decrement",
+ "m": 261,
+ "rows": [
+  {
+   "dataset": "heart-disease-hungarian-261",
+   "seed": 8,
+   "stage": "decrement",
+   "method": "R",
+   "variant": "1111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 21.122605363984675,
+   "rmse": 26.205714331067806,
+   "r2": -0.22140957162110553,
+   "train_size": 2.0,
+   "share_kept": 0.008514275322785961,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "heart-disease-hungarian-261",
+   "seed": 8,
+   "stage": "decrement",
+   "method": "D",
+   "variant": "1111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 21.961685823754788,
+   "rmse": 28.05304226062885,
+   "r2": -0.39968157605752697,
+   "train_size": 232.9,
+   "share_kept": 0.991485724677214,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "heart-disease-hungarian-261",
+   "seed": 8,
+   "stage": "decrement",
+   "method": "R",
+   "variant": "2111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 20.735632183908045,
+   "rmse": 25.73040302534617,
+   "r2": -0.17750427271877522,
+   "train_size": 2.0,
+   "share_kept": 0.008514275322785961,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "heart-disease-hungarian-261",
+   "seed": 8,
+   "stage": "decrement",
+   "method": "D",
+   "variant": "2111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 22.026819923371647,
+   "rmse": 28.091326158869478,
+   "r2": -0.40350446488015734,
+   "train_size": 232.9,
+   "share_kept": 0.991485724677214,
+   "fallbacks": 0
+  }
+ ],
+ "random": [],
+ "events": [],
+ "seconds": {
+  "step0": 0.070071,
+  "eps-cis": 0.214546,
+  "baselines": 1e-05,
+  "predict": 0.00314,
+  "random": 7e-06,
+  "total": 0.287775
+ },
+ "arrays": {
+  "predictions": {
+   "D|1111|10|1|average": "p0",
+   "D|2111|10|1|average": "p1",
+   "R|1111|10|1|average": "p2",
+   "R|2111|10|1|average": "p3"
+  },
+  "baselines": {},
+  "folds": [
+   "f0",
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8",
+   "f9"
+  ]
+ },
+ "peak_memory_mb": 51.0703125,
+ "worker_seconds": 0.305,
+ "code": "4185bbe90da42b49f618d372892f189a46e672b2f7cd3456a27b03a5eab3b202"
+}

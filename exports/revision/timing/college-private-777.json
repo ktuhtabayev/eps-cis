@@ -6,10 +6,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.09175849999883212,
+  "wall_s": 0.09845580000001064,
   "cpu_s": 0.09375,
   "peak_mb": 22.8583345413208,
-  "rss_mb": 60.72265625
+  "rss_mb": 60.5546875
  },
  {
   "dataset": "college-private-777",
@@ -18,10 +18,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.013801599998259917,
-  "cpu_s": 0.015625,
+  "wall_s": 0.010395599999355909,
+  "cpu_s": 0.0,
   "peak_mb": 7.466957092285156,
-  "rss_mb": 66.6328125
+  "rss_mb": 65.4453125
  },
  {
   "dataset": "college-private-777",
@@ -30,10 +30,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.009743099988554604,
+  "wall_s": 0.0163604999997915,
   "cpu_s": 0.015625,
   "peak_mb": 3.481583595275879,
-  "rss_mb": 67.109375
+  "rss_mb": 67.390625
  },
  {
   "dataset": "college-private-777",
@@ -42,10 +42,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.03335030000016559,
+  "wall_s": 0.031812400000490015,
   "cpu_s": 0.03125,
   "peak_mb": 0.03306865692138672,
-  "rss_mb": 67.23046875
+  "rss_mb": 67.46484375
  },
  {
   "dataset": "college-private-777",
@@ -54,10 +54,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.057384200001251884,
+  "wall_s": 0.05509790000087378,
   "cpu_s": 0.046875,
   "peak_mb": 0.03851127624511719,
-  "rss_mb": 67.26953125
+  "rss_mb": 67.46484375
  },
  {
   "dataset": "college-private-777",
@@ -66,10 +66,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.029484700004104525,
+  "wall_s": 0.025327999999717576,
   "cpu_s": 0.03125,
   "peak_mb": 0.04062461853027344,
-  "rss_mb": 67.27734375
+  "rss_mb": 67.46875
  },
  {
   "dataset": "college-private-777",
@@ -78,10 +78,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.08785690000513569,
+  "wall_s": 0.08692119999977876,
   "cpu_s": 0.09375,
   "peak_mb": 2.657443046569824,
-  "rss_mb": 67.72265625
+  "rss_mb": 67.71875
  },
  {
   "dataset": "college-private-777",
@@ -90,10 +90,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.15132979999179952,
-  "cpu_s": 0.15625,
+  "wall_s": 0.15022309999949357,
+  "cpu_s": 0.140625,
   "peak_mb": 2.6467161178588867,
-  "rss_mb": 67.8828125
+  "rss_mb": 67.5625
  },
  {
   "dataset": "college-private-777",
@@ -102,10 +102,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.21237290000135545,
+  "wall_s": 0.2267303999997239,
   "cpu_s": 0.21875,
   "peak_mb": 2.6649045944213867,
-  "rss_mb": 67.87890625
+  "rss_mb": 67.64453125
  },
  {
   "dataset": "college-private-777",
@@ -114,10 +114,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 0.24382499999774154,
-  "cpu_s": 0.25,
+  "wall_s": 0.25330010000016046,
+  "cpu_s": 0.265625,
   "peak_mb": 2.657778739929199,
-  "rss_mb": 67.8828125
+  "rss_mb": 67.64453125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 1,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.06619429999955173,
+  "cpu_s": 0.0625,
+  "peak_mb": 2.8751373291015625,
+  "rss_mb": 68.66015625
  },
  {
   "dataset": "college-private-777",
@@ -126,10 +138,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 9.119999594986439e-05,
+  "wall_s": 0.00010370000018156134,
   "cpu_s": 0.0,
   "peak_mb": 0.2919807434082031,
-  "rss_mb": 68.36328125
+  "rss_mb": 69.0625
  },
  {
   "dataset": "college-private-777",
@@ -138,10 +150,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 0.00015379999240394682,
+  "wall_s": 0.00016250000044237822,
   "cpu_s": 0.0,
   "peak_mb": 0.4902381896972656,
-  "rss_mb": 68.6015625
+  "rss_mb": 69.30078125
  },
  {
   "dataset": "college-private-777",
@@ -150,10 +162,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 0.0001412999990861863,
+  "wall_s": 0.00017389999993611127,
   "cpu_s": 0.0,
   "peak_mb": 0.5370941162109375,
-  "rss_mb": 69.21875
+  "rss_mb": 70.1796875
  },
  {
   "dataset": "college-private-777",
@@ -162,10 +174,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 0.00031829999352339655,
+  "wall_s": 0.00036720000025525223,
   "cpu_s": 0.0,
   "peak_mb": 0.950775146484375,
-  "rss_mb": 69.5625
+  "rss_mb": 70.59375
  },
  {
   "dataset": "college-private-777",
@@ -174,10 +186,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 0.000112900001113303,
+  "wall_s": 0.00013390000003710156,
   "cpu_s": 0.0,
   "peak_mb": 0.4592266082763672,
-  "rss_mb": 69.58984375
+  "rss_mb": 70.75
  },
  {
   "dataset": "college-private-777",
@@ -186,10 +198,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 0.00024419999681413174,
+  "wall_s": 0.00032129999999597203,
   "cpu_s": 0.0,
   "peak_mb": 0.8044719696044922,
-  "rss_mb": 69.58984375
+  "rss_mb": 70.75390625
  },
  {
   "dataset": "college-private-777",
@@ -198,10 +210,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 6.819999543949962e-05,
+  "wall_s": 8.639999941806309e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2933349609375,
-  "rss_mb": 69.59765625
+  "rss_mb": 70.7578125
  },
  {
   "dataset": "college-private-777",
@@ -210,10 +222,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 0.00014570000348612666,
+  "wall_s": 0.0002058000000033644,
   "cpu_s": 0.0,
   "peak_mb": 0.4927825927734375,
-  "rss_mb": 69.59765625
+  "rss_mb": 70.7578125
  },
  {
   "dataset": "college-private-777",
@@ -222,10 +234,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 9.169999975711107e-05,
+  "wall_s": 9.099999988393392e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.390838623046875,
-  "rss_mb": 69.68359375
+  "rss_mb": 70.84375
  },
  {
   "dataset": "college-private-777",
@@ -234,10 +246,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 0.00019469999824650586,
+  "wall_s": 0.00018120000004273606,
   "cpu_s": 0.0,
   "peak_mb": 0.6759796142578125,
-  "rss_mb": 69.68359375
+  "rss_mb": 70.84375
  },
  {
   "dataset": "college-private-777",
@@ -246,10 +258,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 9.059999138116837e-05,
+  "wall_s": 9.32000002649147e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.38609886169433594,
-  "rss_mb": 69.68359375
+  "rss_mb": 70.84375
  },
  {
   "dataset": "college-private-777",
@@ -258,10 +270,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 0.00019120000069960952,
+  "wall_s": 0.0001869000006990973,
   "cpu_s": 0.0,
   "peak_mb": 0.6670742034912109,
-  "rss_mb": 69.68359375
+  "rss_mb": 70.875
  },
  {
   "dataset": "college-private-777",
@@ -270,10 +282,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 6.369999027810991e-05,
+  "wall_s": 6.239999947865726e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.27166748046875,
-  "rss_mb": 70.03515625
+  "rss_mb": 70.875
  },
  {
   "dataset": "college-private-777",
@@ -282,10 +294,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 0.00012340000830590725,
+  "wall_s": 0.0001260999997612089,
   "cpu_s": 0.0,
   "peak_mb": 0.4520721435546875,
-  "rss_mb": 70.03515625
+  "rss_mb": 70.875
  },
  {
   "dataset": "college-private-777",
@@ -294,10 +306,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 6.120000034570694e-05,
+  "wall_s": 6.0200000007171184e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2662506103515625,
-  "rss_mb": 70.03515625
+  "rss_mb": 70.875
  },
  {
   "dataset": "college-private-777",
@@ -306,10 +318,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 0.0001264000020455569,
+  "wall_s": 0.0001216000000567874,
   "cpu_s": 0.0,
   "peak_mb": 0.44189453125,
-  "rss_mb": 70.03515625
+  "rss_mb": 70.875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 1,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 8.520000028511276e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.34682655334472656,
+  "rss_mb": 70.921875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 1,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.0001756999999997788,
+  "cpu_s": 0.0,
+  "peak_mb": 0.5932865142822266,
+  "rss_mb": 70.921875
  },
  {
   "dataset": "college-private-777",
@@ -318,10 +354,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 0.00013129999570082873,
+  "wall_s": 0.0001370999998471234,
   "cpu_s": 0.0,
   "peak_mb": 0.5391254425048828,
-  "rss_mb": 70.09765625
+  "rss_mb": 70.921875
  },
  {
   "dataset": "college-private-777",
@@ -330,10 +366,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.00031519999902229756,
+  "wall_s": 0.0003059999999095453,
   "cpu_s": 0.0,
   "peak_mb": 0.9545917510986328,
-  "rss_mb": 70.1015625
+  "rss_mb": 70.92578125
  },
  {
   "dataset": "college-private-777",
@@ -342,10 +378,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.09235150000313297,
+  "wall_s": 0.09469919999992271,
   "cpu_s": 0.09375,
-  "peak_mb": 22.858113288879395,
-  "rss_mb": 72.52734375
+  "peak_mb": 22.85765552520752,
+  "rss_mb": 72.109375
  },
  {
   "dataset": "college-private-777",
@@ -354,10 +390,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.006545600001118146,
-  "cpu_s": 0.015625,
+  "wall_s": 0.007631200000105309,
+  "cpu_s": 0.0,
   "peak_mb": 7.466957092285156,
-  "rss_mb": 70.328125
+  "rss_mb": 73.9296875
  },
  {
   "dataset": "college-private-777",
@@ -366,10 +402,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.008503399993060157,
-  "cpu_s": 0.0,
+  "wall_s": 0.008729899999707413,
+  "cpu_s": 0.015625,
   "peak_mb": 3.4456310272216797,
-  "rss_mb": 69.23046875
+  "rss_mb": 72.7109375
  },
  {
   "dataset": "college-private-777",
@@ -378,10 +414,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.029991700008395128,
+  "wall_s": 0.03152369999952498,
   "cpu_s": 0.03125,
   "peak_mb": 0.03306865692138672,
-  "rss_mb": 69.23046875
+  "rss_mb": 68.98046875
  },
  {
   "dataset": "college-private-777",
@@ -390,10 +426,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.05276679999951739,
+  "wall_s": 0.054783300000053714,
   "cpu_s": 0.046875,
   "peak_mb": 0.03839683532714844,
-  "rss_mb": 69.23046875
+  "rss_mb": 68.98046875
  },
  {
   "dataset": "college-private-777",
@@ -402,10 +438,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.024176399994757958,
+  "wall_s": 0.0250304999999571,
   "cpu_s": 0.03125,
   "peak_mb": 0.03970909118652344,
-  "rss_mb": 69.23046875
+  "rss_mb": 68.98046875
  },
  {
   "dataset": "college-private-777",
@@ -414,94 +450,106 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.08337799999571871,
+  "wall_s": 0.08387289999973291,
   "cpu_s": 0.078125,
   "peak_mb": 2.6511640548706055,
+  "rss_mb": 70.421875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 2,
+  "part": "selection",
+  "method": "DROP3-RE",
+  "k": "",
+  "wall_s": 0.15078290000019479,
+  "cpu_s": 0.140625,
+  "peak_mb": 2.6490278244018555,
+  "rss_mb": 70.48828125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 2,
+  "part": "selection",
+  "method": "DROP2-RT",
+  "k": "",
+  "wall_s": 0.21445029999995313,
+  "cpu_s": 0.203125,
+  "peak_mb": 2.6687498092651367,
+  "rss_mb": 70.546875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 2,
+  "part": "selection",
+  "method": "DROP3-RT",
+  "k": "",
+  "wall_s": 0.2405361000000994,
+  "cpu_s": 0.234375,
+  "peak_mb": 2.6428098678588867,
+  "rss_mb": 70.4765625
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 2,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.06498869999995804,
+  "cpu_s": 0.0625,
+  "peak_mb": 2.8749313354492188,
+  "rss_mb": 69.3984375
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 2,
+  "part": "prediction",
+  "method": "D",
+  "k": 1,
+  "wall_s": 7.249999998748535e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.2865638732910156,
+  "rss_mb": 69.86328125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 2,
+  "part": "prediction",
+  "method": "D",
+  "k": 9,
+  "wall_s": 0.00015929999972286168,
+  "cpu_s": 0.0,
+  "peak_mb": 0.4800605773925781,
+  "rss_mb": 70.0625
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 2,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 1,
+  "wall_s": 0.00013109999963489827,
+  "cpu_s": 0.0,
+  "peak_mb": 0.5370941162109375,
   "rss_mb": 70.54296875
  },
  {
   "dataset": "college-private-777",
   "m": 777,
   "fold": 2,
-  "part": "selection",
-  "method": "DROP3-RE",
-  "k": "",
-  "wall_s": 0.14751460000115912,
-  "cpu_s": 0.140625,
-  "peak_mb": 2.6490278244018555,
-  "rss_mb": 70.55078125
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 2,
-  "part": "selection",
-  "method": "DROP2-RT",
-  "k": "",
-  "wall_s": 0.21587020000151824,
-  "cpu_s": 0.21875,
-  "peak_mb": 2.6687498092651367,
-  "rss_mb": 70.5390625
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 2,
-  "part": "selection",
-  "method": "DROP3-RT",
-  "k": "",
-  "wall_s": 0.2385117999947397,
-  "cpu_s": 0.234375,
-  "peak_mb": 2.6428098678588867,
-  "rss_mb": 70.55859375
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 2,
-  "part": "prediction",
-  "method": "D",
-  "k": 1,
-  "wall_s": 8.209999941755086e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.2865638732910156,
-  "rss_mb": 69.31640625
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 2,
-  "part": "prediction",
-  "method": "D",
-  "k": 9,
-  "wall_s": 0.000155999994603917,
-  "cpu_s": 0.0,
-  "peak_mb": 0.4800605773925781,
-  "rss_mb": 69.51171875
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 2,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 1,
-  "wall_s": 0.00015079999866429716,
-  "cpu_s": 0.0,
-  "peak_mb": 0.5370941162109375,
-  "rss_mb": 70.3828125
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 2,
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 0.0003713999903993681,
+  "wall_s": 0.0003181000001859502,
   "cpu_s": 0.0,
   "peak_mb": 0.950775146484375,
-  "rss_mb": 70.796875
+  "rss_mb": 70.95703125
  },
  {
   "dataset": "college-private-777",
@@ -510,10 +558,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 0.0001201999984914437,
+  "wall_s": 0.00010620000011840602,
   "cpu_s": 0.0,
   "peak_mb": 0.44974708557128906,
-  "rss_mb": 70.8359375
+  "rss_mb": 70.99609375
  },
  {
   "dataset": "college-private-777",
@@ -522,10 +570,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 0.00024539999139960855,
+  "wall_s": 0.00022020000051270472,
   "cpu_s": 0.0,
   "peak_mb": 0.7866611480712891,
-  "rss_mb": 70.8359375
+  "rss_mb": 70.99609375
  },
  {
   "dataset": "college-private-777",
@@ -534,10 +582,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 7.780001033097506e-05,
+  "wall_s": 7.660000028408831e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.30484580993652344,
-  "rss_mb": 70.87109375
+  "rss_mb": 71.03515625
  },
  {
   "dataset": "college-private-777",
@@ -546,10 +594,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 0.00015979999443516135,
+  "wall_s": 0.0001401999998051906,
   "cpu_s": 0.0,
   "peak_mb": 0.5144100189208984,
-  "rss_mb": 70.88671875
+  "rss_mb": 71.0390625
  },
  {
   "dataset": "college-private-777",
@@ -558,10 +606,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 9.640000644139946e-05,
+  "wall_s": 9.419999969395576e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.40167236328125,
-  "rss_mb": 71.0078125
+  "rss_mb": 71.15625
  },
  {
   "dataset": "college-private-777",
@@ -570,10 +618,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 0.00019240000983700156,
+  "wall_s": 0.00019470000006549526,
   "cpu_s": 0.0,
   "peak_mb": 0.6963348388671875,
-  "rss_mb": 71.0078125
+  "rss_mb": 71.15625
  },
  {
   "dataset": "college-private-777",
@@ -582,10 +630,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 8.890000754036009e-05,
+  "wall_s": 8.919999982026638e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.38609886169433594,
-  "rss_mb": 71.0234375
+  "rss_mb": 71.1875
  },
  {
   "dataset": "college-private-777",
@@ -594,10 +642,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 0.0001951000012923032,
+  "wall_s": 0.00018710000040300656,
   "cpu_s": 0.0,
   "peak_mb": 0.6670742034912109,
-  "rss_mb": 71.0234375
+  "rss_mb": 71.1875
  },
  {
   "dataset": "college-private-777",
@@ -606,10 +654,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 6.320000102277845e-05,
+  "wall_s": 6.0799999118898995e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2676048278808594,
-  "rss_mb": 71.21875
+  "rss_mb": 71.20703125
  },
  {
   "dataset": "college-private-777",
@@ -618,10 +666,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 0.00012830000196117908,
+  "wall_s": 0.00012740000056510326,
   "cpu_s": 0.0,
   "peak_mb": 0.4444389343261719,
-  "rss_mb": 71.21875
+  "rss_mb": 71.20703125
  },
  {
   "dataset": "college-private-777",
@@ -630,10 +678,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 6.380000559147447e-05,
+  "wall_s": 6.180000036692945e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2757301330566406,
-  "rss_mb": 71.2421875
+  "rss_mb": 71.2265625
  },
  {
   "dataset": "college-private-777",
@@ -642,10 +690,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 0.00012909999350085855,
+  "wall_s": 0.0001346000008197734,
   "cpu_s": 0.0,
   "peak_mb": 0.4597053527832031,
-  "rss_mb": 71.2421875
+  "rss_mb": 71.2265625
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 2,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 9.589999990566866e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.35224342346191406,
+  "rss_mb": 71.2578125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 2,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.0001598999997440842,
+  "cpu_s": 0.0,
+  "peak_mb": 0.6034641265869141,
+  "rss_mb": 71.34375
  },
  {
   "dataset": "college-private-777",
@@ -654,10 +726,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 0.00012830000196117908,
+  "wall_s": 0.00024900000062189065,
   "cpu_s": 0.0,
   "peak_mb": 0.5391254425048828,
-  "rss_mb": 71.2421875
+  "rss_mb": 71.34375
  },
  {
   "dataset": "college-private-777",
@@ -666,10 +738,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.00029930000891909003,
+  "wall_s": 0.00036899999940942507,
   "cpu_s": 0.0,
   "peak_mb": 0.9545917510986328,
-  "rss_mb": 71.2421875
+  "rss_mb": 71.34375
  },
  {
   "dataset": "college-private-777",
@@ -678,10 +750,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.08880129999306519,
+  "wall_s": 0.09341870000025665,
   "cpu_s": 0.09375,
   "peak_mb": 22.857449531555176,
-  "rss_mb": 73.62890625
+  "rss_mb": 73.640625
  },
  {
   "dataset": "college-private-777",
@@ -690,10 +762,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.006844399991678074,
-  "cpu_s": 0.015625,
+  "wall_s": 0.006946399999833375,
+  "cpu_s": 0.0,
   "peak_mb": 7.466957092285156,
-  "rss_mb": 72.3359375
+  "rss_mb": 75.7734375
  },
  {
   "dataset": "college-private-777",
@@ -702,10 +774,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.008833500003674999,
+  "wall_s": 0.00826119999965158,
   "cpu_s": 0.0,
   "peak_mb": 3.4532880783081055,
-  "rss_mb": 70.5546875
+  "rss_mb": 74.3203125
  },
  {
   "dataset": "college-private-777",
@@ -714,10 +786,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.030630299996118993,
+  "wall_s": 0.030590000000302098,
   "cpu_s": 0.03125,
   "peak_mb": 0.03307628631591797,
-  "rss_mb": 70.5546875
+  "rss_mb": 70.58984375
  },
  {
   "dataset": "college-private-777",
@@ -726,10 +798,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.05259289999958128,
+  "wall_s": 0.0514616999998907,
   "cpu_s": 0.046875,
   "peak_mb": 0.03842735290527344,
-  "rss_mb": 70.5546875
+  "rss_mb": 70.58984375
  },
  {
   "dataset": "college-private-777",
@@ -738,10 +810,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.024237699995865114,
+  "wall_s": 0.024715700000342622,
   "cpu_s": 0.03125,
   "peak_mb": 0.03970909118652344,
-  "rss_mb": 70.5546875
+  "rss_mb": 70.58984375
  },
  {
   "dataset": "college-private-777",
@@ -750,10 +822,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.08645940000133123,
+  "wall_s": 0.08639649999986432,
   "cpu_s": 0.078125,
   "peak_mb": 2.662379264831543,
-  "rss_mb": 71.59765625
+  "rss_mb": 71.39453125
  },
  {
   "dataset": "college-private-777",
@@ -762,10 +834,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.1469041000091238,
-  "cpu_s": 0.140625,
+  "wall_s": 0.1510041999999885,
+  "cpu_s": 0.15625,
   "peak_mb": 2.646906852722168,
-  "rss_mb": 71.6015625
+  "rss_mb": 71.4296875
  },
  {
   "dataset": "college-private-777",
@@ -774,10 +846,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.21615659999952186,
+  "wall_s": 0.21619970000028843,
   "cpu_s": 0.21875,
   "peak_mb": 2.671755790710449,
-  "rss_mb": 71.61328125
+  "rss_mb": 71.41015625
  },
  {
   "dataset": "college-private-777",
@@ -786,10 +858,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 0.25025700000696816,
-  "cpu_s": 0.25,
+  "wall_s": 0.2494326000005458,
+  "cpu_s": 0.234375,
   "peak_mb": 2.6588239669799805,
-  "rss_mb": 71.6015625
+  "rss_mb": 71.40625
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 3,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.06577130000005127,
+  "cpu_s": 0.0625,
+  "peak_mb": 2.875,
+  "rss_mb": 71.41796875
  },
  {
   "dataset": "college-private-777",
@@ -798,10 +882,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 8.189999789465219e-05,
+  "wall_s": 7.950000053824624e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2845325469970703,
-  "rss_mb": 71.81640625
+  "rss_mb": 71.859375
  },
  {
   "dataset": "college-private-777",
@@ -810,10 +894,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 0.00014819999341852963,
+  "wall_s": 0.00014629999986937037,
   "cpu_s": 0.0,
   "peak_mb": 0.4762439727783203,
-  "rss_mb": 72.01171875
+  "rss_mb": 71.859375
  },
  {
   "dataset": "college-private-777",
@@ -822,10 +906,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 0.00017180001304950565,
+  "wall_s": 0.00016790000063338084,
   "cpu_s": 0.0,
   "peak_mb": 0.5370941162109375,
-  "rss_mb": 72.4765625
+  "rss_mb": 72.32421875
  },
  {
   "dataset": "college-private-777",
@@ -834,10 +918,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 0.00035940000088885427,
+  "wall_s": 0.0003557999998520245,
   "cpu_s": 0.0,
   "peak_mb": 0.950775146484375,
-  "rss_mb": 72.890625
+  "rss_mb": 72.73828125
  },
  {
   "dataset": "college-private-777",
@@ -846,10 +930,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 0.00026369999977760017,
+  "wall_s": 0.00011340000037307618,
   "cpu_s": 0.0,
   "peak_mb": 0.4524555206298828,
-  "rss_mb": 72.9296875
+  "rss_mb": 72.78125
  },
  {
   "dataset": "college-private-777",
@@ -858,10 +942,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 0.00026250000519212335,
+  "wall_s": 0.00024789999952190556,
   "cpu_s": 0.0,
   "peak_mb": 0.7917499542236328,
-  "rss_mb": 72.9296875
+  "rss_mb": 72.78125
  },
  {
   "dataset": "college-private-777",
@@ -870,10 +954,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 8.420000085607171e-05,
+  "wall_s": 7.29000003047986e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.30890846252441406,
-  "rss_mb": 72.9765625
+  "rss_mb": 72.82421875
  },
  {
   "dataset": "college-private-777",
@@ -882,10 +966,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 0.00018230000569019467,
+  "wall_s": 0.0001511999998911051,
   "cpu_s": 0.0,
   "peak_mb": 0.5220432281494141,
-  "rss_mb": 72.99609375
+  "rss_mb": 72.82421875
  },
  {
   "dataset": "college-private-777",
@@ -894,10 +978,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 0.00010910000128205866,
+  "wall_s": 9.580000005371403e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.39016151428222656,
-  "rss_mb": 73.0
+  "rss_mb": 72.859375
  },
  {
   "dataset": "college-private-777",
@@ -906,10 +990,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 0.00022869999520480633,
+  "wall_s": 0.00019999999949504854,
   "cpu_s": 0.0,
   "peak_mb": 0.6747074127197266,
-  "rss_mb": 73.00390625
+  "rss_mb": 72.86328125
  },
  {
   "dataset": "college-private-777",
@@ -918,10 +1002,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 0.00010389999079052359,
+  "wall_s": 9.57000002017594e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.38813018798828125,
-  "rss_mb": 73.00390625
+  "rss_mb": 72.86328125
  },
  {
   "dataset": "college-private-777",
@@ -930,10 +1014,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 0.00022429999080486596,
+  "wall_s": 0.00024219999977503903,
   "cpu_s": 0.0,
   "peak_mb": 0.6708908081054688,
-  "rss_mb": 73.00390625
+  "rss_mb": 72.86328125
  },
  {
   "dataset": "college-private-777",
@@ -942,1066 +1026,1198 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 7.529999129474163e-05,
+  "wall_s": 0.0001339999998890562,
   "cpu_s": 0.0,
   "peak_mb": 0.2628650665283203,
-  "rss_mb": 73.0625
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 3,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 9,
-  "wall_s": 0.00014500001270789653,
-  "cpu_s": 0.0,
-  "peak_mb": 0.4355335235595703,
-  "rss_mb": 73.0625
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 3,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 1,
-  "wall_s": 6.629999552387744e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.26354217529296875,
-  "rss_mb": 73.0625
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 3,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 9,
-  "wall_s": 0.00013580000086221844,
-  "cpu_s": 0.0,
-  "peak_mb": 0.43680572509765625,
-  "rss_mb": 73.0625
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 3,
-  "part": "prediction",
-  "method": "T",
-  "k": 1,
-  "wall_s": 0.00015169999096542597,
-  "cpu_s": 0.0,
-  "peak_mb": 0.5391254425048828,
-  "rss_mb": 73.0625
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 3,
-  "part": "prediction",
-  "method": "T",
-  "k": 9,
-  "wall_s": 0.00034840000444091856,
-  "cpu_s": 0.0,
-  "peak_mb": 0.9545917510986328,
-  "rss_mb": 73.0625
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 4,
-  "part": "step0",
-  "method": "Step 0",
-  "k": "",
-  "wall_s": 0.10158689999661874,
-  "cpu_s": 0.09375,
-  "peak_mb": 22.857327461242676,
-  "rss_mb": 74.85546875
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 4,
-  "part": "selection",
-  "method": "ε-CIS Step 1",
-  "k": "",
-  "wall_s": 0.008544100011931732,
-  "cpu_s": 0.015625,
-  "peak_mb": 7.466957092285156,
-  "rss_mb": 72.703125
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 4,
-  "part": "selection",
-  "method": "ε-CIS Steps 2–7",
-  "k": "",
-  "wall_s": 0.010570300000836141,
-  "cpu_s": 0.015625,
-  "peak_mb": 3.4712181091308594,
-  "rss_mb": 71.13671875
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 4,
-  "part": "selection",
-  "method": "RegENN",
-  "k": "",
-  "wall_s": 0.036857300001429394,
-  "cpu_s": 0.03125,
-  "peak_mb": 0.03307628631591797,
-  "rss_mb": 71.13671875
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 4,
-  "part": "selection",
-  "method": "RegCNN",
-  "k": "",
-  "wall_s": 0.06433649999962654,
-  "cpu_s": 0.0625,
-  "peak_mb": 0.03841972351074219,
-  "rss_mb": 71.13671875
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 4,
-  "part": "selection",
-  "method": "DiscENN",
-  "k": "",
-  "wall_s": 0.031815399997867644,
-  "cpu_s": 0.03125,
-  "peak_mb": 0.03970909118652344,
-  "rss_mb": 71.13671875
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 4,
-  "part": "selection",
-  "method": "DROP2-RE",
-  "k": "",
-  "wall_s": 0.10919970000395551,
-  "cpu_s": 0.109375,
-  "peak_mb": 2.666773796081543,
-  "rss_mb": 71.87109375
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 4,
-  "part": "selection",
-  "method": "DROP3-RE",
-  "k": "",
-  "wall_s": 0.18993870000122115,
-  "cpu_s": 0.1875,
-  "peak_mb": 2.6537046432495117,
-  "rss_mb": 71.875
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 4,
-  "part": "selection",
-  "method": "DROP2-RT",
-  "k": "",
-  "wall_s": 0.2567929000069853,
-  "cpu_s": 0.25,
-  "peak_mb": 2.6602964401245117,
-  "rss_mb": 71.88671875
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 4,
-  "part": "selection",
-  "method": "DROP3-RT",
-  "k": "",
-  "wall_s": 0.2413883999979589,
-  "cpu_s": 0.25,
-  "peak_mb": 2.656306266784668,
-  "rss_mb": 71.7734375
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 4,
-  "part": "prediction",
-  "method": "D",
-  "k": 1,
-  "wall_s": 8.199999865610152e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.2892723083496094,
-  "rss_mb": 72.18359375
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 4,
-  "part": "prediction",
-  "method": "D",
-  "k": 9,
-  "wall_s": 0.00014869999722577631,
-  "cpu_s": 0.0,
-  "peak_mb": 0.4851493835449219,
-  "rss_mb": 72.18359375
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 4,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 1,
-  "wall_s": 0.00017159999697469175,
-  "cpu_s": 0.0,
-  "peak_mb": 0.5377712249755859,
-  "rss_mb": 72.6484375
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 4,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 9,
-  "wall_s": 0.0003361000126460567,
-  "cpu_s": 0.0,
-  "peak_mb": 0.9520473480224609,
-  "rss_mb": 73.0625
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 4,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 1,
-  "wall_s": 0.0001176999940071255,
-  "cpu_s": 0.0,
-  "peak_mb": 0.4517784118652344,
-  "rss_mb": 73.17578125
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 4,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 9,
-  "wall_s": 0.0002401000092504546,
-  "cpu_s": 0.0,
-  "peak_mb": 0.7904777526855469,
-  "rss_mb": 73.17578125
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 1,
-  "wall_s": 7.419999747071415e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.30890846252441406,
-  "rss_mb": 73.21484375
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 9,
-  "wall_s": 0.00015609999536536634,
-  "cpu_s": 0.0,
-  "peak_mb": 0.5220432281494141,
-  "rss_mb": 73.21484375
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 1,
-  "wall_s": 9.109999518841505e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.3725566864013672,
-  "rss_mb": 73.21484375
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 9,
-  "wall_s": 0.00020339999173302203,
-  "cpu_s": 0.0,
-  "peak_mb": 0.6416301727294922,
-  "rss_mb": 73.21484375
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 1,
-  "wall_s": 9.159999899566174e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.3779735565185547,
-  "rss_mb": 73.21484375
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 9,
-  "wall_s": 0.0001925000105984509,
-  "cpu_s": 0.0,
-  "peak_mb": 0.6518077850341797,
-  "rss_mb": 73.21484375
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 1,
-  "wall_s": 7.170000753831118e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.2676048278808594,
-  "rss_mb": 73.390625
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 9,
-  "wall_s": 0.00012950001109857112,
-  "cpu_s": 0.0,
-  "peak_mb": 0.4444389343261719,
-  "rss_mb": 73.390625
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 1,
-  "wall_s": 6.600000779144466e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.2750530242919922,
-  "rss_mb": 73.39453125
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 4,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 9,
-  "wall_s": 0.00014080000983085483,
-  "cpu_s": 0.0,
-  "peak_mb": 0.4584331512451172,
-  "rss_mb": 73.39453125
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 4,
-  "part": "prediction",
-  "method": "T",
-  "k": 1,
-  "wall_s": 0.00013860000763088465,
-  "cpu_s": 0.0,
-  "peak_mb": 0.5391254425048828,
-  "rss_mb": 73.39453125
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 4,
-  "part": "prediction",
-  "method": "T",
-  "k": 9,
-  "wall_s": 0.00032539998937863857,
-  "cpu_s": 0.0,
-  "peak_mb": 0.9545917510986328,
-  "rss_mb": 73.39453125
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 5,
-  "part": "step0",
-  "method": "Step 0",
-  "k": "",
-  "wall_s": 0.08634340000571683,
-  "cpu_s": 0.078125,
-  "peak_mb": 22.85722064971924,
-  "rss_mb": 75.36328125
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 5,
-  "part": "selection",
-  "method": "ε-CIS Step 1",
-  "k": "",
-  "wall_s": 0.006945200002519414,
-  "cpu_s": 0.0,
-  "peak_mb": 7.466957092285156,
-  "rss_mb": 73.0625
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 5,
-  "part": "selection",
-  "method": "ε-CIS Steps 2–7",
-  "k": "",
-  "wall_s": 0.007617899987963028,
-  "cpu_s": 0.015625,
-  "peak_mb": 3.448598861694336,
-  "rss_mb": 73.73046875
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 5,
-  "part": "selection",
-  "method": "RegENN",
-  "k": "",
-  "wall_s": 0.029528300001402386,
-  "cpu_s": 0.03125,
-  "peak_mb": 0.03307628631591797,
-  "rss_mb": 73.73046875
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 5,
-  "part": "selection",
-  "method": "RegCNN",
-  "k": "",
-  "wall_s": 0.05182190000778064,
-  "cpu_s": 0.046875,
-  "peak_mb": 0.03847312927246094,
-  "rss_mb": 73.73046875
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 5,
-  "part": "selection",
-  "method": "DiscENN",
-  "k": "",
-  "wall_s": 0.02428479999070987,
-  "cpu_s": 0.03125,
-  "peak_mb": 0.03970909118652344,
-  "rss_mb": 73.73046875
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 5,
-  "part": "selection",
-  "method": "DROP2-RE",
-  "k": "",
-  "wall_s": 0.08535480000136886,
-  "cpu_s": 0.078125,
-  "peak_mb": 2.660822868347168,
-  "rss_mb": 72.90625
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 5,
-  "part": "selection",
-  "method": "DROP3-RE",
-  "k": "",
-  "wall_s": 0.1440772000059951,
-  "cpu_s": 0.140625,
-  "peak_mb": 2.6517820358276367,
   "rss_mb": 73.05859375
  },
  {
   "dataset": "college-private-777",
   "m": 777,
-  "fold": 5,
-  "part": "selection",
-  "method": "DROP2-RT",
-  "k": "",
-  "wall_s": 0.20837269999901764,
-  "cpu_s": 0.203125,
-  "peak_mb": 2.669070243835449,
-  "rss_mb": 73.01171875
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 5,
-  "part": "selection",
-  "method": "DROP3-RT",
-  "k": "",
-  "wall_s": 0.2320398000010755,
-  "cpu_s": 0.234375,
-  "peak_mb": 2.640566825866699,
-  "rss_mb": 73.08203125
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 5,
-  "part": "prediction",
-  "method": "D",
-  "k": 1,
-  "wall_s": 9.080000745598227e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.28724098205566406,
-  "rss_mb": 73.42578125
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 5,
-  "part": "prediction",
-  "method": "D",
-  "k": 9,
-  "wall_s": 0.00015899998834356666,
-  "cpu_s": 0.0,
-  "peak_mb": 0.48133277893066406,
-  "rss_mb": 73.62109375
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 5,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 1,
-  "wall_s": 0.00014910000027157366,
-  "cpu_s": 0.0,
-  "peak_mb": 0.5377712249755859,
-  "rss_mb": 74.0859375
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 5,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 9,
-  "wall_s": 0.00034550001146271825,
-  "cpu_s": 0.0,
-  "peak_mb": 0.9520473480224609,
-  "rss_mb": 74.5
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 5,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 1,
-  "wall_s": 0.00011739999172277749,
-  "cpu_s": 0.0,
-  "peak_mb": 0.45651817321777344,
-  "rss_mb": 74.88671875
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 5,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 9,
-  "wall_s": 0.0002562000008765608,
-  "cpu_s": 0.0,
-  "peak_mb": 0.7993831634521484,
-  "rss_mb": 74.88671875
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 5,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 1,
-  "wall_s": 7.510000432375818e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.3116168975830078,
-  "rss_mb": 74.95703125
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 5,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 9,
-  "wall_s": 0.00014740000187885016,
-  "cpu_s": 0.0,
-  "peak_mb": 0.5271320343017578,
-  "rss_mb": 74.9765625
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 5,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 1,
-  "wall_s": 9.339999814983457e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.38609886169433594,
-  "rss_mb": 75.06640625
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 5,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 9,
-  "wall_s": 0.00019359998987056315,
-  "cpu_s": 0.0,
-  "peak_mb": 0.6670742034912109,
-  "rss_mb": 75.10546875
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 5,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 1,
-  "wall_s": 9.370000043418258e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.3928699493408203,
-  "rss_mb": 75.14453125
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 5,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 9,
-  "wall_s": 0.00019469999824650586,
-  "cpu_s": 0.0,
-  "peak_mb": 0.6797962188720703,
-  "rss_mb": 75.14453125
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 5,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 1,
-  "wall_s": 6.450001092161983e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.2682819366455078,
-  "rss_mb": 75.3359375
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 5,
+  "fold": 3,
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 0.00014030000602360815,
+  "wall_s": 0.00014700000065204222,
   "cpu_s": 0.0,
-  "peak_mb": 0.4457111358642578,
-  "rss_mb": 75.3359375
+  "peak_mb": 0.4355335235595703,
+  "rss_mb": 73.05859375
  },
  {
   "dataset": "college-private-777",
   "m": 777,
-  "fold": 5,
+  "fold": 3,
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 6.579999171663076e-05,
+  "wall_s": 6.240000038815197e-05,
   "cpu_s": 0.0,
-  "peak_mb": 0.27640724182128906,
-  "rss_mb": 75.35546875
+  "peak_mb": 0.26354217529296875,
+  "rss_mb": 73.05859375
  },
  {
   "dataset": "college-private-777",
   "m": 777,
-  "fold": 5,
+  "fold": 3,
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 0.00013580000086221844,
+  "wall_s": 0.00012009999954898376,
   "cpu_s": 0.0,
-  "peak_mb": 0.46097755432128906,
-  "rss_mb": 75.35546875
+  "peak_mb": 0.43680572509765625,
+  "rss_mb": 73.05859375
  },
  {
   "dataset": "college-private-777",
   "m": 777,
-  "fold": 5,
+  "fold": 3,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 8.25000006443588e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.35833740234375,
+  "rss_mb": 73.10546875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 3,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.0001719999991109944,
+  "cpu_s": 0.0,
+  "peak_mb": 0.6149139404296875,
+  "rss_mb": 73.10546875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 3,
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 0.0001303000026382506,
+  "wall_s": 0.00013209999997343402,
   "cpu_s": 0.0,
   "peak_mb": 0.5391254425048828,
-  "rss_mb": 75.35546875
+  "rss_mb": 73.109375
  },
  {
   "dataset": "college-private-777",
   "m": 777,
-  "fold": 5,
+  "fold": 3,
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.0003284999984316528,
+  "wall_s": 0.0003115999998044572,
   "cpu_s": 0.0,
   "peak_mb": 0.9545917510986328,
-  "rss_mb": 75.35546875
+  "rss_mb": 73.109375
  },
  {
   "dataset": "college-private-777",
   "m": 777,
-  "fold": 6,
+  "fold": 4,
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.09513140001217835,
+  "wall_s": 0.09413399999993999,
   "cpu_s": 0.09375,
-  "peak_mb": 22.857678413391113,
-  "rss_mb": 76.609375
+  "peak_mb": 22.857327461242676,
+  "rss_mb": 74.4921875
  },
  {
   "dataset": "college-private-777",
   "m": 777,
-  "fold": 6,
+  "fold": 4,
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.006931600000825711,
-  "cpu_s": 0.015625,
+  "wall_s": 0.007604600000377104,
+  "cpu_s": 0.0,
   "peak_mb": 7.466957092285156,
-  "rss_mb": 73.125
+  "rss_mb": 76.140625
  },
  {
   "dataset": "college-private-777",
   "m": 777,
-  "fold": 6,
+  "fold": 4,
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.00786520000838209,
-  "cpu_s": 0.0,
-  "peak_mb": 3.4612998962402344,
-  "rss_mb": 72.6640625
+  "wall_s": 0.007904199999757111,
+  "cpu_s": 0.015625,
+  "peak_mb": 3.4712181091308594,
+  "rss_mb": 76.87890625
  },
  {
   "dataset": "college-private-777",
   "m": 777,
-  "fold": 6,
+  "fold": 4,
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.030345500010298565,
+  "wall_s": 0.031604100000549806,
   "cpu_s": 0.03125,
   "peak_mb": 0.03307628631591797,
-  "rss_mb": 72.6640625
+  "rss_mb": 73.1484375
  },
  {
   "dataset": "college-private-777",
   "m": 777,
-  "fold": 6,
+  "fold": 4,
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.052535399998305365,
+  "wall_s": 0.05399599999964266,
   "cpu_s": 0.046875,
   "peak_mb": 0.03841972351074219,
-  "rss_mb": 72.6640625
+  "rss_mb": 73.1484375
  },
  {
   "dataset": "college-private-777",
   "m": 777,
-  "fold": 6,
+  "fold": 4,
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.0235199000017019,
-  "cpu_s": 0.03125,
+  "wall_s": 0.025357999999869207,
+  "cpu_s": 0.015625,
   "peak_mb": 0.03970909118652344,
-  "rss_mb": 72.6640625
+  "rss_mb": 73.1484375
  },
  {
   "dataset": "college-private-777",
   "m": 777,
-  "fold": 6,
+  "fold": 4,
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.08168770000338554,
-  "cpu_s": 0.078125,
-  "peak_mb": 2.6554670333862305,
-  "rss_mb": 72.34375
+  "wall_s": 0.09581249999973807,
+  "cpu_s": 0.09375,
+  "peak_mb": 2.666773796081543,
+  "rss_mb": 71.85546875
  },
  {
   "dataset": "college-private-777",
   "m": 777,
-  "fold": 6,
+  "fold": 4,
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.15124910000304226,
+  "wall_s": 0.1493772000003446,
   "cpu_s": 0.15625,
-  "peak_mb": 2.647494316101074,
-  "rss_mb": 72.27734375
+  "peak_mb": 2.6537046432495117,
+  "rss_mb": 72.10546875
  },
  {
   "dataset": "college-private-777",
   "m": 777,
-  "fold": 6,
+  "fold": 4,
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.21554879999894183,
-  "cpu_s": 0.21875,
-  "peak_mb": 2.6633787155151367,
-  "rss_mb": 72.3359375
+  "wall_s": 0.21536100000048464,
+  "cpu_s": 0.203125,
+  "peak_mb": 2.6602964401245117,
+  "rss_mb": 71.8671875
  },
  {
   "dataset": "college-private-777",
   "m": 777,
-  "fold": 6,
+  "fold": 4,
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 0.25081159999535885,
-  "cpu_s": 0.25,
-  "peak_mb": 2.6543073654174805,
+  "wall_s": 0.24529199999960838,
+  "cpu_s": 0.234375,
+  "peak_mb": 2.656306266784668,
+  "rss_mb": 72.1171875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 4,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.06532200000037847,
+  "cpu_s": 0.0625,
+  "peak_mb": 2.8748703002929688,
+  "rss_mb": 71.34375
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 4,
+  "part": "prediction",
+  "method": "D",
+  "k": 1,
+  "wall_s": 8.760000037000282e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.2892723083496094,
+  "rss_mb": 71.8125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 4,
+  "part": "prediction",
+  "method": "D",
+  "k": 9,
+  "wall_s": 0.00015239999993355013,
+  "cpu_s": 0.0,
+  "peak_mb": 0.4851493835449219,
+  "rss_mb": 71.8125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 4,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 1,
+  "wall_s": 0.00016279999999824213,
+  "cpu_s": 0.0,
+  "peak_mb": 0.5377712249755859,
   "rss_mb": 72.27734375
  },
  {
   "dataset": "college-private-777",
   "m": 777,
-  "fold": 6,
+  "fold": 4,
   "part": "prediction",
-  "method": "D",
-  "k": 1,
-  "wall_s": 8.72999953571707e-05,
+  "method": "RegENN",
+  "k": 9,
+  "wall_s": 0.00035289999959786655,
   "cpu_s": 0.0,
-  "peak_mb": 0.28520965576171875,
-  "rss_mb": 72.6796875
+  "peak_mb": 0.9520473480224609,
+  "rss_mb": 72.69140625
  },
  {
   "dataset": "college-private-777",
   "m": 777,
-  "fold": 6,
+  "fold": 4,
   "part": "prediction",
-  "method": "D",
-  "k": 9,
-  "wall_s": 0.0001446999958716333,
+  "method": "RegCNN",
+  "k": 1,
+  "wall_s": 0.00012100000003556488,
   "cpu_s": 0.0,
-  "peak_mb": 0.47751617431640625,
+  "peak_mb": 0.4517784118652344,
   "rss_mb": 72.875
  },
  {
   "dataset": "college-private-777",
   "m": 777,
-  "fold": 6,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 1,
-  "wall_s": 0.00014740000187885016,
-  "cpu_s": 0.0,
-  "peak_mb": 0.5377712249755859,
-  "rss_mb": 73.75
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 6,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 9,
-  "wall_s": 0.00034550001146271825,
-  "cpu_s": 0.0,
-  "peak_mb": 0.9520473480224609,
-  "rss_mb": 74.1640625
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 6,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 1,
-  "wall_s": 0.00011440001253504306,
-  "cpu_s": 0.0,
-  "peak_mb": 0.4517784118652344,
-  "rss_mb": 74.20703125
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 6,
+  "fold": 4,
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 0.0002474000066285953,
+  "wall_s": 0.0002553999993324396,
   "cpu_s": 0.0,
   "peak_mb": 0.7904777526855469,
-  "rss_mb": 74.20703125
+  "rss_mb": 72.875
  },
  {
   "dataset": "college-private-777",
   "m": 777,
-  "fold": 6,
+  "fold": 4,
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 7.46000005165115e-05,
+  "wall_s": 8.639999941806309e-05,
   "cpu_s": 0.0,
-  "peak_mb": 0.2967205047607422,
-  "rss_mb": 74.3671875
+  "peak_mb": 0.30890846252441406,
+  "rss_mb": 72.9140625
  },
  {
   "dataset": "college-private-777",
   "m": 777,
-  "fold": 6,
+  "fold": 4,
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 0.0001446999958716333,
+  "wall_s": 0.00016310000046360074,
   "cpu_s": 0.0,
-  "peak_mb": 0.4991436004638672,
-  "rss_mb": 74.3828125
+  "peak_mb": 0.5220432281494141,
+  "rss_mb": 72.9140625
  },
  {
   "dataset": "college-private-777",
   "m": 777,
-  "fold": 6,
+  "fold": 4,
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 0.00010049999400507659,
+  "wall_s": 9.800000043469481e-05,
   "cpu_s": 0.0,
-  "peak_mb": 0.4003181457519531,
-  "rss_mb": 74.70703125
+  "peak_mb": 0.3725566864013672,
+  "rss_mb": 72.9453125
  },
  {
   "dataset": "college-private-777",
   "m": 777,
-  "fold": 6,
+  "fold": 4,
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 0.00022039999021217227,
+  "wall_s": 0.00020499999936873792,
   "cpu_s": 0.0,
-  "peak_mb": 0.6937904357910156,
-  "rss_mb": 74.70703125
+  "peak_mb": 0.6416301727294922,
+  "rss_mb": 72.9453125
  },
  {
   "dataset": "college-private-777",
   "m": 777,
-  "fold": 6,
+  "fold": 4,
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 9.770000178832561e-05,
+  "wall_s": 9.920000047713984e-05,
   "cpu_s": 0.0,
-  "peak_mb": 0.39896392822265625,
-  "rss_mb": 74.70703125
+  "peak_mb": 0.3779735565185547,
+  "rss_mb": 72.9453125
  },
  {
   "dataset": "college-private-777",
   "m": 777,
-  "fold": 6,
+  "fold": 4,
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 0.00020290000247769058,
+  "wall_s": 0.00020460000087041408,
   "cpu_s": 0.0,
-  "peak_mb": 0.6912460327148438,
-  "rss_mb": 74.70703125
+  "peak_mb": 0.6518077850341797,
+  "rss_mb": 72.9453125
  },
  {
   "dataset": "college-private-777",
   "m": 777,
-  "fold": 6,
+  "fold": 4,
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 6.900000153109431e-05,
+  "wall_s": 6.949999988137279e-05,
   "cpu_s": 0.0,
-  "peak_mb": 0.2621879577636719,
-  "rss_mb": 74.7265625
+  "peak_mb": 0.2676048278808594,
+  "rss_mb": 73.140625
  },
  {
   "dataset": "college-private-777",
   "m": 777,
-  "fold": 6,
+  "fold": 4,
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 0.0001260999997612089,
+  "wall_s": 0.00013779999972030055,
   "cpu_s": 0.0,
-  "peak_mb": 0.4342613220214844,
-  "rss_mb": 74.7265625
+  "peak_mb": 0.4444389343261719,
+  "rss_mb": 73.140625
  },
  {
   "dataset": "college-private-777",
   "m": 777,
-  "fold": 6,
+  "fold": 4,
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 5.8599995099939406e-05,
+  "wall_s": 6.990000019868603e-05,
   "cpu_s": 0.0,
-  "peak_mb": 0.2445831298828125,
-  "rss_mb": 74.7421875
+  "peak_mb": 0.2750530242919922,
+  "rss_mb": 73.19140625
  },
  {
   "dataset": "college-private-777",
   "m": 777,
-  "fold": 6,
+  "fold": 4,
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 0.00011780000932049006,
+  "wall_s": 0.000152900000102818,
   "cpu_s": 0.0,
-  "peak_mb": 0.40118408203125,
-  "rss_mb": 74.7421875
+  "peak_mb": 0.4584331512451172,
+  "rss_mb": 73.19140625
  },
  {
   "dataset": "college-private-777",
   "m": 777,
-  "fold": 6,
+  "fold": 4,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 9.279999994760146e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.35224342346191406,
+  "rss_mb": 73.23046875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 4,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.00018390000059298472,
+  "cpu_s": 0.0,
+  "peak_mb": 0.6034641265869141,
+  "rss_mb": 73.23046875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 4,
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 0.00015220000932458788,
+  "wall_s": 0.00014800000008108327,
   "cpu_s": 0.0,
   "peak_mb": 0.5391254425048828,
-  "rss_mb": 74.79296875
+  "rss_mb": 73.23046875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 4,
+  "part": "prediction",
+  "method": "T",
+  "k": 9,
+  "wall_s": 0.0004994999999325955,
+  "cpu_s": 0.0,
+  "peak_mb": 0.9545917510986328,
+  "rss_mb": 73.23046875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 5,
+  "part": "step0",
+  "method": "Step 0",
+  "k": "",
+  "wall_s": 0.09529849999944418,
+  "cpu_s": 0.09375,
+  "peak_mb": 22.85722064971924,
+  "rss_mb": 75.48046875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 5,
+  "part": "selection",
+  "method": "ε-CIS Step 1",
+  "k": "",
+  "wall_s": 0.007886899999903108,
+  "cpu_s": 0.0,
+  "peak_mb": 7.466957092285156,
+  "rss_mb": 76.48828125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 5,
+  "part": "selection",
+  "method": "ε-CIS Steps 2–7",
+  "k": "",
+  "wall_s": 0.008501700000124401,
+  "cpu_s": 0.0,
+  "peak_mb": 3.448598861694336,
+  "rss_mb": 77.44921875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 5,
+  "part": "selection",
+  "method": "RegENN",
+  "k": "",
+  "wall_s": 0.030217200000151934,
+  "cpu_s": 0.03125,
+  "peak_mb": 0.03307628631591797,
+  "rss_mb": 73.71875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 5,
+  "part": "selection",
+  "method": "RegCNN",
+  "k": "",
+  "wall_s": 0.053248899999744026,
+  "cpu_s": 0.046875,
+  "peak_mb": 0.03847312927246094,
+  "rss_mb": 73.71875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 5,
+  "part": "selection",
+  "method": "DiscENN",
+  "k": "",
+  "wall_s": 0.023935299999720883,
+  "cpu_s": 0.03125,
+  "peak_mb": 0.03970909118652344,
+  "rss_mb": 73.71875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 5,
+  "part": "selection",
+  "method": "DROP2-RE",
+  "k": "",
+  "wall_s": 0.08444449999933568,
+  "cpu_s": 0.078125,
+  "peak_mb": 2.660822868347168,
+  "rss_mb": 72.41796875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 5,
+  "part": "selection",
+  "method": "DROP3-RE",
+  "k": "",
+  "wall_s": 0.14692859999922803,
+  "cpu_s": 0.140625,
+  "peak_mb": 2.6517820358276367,
+  "rss_mb": 72.4140625
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 5,
+  "part": "selection",
+  "method": "DROP2-RT",
+  "k": "",
+  "wall_s": 0.21016829999916808,
+  "cpu_s": 0.203125,
+  "peak_mb": 2.669070243835449,
+  "rss_mb": 72.421875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 5,
+  "part": "selection",
+  "method": "DROP3-RT",
+  "k": "",
+  "wall_s": 0.23722499999985303,
+  "cpu_s": 0.234375,
+  "peak_mb": 2.640566825866699,
+  "rss_mb": 72.734375
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 5,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.06423820000054548,
+  "cpu_s": 0.0625,
+  "peak_mb": 2.8751983642578125,
+  "rss_mb": 71.78515625
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 5,
+  "part": "prediction",
+  "method": "D",
+  "k": 1,
+  "wall_s": 8.170000000973232e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.28724098205566406,
+  "rss_mb": 72.24609375
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 5,
+  "part": "prediction",
+  "method": "D",
+  "k": 9,
+  "wall_s": 0.0001534000002720859,
+  "cpu_s": 0.0,
+  "peak_mb": 0.48133277893066406,
+  "rss_mb": 72.24609375
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 5,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 1,
+  "wall_s": 0.00018180000006395858,
+  "cpu_s": 0.0,
+  "peak_mb": 0.5377712249755859,
+  "rss_mb": 72.32421875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 5,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 9,
+  "wall_s": 0.00040410000019619474,
+  "cpu_s": 0.0,
+  "peak_mb": 0.9520473480224609,
+  "rss_mb": 72.73828125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 5,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 1,
+  "wall_s": 0.00012879999940196285,
+  "cpu_s": 0.0,
+  "peak_mb": 0.45651817321777344,
+  "rss_mb": 72.77734375
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 5,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 9,
+  "wall_s": 0.00027460000001156004,
+  "cpu_s": 0.0,
+  "peak_mb": 0.7993831634521484,
+  "rss_mb": 72.78125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 5,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 1,
+  "wall_s": 8.319999960804125e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.3116168975830078,
+  "rss_mb": 72.8046875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 5,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 9,
+  "wall_s": 0.0001717000004646252,
+  "cpu_s": 0.0,
+  "peak_mb": 0.5271320343017578,
+  "rss_mb": 72.8203125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 5,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 1,
+  "wall_s": 0.00011410000024625333,
+  "cpu_s": 0.0,
+  "peak_mb": 0.38609886169433594,
+  "rss_mb": 72.8515625
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 5,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 9,
+  "wall_s": 0.00020950000089214882,
+  "cpu_s": 0.0,
+  "peak_mb": 0.6670742034912109,
+  "rss_mb": 72.8515625
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 5,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 1,
+  "wall_s": 0.00010709999969549244,
+  "cpu_s": 0.0,
+  "peak_mb": 0.3928699493408203,
+  "rss_mb": 72.8828125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 5,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 9,
+  "wall_s": 0.0002193000000261236,
+  "cpu_s": 0.0,
+  "peak_mb": 0.6797962188720703,
+  "rss_mb": 72.8828125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 5,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 1,
+  "wall_s": 7.140000070648966e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.2682819366455078,
+  "rss_mb": 72.93359375
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 5,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 9,
+  "wall_s": 0.00014459999965765746,
+  "cpu_s": 0.0,
+  "peak_mb": 0.4457111358642578,
+  "rss_mb": 72.93359375
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 5,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 1,
+  "wall_s": 7.349999941652641e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.27640724182128906,
+  "rss_mb": 72.953125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 5,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 9,
+  "wall_s": 0.00014800000008108327,
+  "cpu_s": 0.0,
+  "peak_mb": 0.46097755432128906,
+  "rss_mb": 72.953125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 5,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 9.719999980006833e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.3563060760498047,
+  "rss_mb": 72.98046875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 5,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.00019080000038229628,
+  "cpu_s": 0.0,
+  "peak_mb": 0.6110973358154297,
+  "rss_mb": 72.98046875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 5,
+  "part": "prediction",
+  "method": "T",
+  "k": 1,
+  "wall_s": 0.00014989999999670545,
+  "cpu_s": 0.0,
+  "peak_mb": 0.5391254425048828,
+  "rss_mb": 72.98046875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 5,
+  "part": "prediction",
+  "method": "T",
+  "k": 9,
+  "wall_s": 0.0003633999995145132,
+  "cpu_s": 0.0,
+  "peak_mb": 0.9545917510986328,
+  "rss_mb": 72.98046875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 6,
+  "part": "step0",
+  "method": "Step 0",
+  "k": "",
+  "wall_s": 0.09579459999986284,
+  "cpu_s": 0.09375,
+  "peak_mb": 22.85722064971924,
+  "rss_mb": 75.8828125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 6,
+  "part": "selection",
+  "method": "ε-CIS Step 1",
+  "k": "",
+  "wall_s": 0.007775500000207103,
+  "cpu_s": 0.0,
+  "peak_mb": 7.466957092285156,
+  "rss_mb": 76.6328125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 6,
+  "part": "selection",
+  "method": "ε-CIS Steps 2–7",
+  "k": "",
+  "wall_s": 0.008158900000125868,
+  "cpu_s": 0.0,
+  "peak_mb": 3.4612998962402344,
+  "rss_mb": 77.2890625
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 6,
+  "part": "selection",
+  "method": "RegENN",
+  "k": "",
+  "wall_s": 0.03174409999974159,
+  "cpu_s": 0.03125,
+  "peak_mb": 0.03307628631591797,
+  "rss_mb": 73.55859375
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 6,
+  "part": "selection",
+  "method": "RegCNN",
+  "k": "",
+  "wall_s": 0.06419310000001133,
+  "cpu_s": 0.0625,
+  "peak_mb": 0.03841972351074219,
+  "rss_mb": 73.55859375
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 6,
+  "part": "selection",
+  "method": "DiscENN",
+  "k": "",
+  "wall_s": 0.030698999999913212,
+  "cpu_s": 0.015625,
+  "peak_mb": 0.03970909118652344,
+  "rss_mb": 73.55859375
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 6,
+  "part": "selection",
+  "method": "DROP2-RE",
+  "k": "",
+  "wall_s": 0.08494049999990239,
+  "cpu_s": 0.09375,
+  "peak_mb": 2.6554670333862305,
+  "rss_mb": 72.61328125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 6,
+  "part": "selection",
+  "method": "DROP3-RE",
+  "k": "",
+  "wall_s": 0.14628390000052605,
+  "cpu_s": 0.140625,
+  "peak_mb": 2.647494316101074,
+  "rss_mb": 72.421875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 6,
+  "part": "selection",
+  "method": "DROP2-RT",
+  "k": "",
+  "wall_s": 0.21592940000027738,
+  "cpu_s": 0.21875,
+  "peak_mb": 2.6633787155151367,
+  "rss_mb": 72.70703125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 6,
+  "part": "selection",
+  "method": "DROP3-RT",
+  "k": "",
+  "wall_s": 0.2530820000001768,
+  "cpu_s": 0.25,
+  "peak_mb": 2.6543073654174805,
+  "rss_mb": 74.47265625
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 6,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.06441760000052454,
+  "cpu_s": 0.0625,
+  "peak_mb": 2.8748931884765625,
+  "rss_mb": 72.19140625
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 6,
+  "part": "prediction",
+  "method": "D",
+  "k": 1,
+  "wall_s": 7.929999992484227e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.28520965576171875,
+  "rss_mb": 72.65625
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 6,
+  "part": "prediction",
+  "method": "D",
+  "k": 9,
+  "wall_s": 0.00013940000008005882,
+  "cpu_s": 0.0,
+  "peak_mb": 0.47751617431640625,
+  "rss_mb": 72.84765625
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 6,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 1,
+  "wall_s": 0.0001526000005469541,
+  "cpu_s": 0.0,
+  "peak_mb": 0.5377712249755859,
+  "rss_mb": 73.30859375
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 6,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 9,
+  "wall_s": 0.0003175000001647277,
+  "cpu_s": 0.0,
+  "peak_mb": 0.9520473480224609,
+  "rss_mb": 73.72265625
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 6,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 1,
+  "wall_s": 0.0001191000001199427,
+  "cpu_s": 0.0,
+  "peak_mb": 0.4517784118652344,
+  "rss_mb": 73.76171875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 6,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 9,
+  "wall_s": 0.0002403999997113715,
+  "cpu_s": 0.0,
+  "peak_mb": 0.7904777526855469,
+  "rss_mb": 73.76171875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 6,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 1,
+  "wall_s": 7.74000000092201e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.2967205047607422,
+  "rss_mb": 73.80078125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 6,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 9,
+  "wall_s": 0.0001474999999118154,
+  "cpu_s": 0.0,
+  "peak_mb": 0.4991436004638672,
+  "rss_mb": 73.80859375
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 6,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 1,
+  "wall_s": 0.00010019999990618089,
+  "cpu_s": 0.0,
+  "peak_mb": 0.4003181457519531,
+  "rss_mb": 73.93359375
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 6,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 9,
+  "wall_s": 0.0002069000001938548,
+  "cpu_s": 0.0,
+  "peak_mb": 0.6937904357910156,
+  "rss_mb": 73.93359375
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 6,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 1,
+  "wall_s": 9.790000058274018e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.39896392822265625,
+  "rss_mb": 73.96875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 6,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 9,
+  "wall_s": 0.00020320000021456508,
+  "cpu_s": 0.0,
+  "peak_mb": 0.6912460327148438,
+  "rss_mb": 73.96875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 6,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 1,
+  "wall_s": 6.370000028255163e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.2621879577636719,
+  "rss_mb": 74.140625
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 6,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 9,
+  "wall_s": 0.00012869999955000822,
+  "cpu_s": 0.0,
+  "peak_mb": 0.4342613220214844,
+  "rss_mb": 74.140625
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 6,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 1,
+  "wall_s": 5.690000034519471e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.2445831298828125,
+  "rss_mb": 74.140625
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 6,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 9,
+  "wall_s": 0.0001129000002038083,
+  "cpu_s": 0.0,
+  "peak_mb": 0.40118408203125,
+  "rss_mb": 74.140625
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 6,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 8.900000011635711e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.34479522705078125,
+  "rss_mb": 74.25390625
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 6,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.00018049999926006421,
+  "cpu_s": 0.0,
+  "peak_mb": 0.5894699096679688,
+  "rss_mb": 74.25390625
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 6,
+  "part": "prediction",
+  "method": "T",
+  "k": 1,
+  "wall_s": 0.00013330000001587905,
+  "cpu_s": 0.0,
+  "peak_mb": 0.5391254425048828,
+  "rss_mb": 74.25390625
  },
  {
   "dataset": "college-private-777",
@@ -2010,10 +2226,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.00037400001019705087,
+  "wall_s": 0.00030559999959223205,
   "cpu_s": 0.0,
   "peak_mb": 0.9545917510986328,
-  "rss_mb": 74.79296875
+  "rss_mb": 74.2578125
  },
  {
   "dataset": "college-private-777",
@@ -2022,10 +2238,10 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.0888896999967983,
+  "wall_s": 0.09385629999997036,
   "cpu_s": 0.09375,
   "peak_mb": 22.85722064971924,
-  "rss_mb": 75.88671875
+  "rss_mb": 75.77734375
  },
  {
   "dataset": "college-private-777",
@@ -2034,10 +2250,10 @@
   "part": "selection",
   "method": "ε-CIS Step 1",
   "k": "",
-  "wall_s": 0.007634099994902499,
-  "cpu_s": 0.0,
+  "wall_s": 0.007405999999718915,
+  "cpu_s": 0.015625,
   "peak_mb": 7.466957092285156,
-  "rss_mb": 74.19921875
+  "rss_mb": 77.27734375
  },
  {
   "dataset": "college-private-777",
@@ -2046,10 +2262,10 @@
   "part": "selection",
   "method": "ε-CIS Steps 2–7",
   "k": "",
-  "wall_s": 0.007789899987983517,
-  "cpu_s": 0.015625,
+  "wall_s": 0.008694000000105007,
+  "cpu_s": 0.0,
   "peak_mb": 3.4700374603271484,
-  "rss_mb": 74.453125
+  "rss_mb": 75.734375
  },
  {
   "dataset": "college-private-777",
@@ -2058,10 +2274,10 @@
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.02946449999581091,
+  "wall_s": 0.03195570000025327,
   "cpu_s": 0.03125,
   "peak_mb": 0.03307628631591797,
-  "rss_mb": 74.453125
+  "rss_mb": 72.00390625
  },
  {
   "dataset": "college-private-777",
@@ -2070,10 +2286,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.051136900001438335,
+  "wall_s": 0.05358680000063032,
   "cpu_s": 0.046875,
   "peak_mb": 0.03848838806152344,
-  "rss_mb": 74.453125
+  "rss_mb": 72.00390625
  },
  {
   "dataset": "college-private-777",
@@ -2082,10 +2298,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.023619600004167296,
-  "cpu_s": 0.03125,
+  "wall_s": 0.024214399999436864,
+  "cpu_s": 0.015625,
   "peak_mb": 0.03970909118652344,
-  "rss_mb": 74.453125
+  "rss_mb": 72.00390625
  },
  {
   "dataset": "college-private-777",
@@ -2094,10 +2310,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.08767160000570584,
+  "wall_s": 0.08647990000008576,
   "cpu_s": 0.09375,
   "peak_mb": 2.667933464050293,
-  "rss_mb": 75.65234375
+  "rss_mb": 74.6796875
  },
  {
   "dataset": "college-private-777",
@@ -2106,10 +2322,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.14688369999930728,
-  "cpu_s": 0.140625,
+  "wall_s": 0.14887499999986176,
+  "cpu_s": 0.15625,
   "peak_mb": 2.6513853073120117,
-  "rss_mb": 75.90234375
+  "rss_mb": 74.68359375
  },
  {
   "dataset": "college-private-777",
@@ -2118,10 +2334,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.21592600000440143,
-  "cpu_s": 0.21875,
+  "wall_s": 0.215632800000094,
+  "cpu_s": 0.203125,
   "peak_mb": 2.6752805709838867,
-  "rss_mb": 76.15234375
+  "rss_mb": 74.70703125
  },
  {
   "dataset": "college-private-777",
@@ -2130,10 +2346,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 0.2450793000025442,
+  "wall_s": 0.24300959999982297,
   "cpu_s": 0.234375,
   "peak_mb": 2.6599836349487305,
-  "rss_mb": 76.16015625
+  "rss_mb": 74.70703125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 7,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.06340110000019195,
+  "cpu_s": 0.0625,
+  "peak_mb": 2.8749618530273438,
+  "rss_mb": 72.3984375
  },
  {
   "dataset": "college-private-777",
@@ -2142,9 +2370,45 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 8.590001380071044e-05,
+  "wall_s": 8.04999999672873e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2899494171142578,
+  "rss_mb": 72.75390625
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 7,
+  "part": "prediction",
+  "method": "D",
+  "k": 9,
+  "wall_s": 0.00015720000010333024,
+  "cpu_s": 0.0,
+  "peak_mb": 0.4864215850830078,
+  "rss_mb": 72.953125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 7,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 1,
+  "wall_s": 0.0001539999993838137,
+  "cpu_s": 0.0,
+  "peak_mb": 0.5377712249755859,
+  "rss_mb": 73.41796875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 7,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 9,
+  "wall_s": 0.00030590000005759066,
+  "cpu_s": 0.0,
+  "peak_mb": 0.9520473480224609,
   "rss_mb": 73.83203125
  },
  {
@@ -2152,48 +2416,12 @@
   "m": 777,
   "fold": 7,
   "part": "prediction",
-  "method": "D",
-  "k": 9,
-  "wall_s": 0.00015839999832678586,
-  "cpu_s": 0.0,
-  "peak_mb": 0.4864215850830078,
-  "rss_mb": 74.02734375
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 7,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 1,
-  "wall_s": 0.00015160000475589186,
-  "cpu_s": 0.0,
-  "peak_mb": 0.5377712249755859,
-  "rss_mb": 74.90234375
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 7,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 9,
-  "wall_s": 0.00032279999868478626,
-  "cpu_s": 0.0,
-  "peak_mb": 0.9520473480224609,
-  "rss_mb": 75.3203125
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 7,
-  "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 0.00012799999967683107,
+  "wall_s": 0.00011549999999260763,
   "cpu_s": 0.0,
   "peak_mb": 0.455841064453125,
-  "rss_mb": 75.36328125
+  "rss_mb": 74.015625
  },
  {
   "dataset": "college-private-777",
@@ -2202,10 +2430,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 0.00023839999630581588,
+  "wall_s": 0.00023859999964770395,
   "cpu_s": 0.0,
   "peak_mb": 0.7981109619140625,
-  "rss_mb": 75.36328125
+  "rss_mb": 74.015625
  },
  {
   "dataset": "college-private-777",
@@ -2214,10 +2442,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 7.37999944249168e-05,
+  "wall_s": 7.540000024164328e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.29401206970214844,
-  "rss_mb": 75.39453125
+  "rss_mb": 74.0234375
  },
  {
   "dataset": "college-private-777",
@@ -2226,10 +2454,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 0.00016170000890269876,
+  "wall_s": 0.00014029999965714524,
   "cpu_s": 0.0,
   "peak_mb": 0.49405479431152344,
-  "rss_mb": 75.3984375
+  "rss_mb": 74.0234375
  },
  {
   "dataset": "college-private-777",
@@ -2238,10 +2466,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 9.529999806545675e-05,
+  "wall_s": 0.00010030000066763023,
   "cpu_s": 0.0,
   "peak_mb": 0.3671398162841797,
-  "rss_mb": 75.9609375
+  "rss_mb": 74.1171875
  },
  {
   "dataset": "college-private-777",
@@ -2250,10 +2478,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 0.0001931000006152317,
+  "wall_s": 0.0001785000004019821,
   "cpu_s": 0.0,
   "peak_mb": 0.6314525604248047,
-  "rss_mb": 75.9609375
+  "rss_mb": 74.1171875
  },
  {
   "dataset": "college-private-777",
@@ -2262,10 +2490,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 0.0001007999962894246,
+  "wall_s": 9.310000041296007e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.37932777404785156,
-  "rss_mb": 75.98046875
+  "rss_mb": 74.16015625
  },
  {
   "dataset": "college-private-777",
@@ -2274,10 +2502,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 0.0001951000012923032,
+  "wall_s": 0.00019220000012865057,
   "cpu_s": 0.0,
   "peak_mb": 0.6543521881103516,
-  "rss_mb": 75.98046875
+  "rss_mb": 74.16015625
  },
  {
   "dataset": "college-private-777",
@@ -2286,10 +2514,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 6.429999484680593e-05,
+  "wall_s": 0.00011869999980262946,
   "cpu_s": 0.0,
   "peak_mb": 0.26354217529296875,
-  "rss_mb": 76.0
+  "rss_mb": 74.17578125
  },
  {
   "dataset": "college-private-777",
@@ -2298,10 +2526,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 0.00014040000678505749,
+  "wall_s": 0.00027829999999084976,
   "cpu_s": 0.0,
   "peak_mb": 0.43680572509765625,
-  "rss_mb": 76.0
+  "rss_mb": 74.17578125
  },
  {
   "dataset": "college-private-777",
@@ -2310,10 +2538,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 6.269999721553177e-05,
+  "wall_s": 7.389999973383965e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.260833740234375,
-  "rss_mb": 76.0
+  "rss_mb": 74.17578125
  },
  {
   "dataset": "college-private-777",
@@ -2322,10 +2550,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 0.00012700000661425292,
+  "wall_s": 0.0001446999995096121,
   "cpu_s": 0.0,
   "peak_mb": 0.4317169189453125,
-  "rss_mb": 76.0
+  "rss_mb": 74.17578125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 7,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 0.00010449999990669312,
+  "cpu_s": 0.0,
+  "peak_mb": 0.3651084899902344,
+  "rss_mb": 74.17578125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 7,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.00019879999945260352,
+  "cpu_s": 0.0,
+  "peak_mb": 0.6276359558105469,
+  "rss_mb": 74.17578125
  },
  {
   "dataset": "college-private-777",
@@ -2334,10 +2586,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 0.00013499999477062374,
+  "wall_s": 0.00014480000027106144,
   "cpu_s": 0.0,
   "peak_mb": 0.5391254425048828,
-  "rss_mb": 76.0
+  "rss_mb": 74.17578125
  },
  {
   "dataset": "college-private-777",
@@ -2346,10 +2598,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.000308899994706735,
+  "wall_s": 0.00035399999978835694,
   "cpu_s": 0.0,
   "peak_mb": 0.9545917510986328,
-  "rss_mb": 76.0
+  "rss_mb": 74.17578125
  },
  {
   "dataset": "college-private-777",
@@ -2358,382 +2610,418 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.0905200999986846,
+  "wall_s": 0.0948843999995006,
   "cpu_s": 0.09375,
   "peak_mb": 22.921956062316895,
+  "rss_mb": 76.03515625
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 8,
+  "part": "selection",
+  "method": "ε-CIS Step 1",
+  "k": "",
+  "wall_s": 0.008179299999937939,
+  "cpu_s": 0.015625,
+  "peak_mb": 7.488319396972656,
+  "rss_mb": 76.7109375
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 8,
+  "part": "selection",
+  "method": "ε-CIS Steps 2–7",
+  "k": "",
+  "wall_s": 0.008148199999595818,
+  "cpu_s": 0.0,
+  "peak_mb": 3.4043874740600586,
+  "rss_mb": 77.6640625
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 8,
+  "part": "selection",
+  "method": "RegENN",
+  "k": "",
+  "wall_s": 0.02986499999951775,
+  "cpu_s": 0.03125,
+  "peak_mb": 0.033115386962890625,
+  "rss_mb": 73.93359375
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 8,
+  "part": "selection",
+  "method": "RegCNN",
+  "k": "",
+  "wall_s": 0.054977900000267255,
+  "cpu_s": 0.0625,
+  "peak_mb": 0.0384674072265625,
+  "rss_mb": 73.93359375
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 8,
+  "part": "selection",
+  "method": "DiscENN",
+  "k": "",
+  "wall_s": 0.025597900000320806,
+  "cpu_s": 0.03125,
+  "peak_mb": 0.03975677490234375,
+  "rss_mb": 73.93359375
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 8,
+  "part": "selection",
+  "method": "DROP2-RE",
+  "k": "",
+  "wall_s": 0.0816794000002119,
+  "cpu_s": 0.078125,
+  "peak_mb": 2.6666297912597656,
+  "rss_mb": 75.5390625
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 8,
+  "part": "selection",
+  "method": "DROP3-RE",
+  "k": "",
+  "wall_s": 0.14684589999978925,
+  "cpu_s": 0.140625,
+  "peak_mb": 2.6526031494140625,
+  "rss_mb": 75.6640625
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 8,
+  "part": "selection",
+  "method": "DROP2-RT",
+  "k": "",
+  "wall_s": 0.20890979999967385,
+  "cpu_s": 0.203125,
+  "peak_mb": 2.6784400939941406,
+  "rss_mb": 75.6640625
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 8,
+  "part": "selection",
+  "method": "DROP3-RT",
+  "k": "",
+  "wall_s": 0.23927650000041467,
+  "cpu_s": 0.234375,
+  "peak_mb": 2.6627845764160156,
+  "rss_mb": 72.140625
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 8,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.063451800000621,
+  "cpu_s": 0.0625,
+  "peak_mb": 2.8829269409179688,
+  "rss_mb": 72.01171875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 8,
+  "part": "prediction",
+  "method": "D",
+  "k": 1,
+  "wall_s": 8.08000004326459e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.28487396240234375,
+  "rss_mb": 72.46875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 8,
+  "part": "prediction",
+  "method": "D",
+  "k": 9,
+  "wall_s": 0.00014569999984814785,
+  "cpu_s": 0.0,
+  "peak_mb": 0.4770660400390625,
+  "rss_mb": 72.66015625
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 8,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 1,
+  "wall_s": 0.00014230000033421675,
+  "cpu_s": 0.0,
+  "peak_mb": 0.531559944152832,
+  "rss_mb": 73.33203125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 8,
+  "part": "prediction",
+  "method": "RegENN",
+  "k": 9,
+  "wall_s": 0.00032639999972161604,
+  "cpu_s": 0.0,
+  "peak_mb": 0.940526008605957,
+  "rss_mb": 73.7421875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 8,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 1,
+  "wall_s": 0.00010589999965304742,
+  "cpu_s": 0.0,
+  "peak_mb": 0.4466571807861328,
+  "rss_mb": 73.78125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 8,
+  "part": "prediction",
+  "method": "RegCNN",
+  "k": 9,
+  "wall_s": 0.00024310000026162015,
+  "cpu_s": 0.0,
+  "peak_mb": 0.7810153961181641,
+  "rss_mb": 73.78125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 1,
+  "wall_s": 7.580000055895653e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.3109464645385742,
+  "rss_mb": 73.828125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DiscENN",
+  "k": 9,
+  "wall_s": 0.00014550000014423858,
+  "cpu_s": 0.0,
+  "peak_mb": 0.5260496139526367,
+  "rss_mb": 73.828125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 1,
+  "wall_s": 9.070000032807002e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.3871583938598633,
+  "rss_mb": 73.92578125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DROP2-RE",
+  "k": 9,
+  "wall_s": 0.00018729999919742113,
+  "cpu_s": 0.0,
+  "peak_mb": 0.6692323684692383,
+  "rss_mb": 73.92578125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 1,
+  "wall_s": 9.210000007442432e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.39116954803466797,
+  "rss_mb": 73.9296875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DROP3-RE",
+  "k": 9,
+  "wall_s": 0.00020169999970676145,
+  "cpu_s": 0.0,
+  "peak_mb": 0.6767683029174805,
+  "rss_mb": 73.9296875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 1,
+  "wall_s": 6.409999969037017e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.2768516540527344,
+  "rss_mb": 74.1328125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DROP2-RT",
+  "k": 9,
+  "wall_s": 0.00013109999963489827,
+  "cpu_s": 0.0,
+  "peak_mb": 0.4619941711425781,
+  "rss_mb": 74.1328125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 1,
+  "wall_s": 6.399999983841553e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.27350902557373047,
+  "rss_mb": 74.15234375
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 8,
+  "part": "prediction",
+  "method": "DROP3-RT",
+  "k": 9,
+  "wall_s": 0.00013670000043930486,
+  "cpu_s": 0.0,
+  "peak_mb": 0.45571422576904297,
+  "rss_mb": 74.15234375
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 8,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 7.980000009411015e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.3410301208496094,
+  "rss_mb": 74.20703125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 8,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.00016599999980826396,
+  "cpu_s": 0.0,
+  "peak_mb": 0.5825691223144531,
+  "rss_mb": 74.20703125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 8,
+  "part": "prediction",
+  "method": "T",
+  "k": 1,
+  "wall_s": 0.00019549999979062704,
+  "cpu_s": 0.0,
+  "peak_mb": 0.5335655212402344,
+  "rss_mb": 74.2109375
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 8,
+  "part": "prediction",
+  "method": "T",
+  "k": 9,
+  "wall_s": 0.00033489999987068586,
+  "cpu_s": 0.0,
+  "peak_mb": 0.9442939758300781,
+  "rss_mb": 74.2109375
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 9,
+  "part": "step0",
+  "method": "Step 0",
+  "k": "",
+  "wall_s": 0.09542979999969248,
+  "cpu_s": 0.09375,
+  "peak_mb": 22.921956062316895,
+  "rss_mb": 76.11328125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 9,
+  "part": "selection",
+  "method": "ε-CIS Step 1",
+  "k": "",
+  "wall_s": 0.00800710000021354,
+  "cpu_s": 0.0,
+  "peak_mb": 7.488319396972656,
+  "rss_mb": 77.55078125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 9,
+  "part": "selection",
+  "method": "ε-CIS Steps 2–7",
+  "k": "",
+  "wall_s": 0.007517999999436142,
+  "cpu_s": 0.015625,
+  "peak_mb": 3.531643867492676,
   "rss_mb": 77.95703125
  },
  {
   "dataset": "college-private-777",
   "m": 777,
-  "fold": 8,
-  "part": "selection",
-  "method": "ε-CIS Step 1",
-  "k": "",
-  "wall_s": 0.006921599997440353,
-  "cpu_s": 0.0,
-  "peak_mb": 7.488319396972656,
-  "rss_mb": 74.6796875
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 8,
-  "part": "selection",
-  "method": "ε-CIS Steps 2–7",
-  "k": "",
-  "wall_s": 0.008184699996490963,
-  "cpu_s": 0.015625,
-  "peak_mb": 3.4043874740600586,
-  "rss_mb": 74.765625
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 8,
+  "fold": 9,
   "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.02974089999042917,
+  "wall_s": 0.031643199999962235,
   "cpu_s": 0.03125,
   "peak_mb": 0.033115386962890625,
-  "rss_mb": 74.765625
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 8,
-  "part": "selection",
-  "method": "RegCNN",
-  "k": "",
-  "wall_s": 0.05246409999381285,
-  "cpu_s": 0.0625,
-  "peak_mb": 0.0384674072265625,
-  "rss_mb": 74.765625
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 8,
-  "part": "selection",
-  "method": "DiscENN",
-  "k": "",
-  "wall_s": 0.02364930001203902,
-  "cpu_s": 0.015625,
-  "peak_mb": 0.03975677490234375,
-  "rss_mb": 74.765625
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 8,
-  "part": "selection",
-  "method": "DROP2-RE",
-  "k": "",
-  "wall_s": 0.08422520000021905,
-  "cpu_s": 0.078125,
-  "peak_mb": 2.6666297912597656,
-  "rss_mb": 76.2265625
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 8,
-  "part": "selection",
-  "method": "DROP3-RE",
-  "k": "",
-  "wall_s": 0.1463794000010239,
-  "cpu_s": 0.140625,
-  "peak_mb": 2.6526031494140625,
-  "rss_mb": 76.2265625
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 8,
-  "part": "selection",
-  "method": "DROP2-RT",
-  "k": "",
-  "wall_s": 0.21699440000520553,
-  "cpu_s": 0.21875,
-  "peak_mb": 2.6784400939941406,
-  "rss_mb": 76.23046875
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 8,
-  "part": "selection",
-  "method": "DROP3-RT",
-  "k": "",
-  "wall_s": 0.24214440000650939,
-  "cpu_s": 0.234375,
-  "peak_mb": 2.6627845764160156,
-  "rss_mb": 76.234375
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 8,
-  "part": "prediction",
-  "method": "D",
-  "k": 1,
-  "wall_s": 7.760000880807638e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.28487396240234375,
-  "rss_mb": 72.5703125
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 8,
-  "part": "prediction",
-  "method": "D",
-  "k": 9,
-  "wall_s": 0.00014579998969566077,
-  "cpu_s": 0.0,
-  "peak_mb": 0.4770660400390625,
-  "rss_mb": 72.765625
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 8,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 1,
-  "wall_s": 0.0001483000087318942,
-  "cpu_s": 0.0,
-  "peak_mb": 0.531559944152832,
-  "rss_mb": 73.62890625
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 8,
-  "part": "prediction",
-  "method": "RegENN",
-  "k": 9,
-  "wall_s": 0.0003296999930171296,
-  "cpu_s": 0.0,
-  "peak_mb": 0.940526008605957,
-  "rss_mb": 74.03515625
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 8,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 1,
-  "wall_s": 0.00011500000255182385,
-  "cpu_s": 0.0,
-  "peak_mb": 0.4466571807861328,
-  "rss_mb": 74.078125
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 8,
-  "part": "prediction",
-  "method": "RegCNN",
-  "k": 9,
-  "wall_s": 0.00024819999816827476,
-  "cpu_s": 0.0,
-  "peak_mb": 0.7810153961181641,
-  "rss_mb": 74.078125
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 1,
-  "wall_s": 7.810001261532307e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.3109464645385742,
-  "rss_mb": 74.1484375
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DiscENN",
-  "k": 9,
-  "wall_s": 0.00016429999959655106,
-  "cpu_s": 0.0,
-  "peak_mb": 0.5260496139526367,
-  "rss_mb": 74.171875
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 1,
-  "wall_s": 9.889999637380242e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.3871583938598633,
-  "rss_mb": 74.48046875
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DROP2-RE",
-  "k": 9,
-  "wall_s": 0.00019940000493079424,
-  "cpu_s": 0.0,
-  "peak_mb": 0.6692323684692383,
-  "rss_mb": 74.48046875
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 1,
-  "wall_s": 0.00011480000102892518,
-  "cpu_s": 0.0,
-  "peak_mb": 0.39116954803466797,
-  "rss_mb": 74.48046875
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DROP3-RE",
-  "k": 9,
-  "wall_s": 0.00021100000594742596,
-  "cpu_s": 0.0,
-  "peak_mb": 0.6767683029174805,
-  "rss_mb": 74.48046875
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 1,
-  "wall_s": 6.939999002497643e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.2768516540527344,
-  "rss_mb": 74.5
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DROP2-RT",
-  "k": 9,
-  "wall_s": 0.00013770000077784061,
-  "cpu_s": 0.0,
-  "peak_mb": 0.4619941711425781,
-  "rss_mb": 74.5
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 1,
-  "wall_s": 7.270000060088933e-05,
-  "cpu_s": 0.0,
-  "peak_mb": 0.27350902557373047,
-  "rss_mb": 74.51953125
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 8,
-  "part": "prediction",
-  "method": "DROP3-RT",
-  "k": 9,
-  "wall_s": 0.0001370999962091446,
-  "cpu_s": 0.0,
-  "peak_mb": 0.45571422576904297,
-  "rss_mb": 74.51953125
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 8,
-  "part": "prediction",
-  "method": "T",
-  "k": 1,
-  "wall_s": 0.00013719999697059393,
-  "cpu_s": 0.0,
-  "peak_mb": 0.5335655212402344,
-  "rss_mb": 74.5234375
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 8,
-  "part": "prediction",
-  "method": "T",
-  "k": 9,
-  "wall_s": 0.0003276999923400581,
-  "cpu_s": 0.0,
-  "peak_mb": 0.9442939758300781,
-  "rss_mb": 74.52734375
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 9,
-  "part": "step0",
-  "method": "Step 0",
-  "k": "",
-  "wall_s": 0.094537400000263,
-  "cpu_s": 0.09375,
-  "peak_mb": 22.921956062316895,
-  "rss_mb": 76.6640625
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 9,
-  "part": "selection",
-  "method": "ε-CIS Step 1",
-  "k": "",
-  "wall_s": 0.0072949000023072585,
-  "cpu_s": 0.0,
-  "peak_mb": 7.488319396972656,
-  "rss_mb": 73.671875
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 9,
-  "part": "selection",
-  "method": "ε-CIS Steps 2–7",
-  "k": "",
-  "wall_s": 0.00866229999519419,
-  "cpu_s": 0.015625,
-  "peak_mb": 3.531643867492676,
-  "rss_mb": 74.21875
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 9,
-  "part": "selection",
-  "method": "RegENN",
-  "k": "",
-  "wall_s": 0.03052390000084415,
-  "cpu_s": 0.03125,
-  "peak_mb": 0.033115386962890625,
-  "rss_mb": 74.21875
+  "rss_mb": 74.21484375
  },
  {
   "dataset": "college-private-777",
@@ -2742,10 +3030,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.05288289999589324,
+  "wall_s": 0.05415440000069793,
   "cpu_s": 0.046875,
   "peak_mb": 0.03841400146484375,
-  "rss_mb": 74.21875
+  "rss_mb": 74.21484375
  },
  {
   "dataset": "college-private-777",
@@ -2754,10 +3042,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.024769199997535907,
+  "wall_s": 0.024817600000460516,
   "cpu_s": 0.03125,
   "peak_mb": 0.03975677490234375,
-  "rss_mb": 74.21875
+  "rss_mb": 74.21484375
  },
  {
   "dataset": "college-private-777",
@@ -2766,10 +3054,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.08531629999924917,
-  "cpu_s": 0.078125,
+  "wall_s": 0.08929170000010345,
+  "cpu_s": 0.09375,
   "peak_mb": 2.6681861877441406,
-  "rss_mb": 76.2734375
+  "rss_mb": 74.94921875
  },
  {
   "dataset": "college-private-777",
@@ -2778,10 +3066,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.14604449999751523,
+  "wall_s": 0.149265999999443,
   "cpu_s": 0.140625,
   "peak_mb": 2.6610069274902344,
-  "rss_mb": 76.26953125
+  "rss_mb": 75.2109375
  },
  {
   "dataset": "college-private-777",
@@ -2790,10 +3078,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.2166752000048291,
+  "wall_s": 0.23730710000018007,
   "cpu_s": 0.21875,
   "peak_mb": 2.6729774475097656,
-  "rss_mb": 76.26953125
+  "rss_mb": 75.4609375
  },
  {
   "dataset": "college-private-777",
@@ -2802,10 +3090,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 0.2531989999988582,
-  "cpu_s": 0.265625,
+  "wall_s": 0.24944590000086464,
+  "cpu_s": 0.25,
   "peak_mb": 2.6716461181640625,
-  "rss_mb": 76.26953125
+  "rss_mb": 75.46875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 9,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.06514319999951113,
+  "cpu_s": 0.0625,
+  "peak_mb": 2.8835601806640625,
+  "rss_mb": 72.796875
  },
  {
   "dataset": "college-private-777",
@@ -2814,10 +3114,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 0.00010049999400507659,
+  "wall_s": 8.160000015777769e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.28821659088134766,
-  "rss_mb": 73.5234375
+  "rss_mb": 72.84765625
  },
  {
   "dataset": "college-private-777",
@@ -2826,10 +3126,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 0.0001640999980736524,
+  "wall_s": 0.0001616000008652918,
   "cpu_s": 0.0,
   "peak_mb": 0.48334598541259766,
-  "rss_mb": 73.71875
+  "rss_mb": 73.04296875
  },
  {
   "dataset": "college-private-777",
@@ -2838,10 +3138,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 0.00015659999917261302,
+  "wall_s": 0.00014660000033472897,
   "cpu_s": 0.0,
   "peak_mb": 0.5322284698486328,
-  "rss_mb": 74.58203125
+  "rss_mb": 73.71484375
  },
  {
   "dataset": "college-private-777",
@@ -2850,10 +3150,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 0.0003353999927639961,
+  "wall_s": 0.00042209999992337544,
   "cpu_s": 0.0,
   "peak_mb": 0.9417819976806641,
-  "rss_mb": 74.98828125
+  "rss_mb": 73.92578125
  },
  {
   "dataset": "college-private-777",
@@ -2862,10 +3162,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 0.00012409999908413738,
+  "wall_s": 0.00011039999935746891,
   "cpu_s": 0.0,
   "peak_mb": 0.44197750091552734,
-  "rss_mb": 75.02734375
+  "rss_mb": 73.96484375
  },
  {
   "dataset": "college-private-777",
@@ -2874,10 +3174,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 0.00027630000840872526,
+  "wall_s": 0.0003775000004679896,
   "cpu_s": 0.0,
   "peak_mb": 0.7722234725952148,
-  "rss_mb": 75.02734375
+  "rss_mb": 73.96484375
  },
  {
   "dataset": "college-private-777",
@@ -2886,10 +3186,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 7.679998816456646e-05,
+  "wall_s": 7.839999943826115e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2821998596191406,
-  "rss_mb": 75.046875
+  "rss_mb": 73.984375
  },
  {
   "dataset": "college-private-777",
@@ -2898,10 +3198,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 0.00016260000120382756,
+  "wall_s": 0.00015929999972286168,
   "cpu_s": 0.0,
   "peak_mb": 0.4720420837402344,
-  "rss_mb": 75.046875
+  "rss_mb": 73.984375
  },
  {
   "dataset": "college-private-777",
@@ -2910,10 +3210,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 0.00010520000068936497,
+  "wall_s": 0.0001019000001178938,
   "cpu_s": 0.0,
   "peak_mb": 0.38114166259765625,
-  "rss_mb": 75.35546875
+  "rss_mb": 74.01953125
  },
  {
   "dataset": "college-private-777",
@@ -2922,10 +3222,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 0.00021460000425577164,
+  "wall_s": 0.00017980000029638177,
   "cpu_s": 0.0,
   "peak_mb": 0.657928466796875,
-  "rss_mb": 75.35546875
+  "rss_mb": 74.01953125
  },
  {
   "dataset": "college-private-777",
@@ -2934,10 +3234,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 0.00010999999358318746,
+  "wall_s": 8.720000005268957e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.38181018829345703,
-  "rss_mb": 75.359375
+  "rss_mb": 74.01953125
  },
  {
   "dataset": "college-private-777",
@@ -2946,10 +3246,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 0.00021460000425577164,
+  "wall_s": 0.00017950000074051786,
   "cpu_s": 0.0,
   "peak_mb": 0.659184455871582,
-  "rss_mb": 75.359375
+  "rss_mb": 74.01953125
  },
  {
   "dataset": "college-private-777",
@@ -2958,10 +3258,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 7.280000136233866e-05,
+  "wall_s": 6.150000081106555e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2715034484863281,
-  "rss_mb": 75.37890625
+  "rss_mb": 74.0390625
  },
  {
   "dataset": "college-private-777",
@@ -2970,10 +3270,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 0.00015759999223519117,
+  "wall_s": 0.00012590000005729962,
   "cpu_s": 0.0,
   "peak_mb": 0.4519462585449219,
-  "rss_mb": 75.37890625
+  "rss_mb": 74.0390625
  },
  {
   "dataset": "college-private-777",
@@ -2982,10 +3282,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 7.160000677686185e-05,
+  "wall_s": 5.919999966863543e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.26348114013671875,
-  "rss_mb": 75.3984375
+  "rss_mb": 74.0546875
  },
  {
   "dataset": "college-private-777",
@@ -2994,10 +3294,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 0.0001436000020476058,
+  "wall_s": 0.00011859999995067483,
   "cpu_s": 0.0,
   "peak_mb": 0.4368743896484375,
-  "rss_mb": 75.3984375
+  "rss_mb": 74.0546875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 9,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 7.999999979801942e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.35306358337402344,
+  "rss_mb": 74.11328125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 9,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.0001609999999345746,
+  "cpu_s": 0.0,
+  "peak_mb": 0.6051769256591797,
+  "rss_mb": 74.11328125
  },
  {
   "dataset": "college-private-777",
@@ -3006,10 +3330,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 0.00014630000805482268,
+  "wall_s": 0.0001280999995287857,
   "cpu_s": 0.0,
   "peak_mb": 0.5335655212402344,
-  "rss_mb": 75.40234375
+  "rss_mb": 74.11328125
  },
  {
   "dataset": "college-private-777",
@@ -3018,10 +3342,10 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.0003311999898869544,
+  "wall_s": 0.00029830000039510196,
   "cpu_s": 0.0,
   "peak_mb": 0.9442939758300781,
-  "rss_mb": 75.40625
+  "rss_mb": 74.1171875
  },
  {
   "dataset": "college-private-777",
@@ -3030,9 +3354,33 @@
   "part": "step0",
   "method": "Step 0",
   "k": "",
-  "wall_s": 0.1038548000069568,
-  "cpu_s": 0.109375,
-  "peak_mb": 22.92241382598877,
+  "wall_s": 0.0951548000002731,
+  "cpu_s": 0.09375,
+  "peak_mb": 22.921956062316895,
+  "rss_mb": 76.41015625
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 10,
+  "part": "selection",
+  "method": "ε-CIS Step 1",
+  "k": "",
+  "wall_s": 0.006986600000345788,
+  "cpu_s": 0.0,
+  "peak_mb": 7.488319396972656,
+  "rss_mb": 77.01171875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 10,
+  "part": "selection",
+  "method": "ε-CIS Steps 2–7",
+  "k": "",
+  "wall_s": 0.007681600000069011,
+  "cpu_s": 0.015625,
+  "peak_mb": 3.414194107055664,
   "rss_mb": 77.62890625
  },
  {
@@ -3040,36 +3388,12 @@
   "m": 777,
   "fold": 10,
   "part": "selection",
-  "method": "ε-CIS Step 1",
-  "k": "",
-  "wall_s": 0.008053099998505786,
-  "cpu_s": 0.0,
-  "peak_mb": 7.488319396972656,
-  "rss_mb": 75.02734375
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 10,
-  "part": "selection",
-  "method": "ε-CIS Steps 2–7",
-  "k": "",
-  "wall_s": 0.008422700004302897,
-  "cpu_s": 0.015625,
-  "peak_mb": 3.414194107055664,
-  "rss_mb": 75.12109375
- },
- {
-  "dataset": "college-private-777",
-  "m": 777,
-  "fold": 10,
-  "part": "selection",
   "method": "RegENN",
   "k": "",
-  "wall_s": 0.03242689999751747,
+  "wall_s": 0.03177810000033787,
   "cpu_s": 0.03125,
   "peak_mb": 0.033123016357421875,
-  "rss_mb": 75.12109375
+  "rss_mb": 73.88671875
  },
  {
   "dataset": "college-private-777",
@@ -3078,10 +3402,10 @@
   "part": "selection",
   "method": "RegCNN",
   "k": "",
-  "wall_s": 0.052402200002688915,
-  "cpu_s": 0.046875,
+  "wall_s": 0.055367100000694336,
+  "cpu_s": 0.0625,
   "peak_mb": 0.0384674072265625,
-  "rss_mb": 75.12109375
+  "rss_mb": 73.88671875
  },
  {
   "dataset": "college-private-777",
@@ -3090,10 +3414,10 @@
   "part": "selection",
   "method": "DiscENN",
   "k": "",
-  "wall_s": 0.024345600002561696,
+  "wall_s": 0.02474069999971107,
   "cpu_s": 0.03125,
   "peak_mb": 0.03975677490234375,
-  "rss_mb": 75.12109375
+  "rss_mb": 73.88671875
  },
  {
   "dataset": "college-private-777",
@@ -3102,10 +3426,10 @@
   "part": "selection",
   "method": "DROP2-RE",
   "k": "",
-  "wall_s": 0.08448389999102801,
-  "cpu_s": 0.078125,
+  "wall_s": 0.08616859999983717,
+  "cpu_s": 0.09375,
   "peak_mb": 2.6683082580566406,
-  "rss_mb": 76.03125
+  "rss_mb": 74.94921875
  },
  {
   "dataset": "college-private-777",
@@ -3114,10 +3438,10 @@
   "part": "selection",
   "method": "DROP3-RE",
   "k": "",
-  "wall_s": 0.14689889999863226,
+  "wall_s": 0.14904229999956442,
   "cpu_s": 0.140625,
   "peak_mb": 2.6646194458007812,
-  "rss_mb": 76.03125
+  "rss_mb": 75.07421875
  },
  {
   "dataset": "college-private-777",
@@ -3126,10 +3450,10 @@
   "part": "selection",
   "method": "DROP2-RT",
   "k": "",
-  "wall_s": 0.21362019999651238,
+  "wall_s": 0.2154469999995854,
   "cpu_s": 0.21875,
   "peak_mb": 2.680225372314453,
-  "rss_mb": 76.06640625
+  "rss_mb": 75.1015625
  },
  {
   "dataset": "college-private-777",
@@ -3138,10 +3462,22 @@
   "part": "selection",
   "method": "DROP3-RT",
   "k": "",
-  "wall_s": 0.24266639999405015,
-  "cpu_s": 0.234375,
+  "wall_s": 0.2438547000001563,
+  "cpu_s": 0.25,
   "peak_mb": 2.672740936279297,
-  "rss_mb": 76.06640625
+  "rss_mb": 75.1015625
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 10,
+  "part": "selection",
+  "method": "CRDISA",
+  "k": "",
+  "wall_s": 0.06281310000031226,
+  "cpu_s": 0.0625,
+  "peak_mb": 2.882904052734375,
+  "rss_mb": 72.62109375
  },
  {
   "dataset": "college-private-777",
@@ -3150,10 +3486,10 @@
   "part": "prediction",
   "method": "D",
   "k": 1,
-  "wall_s": 8.05000017862767e-05,
+  "wall_s": 7.809999988239724e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2728404998779297,
-  "rss_mb": 73.3203125
+  "rss_mb": 73.05859375
  },
  {
   "dataset": "college-private-777",
@@ -3162,10 +3498,10 @@
   "part": "prediction",
   "method": "D",
   "k": 9,
-  "wall_s": 0.0001548000000184402,
+  "wall_s": 0.00015279999934136868,
   "cpu_s": 0.0,
   "peak_mb": 0.45445823669433594,
-  "rss_mb": 73.50390625
+  "rss_mb": 73.2421875
  },
  {
   "dataset": "college-private-777",
@@ -3174,10 +3510,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 1,
-  "wall_s": 0.00015269999857991934,
+  "wall_s": 0.00014830000054644188,
   "cpu_s": 0.0,
   "peak_mb": 0.5328969955444336,
-  "rss_mb": 74.37109375
+  "rss_mb": 73.92578125
  },
  {
   "dataset": "college-private-777",
@@ -3186,10 +3522,10 @@
   "part": "prediction",
   "method": "RegENN",
   "k": 9,
-  "wall_s": 0.00036979999276809394,
+  "wall_s": 0.0003649000000223168,
   "cpu_s": 0.0,
   "peak_mb": 0.9430379867553711,
-  "rss_mb": 74.78125
+  "rss_mb": 74.3359375
  },
  {
   "dataset": "college-private-777",
@@ -3198,10 +3534,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 1,
-  "wall_s": 0.00011969999468419701,
+  "wall_s": 0.00012100000003556488,
   "cpu_s": 0.0,
   "peak_mb": 0.4473257064819336,
-  "rss_mb": 74.8203125
+  "rss_mb": 74.375
  },
  {
   "dataset": "college-private-777",
@@ -3210,10 +3546,10 @@
   "part": "prediction",
   "method": "RegCNN",
   "k": 9,
-  "wall_s": 0.00025949999690055847,
+  "wall_s": 0.0002569999996921979,
   "cpu_s": 0.0,
   "peak_mb": 0.7822713851928711,
-  "rss_mb": 74.8203125
+  "rss_mb": 74.375
  },
  {
   "dataset": "college-private-777",
@@ -3222,10 +3558,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 1,
-  "wall_s": 8.759999764151871e-05,
+  "wall_s": 6.850000045233173e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.26749229431152344,
-  "rss_mb": 75.046875
+  "rss_mb": 74.39453125
  },
  {
   "dataset": "college-private-777",
@@ -3234,10 +3570,10 @@
   "part": "prediction",
   "method": "DiscENN",
   "k": 9,
-  "wall_s": 0.00014850001025479287,
+  "wall_s": 0.00014400000054592965,
   "cpu_s": 0.0,
   "peak_mb": 0.4444103240966797,
-  "rss_mb": 75.046875
+  "rss_mb": 74.39453125
  },
  {
   "dataset": "college-private-777",
@@ -3246,10 +3582,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 1,
-  "wall_s": 0.00013270000636111945,
+  "wall_s": 0.00010610000026645139,
   "cpu_s": 0.0,
   "peak_mb": 0.3791360855102539,
-  "rss_mb": 75.171875
+  "rss_mb": 74.51953125
  },
  {
   "dataset": "college-private-777",
@@ -3258,10 +3594,10 @@
   "part": "prediction",
   "method": "DROP2-RE",
   "k": 9,
-  "wall_s": 0.0002445999998599291,
+  "wall_s": 0.00024020000000746222,
   "cpu_s": 0.0,
   "peak_mb": 0.6541604995727539,
-  "rss_mb": 75.171875
+  "rss_mb": 74.51953125
  },
  {
   "dataset": "college-private-777",
@@ -3270,10 +3606,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 1,
-  "wall_s": 0.00010540000221226364,
+  "wall_s": 0.00011360000007698545,
   "cpu_s": 0.0,
   "peak_mb": 0.3838157653808594,
-  "rss_mb": 75.17578125
+  "rss_mb": 74.5546875
  },
  {
   "dataset": "college-private-777",
@@ -3282,10 +3618,10 @@
   "part": "prediction",
   "method": "DROP3-RE",
   "k": 9,
-  "wall_s": 0.0002209999947808683,
+  "wall_s": 0.00025460000051680254,
   "cpu_s": 0.0,
   "peak_mb": 0.6629524230957031,
-  "rss_mb": 75.17578125
+  "rss_mb": 74.5546875
  },
  {
   "dataset": "college-private-777",
@@ -3294,10 +3630,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 1,
-  "wall_s": 7.37999944249168e-05,
+  "wall_s": 6.949999988137279e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2721719741821289,
-  "rss_mb": 75.17578125
+  "rss_mb": 74.5546875
  },
  {
   "dataset": "college-private-777",
@@ -3306,10 +3642,10 @@
   "part": "prediction",
   "method": "DROP2-RT",
   "k": 9,
-  "wall_s": 0.00014099999680183828,
+  "wall_s": 0.00013699999999516876,
   "cpu_s": 0.0,
   "peak_mb": 0.4532022476196289,
-  "rss_mb": 75.17578125
+  "rss_mb": 74.5546875
  },
  {
   "dataset": "college-private-777",
@@ -3318,10 +3654,10 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 1,
-  "wall_s": 7.129998994059861e-05,
+  "wall_s": 6.829999983892776e-05,
   "cpu_s": 0.0,
   "peak_mb": 0.2694978713989258,
-  "rss_mb": 75.17578125
+  "rss_mb": 74.5546875
  },
  {
   "dataset": "college-private-777",
@@ -3330,10 +3666,34 @@
   "part": "prediction",
   "method": "DROP3-RT",
   "k": 9,
-  "wall_s": 0.00014540000120177865,
+  "wall_s": 0.000137400000312482,
   "cpu_s": 0.0,
   "peak_mb": 0.4481782913208008,
-  "rss_mb": 75.17578125
+  "rss_mb": 74.5546875
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 10,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 1,
+  "wall_s": 8.379999962926377e-05,
+  "cpu_s": 0.0,
+  "peak_mb": 0.3303337097167969,
+  "rss_mb": 74.58203125
+ },
+ {
+  "dataset": "college-private-777",
+  "m": 777,
+  "fold": 10,
+  "part": "prediction",
+  "method": "CRDISA",
+  "k": 9,
+  "wall_s": 0.00017949999983102316,
+  "cpu_s": 0.0,
+  "peak_mb": 0.5624732971191406,
+  "rss_mb": 74.58203125
  },
  {
   "dataset": "college-private-777",
@@ -3342,10 +3702,10 @@
   "part": "prediction",
   "method": "T",
   "k": 1,
-  "wall_s": 0.000148899998748675,
+  "wall_s": 0.00013980000039737206,
   "cpu_s": 0.0,
   "peak_mb": 0.5335655212402344,
-  "rss_mb": 75.17578125
+  "rss_mb": 74.58203125
  },
  {
   "dataset": "college-private-777",
@@ -3354,9 +3714,9 @@
   "part": "prediction",
   "method": "T",
   "k": 9,
-  "wall_s": 0.0003848000051220879,
+  "wall_s": 0.00034839999989344506,
   "cpu_s": 0.0,
   "peak_mb": 0.9442939758300781,
-  "rss_mb": 75.17578125
+  "rss_mb": 74.58203125
  }
 ]

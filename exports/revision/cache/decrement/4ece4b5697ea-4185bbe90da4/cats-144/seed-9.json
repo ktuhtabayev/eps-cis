@@ -1,0 +1,106 @@
+{
+ "dataset": "cats-144",
+ "seed": 9,
+ "stage": "decrement",
+ "m": 144,
+ "rows": [
+  {
+   "dataset": "cats-144",
+   "seed": 9,
+   "stage": "decrement",
+   "method": "R",
+   "variant": "1111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 1.761111111111111,
+   "rmse": 2.2628030797614223,
+   "r2": 0.13013476862818107,
+   "train_size": 2.0,
+   "share_kept": 0.01543231961836613,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "cats-144",
+   "seed": 9,
+   "stage": "decrement",
+   "method": "D",
+   "variant": "1111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 1.3274433147870646,
+   "rmse": 1.6510742528597928,
+   "r2": 0.536882001061835,
+   "train_size": 127.6,
+   "share_kept": 0.9845676803816339,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "cats-144",
+   "seed": 9,
+   "stage": "decrement",
+   "method": "R",
+   "variant": "2111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 1.8506944444444444,
+   "rmse": 2.35450218847967,
+   "r2": 0.05820442202597331,
+   "train_size": 1.9,
+   "share_kept": 0.014657125819916517,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "cats-144",
+   "seed": 9,
+   "stage": "decrement",
+   "method": "D",
+   "variant": "2111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 1.341245398120398,
+   "rmse": 1.657218617824646,
+   "r2": 0.5334286605517689,
+   "train_size": 127.7,
+   "share_kept": 0.9853428741800835,
+   "fallbacks": 0
+  }
+ ],
+ "random": [],
+ "events": [],
+ "seconds": {
+  "step0": 0.021797,
+  "eps-cis": 0.100289,
+  "baselines": 8e-06,
+  "predict": 0.002183,
+  "random": 6e-06,
+  "total": 0.124284
+ },
+ "arrays": {
+  "predictions": {
+   "D|1111|10|1|average": "p0",
+   "D|2111|10|1|average": "p1",
+   "R|1111|10|1|average": "p2",
+   "R|2111|10|1|average": "p3"
+  },
+  "baselines": {},
+  "folds": [
+   "f0",
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8",
+   "f9"
+  ]
+ },
+ "peak_memory_mb": 48.66796875,
+ "worker_seconds": 0.143,
+ "code": "4185bbe90da42b49f618d372892f189a46e672b2f7cd3456a27b03a5eab3b202"
+}

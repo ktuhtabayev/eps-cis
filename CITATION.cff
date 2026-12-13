@@ -27,6 +27,15 @@ authors:
     orcid: "https://orcid.org/0009-0007-9593-1180"
     affiliation: "University of Business and Science"
 version: 1.0.0
+date-released: 2026-12-13
+doi: 10.5281/zenodo.25150154
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25150154
+    description: "All versions: resolves to the latest archived release."
+  - type: doi
+    value: 10.5281/zenodo.25150155
+    description: "Version 1.0.0, the release of the article's revision."
 license: MIT
 repository-code: "https://github.com/ktuhtabayev/eps-cis"
 keywords:

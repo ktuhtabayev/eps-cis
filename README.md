@@ -1,5 +1,7 @@
 # ε-CIS — ε-Compactness Instance Selection
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25150154.svg)](https://doi.org/10.5281/zenodo.25150154)
+
 Python implementation of **ε-Compactness Instance Selection (ε-CIS)** — *«Алгоритм селекции
 обучающей выборки для задачи регрессии»*, training-sample selection for regression — as a
 library, the `eps-cis` command line, a desktop GUI and a portable Windows executable. From a
@@ -177,7 +179,12 @@ If you use ε-CIS, please cite it with the metadata in [CITATION.cff](CITATION.c
 it as "Cite this repository"):
 
 > Tuhtabayev, K., Nuritdinov, N., Nabijonov, R., Mirsaidov, I. (2026). *ε-Compactness Instance
-> Selection (ε-CIS)*, version 1.0.0. Zenodo (the DOI is added with the archived release).
+> Selection (ε-CIS)*, version 1.0.0. Zenodo. https://doi.org/10.5281/zenodo.25150155
+
+Version 1.0.0, the release of the article's revision, is archived on Zenodo as
+[10.5281/zenodo.25150155](https://doi.org/10.5281/zenodo.25150155);
+[10.5281/zenodo.25150154](https://doi.org/10.5281/zenodo.25150154) always resolves to the latest
+version.
 
 ## License
 

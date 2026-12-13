@@ -86,7 +86,7 @@ If you use ε-CIS, please cite it with the metadata in [CITATION.cff](CITATION.c
 it as "Cite this repository"):
 
 > Tuhtabayev, K., Nuritdinov, N., Nabijonov, R., Mirsaidov, I. (2026). *ε-Compactness Instance
-> Selection (ε-CIS)*, version 1.0.0. ⟨DOI⟩
+> Selection (ε-CIS)*, version 1.0.0. Zenodo (the DOI is added with the archived release).
 
 ## License
 

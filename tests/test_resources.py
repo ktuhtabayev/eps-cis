@@ -20,7 +20,7 @@ HASHES = {
         "ff1a4afa454e1b3aa810f2c858eac728f99e957a8c26718e4ab3ff2409522016"
     ),
 }
-"""The committed resources."""
+"""The six-object example, the title note and the guide: kept out of Git since 1.0.0 (ADR-038)."""
 LOCAL = {
     "Problem Statement/Problem Statement (ε-CIS).pdf": (
         "b0e28ebae1f9bf76c1f5ddd613ef376374f75a563c016c984b09e2d98557e435"
@@ -37,8 +37,11 @@ def sha256(path: Path) -> str:
 
 
 @pytest.mark.parametrize(("name", "digest"), HASHES.items())
-def test_committed_resources_are_unchanged(name: str, digest: str):
-    assert sha256(RESOURCES / name) == digest
+def test_the_example_the_guide_and_the_title_note_are_unchanged(name: str, digest: str):
+    path = RESOURCES / name
+    if not path.exists():
+        pytest.skip("not part of the repository (ADR-015, ADR-038)")
+    assert sha256(path) == digest
 
 
 @pytest.mark.parametrize(("name", "digest"), LOCAL.items())

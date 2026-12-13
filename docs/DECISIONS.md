@@ -826,7 +826,9 @@ for their licences, the six fetched datasets, their built-in copies and their ce
 is the target value of a training object, so the cells of those six datasets would publish most
 of their target column. Every other output of `exports/revision/` is committed: the revision's
 tables, figures, `numbers.json`, report, timing and the grid cells of the ten datasets the
-repository holds. `scripts/reproduce.py` downloads the six datasets and computes their cells.
+repository holds. `scripts/reproduce.py` downloads the six datasets and computes their cells. CI
+downloads them too, before the tests only: the job that builds the Windows executable never does,
+so the released executable holds the default dataset and the ten datasets of the repository.
 
 Before the repository was made public, the six datasets and the files of `resources/` had been
 committed from the start. To publish the history without them, it was rewritten once with

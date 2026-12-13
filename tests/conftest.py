@@ -47,6 +47,13 @@ FETCHED = (
     "Heterogeneous/South-African-Heart/South-African-Heart (462, 9, 2)",
 )
 """The datasets the repository does not hold: ``scripts/fetch_datasets.py`` prepares them."""
+FETCHED_ABSENT = [
+    stem for stem in FETCHED
+    if not all((DATASETS / f"{stem}{suffix}").is_file() for suffix in (".csv", ".dat"))
+]  # fmt: skip
+"""The datasets of scripts/fetch_datasets.py that are not prepared yet."""
+BUILTIN_COUNT = 17 - len(FETCHED_ABSENT)
+"""The datasets present: the default, the ten the repository holds and the fetched ones."""
 
 
 def pytest_collection_modifyitems(config: pytest.Config, items: list[pytest.Item]) -> None:
@@ -58,14 +65,10 @@ def pytest_collection_modifyitems(config: pytest.Config, items: list[pytest.Item
         for item in items:
             if "resources" in item.keywords:
                 item.add_marker(missing)
-    absent = [
-        stem for stem in FETCHED
-        if not all((DATASETS / f"{stem}{suffix}").is_file() for suffix in (".csv", ".dat"))
-    ]  # fmt: skip
-    if not absent:
+    if not FETCHED_ABSENT:
         return
     skip = pytest.mark.skip(
-        reason=f"{len(absent)} datasets are absent: run python scripts/fetch_datasets.py"
+        reason=f"{len(FETCHED_ABSENT)} datasets are absent: run python scripts/fetch_datasets.py"
     )
     for item in items:
         if "fetched" in item.keywords:

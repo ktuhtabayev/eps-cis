@@ -1,0 +1,106 @@
+{
+ "dataset": "german-1000",
+ "seed": 4,
+ "stage": "decrement",
+ "m": 1000,
+ "rows": [
+  {
+   "dataset": "german-1000",
+   "seed": 4,
+   "stage": "decrement",
+   "method": "R",
+   "variant": "1111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 2322.001,
+   "rmse": 2917.7656274964925,
+   "r2": -0.0695332180916246,
+   "train_size": 2.0,
+   "share_kept": 0.0022222222222222222,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "german-1000",
+   "seed": 4,
+   "stage": "decrement",
+   "method": "D",
+   "variant": "1111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 1961.21,
+   "rmse": 2951.3643854156676,
+   "r2": -0.09430689234492595,
+   "train_size": 898.0,
+   "share_kept": 0.9977777777777777,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "german-1000",
+   "seed": 4,
+   "stage": "decrement",
+   "method": "R",
+   "variant": "2111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 2322.001,
+   "rmse": 2917.7656274964925,
+   "r2": -0.0695332180916246,
+   "train_size": 2.0,
+   "share_kept": 0.0022222222222222222,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "german-1000",
+   "seed": 4,
+   "stage": "decrement",
+   "method": "D",
+   "variant": "2111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 1961.21,
+   "rmse": 2951.3643854156676,
+   "r2": -0.09430689234492595,
+   "train_size": 898.0,
+   "share_kept": 0.9977777777777777,
+   "fallbacks": 0
+  }
+ ],
+ "random": [],
+ "events": [],
+ "seconds": {
+  "step0": 5.360067,
+  "eps-cis": 5.904668,
+  "baselines": 2.3e-05,
+  "predict": 0.060711,
+  "random": 3.1e-05,
+  "total": 11.325501
+ },
+ "arrays": {
+  "predictions": {
+   "D|1111|10|1|average": "p0",
+   "D|2111|10|1|average": "p1",
+   "R|1111|10|1|average": "p2",
+   "R|2111|10|1|average": "p3"
+  },
+  "baselines": {},
+  "folds": [
+   "f0",
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8",
+   "f9"
+  ]
+ },
+ "peak_memory_mb": 109.10546875,
+ "worker_seconds": 11.434,
+ "code": "4da97b3101691d7ca929df6d78191835148df91180c2650eb361fae3edddbf17"
+}

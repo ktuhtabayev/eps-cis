@@ -1,0 +1,106 @@
+{
+ "dataset": "glass-214",
+ "seed": 7,
+ "stage": "decrement",
+ "m": 214,
+ "rows": [
+  {
+   "dataset": "glass-214",
+   "seed": 7,
+   "stage": "decrement",
+   "method": "R",
+   "variant": "1111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 0.007012289719626176,
+   "rmse": 0.007734458791908999,
+   "r2": -5.516935424967527,
+   "train_size": 2.0,
+   "share_kept": 0.010384283246977547,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "glass-214",
+   "seed": 7,
+   "stage": "decrement",
+   "method": "D",
+   "variant": "1111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 0.0010775700934579446,
+   "rmse": 0.0019024774796952753,
+   "r2": 0.6057037860800194,
+   "train_size": 190.6,
+   "share_kept": 0.9896157167530225,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "glass-214",
+   "seed": 7,
+   "stage": "decrement",
+   "method": "R",
+   "variant": "2111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 0.0026472897196261917,
+   "rmse": 0.003917188816523811,
+   "r2": -0.6716007975004161,
+   "train_size": 2.0,
+   "share_kept": 0.010384283246977547,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "glass-214",
+   "seed": 7,
+   "stage": "decrement",
+   "method": "D",
+   "variant": "2111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 0.001095420560747664,
+   "rmse": 0.0019450675696405279,
+   "r2": 0.5878522402766688,
+   "train_size": 190.6,
+   "share_kept": 0.9896157167530225,
+   "fallbacks": 0
+  }
+ ],
+ "random": [],
+ "events": [],
+ "seconds": {
+  "step0": 0.147135,
+  "eps-cis": 0.843704,
+  "baselines": 1.9e-05,
+  "predict": 0.010482,
+  "random": 1.7e-05,
+  "total": 1.001358
+ },
+ "arrays": {
+  "predictions": {
+   "D|1111|10|1|average": "p0",
+   "D|2111|10|1|average": "p1",
+   "R|1111|10|1|average": "p2",
+   "R|2111|10|1|average": "p3"
+  },
+  "baselines": {},
+  "folds": [
+   "f0",
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8",
+   "f9"
+  ]
+ },
+ "peak_memory_mb": 50.15234375,
+ "worker_seconds": 1.051,
+ "code": "4da97b3101691d7ca929df6d78191835148df91180c2650eb361fae3edddbf17"
+}

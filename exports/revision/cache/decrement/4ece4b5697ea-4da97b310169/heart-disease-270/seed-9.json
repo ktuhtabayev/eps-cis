@@ -1,0 +1,106 @@
+{
+ "dataset": "heart-disease-270",
+ "seed": 9,
+ "stage": "decrement",
+ "m": 270,
+ "rows": [
+  {
+   "dataset": "heart-disease-270",
+   "seed": 9,
+   "stage": "decrement",
+   "method": "R",
+   "variant": "1111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 17.444444444444443,
+   "rmse": 21.652816085776106,
+   "r2": 0.12310261757207563,
+   "train_size": 2.0,
+   "share_kept": 0.008230452674897122,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "heart-disease-270",
+   "seed": 9,
+   "stage": "decrement",
+   "method": "D",
+   "variant": "1111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 18.855555555555554,
+   "rmse": 25.076106378604937,
+   "r2": -0.1760890502356509,
+   "train_size": 241.0,
+   "share_kept": 0.9917695473251029,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "heart-disease-270",
+   "seed": 9,
+   "stage": "decrement",
+   "method": "R",
+   "variant": "2111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 25.04074074074074,
+   "rmse": 29.32392525895182,
+   "r2": -0.6082894285056533,
+   "train_size": 2.0,
+   "share_kept": 0.008230452674897122,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "heart-disease-270",
+   "seed": 9,
+   "stage": "decrement",
+   "method": "D",
+   "variant": "2111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 18.88888888888889,
+   "rmse": 25.092716960194732,
+   "r2": -0.17764766488353456,
+   "train_size": 241.0,
+   "share_kept": 0.9917695473251029,
+   "fallbacks": 0
+  }
+ ],
+ "random": [],
+ "events": [],
+ "seconds": {
+  "step0": 0.522767,
+  "eps-cis": 1.842881,
+  "baselines": 2.6e-05,
+  "predict": 0.02294,
+  "random": 2.1e-05,
+  "total": 2.388634
+ },
+ "arrays": {
+  "predictions": {
+   "D|1111|10|1|average": "p0",
+   "D|2111|10|1|average": "p1",
+   "R|1111|10|1|average": "p2",
+   "R|2111|10|1|average": "p3"
+  },
+  "baselines": {},
+  "folds": [
+   "f0",
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8",
+   "f9"
+  ]
+ },
+ "peak_memory_mb": 51.69921875,
+ "worker_seconds": 2.501,
+ "code": "4da97b3101691d7ca929df6d78191835148df91180c2650eb361fae3edddbf17"
+}

@@ -1,0 +1,56 @@
+{
+ "command": "eps-cis revision --parts grid --workers 1",
+ "git_commit": "972ebb862b19b0549070ad158ab09578759e9375",
+ "source_sha256": "680f039946e52a55bfa51264d9bb918afada56153a2e89e12d254bd4fdb182a0",
+ "versions": {
+  "python": "3.12.10",
+  "eps_cis": "1.0.0",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "pydantic": "2.14.4",
+  "PyYAML": "6.0.4",
+  "psutil": "7.2.2"
+ },
+ "settings": {
+  "stages": [
+   "main",
+   "no-class",
+   "decrement"
+  ],
+  "datasets": [
+   "auto-mpg-origin-392",
+   "cats-144",
+   "college-private-777",
+   "glass-214",
+   "arrhythmia-420",
+   "automobile-159",
+   "contraceptive-method-1425",
+   "credit-data-4037",
+   "german-1000",
+   "hall-of-fame-1320",
+   "heart-disease-270",
+   "heart-disease-hungarian-261",
+   "irish-education-438",
+   "penguins-333",
+   "scat-91",
+   "south-african-heart-462"
+  ],
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "workers": 1,
+  "code_fingerprint": "4da97b3101691d7ca929df6d78191835148df91180c2650eb361fae3edddbf17",
+  "cells_to_run": 15,
+  "cells_saved": 465
+ }
+}

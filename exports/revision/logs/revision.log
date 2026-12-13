@@ -1,0 +1,1030 @@
+2026-12-12T14:17:32 start: eps-cis revision --parts grid --stages main --datasets cats-144,credit-data-4037 --seeds 0 -j 1 · parts grid
+2026-12-12T14:17:32 grid: 2 cells to run, 0 saved · stages main · 2 datasets · seeds 0–0 · 1 workers · code 71c4247914ed
+2026-12-12T14:23:40 [1/2] main · credit-data-4037 · seed 0: 367.5 s, peak 2866 MB · elapsed 6.1 min
+2026-12-12T14:23:43 [2/2] main · cats-144 · seed 0: 1.8 s, peak 54 MB · elapsed 6.2 min
+2026-12-12T14:23:43 grid: done in 6.2 min
+2026-12-12T14:31:13 start: eps-cis revision --parts grid · parts grid
+2026-12-12T14:31:14 grid: 480 cells to run, 0 saved · stages main, no-class, decrement · 16 datasets · seeds 0–9 · 11 workers · code 5410a51cb039
+2026-12-12T14:34:03 start: eps-cis revision --parts grid · parts grid
+2026-12-12T14:34:04 grid: 480 cells to run, 0 saved · stages main, no-class, decrement · 16 datasets · seeds 0–9 · 11 workers · code 5410a51cb039
+2026-12-12T14:34:11 start: eps-cis revision --parts grid · parts grid
+2026-12-12T14:34:12 grid: 480 cells to run, 0 saved · stages main, no-class, decrement · 16 datasets · seeds 0–9 · 11 workers · code 5410a51cb039
+2026-12-12T14:34:39 [1/480] main · south-african-heart-462 · seed 0: 25.3 s, peak 65 MB · elapsed 0.5 min
+2026-12-12T14:35:00 [2/480] main · college-private-777 · seed 0: 46.0 s, peak 96 MB · elapsed 0.8 min
+2026-12-12T14:35:51 [3/480] main · hall-of-fame-1320 · seed 0: 96.7 s, peak 170 MB · elapsed 1.6 min
+2026-12-12T14:35:58 [4/480] main · contraceptive-method-1425 · seed 1: 103.6 s, peak 181 MB · elapsed 1.8 min
+2026-12-12T14:36:00 [5/480] main · contraceptive-method-1425 · seed 0: 106.2 s, peak 180 MB · elapsed 1.8 min
+2026-12-12T14:36:17 [6/480] main · south-african-heart-462 · seed 1: 23.2 s, peak 68 MB · elapsed 2.1 min
+2026-12-12T14:36:32 [7/480] main · college-private-777 · seed 1: 37.9 s, peak 98 MB · elapsed 2.3 min
+2026-12-12T14:37:10 [8/480] main · hall-of-fame-1320 · seed 1: 75.7 s, peak 173 MB · elapsed 3.0 min
+2026-12-12T14:37:19 [9/480] main · contraceptive-method-1425 · seed 2: 84.9 s, peak 190 MB · elapsed 3.1 min
+2026-12-12T14:37:52 [10/480] main · arrhythmia-420 · seed 0: 39.1 s, peak 68 MB · elapsed 3.7 min
+2026-12-12T14:38:07 [11/480] main · college-private-777 · seed 2: 54.3 s, peak 88 MB · elapsed 3.9 min
+2026-12-12T14:38:16 [12/480] main · south-african-heart-462 · seed 2: 21.5 s, peak 64 MB · elapsed 4.1 min
+2026-12-12T14:38:52 [13/480] main · hall-of-fame-1320 · seed 2: 99.7 s, peak 167 MB · elapsed 4.7 min
+2026-12-12T14:38:58 [14/480] main · contraceptive-method-1425 · seed 3: 106.0 s, peak 191 MB · elapsed 4.8 min
+2026-12-12T14:38:59 [15/480] main · contraceptive-method-1425 · seed 4: 106.4 s, peak 188 MB · elapsed 4.8 min
+2026-12-12T14:39:25 [16/480] main · south-african-heart-462 · seed 3: 24.2 s, peak 63 MB · elapsed 5.2 min
+2026-12-12T14:39:25 [17/480] main · south-african-heart-462 · seed 4: 24.3 s, peak 65 MB · elapsed 5.2 min
+2026-12-12T14:39:35 [18/480] main · automobile-159 · seed 0: 7.4 s, peak 49 MB · elapsed 5.4 min
+2026-12-12T14:39:44 [19/480] main · college-private-777 · seed 3: 49.6 s, peak 94 MB · elapsed 5.5 min
+2026-12-12T14:39:48 [20/480] main · cats-144 · seed 0: 9.0 s, peak 49 MB · elapsed 5.6 min
+2026-12-12T14:39:52 [21/480] main · college-private-777 · seed 4: 51.4 s, peak 94 MB · elapsed 5.7 min
+2026-12-12T14:40:08 [22/480] main · south-african-heart-462 · seed 5: 29.4 s, peak 67 MB · elapsed 5.9 min
+2026-12-12T14:40:14 [23/480] main · penguins-333 · seed 0: 19.2 s, peak 58 MB · elapsed 6.0 min
+2026-12-12T14:40:22 [24/480] main · german-1000 · seed 0: 80.6 s, peak 123 MB · elapsed 6.2 min
+2026-12-12T14:40:27 [25/480] main · college-private-777 · seed 5: 59.4 s, peak 95 MB · elapsed 6.2 min
+2026-12-12T14:40:50 [26/480] main · south-african-heart-462 · seed 6: 33.0 s, peak 67 MB · elapsed 6.6 min
+2026-12-12T14:40:56 [27/480] main · college-private-777 · seed 6: 61.6 s, peak 95 MB · elapsed 6.7 min
+2026-12-12T14:41:05 [28/480] main · german-1000 · seed 1: 86.7 s, peak 124 MB · elapsed 6.9 min
+2026-12-12T14:41:13 [29/480] main · college-private-777 · seed 7: 56.7 s, peak 97 MB · elapsed 7.0 min
+2026-12-12T14:41:22 [30/480] main · college-private-777 · seed 8: 52.6 s, peak 98 MB · elapsed 7.2 min
+2026-12-12T14:41:30 [31/480] main · automobile-159 · seed 1: 5.9 s, peak 49 MB · elapsed 7.3 min
+2026-12-12T14:41:36 [32/480] main · german-1000 · seed 2: 78.8 s, peak 127 MB · elapsed 7.4 min
+2026-12-12T14:41:53 [33/480] main · auto-mpg-origin-392 · seed 0: 20.6 s, peak 58 MB · elapsed 7.7 min
+2026-12-12T14:42:06 [34/480] main · heart-disease-270 · seed 0: 10.9 s, peak 51 MB · elapsed 7.9 min
+2026-12-12T14:42:15 [35/480] main · contraceptive-method-1425 · seed 5: 118.0 s, peak 186 MB · elapsed 8.0 min
+2026-12-12T14:42:16 [36/480] main · college-private-777 · seed 9: 43.9 s, peak 95 MB · elapsed 8.1 min
+2026-12-12T14:42:35 [37/480] main · german-1000 · seed 3: 62.3 s, peak 123 MB · elapsed 8.4 min
+2026-12-12T14:42:38 [38/480] main · south-african-heart-462 · seed 7: 20.4 s, peak 62 MB · elapsed 8.4 min
+2026-12-12T14:43:02 [39/480] main · south-african-heart-462 · seed 8: 25.3 s, peak 65 MB · elapsed 8.8 min
+2026-12-12T14:43:03 [40/480] main · south-african-heart-462 · seed 9: 25.6 s, peak 64 MB · elapsed 8.8 min
+2026-12-12T14:43:19 [41/480] main · german-1000 · seed 4: 61.3 s, peak 118 MB · elapsed 9.1 min
+2026-12-12T14:43:33 [42/480] main · german-1000 · seed 5: 55.5 s, peak 125 MB · elapsed 9.3 min
+2026-12-12T14:43:48 [43/480] main · irish-education-438 · seed 0: 13.5 s, peak 60 MB · elapsed 9.6 min
+2026-12-12T14:43:53 [44/480] main · scat-91 · seed 0: 3.1 s, peak 46 MB · elapsed 9.7 min
+2026-12-12T14:44:02 [45/480] main · contraceptive-method-1425 · seed 6: 85.1 s, peak 200 MB · elapsed 9.8 min
+2026-12-12T14:44:04 [46/480] main · irish-education-438 · seed 1: 14.6 s, peak 61 MB · elapsed 9.9 min
+2026-12-12T14:44:17 [47/480] main · irish-education-438 · seed 2: 13.5 s, peak 63 MB · elapsed 10.1 min
+2026-12-12T14:44:29 [48/480] main · penguins-333 · seed 1: 9.9 s, peak 56 MB · elapsed 10.3 min
+2026-12-12T14:44:32 [49/480] main · irish-education-438 · seed 3: 13.7 s, peak 63 MB · elapsed 10.3 min
+2026-12-12T14:44:49 [50/480] main · german-1000 · seed 6: 44.9 s, peak 131 MB · elapsed 10.6 min
+2026-12-12T14:45:17 [51/480] main · irish-education-438 · seed 4: 26.2 s, peak 65 MB · elapsed 11.1 min
+2026-12-12T14:45:18 [52/480] main · irish-education-438 · seed 5: 26.3 s, peak 64 MB · elapsed 11.1 min
+2026-12-12T14:46:05 [53/480] main · credit-data-4037 · seed 0: 710.7 s, peak 966 MB · elapsed 11.9 min
+2026-12-12T14:46:23 [54/480] main · german-1000 · seed 7: 92.1 s, peak 130 MB · elapsed 12.2 min
+2026-12-12T14:47:18 [55/480] main · hall-of-fame-1320 · seed 3: 147.1 s, peak 178 MB · elapsed 13.1 min
+2026-12-12T14:47:27 [56/480] main · contraceptive-method-1425 · seed 9: 156.1 s, peak 185 MB · elapsed 13.3 min
+2026-12-12T14:47:31 [57/480] main · contraceptive-method-1425 · seed 7: 159.6 s, peak 199 MB · elapsed 13.3 min
+2026-12-12T14:47:34 [58/480] main · contraceptive-method-1425 · seed 8: 162.4 s, peak 198 MB · elapsed 13.4 min
+2026-12-12T14:47:45 [59/480] main · hall-of-fame-1320 · seed 4: 143.6 s, peak 178 MB · elapsed 13.6 min
+2026-12-12T14:47:51 [60/480] main · hall-of-fame-1320 · seed 5: 149.8 s, peak 179 MB · elapsed 13.7 min
+2026-12-12T14:47:52 [61/480] main · hall-of-fame-1320 · seed 8: 150.0 s, peak 178 MB · elapsed 13.7 min
+2026-12-12T14:47:54 [62/480] main · hall-of-fame-1320 · seed 7: 152.2 s, peak 176 MB · elapsed 13.7 min
+2026-12-12T14:47:58 [63/480] main · hall-of-fame-1320 · seed 6: 156.9 s, peak 175 MB · elapsed 13.8 min
+2026-12-12T14:48:04 [64/480] main · irish-education-438 · seed 6: 29.4 s, peak 65 MB · elapsed 13.9 min
+2026-12-12T14:48:08 [65/480] main · irish-education-438 · seed 7: 31.9 s, peak 65 MB · elapsed 13.9 min
+2026-12-12T14:48:22 [66/480] main · irish-education-438 · seed 8: 34.0 s, peak 65 MB · elapsed 14.2 min
+2026-12-12T14:48:31 [67/480] main · irish-education-438 · seed 9: 36.1 s, peak 65 MB · elapsed 14.3 min
+2026-12-12T14:48:40 [68/480] main · arrhythmia-420 · seed 1: 43.4 s, peak 72 MB · elapsed 14.5 min
+2026-12-12T14:48:49 [69/480] main · arrhythmia-420 · seed 2: 46.3 s, peak 74 MB · elapsed 14.6 min
+2026-12-12T14:48:53 [70/480] main · hall-of-fame-1320 · seed 9: 144.8 s, peak 177 MB · elapsed 14.7 min
+2026-12-12T14:48:55 [71/480] main · arrhythmia-420 · seed 3: 47.9 s, peak 73 MB · elapsed 14.7 min
+2026-12-12T14:48:59 [72/480] main · arrhythmia-420 · seed 4: 46.7 s, peak 74 MB · elapsed 14.8 min
+2026-12-12T14:49:08 [73/480] main · german-1000 · seed 8: 106.2 s, peak 130 MB · elapsed 14.9 min
+2026-12-12T14:49:10 [74/480] main · arrhythmia-420 · seed 5: 43.8 s, peak 72 MB · elapsed 15.0 min
+2026-12-12T14:49:12 [75/480] main · german-1000 · seed 9: 101.2 s, peak 129 MB · elapsed 15.0 min
+2026-12-12T14:49:16 [76/480] main · arrhythmia-420 · seed 6: 41.7 s, peak 73 MB · elapsed 15.1 min
+2026-12-12T14:49:25 [77/480] main · arrhythmia-420 · seed 7: 40.6 s, peak 74 MB · elapsed 15.2 min
+2026-12-12T14:49:26 [78/480] main · auto-mpg-origin-392 · seed 1: 27.4 s, peak 61 MB · elapsed 15.2 min
+2026-12-12T14:49:28 [79/480] main · auto-mpg-origin-392 · seed 2: 26.9 s, peak 61 MB · elapsed 15.3 min
+2026-12-12T14:49:35 [80/480] main · arrhythmia-420 · seed 8: 42.1 s, peak 73 MB · elapsed 15.4 min
+2026-12-12T14:49:37 [81/480] main · auto-mpg-origin-392 · seed 3: 24.4 s, peak 61 MB · elapsed 15.4 min
+2026-12-12T14:49:40 [82/480] main · arrhythmia-420 · seed 9: 44.2 s, peak 73 MB · elapsed 15.5 min
+2026-12-12T14:49:44 [83/480] main · auto-mpg-origin-392 · seed 4: 30.7 s, peak 61 MB · elapsed 15.5 min
+2026-12-12T14:49:46 [84/480] main · auto-mpg-origin-392 · seed 6: 26.7 s, peak 61 MB · elapsed 15.6 min
+2026-12-12T14:49:47 [85/480] main · auto-mpg-origin-392 · seed 5: 29.1 s, peak 61 MB · elapsed 15.6 min
+2026-12-12T14:49:58 [86/480] main · auto-mpg-origin-392 · seed 7: 30.2 s, peak 61 MB · elapsed 15.8 min
+2026-12-12T14:50:00 [87/480] main · auto-mpg-origin-392 · seed 9: 28.0 s, peak 61 MB · elapsed 15.8 min
+2026-12-12T14:50:01 [88/480] main · auto-mpg-origin-392 · seed 8: 31.4 s, peak 61 MB · elapsed 15.8 min
+2026-12-12T14:50:03 [89/480] main · penguins-333 · seed 2: 24.1 s, peak 58 MB · elapsed 15.8 min
+2026-12-12T14:50:03 [90/480] main · penguins-333 · seed 3: 22.4 s, peak 57 MB · elapsed 15.9 min
+2026-12-12T14:50:07 [91/480] main · penguins-333 · seed 4: 22.8 s, peak 58 MB · elapsed 15.9 min
+2026-12-12T14:50:09 [92/480] main · penguins-333 · seed 5: 21.6 s, peak 58 MB · elapsed 16.0 min
+2026-12-12T14:50:13 [93/480] main · penguins-333 · seed 6: 22.5 s, peak 58 MB · elapsed 16.0 min
+2026-12-12T14:50:14 [94/480] main · penguins-333 · seed 7: 23.2 s, peak 58 MB · elapsed 16.0 min
+2026-12-12T14:50:21 [95/480] main · heart-disease-270 · seed 1: 16.5 s, peak 55 MB · elapsed 16.1 min
+2026-12-12T14:50:22 [96/480] main · heart-disease-270 · seed 2: 16.3 s, peak 54 MB · elapsed 16.2 min
+2026-12-12T14:50:22 [97/480] main · penguins-333 · seed 8: 20.8 s, peak 58 MB · elapsed 16.2 min
+2026-12-12T14:50:23 [98/480] main · heart-disease-270 · seed 3: 17.3 s, peak 55 MB · elapsed 16.2 min
+2026-12-12T14:50:24 [99/480] main · penguins-333 · seed 9: 20.6 s, peak 58 MB · elapsed 16.2 min
+2026-12-12T14:50:27 [100/480] main · heart-disease-270 · seed 4: 16.5 s, peak 55 MB · elapsed 16.3 min
+2026-12-12T14:50:28 [101/480] main · heart-disease-270 · seed 5: 15.7 s, peak 55 MB · elapsed 16.3 min
+2026-12-12T14:50:31 [102/480] main · heart-disease-270 · seed 6: 15.2 s, peak 55 MB · elapsed 16.3 min
+2026-12-12T14:50:32 [103/480] main · heart-disease-270 · seed 7: 15.3 s, peak 55 MB · elapsed 16.3 min
+2026-12-12T14:50:38 [104/480] main · heart-disease-hungarian-261 · seed 0: 13.5 s, peak 54 MB · elapsed 16.4 min
+2026-12-12T14:50:39 [105/480] main · heart-disease-270 · seed 8: 15.2 s, peak 54 MB · elapsed 16.4 min
+2026-12-12T14:50:39 [106/480] main · heart-disease-270 · seed 9: 14.9 s, peak 55 MB · elapsed 16.5 min
+2026-12-12T14:50:40 [107/480] main · heart-disease-hungarian-261 · seed 2: 13.9 s, peak 54 MB · elapsed 16.5 min
+2026-12-12T14:50:40 [108/480] main · heart-disease-hungarian-261 · seed 1: 14.2 s, peak 54 MB · elapsed 16.5 min
+2026-12-12T14:50:43 [109/480] main · heart-disease-hungarian-261 · seed 3: 13.7 s, peak 55 MB · elapsed 16.5 min
+2026-12-12T14:50:44 [110/480] main · heart-disease-hungarian-261 · seed 4: 13.8 s, peak 55 MB · elapsed 16.5 min
+2026-12-12T14:50:47 [111/480] main · heart-disease-hungarian-261 · seed 5: 13.7 s, peak 54 MB · elapsed 16.6 min
+2026-12-12T14:50:49 [112/480] main · heart-disease-hungarian-261 · seed 6: 13.9 s, peak 55 MB · elapsed 16.6 min
+2026-12-12T14:50:53 [113/480] main · glass-214 · seed 0: 11.0 s, peak 54 MB, 40 fallbacks · elapsed 16.7 min
+2026-12-12T14:50:54 [114/480] main · glass-214 · seed 1: 11.2 s, peak 53 MB, 40 fallbacks · elapsed 16.7 min
+2026-12-12T14:50:54 [115/480] main · heart-disease-hungarian-261 · seed 7: 13.2 s, peak 55 MB · elapsed 16.7 min
+2026-12-12T14:50:55 [116/480] main · heart-disease-hungarian-261 · seed 8: 13.5 s, peak 55 MB · elapsed 16.7 min
+2026-12-12T14:50:55 [117/480] main · heart-disease-hungarian-261 · seed 9: 13.0 s, peak 54 MB · elapsed 16.7 min
+2026-12-12T14:50:57 [118/480] main · glass-214 · seed 2: 11.6 s, peak 54 MB, 40 fallbacks · elapsed 16.8 min
+2026-12-12T14:50:58 [119/480] main · glass-214 · seed 3: 11.8 s, peak 53 MB, 40 fallbacks · elapsed 16.8 min
+2026-12-12T14:51:01 [120/480] main · glass-214 · seed 4: 11.6 s, peak 53 MB, 40 fallbacks · elapsed 16.8 min
+2026-12-12T14:51:03 [121/480] main · glass-214 · seed 5: 11.8 s, peak 53 MB, 40 fallbacks · elapsed 16.8 min
+2026-12-12T14:51:07 [122/480] main · automobile-159 · seed 2: 9.4 s, peak 51 MB · elapsed 16.9 min
+2026-12-12T14:51:09 [123/480] main · glass-214 · seed 6: 12.5 s, peak 53 MB, 40 fallbacks · elapsed 16.9 min
+2026-12-12T14:51:09 [124/480] main · glass-214 · seed 7: 12.6 s, peak 54 MB, 40 fallbacks · elapsed 17.0 min
+2026-12-12T14:51:09 [125/480] main · automobile-159 · seed 3: 10.1 s, peak 51 MB · elapsed 17.0 min
+2026-12-12T14:51:10 [126/480] main · glass-214 · seed 8: 13.2 s, peak 53 MB, 40 fallbacks · elapsed 17.0 min
+2026-12-12T14:51:10 [127/480] main · automobile-159 · seed 4: 9.6 s, peak 51 MB · elapsed 17.0 min
+2026-12-12T14:51:11 [128/480] main · glass-214 · seed 9: 13.6 s, peak 54 MB, 40 fallbacks · elapsed 17.0 min
+2026-12-12T14:51:14 [129/480] main · automobile-159 · seed 5: 10.0 s, peak 51 MB · elapsed 17.0 min
+2026-12-12T14:51:16 [130/480] main · automobile-159 · seed 6: 10.6 s, peak 51 MB · elapsed 17.1 min
+2026-12-12T14:51:20 [131/480] main · automobile-159 · seed 7: 10.3 s, peak 51 MB · elapsed 17.1 min
+2026-12-12T14:51:21 [132/480] main · cats-144 · seed 1: 8.7 s, peak 50 MB · elapsed 17.2 min
+2026-12-12T14:51:21 [133/480] main · automobile-159 · seed 8: 9.5 s, peak 51 MB · elapsed 17.2 min
+2026-12-12T14:51:22 [134/480] main · cats-144 · seed 2: 9.1 s, peak 50 MB · elapsed 17.2 min
+2026-12-12T14:51:22 [135/480] main · cats-144 · seed 4: 8.4 s, peak 50 MB · elapsed 17.2 min
+2026-12-12T14:51:23 [136/480] main · automobile-159 · seed 9: 11.1 s, peak 51 MB · elapsed 17.2 min
+2026-12-12T14:51:23 [137/480] main · cats-144 · seed 3: 9.8 s, peak 50 MB · elapsed 17.2 min
+2026-12-12T14:51:26 [138/480] main · cats-144 · seed 5: 9.5 s, peak 51 MB · elapsed 17.2 min
+2026-12-12T14:51:30 [139/480] main · cats-144 · seed 6: 9.7 s, peak 50 MB · elapsed 17.3 min
+2026-12-12T14:51:31 [140/480] main · scat-91 · seed 2: 5.8 s, peak 50 MB · elapsed 17.3 min
+2026-12-12T14:51:32 [141/480] main · scat-91 · seed 1: 6.4 s, peak 50 MB · elapsed 17.3 min
+2026-12-12T14:51:32 [142/480] main · scat-91 · seed 4: 6.0 s, peak 50 MB · elapsed 17.3 min
+2026-12-12T14:51:33 [143/480] main · cats-144 · seed 7: 9.0 s, peak 51 MB · elapsed 17.3 min
+2026-12-12T14:51:33 [144/480] main · scat-91 · seed 3: 6.7 s, peak 50 MB · elapsed 17.4 min
+2026-12-12T14:51:34 [145/480] main · cats-144 · seed 8: 9.6 s, peak 51 MB · elapsed 17.4 min
+2026-12-12T14:51:34 [146/480] main · cats-144 · seed 9: 9.8 s, peak 50 MB · elapsed 17.4 min
+2026-12-12T14:51:36 [147/480] main · scat-91 · seed 5: 6.9 s, peak 50 MB · elapsed 17.4 min
+2026-12-12T14:51:39 [148/480] main · scat-91 · seed 6: 6.2 s, peak 50 MB · elapsed 17.5 min
+2026-12-12T14:51:41 [149/480] main · scat-91 · seed 8: 6.1 s, peak 50 MB · elapsed 17.5 min
+2026-12-12T14:51:42 [150/480] main · scat-91 · seed 7: 7.2 s, peak 50 MB · elapsed 17.5 min
+2026-12-12T14:51:43 [151/480] main · scat-91 · seed 9: 7.7 s, peak 50 MB · elapsed 17.5 min
+2026-12-12T14:51:55 [152/480] no-class · heart-disease-270 · seed 0: 10.5 s, peak 51 MB · elapsed 17.7 min
+2026-12-12T14:53:01 [153/480] no-class · german-1000 · seed 0: 63.2 s, peak 110 MB · elapsed 18.8 min
+2026-12-12T14:53:13 [154/480] no-class · contraceptive-method-1425 · seed 4: 93.3 s, peak 168 MB · elapsed 19.0 min
+2026-12-12T14:53:14 [155/480] no-class · contraceptive-method-1425 · seed 0: 98.0 s, peak 170 MB · elapsed 19.0 min
+2026-12-12T14:53:14 [156/480] no-class · contraceptive-method-1425 · seed 3: 96.1 s, peak 168 MB · elapsed 19.0 min
+2026-12-12T14:53:15 [157/480] no-class · contraceptive-method-1425 · seed 1: 98.5 s, peak 169 MB · elapsed 19.0 min
+2026-12-12T14:53:15 [158/480] no-class · hall-of-fame-1320 · seed 0: 89.2 s, peak 154 MB · elapsed 19.1 min
+2026-12-12T14:53:17 [159/480] no-class · contraceptive-method-1425 · seed 2: 99.2 s, peak 168 MB · elapsed 19.1 min
+2026-12-12T14:53:22 [160/480] no-class · contraceptive-method-1425 · seed 5: 99.2 s, peak 168 MB · elapsed 19.2 min
+2026-12-12T14:53:22 [161/480] no-class · contraceptive-method-1425 · seed 6: 96.1 s, peak 169 MB · elapsed 19.2 min
+2026-12-12T14:53:46 [162/480] no-class · college-private-777 · seed 0: 42.0 s, peak 79 MB · elapsed 19.6 min
+2026-12-12T14:54:49 [163/480] no-class · hall-of-fame-1320 · seed 1: 91.7 s, peak 153 MB · elapsed 20.6 min
+2026-12-12T14:54:51 [164/480] no-class · contraceptive-method-1425 · seed 7: 95.4 s, peak 169 MB · elapsed 20.7 min
+2026-12-12T14:54:52 [165/480] no-class · hall-of-fame-1320 · seed 2: 93.6 s, peak 152 MB · elapsed 20.7 min
+2026-12-12T14:54:53 [166/480] no-class · hall-of-fame-1320 · seed 3: 93.2 s, peak 153 MB · elapsed 20.7 min
+2026-12-12T14:54:53 [167/480] no-class · contraceptive-method-1425 · seed 9: 96.7 s, peak 168 MB · elapsed 20.7 min
+2026-12-12T14:54:53 [168/480] no-class · contraceptive-method-1425 · seed 8: 96.8 s, peak 168 MB · elapsed 20.7 min
+2026-12-12T14:54:55 [169/480] no-class · hall-of-fame-1320 · seed 4: 90.5 s, peak 153 MB · elapsed 20.7 min
+2026-12-12T14:54:58 [170/480] no-class · hall-of-fame-1320 · seed 5: 93.9 s, peak 153 MB · elapsed 20.8 min
+2026-12-12T14:55:20 [171/480] no-class · hall-of-fame-1320 · seed 6: 90.3 s, peak 152 MB · elapsed 21.1 min
+2026-12-12T14:55:56 [172/480] no-class · german-1000 · seed 1: 60.9 s, peak 111 MB · elapsed 21.7 min
+2026-12-12T14:55:58 [173/480] no-class · german-1000 · seed 3: 61.6 s, peak 111 MB · elapsed 21.8 min
+2026-12-12T14:55:59 [174/480] no-class · german-1000 · seed 2: 62.8 s, peak 110 MB · elapsed 21.8 min
+2026-12-12T14:56:00 [175/480] no-class · german-1000 · seed 4: 62.2 s, peak 111 MB · elapsed 21.8 min
+2026-12-12T14:56:01 [176/480] no-class · german-1000 · seed 5: 60.3 s, peak 111 MB · elapsed 21.8 min
+2026-12-12T14:56:23 [177/480] no-class · hall-of-fame-1320 · seed 7: 91.5 s, peak 152 MB · elapsed 22.2 min
+2026-12-12T14:56:26 [178/480] no-class · hall-of-fame-1320 · seed 9: 91.4 s, peak 152 MB · elapsed 22.2 min
+2026-12-12T14:56:29 [179/480] no-class · hall-of-fame-1320 · seed 8: 95.7 s, peak 153 MB · elapsed 22.3 min
+2026-12-12T14:56:30 [180/480] no-class · german-1000 · seed 6: 67.1 s, peak 110 MB · elapsed 22.3 min
+2026-12-12T14:56:47 [181/480] no-class · college-private-777 · seed 1: 44.1 s, peak 79 MB · elapsed 22.6 min
+2026-12-12T14:56:49 [182/480] no-class · college-private-777 · seed 2: 45.0 s, peak 79 MB · elapsed 22.6 min
+2026-12-12T14:57:03 [183/480] no-class · german-1000 · seed 8: 62.3 s, peak 111 MB · elapsed 22.9 min
+2026-12-12T14:57:05 [184/480] no-class · german-1000 · seed 7: 64.9 s, peak 111 MB · elapsed 22.9 min
+2026-12-12T14:57:08 [185/480] no-class · german-1000 · seed 9: 66.4 s, peak 112 MB · elapsed 22.9 min
+2026-12-12T14:57:09 [186/480] no-class · college-private-777 · seed 3: 42.2 s, peak 79 MB · elapsed 22.9 min
+2026-12-12T14:57:13 [187/480] no-class · college-private-777 · seed 4: 43.9 s, peak 79 MB · elapsed 23.0 min
+2026-12-12T14:57:15 [188/480] no-class · college-private-777 · seed 5: 43.2 s, peak 79 MB · elapsed 23.1 min
+2026-12-12T14:57:16 [189/480] no-class · college-private-777 · seed 6: 43.7 s, peak 79 MB · elapsed 23.1 min
+2026-12-12T14:57:35 [190/480] no-class · south-african-heart-462 · seed 1: 23.4 s, peak 61 MB · elapsed 23.4 min
+2026-12-12T14:57:35 [191/480] no-class · south-african-heart-462 · seed 0: 26.8 s, peak 61 MB · elapsed 23.4 min
+2026-12-12T14:57:35 [192/480] no-class · south-african-heart-462 · seed 2: 23.7 s, peak 61 MB · elapsed 23.4 min
+2026-12-12T14:57:37 [193/480] no-class · college-private-777 · seed 7: 48.1 s, peak 79 MB · elapsed 23.4 min
+2026-12-12T14:57:41 [194/480] no-class · south-african-heart-462 · seed 3: 25.7 s, peak 61 MB · elapsed 23.5 min
+2026-12-12T14:57:42 [195/480] no-class · college-private-777 · seed 8: 49.9 s, peak 79 MB · elapsed 23.5 min
+2026-12-12T14:57:44 [196/480] no-class · south-african-heart-462 · seed 5: 24.5 s, peak 61 MB · elapsed 23.5 min
+2026-12-12T14:57:45 [197/480] no-class · south-african-heart-462 · seed 4: 26.6 s, peak 61 MB · elapsed 23.6 min
+2026-12-12T14:57:53 [198/480] no-class · college-private-777 · seed 9: 46.2 s, peak 78 MB · elapsed 23.7 min
+2026-12-12T14:57:59 [199/480] no-class · south-african-heart-462 · seed 6: 21.6 s, peak 61 MB · elapsed 23.8 min
+2026-12-12T14:58:00 [200/480] no-class · south-african-heart-462 · seed 7: 21.9 s, peak 61 MB · elapsed 23.8 min
+2026-12-12T14:58:01 [201/480] no-class · south-african-heart-462 · seed 8: 22.5 s, peak 61 MB · elapsed 23.8 min
+2026-12-12T14:58:03 [202/480] no-class · south-african-heart-462 · seed 9: 22.2 s, peak 61 MB · elapsed 23.8 min
+2026-12-12T14:58:04 [203/480] no-class · irish-education-438 · seed 0: 19.1 s, peak 60 MB · elapsed 23.9 min
+2026-12-12T14:58:04 [204/480] no-class · irish-education-438 · seed 1: 19.1 s, peak 60 MB · elapsed 23.9 min
+2026-12-12T14:58:06 [205/480] no-class · irish-education-438 · seed 2: 19.4 s, peak 60 MB · elapsed 23.9 min
+2026-12-12T14:58:07 [206/480] no-class · irish-education-438 · seed 3: 19.0 s, peak 60 MB · elapsed 23.9 min
+2026-12-12T14:58:15 [207/480] no-class · irish-education-438 · seed 4: 20.3 s, peak 60 MB · elapsed 24.1 min
+2026-12-12T14:58:22 [208/480] no-class · irish-education-438 · seed 5: 20.3 s, peak 60 MB · elapsed 24.2 min
+2026-12-12T14:58:25 [209/480] no-class · irish-education-438 · seed 6: 21.8 s, peak 60 MB · elapsed 24.2 min
+2026-12-12T14:58:25 [210/480] no-class · irish-education-438 · seed 7: 21.7 s, peak 60 MB · elapsed 24.2 min
+2026-12-12T14:58:28 [211/480] no-class · irish-education-438 · seed 8: 22.8 s, peak 60 MB · elapsed 24.3 min
+2026-12-12T14:58:28 [212/480] no-class · irish-education-438 · seed 9: 21.9 s, peak 60 MB · elapsed 24.3 min
+2026-12-12T14:58:36 [213/480] no-class · arrhythmia-420 · seed 0: 29.9 s, peak 67 MB · elapsed 24.4 min
+2026-12-12T14:58:41 [214/480] no-class · arrhythmia-420 · seed 1: 31.9 s, peak 67 MB · elapsed 24.5 min
+2026-12-12T14:58:42 [215/480] no-class · arrhythmia-420 · seed 2: 32.4 s, peak 67 MB · elapsed 24.5 min
+2026-12-12T14:58:51 [216/480] no-class · arrhythmia-420 · seed 3: 32.7 s, peak 67 MB · elapsed 24.6 min
+2026-12-12T14:59:03 [217/480] no-class · arrhythmia-420 · seed 4: 37.7 s, peak 67 MB · elapsed 24.9 min
+2026-12-12T14:59:04 [218/480] no-class · auto-mpg-origin-392 · seed 0: 19.2 s, peak 56 MB · elapsed 24.9 min
+2026-12-12T14:59:05 [219/480] no-class · arrhythmia-420 · seed 5: 37.0 s, peak 67 MB · elapsed 24.9 min
+2026-12-12T14:59:09 [220/480] no-class · auto-mpg-origin-392 · seed 1: 23.4 s, peak 56 MB · elapsed 25.0 min
+2026-12-12T14:59:11 [221/480] no-class · arrhythmia-420 · seed 6: 42.5 s, peak 67 MB · elapsed 25.0 min
+2026-12-12T14:59:13 [222/480] no-class · arrhythmia-420 · seed 8: 41.9 s, peak 67 MB · elapsed 25.0 min
+2026-12-12T14:59:15 [223/480] no-class · arrhythmia-420 · seed 7: 44.3 s, peak 67 MB · elapsed 25.1 min
+2026-12-12T14:59:22 [224/480] no-class · arrhythmia-420 · seed 9: 41.4 s, peak 67 MB · elapsed 25.2 min
+2026-12-12T14:59:24 [225/480] no-class · auto-mpg-origin-392 · seed 2: 28.4 s, peak 55 MB · elapsed 25.2 min
+2026-12-12T14:59:30 [226/480] no-class · auto-mpg-origin-392 · seed 3: 21.8 s, peak 56 MB · elapsed 25.3 min
+2026-12-12T14:59:33 [227/480] no-class · auto-mpg-origin-392 · seed 4: 24.2 s, peak 56 MB · elapsed 25.4 min
+2026-12-12T14:59:34 [228/480] no-class · auto-mpg-origin-392 · seed 5: 24.9 s, peak 56 MB · elapsed 25.4 min
+2026-12-12T14:59:37 [229/480] no-class · auto-mpg-origin-392 · seed 7: 21.9 s, peak 56 MB · elapsed 25.4 min
+2026-12-12T14:59:37 [230/480] no-class · auto-mpg-origin-392 · seed 6: 23.8 s, peak 56 MB · elapsed 25.4 min
+2026-12-12T14:59:39 [231/480] no-class · auto-mpg-origin-392 · seed 8: 21.6 s, peak 56 MB · elapsed 25.4 min
+2026-12-12T14:59:41 [232/480] no-class · auto-mpg-origin-392 · seed 9: 22.4 s, peak 56 MB · elapsed 25.5 min
+2026-12-12T14:59:44 [233/480] no-class · penguins-333 · seed 1: 16.2 s, peak 54 MB · elapsed 25.5 min
+2026-12-12T14:59:44 [234/480] no-class · penguins-333 · seed 0: 18.7 s, peak 54 MB · elapsed 25.5 min
+2026-12-12T14:59:49 [235/480] no-class · penguins-333 · seed 2: 15.6 s, peak 54 MB · elapsed 25.6 min
+2026-12-12T14:59:50 [236/480] no-class · penguins-333 · seed 3: 13.8 s, peak 54 MB · elapsed 25.6 min
+2026-12-12T14:59:54 [237/480] no-class · penguins-333 · seed 4: 16.5 s, peak 54 MB · elapsed 25.7 min
+2026-12-12T14:59:55 [238/480] no-class · penguins-333 · seed 5: 14.9 s, peak 54 MB · elapsed 25.7 min
+2026-12-12T14:59:56 [239/480] no-class · penguins-333 · seed 7: 14.8 s, peak 54 MB · elapsed 25.7 min
+2026-12-12T14:59:57 [240/480] no-class · penguins-333 · seed 6: 16.4 s, peak 54 MB · elapsed 25.7 min
+2026-12-12T14:59:59 [241/480] no-class · heart-disease-270 · seed 1: 12.1 s, peak 52 MB · elapsed 25.8 min
+2026-12-12T15:00:00 [242/480] no-class · penguins-333 · seed 8: 15.4 s, peak 54 MB · elapsed 25.8 min
+2026-12-12T15:00:02 [243/480] no-class · penguins-333 · seed 9: 14.6 s, peak 54 MB · elapsed 25.8 min
+2026-12-12T15:00:02 [244/480] no-class · heart-disease-270 · seed 2: 11.0 s, peak 51 MB · elapsed 25.8 min
+2026-12-12T15:00:05 [245/480] no-class · heart-disease-270 · seed 3: 12.4 s, peak 51 MB · elapsed 25.9 min
+2026-12-12T15:00:10 [246/480] no-class · heart-disease-270 · seed 4: 12.8 s, peak 51 MB · elapsed 26.0 min
+2026-12-12T15:00:10 [247/480] no-class · heart-disease-270 · seed 6: 11.1 s, peak 51 MB · elapsed 26.0 min
+2026-12-12T15:00:10 [248/480] no-class · heart-disease-270 · seed 5: 12.4 s, peak 52 MB · elapsed 26.0 min
+2026-12-12T15:00:11 [249/480] no-class · heart-disease-270 · seed 7: 11.8 s, peak 51 MB · elapsed 26.0 min
+2026-12-12T15:00:11 [250/480] no-class · heart-disease-270 · seed 8: 9.8 s, peak 51 MB · elapsed 26.0 min
+2026-12-12T15:00:13 [251/480] no-class · heart-disease-270 · seed 9: 10.4 s, peak 51 MB · elapsed 26.0 min
+2026-12-12T15:00:14 [252/480] no-class · heart-disease-hungarian-261 · seed 0: 9.8 s, peak 51 MB · elapsed 26.0 min
+2026-12-12T15:00:16 [253/480] no-class · heart-disease-hungarian-261 · seed 1: 11.2 s, peak 51 MB · elapsed 26.1 min
+2026-12-12T15:00:19 [254/480] no-class · heart-disease-hungarian-261 · seed 2: 11.8 s, peak 51 MB · elapsed 26.1 min
+2026-12-12T15:00:22 [255/480] no-class · heart-disease-hungarian-261 · seed 3: 10.0 s, peak 51 MB · elapsed 26.2 min
+2026-12-12T15:00:23 [256/480] no-class · heart-disease-hungarian-261 · seed 5: 9.7 s, peak 51 MB · elapsed 26.2 min
+2026-12-12T15:00:23 [257/480] no-class · heart-disease-hungarian-261 · seed 6: 9.2 s, peak 51 MB · elapsed 26.2 min
+2026-12-12T15:00:24 [258/480] no-class · heart-disease-hungarian-261 · seed 4: 11.2 s, peak 51 MB · elapsed 26.2 min
+2026-12-12T15:00:25 [259/480] no-class · heart-disease-hungarian-261 · seed 7: 11.1 s, peak 51 MB · elapsed 26.2 min
+2026-12-12T15:00:28 [260/480] no-class · heart-disease-hungarian-261 · seed 8: 12.5 s, peak 51 MB · elapsed 26.3 min
+2026-12-12T15:00:28 [261/480] no-class · heart-disease-hungarian-261 · seed 9: 11.7 s, peak 51 MB · elapsed 26.3 min
+2026-12-12T15:00:28 [262/480] no-class · glass-214 · seed 0: 9.3 s, peak 50 MB · elapsed 26.3 min
+2026-12-12T15:00:31 [263/480] no-class · glass-214 · seed 1: 9.4 s, peak 49 MB · elapsed 26.3 min
+2026-12-12T15:00:35 [264/480] no-class · glass-214 · seed 3: 9.4 s, peak 50 MB · elapsed 26.4 min
+2026-12-12T15:00:35 [265/480] no-class · glass-214 · seed 4: 9.1 s, peak 50 MB · elapsed 26.4 min
+2026-12-12T15:00:36 [266/480] no-class · glass-214 · seed 2: 10.4 s, peak 50 MB · elapsed 26.4 min
+2026-12-12T15:00:36 [267/480] no-class · glass-214 · seed 5: 9.1 s, peak 50 MB · elapsed 26.4 min
+2026-12-12T15:00:38 [268/480] no-class · glass-214 · seed 6: 10.2 s, peak 49 MB · elapsed 26.4 min
+2026-12-12T15:00:41 [269/480] no-class · glass-214 · seed 9: 9.7 s, peak 50 MB · elapsed 26.5 min
+2026-12-12T15:00:41 [270/480] no-class · glass-214 · seed 7: 10.2 s, peak 49 MB · elapsed 26.5 min
+2026-12-12T15:00:41 [271/480] no-class · glass-214 · seed 8: 10.4 s, peak 50 MB · elapsed 26.5 min
+2026-12-12T15:00:43 [272/480] no-class · automobile-159 · seed 0: 8.7 s, peak 49 MB · elapsed 26.5 min
+2026-12-12T15:00:45 [273/480] no-class · automobile-159 · seed 3: 6.4 s, peak 50 MB · elapsed 26.6 min
+2026-12-12T15:00:45 [274/480] no-class · automobile-159 · seed 1: 7.3 s, peak 49 MB · elapsed 26.6 min
+2026-12-12T15:00:46 [275/480] no-class · automobile-159 · seed 2: 7.5 s, peak 49 MB · elapsed 26.6 min
+2026-12-12T15:00:46 [276/480] no-class · automobile-159 · seed 4: 7.4 s, peak 49 MB · elapsed 26.6 min
+2026-12-12T15:00:53 [277/480] no-class · automobile-159 · seed 5: 7.9 s, peak 49 MB · elapsed 26.7 min
+2026-12-12T15:00:55 [278/480] no-class · automobile-159 · seed 7: 6.7 s, peak 49 MB · elapsed 26.7 min
+2026-12-12T15:00:55 [279/480] no-class · automobile-159 · seed 6: 7.1 s, peak 49 MB · elapsed 26.7 min
+2026-12-12T15:00:55 [280/480] no-class · cats-144 · seed 2: 6.1 s, peak 49 MB · elapsed 26.7 min
+2026-12-12T15:00:55 [281/480] no-class · cats-144 · seed 0: 7.0 s, peak 49 MB · elapsed 26.7 min
+2026-12-12T15:00:55 [282/480] no-class · cats-144 · seed 1: 7.0 s, peak 49 MB · elapsed 26.7 min
+2026-12-12T15:00:56 [283/480] no-class · automobile-159 · seed 8: 7.5 s, peak 49 MB · elapsed 26.7 min
+2026-12-12T15:00:56 [284/480] no-class · automobile-159 · seed 9: 8.1 s, peak 49 MB · elapsed 26.7 min
+2026-12-12T15:00:57 [285/480] no-class · cats-144 · seed 3: 7.3 s, peak 49 MB · elapsed 26.8 min
+2026-12-12T15:01:03 [286/480] no-class · cats-144 · seed 4: 7.1 s, peak 49 MB · elapsed 26.9 min
+2026-12-12T15:01:04 [287/480] no-class · scat-91 · seed 0: 4.7 s, peak 49 MB · elapsed 26.9 min
+2026-12-12T15:01:04 [288/480] no-class · scat-91 · seed 1: 4.5 s, peak 49 MB · elapsed 26.9 min
+2026-12-12T15:01:04 [289/480] no-class · scat-91 · seed 2: 3.9 s, peak 48 MB · elapsed 26.9 min
+2026-12-12T15:01:05 [290/480] no-class · cats-144 · seed 8: 6.0 s, peak 49 MB · elapsed 26.9 min
+2026-12-12T15:01:05 [291/480] no-class · cats-144 · seed 7: 6.5 s, peak 49 MB · elapsed 26.9 min
+2026-12-12T15:01:05 [292/480] no-class · cats-144 · seed 6: 6.9 s, peak 49 MB · elapsed 26.9 min
+2026-12-12T15:01:05 [293/480] no-class · cats-144 · seed 9: 6.6 s, peak 49 MB · elapsed 26.9 min
+2026-12-12T15:01:06 [294/480] no-class · cats-144 · seed 5: 7.3 s, peak 49 MB · elapsed 26.9 min
+2026-12-12T15:01:10 [295/480] no-class · scat-91 · seed 3: 4.1 s, peak 49 MB · elapsed 27.0 min
+2026-12-12T15:01:11 [296/480] no-class · scat-91 · seed 5: 3.9 s, peak 48 MB · elapsed 27.0 min
+2026-12-12T15:01:11 [297/480] no-class · scat-91 · seed 4: 4.2 s, peak 48 MB · elapsed 27.0 min
+2026-12-12T15:01:11 [298/480] no-class · scat-91 · seed 7: 3.6 s, peak 48 MB · elapsed 27.0 min
+2026-12-12T15:01:12 [299/480] no-class · scat-91 · seed 9: 3.4 s, peak 49 MB · elapsed 27.0 min
+2026-12-12T15:01:12 [300/480] no-class · scat-91 · seed 6: 4.4 s, peak 49 MB · elapsed 27.0 min
+2026-12-12T15:01:12 [301/480] no-class · scat-91 · seed 8: 4.2 s, peak 49 MB · elapsed 27.0 min
+2026-12-12T15:01:23 [302/480] decrement · contraceptive-method-1425 · seed 0: 14.3 s, peak 167 MB · elapsed 27.2 min
+2026-12-12T15:01:23 [303/480] decrement · contraceptive-method-1425 · seed 1: 14.8 s, peak 168 MB · elapsed 27.2 min
+2026-12-12T15:01:30 [304/480] decrement · contraceptive-method-1425 · seed 4: 15.2 s, peak 168 MB · elapsed 27.3 min
+2026-12-12T15:01:30 [305/480] decrement · contraceptive-method-1425 · seed 3: 15.5 s, peak 167 MB · elapsed 27.3 min
+2026-12-12T15:01:30 [306/480] decrement · contraceptive-method-1425 · seed 2: 16.6 s, peak 167 MB · elapsed 27.3 min
+2026-12-12T15:01:31 [307/480] decrement · contraceptive-method-1425 · seed 5: 16.5 s, peak 167 MB · elapsed 27.3 min
+2026-12-12T15:01:32 [308/480] decrement · contraceptive-method-1425 · seed 8: 15.5 s, peak 167 MB · elapsed 27.3 min
+2026-12-12T15:01:32 [309/480] decrement · contraceptive-method-1425 · seed 7: 16.1 s, peak 167 MB · elapsed 27.3 min
+2026-12-12T15:01:32 [310/480] decrement · contraceptive-method-1425 · seed 6: 17.0 s, peak 167 MB · elapsed 27.3 min
+2026-12-12T15:01:42 [311/480] decrement · college-private-777 · seed 0: 9.5 s, peak 85 MB · elapsed 27.5 min
+2026-12-12T15:01:43 [312/480] decrement · college-private-777 · seed 1: 9.5 s, peak 85 MB · elapsed 27.5 min
+2026-12-12T15:01:43 [313/480] decrement · college-private-777 · seed 2: 9.3 s, peak 85 MB · elapsed 27.5 min
+2026-12-12T15:01:49 [314/480] decrement · auto-mpg-origin-392 · seed 0: 2.3 s, peak 56 MB · elapsed 27.6 min
+2026-12-12T15:01:52 [315/480] decrement · contraceptive-method-1425 · seed 9: 17.2 s, peak 167 MB · elapsed 27.7 min
+2026-12-12T15:01:56 [316/480] decrement · hall-of-fame-1320 · seed 0: 22.4 s, peak 152 MB · elapsed 27.7 min
+2026-12-12T15:01:56 [317/480] decrement · college-private-777 · seed 3: 8.9 s, peak 85 MB · elapsed 27.7 min
+2026-12-12T15:01:57 [318/480] decrement · hall-of-fame-1320 · seed 1: 21.7 s, peak 151 MB · elapsed 27.7 min
+2026-12-12T15:01:58 [319/480] decrement · hall-of-fame-1320 · seed 4: 21.6 s, peak 151 MB · elapsed 27.8 min
+2026-12-12T15:01:58 [320/480] decrement · auto-mpg-origin-392 · seed 1: 2.4 s, peak 56 MB · elapsed 27.8 min
+2026-12-12T15:01:58 [321/480] decrement · hall-of-fame-1320 · seed 2: 23.1 s, peak 151 MB · elapsed 27.8 min
+2026-12-12T15:01:58 [322/480] decrement · hall-of-fame-1320 · seed 3: 23.1 s, peak 151 MB · elapsed 27.8 min
+2026-12-12T15:02:04 [323/480] decrement · college-private-777 · seed 4: 8.8 s, peak 85 MB · elapsed 27.9 min
+2026-12-12T15:02:11 [324/480] decrement · german-1000 · seed 0: 11.2 s, peak 108 MB · elapsed 28.0 min
+2026-12-12T15:02:11 [325/480] decrement · german-1000 · seed 1: 11.8 s, peak 108 MB · elapsed 28.0 min
+2026-12-12T15:02:12 [326/480] decrement · german-1000 · seed 2: 11.3 s, peak 109 MB · elapsed 28.0 min
+2026-12-12T15:02:17 [327/480] decrement · hall-of-fame-1320 · seed 5: 22.5 s, peak 151 MB · elapsed 28.1 min
+2026-12-12T15:02:18 [328/480] decrement · south-african-heart-462 · seed 0: 3.2 s, peak 60 MB · elapsed 28.1 min
+2026-12-12T15:02:18 [329/480] decrement · south-african-heart-462 · seed 1: 3.2 s, peak 60 MB · elapsed 28.1 min
+2026-12-12T15:02:24 [330/480] decrement · hall-of-fame-1320 · seed 6: 23.2 s, peak 152 MB · elapsed 28.2 min
+2026-12-12T15:02:25 [331/480] decrement · hall-of-fame-1320 · seed 8: 22.7 s, peak 151 MB · elapsed 28.2 min
+2026-12-12T15:02:25 [332/480] decrement · hall-of-fame-1320 · seed 9: 22.8 s, peak 151 MB · elapsed 28.2 min
+2026-12-12T15:02:25 [333/480] decrement · south-african-heart-462 · seed 2: 3.2 s, peak 60 MB · elapsed 28.2 min
+2026-12-12T15:02:25 [334/480] decrement · hall-of-fame-1320 · seed 7: 23.5 s, peak 151 MB · elapsed 28.2 min
+2026-12-12T15:02:27 [335/480] decrement · german-1000 · seed 3: 12.0 s, peak 108 MB · elapsed 28.3 min
+2026-12-12T15:02:29 [336/480] decrement · german-1000 · seed 4: 12.5 s, peak 109 MB · elapsed 28.3 min
+2026-12-12T15:02:32 [337/480] decrement · college-private-777 · seed 5: 9.1 s, peak 85 MB · elapsed 28.3 min
+2026-12-12T15:02:39 [338/480] decrement · college-private-777 · seed 6: 10.1 s, peak 85 MB · elapsed 28.5 min
+2026-12-12T15:02:41 [339/480] decrement · german-1000 · seed 5: 13.2 s, peak 109 MB · elapsed 28.5 min
+2026-12-12T15:02:42 [340/480] decrement · german-1000 · seed 9: 13.4 s, peak 109 MB · elapsed 28.5 min
+2026-12-12T15:02:42 [341/480] decrement · german-1000 · seed 6: 14.0 s, peak 108 MB · elapsed 28.5 min
+2026-12-12T15:02:43 [342/480] decrement · german-1000 · seed 7: 13.9 s, peak 108 MB · elapsed 28.5 min
+2026-12-12T15:02:43 [343/480] decrement · german-1000 · seed 8: 13.9 s, peak 109 MB · elapsed 28.5 min
+2026-12-12T15:02:43 [344/480] decrement · college-private-777 · seed 7: 10.6 s, peak 85 MB · elapsed 28.5 min
+2026-12-12T15:02:44 [345/480] main · credit-data-4037 · seed 1: 993.7 s, peak 891 MB · elapsed 28.5 min
+2026-12-12T15:02:44 [346/480] decrement · college-private-777 · seed 8: 11.1 s, peak 85 MB · elapsed 28.5 min
+2026-12-12T15:02:47 [347/480] decrement · college-private-777 · seed 9: 10.0 s, peak 85 MB · elapsed 28.6 min
+2026-12-12T15:02:47 [348/480] decrement · south-african-heart-462 · seed 3: 2.5 s, peak 60 MB · elapsed 28.6 min
+2026-12-12T15:02:49 [349/480] decrement · south-african-heart-462 · seed 4: 2.5 s, peak 60 MB · elapsed 28.6 min
+2026-12-12T15:02:49 [350/480] decrement · south-african-heart-462 · seed 5: 3.1 s, peak 60 MB · elapsed 28.6 min
+2026-12-12T15:02:50 [351/480] decrement · south-african-heart-462 · seed 7: 3.1 s, peak 60 MB · elapsed 28.6 min
+2026-12-12T15:02:50 [352/480] decrement · south-african-heart-462 · seed 6: 3.2 s, peak 60 MB · elapsed 28.6 min
+2026-12-12T15:02:50 [353/480] decrement · irish-education-438 · seed 0: 2.4 s, peak 59 MB · elapsed 28.6 min
+2026-12-12T15:02:50 [354/480] decrement · south-african-heart-462 · seed 8: 3.3 s, peak 60 MB · elapsed 28.6 min
+2026-12-12T15:02:50 [355/480] decrement · south-african-heart-462 · seed 9: 3.3 s, peak 60 MB · elapsed 28.6 min
+2026-12-12T15:02:51 [356/480] decrement · irish-education-438 · seed 1: 2.7 s, peak 59 MB · elapsed 28.7 min
+2026-12-12T15:02:52 [357/480] decrement · irish-education-438 · seed 2: 2.0 s, peak 59 MB · elapsed 28.7 min
+2026-12-12T15:02:53 [358/480] decrement · irish-education-438 · seed 3: 2.0 s, peak 59 MB · elapsed 28.7 min
+2026-12-12T15:02:55 [359/480] decrement · irish-education-438 · seed 6: 2.1 s, peak 59 MB · elapsed 28.7 min
+2026-12-12T15:02:55 [360/480] decrement · irish-education-438 · seed 4: 2.6 s, peak 59 MB · elapsed 28.7 min
+2026-12-12T15:02:56 [361/480] decrement · irish-education-438 · seed 5: 2.5 s, peak 59 MB · elapsed 28.7 min
+2026-12-12T15:02:56 [362/480] decrement · irish-education-438 · seed 9: 2.0 s, peak 59 MB · elapsed 28.7 min
+2026-12-12T15:02:56 [363/480] decrement · irish-education-438 · seed 7: 2.6 s, peak 59 MB · elapsed 28.7 min
+2026-12-12T15:02:56 [364/480] decrement · irish-education-438 · seed 8: 2.5 s, peak 59 MB · elapsed 28.7 min
+2026-12-12T15:03:14 [365/480] decrement · arrhythmia-420 · seed 0: 20.3 s, peak 67 MB · elapsed 29.0 min
+2026-12-12T15:03:15 [366/480] decrement · arrhythmia-420 · seed 1: 20.7 s, peak 66 MB · elapsed 29.1 min
+2026-12-12T15:03:17 [367/480] decrement · arrhythmia-420 · seed 2: 20.9 s, peak 66 MB · elapsed 29.1 min
+2026-12-12T15:03:19 [368/480] decrement · arrhythmia-420 · seed 3: 21.4 s, peak 66 MB · elapsed 29.1 min
+2026-12-12T15:03:20 [369/480] decrement · arrhythmia-420 · seed 4: 21.2 s, peak 66 MB · elapsed 29.1 min
+2026-12-12T15:03:21 [370/480] decrement · arrhythmia-420 · seed 5: 21.8 s, peak 67 MB · elapsed 29.2 min
+2026-12-12T15:03:21 [371/480] decrement · auto-mpg-origin-392 · seed 2: 2.2 s, peak 56 MB · elapsed 29.2 min
+2026-12-12T15:03:21 [372/480] decrement · arrhythmia-420 · seed 9: 21.5 s, peak 66 MB · elapsed 29.2 min
+2026-12-12T15:03:22 [373/480] decrement · arrhythmia-420 · seed 7: 21.9 s, peak 66 MB · elapsed 29.2 min
+2026-12-12T15:03:22 [374/480] decrement · arrhythmia-420 · seed 8: 21.7 s, peak 67 MB · elapsed 29.2 min
+2026-12-12T15:03:22 [375/480] decrement · arrhythmia-420 · seed 6: 22.2 s, peak 66 MB · elapsed 29.2 min
+2026-12-12T15:03:22 [376/480] decrement · auto-mpg-origin-392 · seed 3: 2.4 s, peak 56 MB · elapsed 29.2 min
+2026-12-12T15:03:24 [377/480] decrement · auto-mpg-origin-392 · seed 4: 2.0 s, peak 56 MB · elapsed 29.2 min
+2026-12-12T15:03:25 [378/480] decrement · auto-mpg-origin-392 · seed 5: 2.0 s, peak 56 MB · elapsed 29.2 min
+2026-12-12T15:03:26 [379/480] decrement · auto-mpg-origin-392 · seed 6: 2.0 s, peak 56 MB · elapsed 29.2 min
+2026-12-12T15:03:27 [380/480] decrement · penguins-333 · seed 0: 1.5 s, peak 54 MB · elapsed 29.2 min
+2026-12-12T15:03:27 [381/480] decrement · penguins-333 · seed 2: 1.4 s, peak 53 MB · elapsed 29.2 min
+2026-12-12T15:03:27 [382/480] decrement · penguins-333 · seed 1: 1.5 s, peak 53 MB · elapsed 29.2 min
+2026-12-12T15:03:27 [383/480] decrement · auto-mpg-origin-392 · seed 7: 1.8 s, peak 56 MB · elapsed 29.3 min
+2026-12-12T15:03:27 [384/480] decrement · auto-mpg-origin-392 · seed 8: 1.9 s, peak 56 MB · elapsed 29.3 min
+2026-12-12T15:03:27 [385/480] decrement · auto-mpg-origin-392 · seed 9: 2.0 s, peak 56 MB · elapsed 29.3 min
+2026-12-12T15:03:28 [386/480] decrement · penguins-333 · seed 3: 1.7 s, peak 54 MB · elapsed 29.3 min
+2026-12-12T15:03:28 [387/480] decrement · penguins-333 · seed 4: 1.3 s, peak 54 MB · elapsed 29.3 min
+2026-12-12T15:03:30 [388/480] decrement · penguins-333 · seed 5: 1.3 s, peak 54 MB · elapsed 29.3 min
+2026-12-12T15:03:31 [389/480] decrement · penguins-333 · seed 6: 1.2 s, peak 54 MB · elapsed 29.3 min
+2026-12-12T15:03:31 [390/480] decrement · penguins-333 · seed 7: 1.2 s, peak 54 MB · elapsed 29.3 min
+2026-12-12T15:03:31 [391/480] decrement · penguins-333 · seed 8: 1.3 s, peak 54 MB · elapsed 29.3 min
+2026-12-12T15:03:31 [392/480] decrement · heart-disease-270 · seed 0: 1.1 s, peak 51 MB · elapsed 29.3 min
+2026-12-12T15:03:31 [393/480] decrement · heart-disease-270 · seed 2: 1.3 s, peak 52 MB · elapsed 29.3 min
+2026-12-12T15:03:32 [394/480] decrement · heart-disease-270 · seed 1: 1.4 s, peak 51 MB · elapsed 29.3 min
+2026-12-12T15:03:32 [395/480] decrement · penguins-333 · seed 9: 1.7 s, peak 54 MB · elapsed 29.3 min
+2026-12-12T15:03:32 [396/480] decrement · heart-disease-270 · seed 3: 1.3 s, peak 51 MB · elapsed 29.3 min
+2026-12-12T15:03:33 [397/480] decrement · heart-disease-270 · seed 4: 1.0 s, peak 52 MB · elapsed 29.3 min
+2026-12-12T15:03:34 [398/480] decrement · heart-disease-270 · seed 5: 0.8 s, peak 51 MB · elapsed 29.4 min
+2026-12-12T15:03:35 [399/480] decrement · heart-disease-270 · seed 6: 1.3 s, peak 51 MB · elapsed 29.4 min
+2026-12-12T15:03:35 [400/480] decrement · heart-disease-270 · seed 7: 1.3 s, peak 51 MB · elapsed 29.4 min
+2026-12-12T15:03:36 [401/480] decrement · heart-disease-270 · seed 8: 1.3 s, peak 51 MB · elapsed 29.4 min
+2026-12-12T15:03:36 [402/480] decrement · heart-disease-hungarian-261 · seed 0: 1.1 s, peak 51 MB · elapsed 29.4 min
+2026-12-12T15:03:36 [403/480] decrement · heart-disease-hungarian-261 · seed 2: 0.9 s, peak 51 MB · elapsed 29.4 min
+2026-12-12T15:03:36 [404/480] decrement · heart-disease-270 · seed 9: 1.4 s, peak 51 MB · elapsed 29.4 min
+2026-12-12T15:03:36 [405/480] decrement · heart-disease-hungarian-261 · seed 1: 1.2 s, peak 51 MB · elapsed 29.4 min
+2026-12-12T15:03:36 [406/480] decrement · heart-disease-hungarian-261 · seed 3: 1.2 s, peak 51 MB · elapsed 29.4 min
+2026-12-12T15:03:37 [407/480] decrement · heart-disease-hungarian-261 · seed 4: 1.1 s, peak 51 MB · elapsed 29.4 min
+2026-12-12T15:03:38 [408/480] decrement · heart-disease-hungarian-261 · seed 5: 0.9 s, peak 51 MB · elapsed 29.4 min
+2026-12-12T15:03:39 [409/480] decrement · heart-disease-hungarian-261 · seed 6: 0.8 s, peak 51 MB · elapsed 29.5 min
+2026-12-12T15:03:39 [410/480] decrement · heart-disease-hungarian-261 · seed 7: 0.9 s, peak 51 MB · elapsed 29.5 min
+2026-12-12T15:03:40 [411/480] decrement · glass-214 · seed 0: 0.7 s, peak 50 MB · elapsed 29.5 min
+2026-12-12T15:03:40 [412/480] decrement · heart-disease-hungarian-261 · seed 8: 1.0 s, peak 51 MB · elapsed 29.5 min
+2026-12-12T15:03:40 [413/480] decrement · glass-214 · seed 1: 0.8 s, peak 50 MB · elapsed 29.5 min
+2026-12-12T15:03:40 [414/480] decrement · glass-214 · seed 2: 0.8 s, peak 50 MB · elapsed 29.5 min
+2026-12-12T15:03:40 [415/480] decrement · heart-disease-hungarian-261 · seed 9: 1.0 s, peak 51 MB · elapsed 29.5 min
+2026-12-12T15:03:40 [416/480] decrement · glass-214 · seed 3: 0.6 s, peak 50 MB · elapsed 29.5 min
+2026-12-12T15:03:41 [417/480] decrement · glass-214 · seed 4: 0.8 s, peak 50 MB · elapsed 29.5 min
+2026-12-12T15:03:42 [418/480] decrement · glass-214 · seed 5: 0.6 s, peak 50 MB · elapsed 29.5 min
+2026-12-12T15:03:43 [419/480] decrement · glass-214 · seed 6: 0.6 s, peak 50 MB · elapsed 29.5 min
+2026-12-12T15:03:43 [420/480] decrement · glass-214 · seed 7: 0.7 s, peak 49 MB · elapsed 29.5 min
+2026-12-12T15:03:43 [421/480] decrement · glass-214 · seed 8: 0.7 s, peak 50 MB · elapsed 29.5 min
+2026-12-12T15:03:43 [422/480] decrement · automobile-159 · seed 0: 0.6 s, peak 49 MB · elapsed 29.5 min
+2026-12-12T15:03:43 [423/480] decrement · automobile-159 · seed 1: 0.6 s, peak 48 MB · elapsed 29.5 min
+2026-12-12T15:03:44 [424/480] decrement · glass-214 · seed 9: 0.8 s, peak 50 MB · elapsed 29.5 min
+2026-12-12T15:03:44 [425/480] decrement · automobile-159 · seed 2: 0.6 s, peak 49 MB · elapsed 29.5 min
+2026-12-12T15:03:44 [426/480] decrement · automobile-159 · seed 3: 0.6 s, peak 49 MB · elapsed 29.5 min
+2026-12-12T15:03:44 [427/480] decrement · automobile-159 · seed 4: 0.5 s, peak 49 MB · elapsed 29.5 min
+2026-12-12T15:03:45 [428/480] decrement · automobile-159 · seed 5: 0.4 s, peak 49 MB · elapsed 29.5 min
+2026-12-12T15:03:46 [429/480] decrement · automobile-159 · seed 6: 0.7 s, peak 49 MB · elapsed 29.6 min
+2026-12-12T15:03:46 [430/480] decrement · automobile-159 · seed 7: 0.6 s, peak 49 MB · elapsed 29.6 min
+2026-12-12T15:03:47 [431/480] decrement · cats-144 · seed 0: 0.5 s, peak 49 MB · elapsed 29.6 min
+2026-12-12T15:03:47 [432/480] decrement · automobile-159 · seed 8: 0.6 s, peak 49 MB · elapsed 29.6 min
+2026-12-12T15:03:47 [433/480] decrement · automobile-159 · seed 9: 0.6 s, peak 49 MB · elapsed 29.6 min
+2026-12-12T15:03:47 [434/480] decrement · cats-144 · seed 3: 0.5 s, peak 49 MB · elapsed 29.6 min
+2026-12-12T15:03:47 [435/480] decrement · cats-144 · seed 1: 0.6 s, peak 49 MB · elapsed 29.6 min
+2026-12-12T15:03:47 [436/480] decrement · cats-144 · seed 2: 0.5 s, peak 49 MB · elapsed 29.6 min
+2026-12-12T15:03:48 [437/480] decrement · cats-144 · seed 4: 0.5 s, peak 49 MB · elapsed 29.6 min
+2026-12-12T15:03:48 [438/480] decrement · cats-144 · seed 5: 0.4 s, peak 49 MB · elapsed 29.6 min
+2026-12-12T15:03:50 [439/480] decrement · cats-144 · seed 7: 0.3 s, peak 49 MB · elapsed 29.6 min
+2026-12-12T15:03:50 [440/480] decrement · cats-144 · seed 6: 0.5 s, peak 49 MB · elapsed 29.6 min
+2026-12-12T15:03:50 [441/480] decrement · scat-91 · seed 0: 0.3 s, peak 49 MB · elapsed 29.6 min
+2026-12-12T15:03:50 [442/480] decrement · cats-144 · seed 8: 0.5 s, peak 49 MB · elapsed 29.6 min
+2026-12-12T15:03:50 [443/480] decrement · cats-144 · seed 9: 0.5 s, peak 49 MB · elapsed 29.6 min
+2026-12-12T15:03:50 [444/480] decrement · scat-91 · seed 1: 0.3 s, peak 49 MB · elapsed 29.6 min
+2026-12-12T15:03:50 [445/480] decrement · scat-91 · seed 2: 0.3 s, peak 49 MB · elapsed 29.6 min
+2026-12-12T15:03:50 [446/480] decrement · scat-91 · seed 3: 0.4 s, peak 49 MB · elapsed 29.6 min
+2026-12-12T15:03:51 [447/480] decrement · scat-91 · seed 4: 0.4 s, peak 49 MB · elapsed 29.6 min
+2026-12-12T15:03:51 [448/480] decrement · scat-91 · seed 5: 0.3 s, peak 49 MB · elapsed 29.7 min
+2026-12-12T15:03:52 [449/480] decrement · scat-91 · seed 6: 0.1 s, peak 49 MB · elapsed 29.7 min
+2026-12-12T15:03:52 [450/480] decrement · scat-91 · seed 7: 0.2 s, peak 49 MB · elapsed 29.7 min
+2026-12-12T15:03:53 [451/480] decrement · scat-91 · seed 8: 0.2 s, peak 49 MB · elapsed 29.7 min
+2026-12-12T15:03:53 [452/480] decrement · scat-91 · seed 9: 0.3 s, peak 49 MB · elapsed 29.7 min
+2026-12-12T15:04:11 [453/480] main · credit-data-4037 · seed 2: 975.7 s, peak 901 MB · elapsed 30.0 min
+2026-12-12T15:10:06 [454/480] main · credit-data-4037 · seed 3: 372.3 s, peak 1074 MB · elapsed 35.9 min
+2026-12-12T15:10:36 [455/480] main · credit-data-4037 · seed 4: 383.9 s, peak 1073 MB · elapsed 36.4 min
+2026-12-12T15:22:18 [456/480] main · credit-data-4037 · seed 5: 699.9 s, peak 939 MB · elapsed 48.1 min
+2026-12-12T22:17:51 start: eps-cis revision --parts grid --workers 1 · parts grid
+2026-12-12T22:17:52 grid: 24 cells to run, 456 saved · stages main, no-class, decrement · 16 datasets · seeds 0–9 · 1 workers · code 5410a51cb039
+2026-12-12T22:22:39 [1/24] main · credit-data-4037 · seed 6: 285.6 s, peak 1079 MB · elapsed 4.8 min
+2026-12-12T22:27:15 [2/24] main · credit-data-4037 · seed 7: 275.8 s, peak 1077 MB · elapsed 9.4 min
+2026-12-12T22:32:42 [3/24] main · credit-data-4037 · seed 8: 325.1 s, peak 1079 MB · elapsed 14.8 min
+2026-12-12T22:48:19 start: eps-cis revision --parts grid · parts grid
+2026-12-12T22:48:20 grid: 480 cells to run, 0 saved · stages main, no-class, decrement · 16 datasets · seeds 0–9 · 11 workers · code 4da97b310169
+2026-12-12T22:51:48 [1/480] main · contraceptive-method-1425 · seed 7: 205.4 s, peak 172 MB · elapsed 3.5 min
+2026-12-12T22:51:49 [2/480] main · contraceptive-method-1425 · seed 0: 206.7 s, peak 197 MB · elapsed 3.5 min
+2026-12-12T22:51:49 [3/480] main · contraceptive-method-1425 · seed 8: 206.5 s, peak 174 MB · elapsed 3.5 min
+2026-12-12T22:51:49 [4/480] main · contraceptive-method-1425 · seed 6: 206.8 s, peak 185 MB · elapsed 3.5 min
+2026-12-12T22:51:49 [5/480] main · contraceptive-method-1425 · seed 5: 206.7 s, peak 188 MB · elapsed 3.5 min
+2026-12-12T22:51:50 [6/480] main · contraceptive-method-1425 · seed 1: 207.3 s, peak 196 MB · elapsed 3.5 min
+2026-12-12T22:51:52 [7/480] main · contraceptive-method-1425 · seed 3: 209.9 s, peak 189 MB · elapsed 3.5 min
+2026-12-12T22:51:53 [8/480] main · contraceptive-method-1425 · seed 2: 210.8 s, peak 173 MB · elapsed 3.6 min
+2026-12-12T22:51:54 [9/480] main · contraceptive-method-1425 · seed 4: 211.8 s, peak 186 MB · elapsed 3.6 min
+2026-12-12T22:52:15 [10/480] main · heart-disease-270 · seed 0: 18.1 s, peak 55 MB · elapsed 3.9 min
+2026-12-12T22:53:41 [11/480] main · german-1000 · seed 1: 103.1 s, peak 124 MB · elapsed 5.3 min
+2026-12-12T22:53:44 [12/480] main · german-1000 · seed 0: 108.5 s, peak 127 MB · elapsed 5.4 min
+2026-12-12T22:54:16 [13/480] main · hall-of-fame-1320 · seed 0: 144.1 s, peak 173 MB · elapsed 5.9 min
+2026-12-12T22:54:19 [14/480] main · hall-of-fame-1320 · seed 1: 146.7 s, peak 174 MB · elapsed 6.0 min
+2026-12-12T22:54:19 [15/480] main · hall-of-fame-1320 · seed 4: 145.8 s, peak 171 MB · elapsed 6.0 min
+2026-12-12T22:54:19 [16/480] main · hall-of-fame-1320 · seed 2: 146.9 s, peak 170 MB · elapsed 6.0 min
+2026-12-12T22:54:20 [17/480] main · hall-of-fame-1320 · seed 3: 147.0 s, peak 167 MB · elapsed 6.0 min
+2026-12-12T22:54:30 [18/480] main · contraceptive-method-1425 · seed 9: 158.7 s, peak 183 MB · elapsed 6.2 min
+2026-12-12T22:54:54 [19/480] main · south-african-heart-462 · seed 2: 32.4 s, peak 65 MB · elapsed 6.6 min
+2026-12-12T22:54:55 [20/480] main · south-african-heart-462 · seed 1: 33.2 s, peak 65 MB · elapsed 6.6 min
+2026-12-12T22:54:55 [21/480] main · south-african-heart-462 · seed 0: 34.4 s, peak 65 MB · elapsed 6.6 min
+2026-12-12T22:55:16 [22/480] main · penguins-333 · seed 0: 17.8 s, peak 58 MB · elapsed 6.9 min
+2026-12-12T22:55:22 [23/480] main · college-private-777 · seed 0: 59.7 s, peak 94 MB · elapsed 7.0 min
+2026-12-12T22:55:25 [24/480] main · south-african-heart-462 · seed 3: 28.8 s, peak 67 MB · elapsed 7.1 min
+2026-12-12T22:55:43 [25/480] main · german-1000 · seed 2: 81.2 s, peak 128 MB · elapsed 7.4 min
+2026-12-12T22:55:50 [26/480] main · college-private-777 · seed 1: 50.9 s, peak 98 MB · elapsed 7.5 min
+2026-12-12T22:55:54 [27/480] main · south-african-heart-462 · seed 4: 27.6 s, peak 68 MB · elapsed 7.6 min
+2026-12-12T22:55:58 [28/480] main · glass-214 · seed 0: 13.0 s, peak 54 MB, 40 fallbacks · elapsed 7.6 min
+2026-12-12T22:56:16 [29/480] main · german-1000 · seed 3: 78.4 s, peak 133 MB · elapsed 7.9 min
+2026-12-12T22:56:17 [30/480] main · heart-disease-270 · seed 1: 15.9 s, peak 55 MB · elapsed 7.9 min
+2026-12-12T22:56:26 [31/480] main · hall-of-fame-1320 · seed 5: 123.7 s, peak 174 MB · elapsed 8.1 min
+2026-12-12T22:56:27 [32/480] main · hall-of-fame-1320 · seed 6: 124.0 s, peak 180 MB · elapsed 8.1 min
+2026-12-12T22:56:50 [33/480] main · college-private-777 · seed 2: 64.6 s, peak 99 MB · elapsed 8.5 min
+2026-12-12T22:57:00 [34/480] main · south-african-heart-462 · seed 5: 32.0 s, peak 67 MB · elapsed 8.7 min
+2026-12-12T22:57:21 [35/480] main · german-1000 · seed 4: 96.0 s, peak 131 MB · elapsed 9.0 min
+2026-12-12T22:57:22 [36/480] main · college-private-777 · seed 3: 63.7 s, peak 99 MB · elapsed 9.0 min
+2026-12-12T22:57:41 [37/480] main · german-1000 · seed 5: 99.6 s, peak 130 MB · elapsed 9.3 min
+2026-12-12T22:57:56 [38/480] main · german-1000 · seed 7: 88.3 s, peak 129 MB · elapsed 9.6 min
+2026-12-12T22:58:00 [39/480] main · german-1000 · seed 6: 89.5 s, peak 127 MB · elapsed 9.7 min
+2026-12-12T22:58:04 [40/480] main · south-african-heart-462 · seed 6: 21.8 s, peak 68 MB · elapsed 9.7 min
+2026-12-12T22:58:23 [41/480] main · hall-of-fame-1320 · seed 7: 124.0 s, peak 178 MB · elapsed 10.0 min
+2026-12-12T22:58:23 [42/480] main · hall-of-fame-1320 · seed 8: 124.1 s, peak 177 MB · elapsed 10.1 min
+2026-12-12T22:58:50 [43/480] main · college-private-777 · seed 5: 51.3 s, peak 98 MB · elapsed 10.5 min
+2026-12-12T22:58:57 [44/480] main · college-private-777 · seed 4: 58.7 s, peak 98 MB · elapsed 10.6 min
+2026-12-12T22:59:20 [45/480] main · german-1000 · seed 8: 81.9 s, peak 126 MB · elapsed 11.0 min
+2026-12-12T22:59:21 [46/480] main · german-1000 · seed 9: 82.2 s, peak 126 MB · elapsed 11.0 min
+2026-12-12T22:59:32 [47/480] main · college-private-777 · seed 7: 66.2 s, peak 97 MB · elapsed 11.2 min
+2026-12-12T22:59:32 [48/480] main · college-private-777 · seed 8: 66.1 s, peak 96 MB · elapsed 11.2 min
+2026-12-12T22:59:32 [49/480] main · college-private-777 · seed 6: 66.5 s, peak 96 MB · elapsed 11.2 min
+2026-12-12T22:59:32 [50/480] main · college-private-777 · seed 9: 65.8 s, peak 96 MB · elapsed 11.2 min
+2026-12-12T22:59:50 [51/480] main · irish-education-438 · seed 0: 27.2 s, peak 65 MB · elapsed 11.5 min
+2026-12-12T22:59:55 [52/480] main · south-african-heart-462 · seed 9: 32.3 s, peak 68 MB · elapsed 11.6 min
+2026-12-12T23:00:01 [53/480] main · south-african-heart-462 · seed 8: 37.1 s, peak 67 MB · elapsed 11.7 min
+2026-12-12T23:00:02 [54/480] main · south-african-heart-462 · seed 7: 37.2 s, peak 67 MB · elapsed 11.7 min
+2026-12-12T23:00:05 [55/480] main · irish-education-438 · seed 2: 29.5 s, peak 65 MB · elapsed 11.7 min
+2026-12-12T23:00:06 [56/480] main · irish-education-438 · seed 1: 29.8 s, peak 65 MB · elapsed 11.8 min
+2026-12-12T23:00:06 [57/480] main · irish-education-438 · seed 4: 30.9 s, peak 66 MB · elapsed 11.8 min
+2026-12-12T23:00:06 [58/480] main · irish-education-438 · seed 3: 30.8 s, peak 65 MB · elapsed 11.8 min
+2026-12-12T23:00:09 [59/480] main · hall-of-fame-1320 · seed 9: 130.4 s, peak 172 MB · elapsed 11.8 min
+2026-12-12T23:00:23 [60/480] main · irish-education-438 · seed 5: 31.1 s, peak 65 MB · elapsed 12.0 min
+2026-12-12T23:00:28 [61/480] main · irish-education-438 · seed 6: 32.0 s, peak 66 MB · elapsed 12.1 min
+2026-12-12T23:00:48 [62/480] main · irish-education-438 · seed 7: 40.7 s, peak 65 MB · elapsed 12.5 min
+2026-12-12T23:00:49 [63/480] main · irish-education-438 · seed 8: 41.5 s, peak 65 MB · elapsed 12.5 min
+2026-12-12T23:00:51 [64/480] main · irish-education-438 · seed 9: 41.9 s, peak 65 MB · elapsed 12.5 min
+2026-12-12T23:01:03 [65/480] main · arrhythmia-420 · seed 2: 56.0 s, peak 73 MB · elapsed 12.7 min
+2026-12-12T23:01:04 [66/480] main · arrhythmia-420 · seed 1: 56.5 s, peak 74 MB · elapsed 12.7 min
+2026-12-12T23:01:14 [67/480] main · arrhythmia-420 · seed 0: 59.4 s, peak 73 MB · elapsed 12.9 min
+2026-12-12T23:01:17 [68/480] main · arrhythmia-420 · seed 3: 56.0 s, peak 73 MB · elapsed 13.0 min
+2026-12-12T23:01:27 [69/480] main · arrhythmia-420 · seed 5: 55.8 s, peak 72 MB · elapsed 13.1 min
+2026-12-12T23:01:27 [70/480] main · arrhythmia-420 · seed 4: 57.2 s, peak 72 MB · elapsed 13.1 min
+2026-12-12T23:01:41 [71/480] main · arrhythmia-420 · seed 6: 51.3 s, peak 73 MB · elapsed 13.4 min
+2026-12-12T23:01:42 [72/480] main · arrhythmia-420 · seed 7: 51.2 s, peak 74 MB · elapsed 13.4 min
+2026-12-12T23:01:52 [73/480] main · arrhythmia-420 · seed 8: 51.4 s, peak 74 MB · elapsed 13.5 min
+2026-12-12T23:01:52 [74/480] main · auto-mpg-origin-392 · seed 0: 30.9 s, peak 61 MB · elapsed 13.5 min
+2026-12-12T23:01:52 [75/480] main · auto-mpg-origin-392 · seed 1: 30.7 s, peak 61 MB · elapsed 13.5 min
+2026-12-12T23:01:57 [76/480] main · auto-mpg-origin-392 · seed 4: 27.9 s, peak 61 MB · elapsed 13.6 min
+2026-12-12T23:02:02 [77/480] main · auto-mpg-origin-392 · seed 2: 30.8 s, peak 61 MB · elapsed 13.7 min
+2026-12-12T23:02:02 [78/480] main · auto-mpg-origin-392 · seed 3: 30.8 s, peak 62 MB · elapsed 13.7 min
+2026-12-12T23:02:10 [79/480] main · auto-mpg-origin-392 · seed 5: 27.0 s, peak 61 MB · elapsed 13.8 min
+2026-12-12T23:02:12 [80/480] main · arrhythmia-420 · seed 9: 49.9 s, peak 73 MB · elapsed 13.9 min
+2026-12-12T23:02:18 [81/480] main · penguins-333 · seed 1: 19.2 s, peak 58 MB · elapsed 14.0 min
+2026-12-12T23:02:20 [82/480] main · auto-mpg-origin-392 · seed 9: 25.2 s, peak 61 MB · elapsed 14.0 min
+2026-12-12T23:02:20 [83/480] main · penguins-333 · seed 3: 15.9 s, peak 58 MB · elapsed 14.0 min
+2026-12-12T23:02:20 [84/480] main · penguins-333 · seed 2: 16.3 s, peak 58 MB · elapsed 14.0 min
+2026-12-12T23:02:20 [85/480] main · auto-mpg-origin-392 · seed 8: 25.9 s, peak 61 MB · elapsed 14.0 min
+2026-12-12T23:02:25 [86/480] main · auto-mpg-origin-392 · seed 6: 29.4 s, peak 61 MB · elapsed 14.1 min
+2026-12-12T23:02:25 [87/480] main · auto-mpg-origin-392 · seed 7: 29.5 s, peak 61 MB · elapsed 14.1 min
+2026-12-12T23:02:37 [88/480] main · penguins-333 · seed 5: 23.5 s, peak 58 MB · elapsed 14.3 min
+2026-12-12T23:02:38 [89/480] main · penguins-333 · seed 4: 23.8 s, peak 58 MB · elapsed 14.3 min
+2026-12-12T23:02:43 [90/480] main · heart-disease-270 · seed 4: 12.9 s, peak 55 MB · elapsed 14.4 min
+2026-12-12T23:02:43 [91/480] main · heart-disease-270 · seed 3: 13.0 s, peak 55 MB · elapsed 14.4 min
+2026-12-12T23:02:43 [92/480] main · heart-disease-270 · seed 2: 17.9 s, peak 55 MB · elapsed 14.4 min
+2026-12-12T23:02:44 [93/480] main · penguins-333 · seed 8: 21.9 s, peak 58 MB · elapsed 14.4 min
+2026-12-12T23:02:49 [94/480] main · penguins-333 · seed 9: 22.6 s, peak 58 MB · elapsed 14.5 min
+2026-12-12T23:02:53 [95/480] main · penguins-333 · seed 7: 24.2 s, peak 58 MB · elapsed 14.6 min
+2026-12-12T23:02:53 [96/480] main · penguins-333 · seed 6: 23.7 s, peak 58 MB · elapsed 14.6 min
+2026-12-12T23:02:53 [97/480] main · heart-disease-270 · seed 5: 11.7 s, peak 55 MB · elapsed 14.6 min
+2026-12-12T23:02:59 [98/480] main · heart-disease-270 · seed 9: 14.7 s, peak 55 MB · elapsed 14.7 min
+2026-12-12T23:03:00 [99/480] main · heart-disease-270 · seed 8: 14.7 s, peak 55 MB · elapsed 14.7 min
+2026-12-12T23:03:00 [100/480] main · heart-disease-270 · seed 7: 14.8 s, peak 54 MB · elapsed 14.7 min
+2026-12-12T23:03:03 [101/480] main · heart-disease-270 · seed 6: 15.0 s, peak 55 MB · elapsed 14.7 min
+2026-12-12T23:03:07 [102/480] main · heart-disease-hungarian-261 · seed 0: 16.9 s, peak 55 MB · elapsed 14.8 min
+2026-12-12T23:03:13 [103/480] main · heart-disease-hungarian-261 · seed 6: 11.8 s, peak 55 MB · elapsed 14.9 min
+2026-12-12T23:03:13 [104/480] main · heart-disease-hungarian-261 · seed 5: 12.1 s, peak 55 MB · elapsed 14.9 min
+2026-12-12T23:03:13 [105/480] main · heart-disease-hungarian-261 · seed 4: 17.9 s, peak 55 MB · elapsed 14.9 min
+2026-12-12T23:03:14 [106/480] main · heart-disease-hungarian-261 · seed 2: 18.1 s, peak 55 MB · elapsed 14.9 min
+2026-12-12T23:03:14 [107/480] main · heart-disease-hungarian-261 · seed 1: 18.2 s, peak 55 MB · elapsed 14.9 min
+2026-12-12T23:03:14 [108/480] main · heart-disease-hungarian-261 · seed 3: 18.2 s, peak 55 MB · elapsed 14.9 min
+2026-12-12T23:03:21 [109/480] main · heart-disease-hungarian-261 · seed 9: 11.9 s, peak 55 MB · elapsed 15.0 min
+2026-12-12T23:03:22 [110/480] main · heart-disease-hungarian-261 · seed 8: 17.2 s, peak 55 MB · elapsed 15.0 min
+2026-12-12T23:03:24 [111/480] main · heart-disease-hungarian-261 · seed 7: 17.6 s, peak 55 MB · elapsed 15.1 min
+2026-12-12T23:03:28 [112/480] main · glass-214 · seed 2: 13.8 s, peak 54 MB, 40 fallbacks · elapsed 15.1 min
+2026-12-12T23:03:29 [113/480] main · glass-214 · seed 5: 12.1 s, peak 54 MB, 40 fallbacks · elapsed 15.1 min
+2026-12-12T23:03:29 [114/480] main · glass-214 · seed 1: 14.2 s, peak 54 MB, 40 fallbacks · elapsed 15.2 min
+2026-12-12T23:03:30 [115/480] main · glass-214 · seed 4: 12.8 s, peak 54 MB, 40 fallbacks · elapsed 15.2 min
+2026-12-12T23:03:30 [116/480] main · glass-214 · seed 3: 13.9 s, peak 54 MB, 40 fallbacks · elapsed 15.2 min
+2026-12-12T23:03:34 [117/480] main · glass-214 · seed 7: 11.4 s, peak 54 MB, 40 fallbacks · elapsed 15.2 min
+2026-12-12T23:03:35 [118/480] main · glass-214 · seed 8: 10.9 s, peak 54 MB, 40 fallbacks · elapsed 15.2 min
+2026-12-12T23:03:39 [119/480] main · glass-214 · seed 9: 13.0 s, peak 54 MB, 40 fallbacks · elapsed 15.3 min
+2026-12-12T23:03:39 [120/480] main · automobile-159 · seed 0: 8.6 s, peak 52 MB · elapsed 15.3 min
+2026-12-12T23:03:42 [121/480] main · automobile-159 · seed 6: 5.9 s, peak 52 MB · elapsed 15.4 min
+2026-12-12T23:03:43 [122/480] main · automobile-159 · seed 1: 12.0 s, peak 51 MB · elapsed 15.4 min
+2026-12-12T23:03:44 [123/480] main · automobile-159 · seed 4: 12.0 s, peak 51 MB · elapsed 15.4 min
+2026-12-12T23:03:44 [124/480] main · glass-214 · seed 6: 20.4 s, peak 54 MB, 40 fallbacks · elapsed 15.4 min
+2026-12-12T23:03:44 [125/480] main · automobile-159 · seed 5: 7.1 s, peak 51 MB · elapsed 15.4 min
+2026-12-12T23:03:45 [126/480] main · automobile-159 · seed 2: 13.6 s, peak 51 MB · elapsed 15.4 min
+2026-12-12T23:03:47 [127/480] main · automobile-159 · seed 8: 7.0 s, peak 51 MB · elapsed 15.4 min
+2026-12-12T23:03:47 [128/480] main · automobile-159 · seed 7: 7.4 s, peak 51 MB · elapsed 15.5 min
+2026-12-12T23:03:48 [129/480] main · automobile-159 · seed 3: 15.4 s, peak 52 MB · elapsed 15.5 min
+2026-12-12T23:03:54 [130/480] main · cats-144 · seed 3: 8.3 s, peak 51 MB · elapsed 15.6 min
+2026-12-12T23:03:54 [131/480] main · cats-144 · seed 5: 5.5 s, peak 51 MB · elapsed 15.6 min
+2026-12-12T23:03:55 [132/480] main · cats-144 · seed 4: 7.1 s, peak 51 MB · elapsed 15.6 min
+2026-12-12T23:03:55 [133/480] main · automobile-159 · seed 9: 10.4 s, peak 52 MB · elapsed 15.6 min
+2026-12-12T23:03:55 [134/480] main · cats-144 · seed 6: 5.5 s, peak 51 MB · elapsed 15.6 min
+2026-12-12T23:03:58 [135/480] main · cats-144 · seed 2: 12.4 s, peak 51 MB · elapsed 15.6 min
+2026-12-12T23:03:58 [136/480] main · cats-144 · seed 7: 7.4 s, peak 51 MB · elapsed 15.6 min
+2026-12-12T23:03:58 [137/480] main · cats-144 · seed 1: 13.0 s, peak 51 MB · elapsed 15.6 min
+2026-12-12T23:04:00 [138/480] main · cats-144 · seed 0: 12.9 s, peak 51 MB · elapsed 15.7 min
+2026-12-12T23:04:02 [139/480] main · scat-91 · seed 3: 2.7 s, peak 50 MB · elapsed 15.7 min
+2026-12-12T23:04:03 [140/480] main · scat-91 · seed 2: 5.9 s, peak 50 MB · elapsed 15.7 min
+2026-12-12T23:04:05 [141/480] main · scat-91 · seed 4: 3.2 s, peak 50 MB · elapsed 15.7 min
+2026-12-12T23:04:05 [142/480] main · scat-91 · seed 1: 7.4 s, peak 50 MB · elapsed 15.8 min
+2026-12-12T23:04:05 [143/480] main · scat-91 · seed 7: 1.4 s, peak 50 MB · elapsed 15.8 min
+2026-12-12T23:04:06 [144/480] main · scat-91 · seed 0: 8.8 s, peak 50 MB · elapsed 15.8 min
+2026-12-12T23:04:06 [145/480] main · cats-144 · seed 8: 10.5 s, peak 51 MB · elapsed 15.8 min
+2026-12-12T23:04:07 [146/480] main · cats-144 · seed 9: 11.1 s, peak 51 MB · elapsed 15.8 min
+2026-12-12T23:04:12 [147/480] main · scat-91 · seed 6: 9.2 s, peak 50 MB · elapsed 15.9 min
+2026-12-12T23:04:12 [148/480] main · scat-91 · seed 5: 9.3 s, peak 50 MB · elapsed 15.9 min
+2026-12-12T23:04:16 [149/480] main · scat-91 · seed 9: 9.8 s, peak 50 MB · elapsed 15.9 min
+2026-12-12T23:04:17 [150/480] main · scat-91 · seed 8: 9.9 s, peak 50 MB · elapsed 15.9 min
+2026-12-12T23:04:45 [151/480] no-class · south-african-heart-462 · seed 0: 26.7 s, peak 61 MB · elapsed 16.4 min
+2026-12-12T23:05:20 [152/480] no-class · german-1000 · seed 1: 66.1 s, peak 110 MB · elapsed 17.0 min
+2026-12-12T23:05:23 [153/480] no-class · german-1000 · seed 0: 67.0 s, peak 110 MB · elapsed 17.1 min
+2026-12-12T23:05:42 [154/480] no-class · contraceptive-method-1425 · seed 0: 96.0 s, peak 166 MB · elapsed 17.4 min
+2026-12-12T23:05:43 [155/480] no-class · contraceptive-method-1425 · seed 1: 95.8 s, peak 167 MB · elapsed 17.4 min
+2026-12-12T23:05:43 [156/480] no-class · contraceptive-method-1425 · seed 3: 95.1 s, peak 166 MB · elapsed 17.4 min
+2026-12-12T23:05:44 [157/480] no-class · contraceptive-method-1425 · seed 4: 94.5 s, peak 166 MB · elapsed 17.4 min
+2026-12-12T23:05:44 [158/480] no-class · contraceptive-method-1425 · seed 2: 96.1 s, peak 166 MB · elapsed 17.4 min
+2026-12-12T23:05:59 [159/480] main · credit-data-4037 · seed 0: 1056.2 s, peak 880 MB · elapsed 17.6 min
+2026-12-12T23:06:03 [160/480] main · credit-data-4037 · seed 1: 1060.3 s, peak 874 MB · elapsed 17.7 min
+2026-12-12T23:06:13 [161/480] no-class · south-african-heart-462 · seed 4: 26.8 s, peak 62 MB · elapsed 17.9 min
+2026-12-12T23:06:15 [162/480] no-class · south-african-heart-462 · seed 3: 29.5 s, peak 61 MB · elapsed 17.9 min
+2026-12-12T23:06:25 [163/480] no-class · south-african-heart-462 · seed 1: 30.6 s, peak 61 MB · elapsed 18.1 min
+2026-12-12T23:06:25 [164/480] no-class · south-african-heart-462 · seed 2: 30.6 s, peak 61 MB · elapsed 18.1 min
+2026-12-12T23:06:38 [165/480] no-class · college-private-777 · seed 1: 52.1 s, peak 79 MB · elapsed 18.3 min
+2026-12-12T23:06:38 [166/480] no-class · college-private-777 · seed 0: 52.1 s, peak 78 MB · elapsed 18.3 min
+2026-12-12T23:07:00 [167/480] no-class · german-1000 · seed 3: 73.8 s, peak 111 MB · elapsed 18.7 min
+2026-12-12T23:07:10 [168/480] no-class · german-1000 · seed 2: 75.0 s, peak 110 MB · elapsed 18.8 min
+2026-12-12T23:07:10 [169/480] no-class · german-1000 · seed 4: 68.3 s, peak 111 MB · elapsed 18.8 min
+2026-12-12T23:07:32 [170/480] no-class · hall-of-fame-1320 · seed 0: 105.5 s, peak 152 MB · elapsed 19.2 min
+2026-12-12T23:07:48 [171/480] no-class · contraceptive-method-1425 · seed 5: 103.2 s, peak 169 MB · elapsed 19.5 min
+2026-12-12T23:07:58 [172/480] no-class · contraceptive-method-1425 · seed 6: 102.8 s, peak 170 MB · elapsed 19.6 min
+2026-12-12T23:08:15 [173/480] no-class · contraceptive-method-1425 · seed 9: 107.4 s, peak 169 MB · elapsed 19.9 min
+2026-12-12T23:08:16 [174/480] no-class · contraceptive-method-1425 · seed 8: 107.4 s, peak 170 MB · elapsed 19.9 min
+2026-12-12T23:08:16 [175/480] no-class · contraceptive-method-1425 · seed 7: 107.7 s, peak 168 MB · elapsed 19.9 min
+2026-12-12T23:08:19 [176/480] no-class · hall-of-fame-1320 · seed 1: 99.0 s, peak 155 MB · elapsed 20.0 min
+2026-12-12T23:08:19 [177/480] no-class · hall-of-fame-1320 · seed 2: 98.9 s, peak 154 MB · elapsed 20.0 min
+2026-12-12T23:08:55 [178/480] no-class · hall-of-fame-1320 · seed 5: 103.1 s, peak 156 MB · elapsed 20.6 min
+2026-12-12T23:08:58 [179/480] no-class · hall-of-fame-1320 · seed 3: 106.4 s, peak 155 MB · elapsed 20.6 min
+2026-12-12T23:08:59 [180/480] no-class · hall-of-fame-1320 · seed 4: 106.6 s, peak 155 MB · elapsed 20.6 min
+2026-12-12T23:09:22 [181/480] no-class · hall-of-fame-1320 · seed 6: 108.1 s, peak 153 MB · elapsed 21.0 min
+2026-12-12T23:09:33 [182/480] no-class · german-1000 · seed 6: 75.3 s, peak 111 MB · elapsed 21.2 min
+2026-12-12T23:09:36 [183/480] no-class · german-1000 · seed 5: 75.8 s, peak 111 MB · elapsed 21.3 min
+2026-12-12T23:09:39 [184/480] no-class · german-1000 · seed 8: 72.9 s, peak 111 MB · elapsed 21.3 min
+2026-12-12T23:09:39 [185/480] no-class · german-1000 · seed 7: 73.3 s, peak 111 MB · elapsed 21.3 min
+2026-12-12T23:09:39 [186/480] no-class · hall-of-fame-1320 · seed 7: 108.0 s, peak 155 MB · elapsed 21.3 min
+2026-12-12T23:09:48 [187/480] no-class · college-private-777 · seed 3: 47.5 s, peak 79 MB · elapsed 21.5 min
+2026-12-12T23:09:48 [188/480] no-class · college-private-777 · seed 2: 48.0 s, peak 79 MB · elapsed 21.5 min
+2026-12-12T23:09:58 [189/480] no-class · hall-of-fame-1320 · seed 8: 111.3 s, peak 153 MB · elapsed 21.6 min
+2026-12-12T23:10:06 [190/480] no-class · hall-of-fame-1320 · seed 9: 108.9 s, peak 154 MB · elapsed 21.8 min
+2026-12-12T23:10:09 [191/480] no-class · german-1000 · seed 9: 71.7 s, peak 111 MB · elapsed 21.8 min
+2026-12-12T23:10:17 [192/480] no-class · south-african-heart-462 · seed 5: 22.0 s, peak 61 MB · elapsed 22.0 min
+2026-12-12T23:10:20 [193/480] no-class · college-private-777 · seed 4: 46.9 s, peak 79 MB · elapsed 22.0 min
+2026-12-12T23:10:21 [194/480] no-class · south-african-heart-462 · seed 6: 20.6 s, peak 61 MB · elapsed 22.0 min
+2026-12-12T23:10:23 [195/480] no-class · south-african-heart-462 · seed 7: 21.0 s, peak 62 MB · elapsed 22.1 min
+2026-12-12T23:10:24 [196/480] no-class · college-private-777 · seed 5: 45.0 s, peak 80 MB · elapsed 22.1 min
+2026-12-12T23:10:26 [197/480] no-class · college-private-777 · seed 9: 43.9 s, peak 79 MB · elapsed 22.1 min
+2026-12-12T23:10:31 [198/480] no-class · south-african-heart-462 · seed 8: 16.7 s, peak 61 MB · elapsed 22.2 min
+2026-12-12T23:10:31 [199/480] no-class · college-private-777 · seed 7: 45.4 s, peak 79 MB · elapsed 22.2 min
+2026-12-12T23:10:31 [200/480] no-class · college-private-777 · seed 6: 45.3 s, peak 79 MB · elapsed 22.2 min
+2026-12-12T23:10:31 [201/480] no-class · college-private-777 · seed 8: 45.5 s, peak 80 MB · elapsed 22.2 min
+2026-12-12T23:10:42 [202/480] no-class · irish-education-438 · seed 2: 19.2 s, peak 60 MB · elapsed 22.4 min
+2026-12-12T23:10:44 [203/480] no-class · irish-education-438 · seed 3: 18.6 s, peak 60 MB · elapsed 22.4 min
+2026-12-12T23:10:46 [204/480] no-class · south-african-heart-462 · seed 9: 26.9 s, peak 61 MB · elapsed 22.4 min
+2026-12-12T23:10:52 [205/480] no-class · irish-education-438 · seed 1: 25.7 s, peak 60 MB · elapsed 22.5 min
+2026-12-12T23:10:52 [206/480] no-class · irish-education-438 · seed 0: 25.9 s, peak 60 MB · elapsed 22.5 min
+2026-12-12T23:10:53 [207/480] no-class · irish-education-438 · seed 4: 24.0 s, peak 60 MB · elapsed 22.5 min
+2026-12-12T23:11:00 [208/480] no-class · irish-education-438 · seed 5: 27.3 s, peak 60 MB · elapsed 22.7 min
+2026-12-12T23:11:05 [209/480] no-class · irish-education-438 · seed 7: 28.0 s, peak 60 MB · elapsed 22.8 min
+2026-12-12T23:11:06 [210/480] no-class · irish-education-438 · seed 8: 28.2 s, peak 60 MB · elapsed 22.8 min
+2026-12-12T23:11:16 [211/480] no-class · irish-education-438 · seed 6: 28.2 s, peak 60 MB · elapsed 22.9 min
+2026-12-12T23:11:16 [212/480] no-class · irish-education-438 · seed 9: 24.1 s, peak 60 MB · elapsed 22.9 min
+2026-12-12T23:11:16 [213/480] no-class · arrhythmia-420 · seed 0: 31.1 s, peak 68 MB · elapsed 22.9 min
+2026-12-12T23:11:32 [214/480] no-class · arrhythmia-420 · seed 3: 37.9 s, peak 68 MB · elapsed 23.2 min
+2026-12-12T23:11:33 [215/480] no-class · arrhythmia-420 · seed 2: 39.7 s, peak 68 MB · elapsed 23.2 min
+2026-12-12T23:11:37 [216/480] no-class · arrhythmia-420 · seed 4: 42.2 s, peak 68 MB · elapsed 23.3 min
+2026-12-12T23:11:37 [217/480] no-class · arrhythmia-420 · seed 1: 43.8 s, peak 66 MB · elapsed 23.3 min
+2026-12-12T23:11:42 [218/480] no-class · arrhythmia-420 · seed 5: 39.9 s, peak 68 MB · elapsed 23.4 min
+2026-12-12T23:11:47 [219/480] no-class · arrhythmia-420 · seed 6: 39.7 s, peak 67 MB · elapsed 23.5 min
+2026-12-12T23:11:52 [220/480] no-class · auto-mpg-origin-392 · seed 0: 32.4 s, peak 56 MB · elapsed 23.5 min
+2026-12-12T23:11:56 [221/480] no-class · auto-mpg-origin-392 · seed 1: 22.5 s, peak 57 MB · elapsed 23.6 min
+2026-12-12T23:11:59 [222/480] no-class · auto-mpg-origin-392 · seed 2: 21.9 s, peak 57 MB · elapsed 23.6 min
+2026-12-12T23:11:59 [223/480] no-class · auto-mpg-origin-392 · seed 3: 19.9 s, peak 56 MB · elapsed 23.7 min
+2026-12-12T23:12:03 [224/480] no-class · auto-mpg-origin-392 · seed 5: 19.3 s, peak 56 MB · elapsed 23.7 min
+2026-12-12T23:12:07 [225/480] no-class · arrhythmia-420 · seed 8: 47.3 s, peak 68 MB · elapsed 23.8 min
+2026-12-12T23:12:08 [226/480] no-class · arrhythmia-420 · seed 7: 47.0 s, peak 68 MB · elapsed 23.8 min
+2026-12-12T23:12:08 [227/480] no-class · arrhythmia-420 · seed 9: 47.3 s, peak 68 MB · elapsed 23.8 min
+2026-12-12T23:12:08 [228/480] no-class · auto-mpg-origin-392 · seed 4: 23.6 s, peak 56 MB · elapsed 23.8 min
+2026-12-12T23:12:08 [229/480] no-class · auto-mpg-origin-392 · seed 6: 18.9 s, peak 56 MB · elapsed 23.8 min
+2026-12-12T23:12:14 [230/480] no-class · penguins-333 · seed 0: 13.3 s, peak 54 MB · elapsed 23.9 min
+2026-12-12T23:12:20 [231/480] no-class · auto-mpg-origin-392 · seed 7: 23.3 s, peak 56 MB · elapsed 24.0 min
+2026-12-12T23:12:24 [232/480] no-class · penguins-333 · seed 6: 13.8 s, peak 54 MB · elapsed 24.1 min
+2026-12-12T23:12:24 [233/480] no-class · penguins-333 · seed 5: 14.0 s, peak 54 MB · elapsed 24.1 min
+2026-12-12T23:12:24 [234/480] no-class · auto-mpg-origin-392 · seed 9: 23.4 s, peak 56 MB · elapsed 24.1 min
+2026-12-12T23:12:24 [235/480] no-class · penguins-333 · seed 1: 15.9 s, peak 54 MB · elapsed 24.1 min
+2026-12-12T23:12:25 [236/480] no-class · auto-mpg-origin-392 · seed 8: 23.4 s, peak 57 MB · elapsed 24.1 min
+2026-12-12T23:12:29 [237/480] no-class · penguins-333 · seed 3: 19.4 s, peak 54 MB · elapsed 24.2 min
+2026-12-12T23:12:29 [238/480] no-class · penguins-333 · seed 2: 19.5 s, peak 54 MB · elapsed 24.2 min
+2026-12-12T23:12:32 [239/480] no-class · penguins-333 · seed 7: 14.7 s, peak 54 MB · elapsed 24.2 min
+2026-12-12T23:12:37 [240/480] no-class · penguins-333 · seed 4: 19.6 s, peak 54 MB · elapsed 24.3 min
+2026-12-12T23:12:37 [241/480] no-class · heart-disease-270 · seed 0: 11.6 s, peak 52 MB · elapsed 24.3 min
+2026-12-12T23:12:38 [242/480] no-class · heart-disease-270 · seed 3: 9.2 s, peak 52 MB · elapsed 24.3 min
+2026-12-12T23:12:38 [243/480] no-class · penguins-333 · seed 8: 13.7 s, peak 54 MB · elapsed 24.3 min
+2026-12-12T23:12:38 [244/480] no-class · heart-disease-270 · seed 2: 10.8 s, peak 52 MB · elapsed 24.3 min
+2026-12-12T23:12:38 [245/480] no-class · heart-disease-270 · seed 1: 11.4 s, peak 52 MB · elapsed 24.3 min
+2026-12-12T23:12:39 [246/480] no-class · heart-disease-270 · seed 4: 7.7 s, peak 52 MB · elapsed 24.3 min
+2026-12-12T23:12:42 [247/480] no-class · penguins-333 · seed 9: 16.9 s, peak 54 MB · elapsed 24.4 min
+2026-12-12T23:12:48 [248/480] no-class · heart-disease-270 · seed 5: 14.4 s, peak 52 MB · elapsed 24.5 min
+2026-12-12T23:12:52 [249/480] no-class · heart-disease-hungarian-261 · seed 3: 10.8 s, peak 51 MB · elapsed 24.5 min
+2026-12-12T23:12:52 [250/480] no-class · heart-disease-hungarian-261 · seed 4: 8.2 s, peak 52 MB · elapsed 24.5 min
+2026-12-12T23:12:54 [251/480] no-class · heart-disease-hungarian-261 · seed 1: 14.0 s, peak 51 MB · elapsed 24.6 min
+2026-12-12T23:12:55 [252/480] no-class · heart-disease-hungarian-261 · seed 2: 13.9 s, peak 51 MB · elapsed 24.6 min
+2026-12-12T23:12:55 [253/480] no-class · heart-disease-hungarian-261 · seed 0: 14.5 s, peak 51 MB · elapsed 24.6 min
+2026-12-12T23:12:56 [254/480] no-class · heart-disease-270 · seed 9: 16.0 s, peak 52 MB · elapsed 24.6 min
+2026-12-12T23:12:56 [255/480] no-class · heart-disease-270 · seed 7: 16.4 s, peak 52 MB · elapsed 24.6 min
+2026-12-12T23:12:57 [256/480] no-class · heart-disease-270 · seed 8: 16.2 s, peak 52 MB · elapsed 24.6 min
+2026-12-12T23:13:00 [257/480] no-class · heart-disease-270 · seed 6: 16.6 s, peak 52 MB · elapsed 24.7 min
+2026-12-12T23:13:02 [258/480] no-class · heart-disease-hungarian-261 · seed 5: 10.2 s, peak 51 MB · elapsed 24.7 min
+2026-12-12T23:13:04 [259/480] no-class · glass-214 · seed 2: 3.8 s, peak 50 MB · elapsed 24.7 min
+2026-12-12T23:13:04 [260/480] no-class · glass-214 · seed 1: 5.0 s, peak 50 MB · elapsed 24.7 min
+2026-12-12T23:13:04 [261/480] no-class · heart-disease-hungarian-261 · seed 6: 9.0 s, peak 51 MB · elapsed 24.7 min
+2026-12-12T23:13:04 [262/480] no-class · glass-214 · seed 0: 7.6 s, peak 50 MB · elapsed 24.7 min
+2026-12-12T23:13:08 [263/480] no-class · heart-disease-hungarian-261 · seed 9: 11.8 s, peak 51 MB · elapsed 24.8 min
+2026-12-12T23:13:08 [264/480] no-class · heart-disease-hungarian-261 · seed 8: 11.8 s, peak 51 MB · elapsed 24.8 min
+2026-12-12T23:13:09 [265/480] no-class · heart-disease-hungarian-261 · seed 7: 12.7 s, peak 52 MB · elapsed 24.8 min
+2026-12-12T23:13:10 [266/480] no-class · glass-214 · seed 9: 4.6 s, peak 50 MB · elapsed 24.8 min
+2026-12-12T23:13:14 [267/480] no-class · glass-214 · seed 4: 10.4 s, peak 51 MB · elapsed 24.9 min
+2026-12-12T23:13:14 [268/480] no-class · automobile-159 · seed 0: 4.0 s, peak 49 MB · elapsed 24.9 min
+2026-12-12T23:13:14 [269/480] no-class · glass-214 · seed 3: 10.3 s, peak 50 MB · elapsed 24.9 min
+2026-12-12T23:13:14 [270/480] no-class · glass-214 · seed 8: 8.6 s, peak 50 MB · elapsed 24.9 min
+2026-12-12T23:13:15 [271/480] no-class · glass-214 · seed 7: 9.2 s, peak 50 MB · elapsed 24.9 min
+2026-12-12T23:13:16 [272/480] no-class · glass-214 · seed 6: 10.1 s, peak 50 MB · elapsed 24.9 min
+2026-12-12T23:13:16 [273/480] no-class · glass-214 · seed 5: 9.7 s, peak 50 MB · elapsed 24.9 min
+2026-12-12T23:13:17 [274/480] no-class · automobile-159 · seed 1: 6.8 s, peak 49 MB · elapsed 24.9 min
+2026-12-12T23:13:21 [275/480] no-class · automobile-159 · seed 2: 9.0 s, peak 49 MB · elapsed 25.0 min
+2026-12-12T23:13:22 [276/480] no-class · cats-144 · seed 1: 3.3 s, peak 50 MB · elapsed 25.0 min
+2026-12-12T23:13:23 [277/480] no-class · cats-144 · seed 0: 4.4 s, peak 49 MB · elapsed 25.0 min
+2026-12-12T23:13:25 [278/480] no-class · automobile-159 · seed 7: 8.8 s, peak 49 MB · elapsed 25.1 min
+2026-12-12T23:13:25 [279/480] no-class · automobile-159 · seed 5: 8.7 s, peak 49 MB · elapsed 25.1 min
+2026-12-12T23:13:25 [280/480] no-class · automobile-159 · seed 6: 8.9 s, peak 49 MB · elapsed 25.1 min
+2026-12-12T23:13:26 [281/480] no-class · automobile-159 · seed 9: 7.2 s, peak 50 MB · elapsed 25.1 min
+2026-12-12T23:13:26 [282/480] no-class · automobile-159 · seed 4: 9.8 s, peak 50 MB · elapsed 25.1 min
+2026-12-12T23:13:27 [283/480] no-class · automobile-159 · seed 8: 9.6 s, peak 50 MB · elapsed 25.1 min
+2026-12-12T23:13:27 [284/480] no-class · automobile-159 · seed 3: 10.8 s, peak 49 MB · elapsed 25.1 min
+2026-12-12T23:13:28 [285/480] no-class · cats-144 · seed 3: 4.8 s, peak 49 MB · elapsed 25.1 min
+2026-12-12T23:13:28 [286/480] no-class · cats-144 · seed 2: 5.2 s, peak 50 MB · elapsed 25.1 min
+2026-12-12T23:13:30 [287/480] no-class · cats-144 · seed 4: 5.6 s, peak 49 MB · elapsed 25.2 min
+2026-12-12T23:13:33 [288/480] no-class · scat-91 · seed 4: 0.9 s, peak 49 MB · elapsed 25.2 min
+2026-12-12T23:13:33 [289/480] no-class · scat-91 · seed 3: 2.8 s, peak 49 MB · elapsed 25.2 min
+2026-12-12T23:13:33 [290/480] no-class · scat-91 · seed 2: 3.4 s, peak 49 MB · elapsed 25.2 min
+2026-12-12T23:13:34 [291/480] no-class · scat-91 · seed 1: 4.4 s, peak 49 MB · elapsed 25.2 min
+2026-12-12T23:13:34 [292/480] no-class · scat-91 · seed 0: 4.5 s, peak 49 MB · elapsed 25.2 min
+2026-12-12T23:13:35 [293/480] no-class · cats-144 · seed 5: 8.2 s, peak 49 MB · elapsed 25.3 min
+2026-12-12T23:13:36 [294/480] no-class · cats-144 · seed 6: 8.7 s, peak 50 MB · elapsed 25.3 min
+2026-12-12T23:13:38 [295/480] no-class · cats-144 · seed 9: 9.4 s, peak 49 MB · elapsed 25.3 min
+2026-12-12T23:13:38 [296/480] no-class · scat-91 · seed 6: 3.5 s, peak 50 MB · elapsed 25.3 min
+2026-12-12T23:13:38 [297/480] no-class · cats-144 · seed 8: 10.3 s, peak 50 MB · elapsed 25.3 min
+2026-12-12T23:13:39 [298/480] no-class · scat-91 · seed 5: 3.8 s, peak 49 MB · elapsed 25.3 min
+2026-12-12T23:13:39 [299/480] no-class · cats-144 · seed 7: 11.1 s, peak 50 MB · elapsed 25.3 min
+2026-12-12T23:13:39 [300/480] no-class · scat-91 · seed 7: 3.8 s, peak 49 MB · elapsed 25.3 min
+2026-12-12T23:13:41 [301/480] no-class · scat-91 · seed 8: 4.0 s, peak 50 MB · elapsed 25.3 min
+2026-12-12T23:13:44 [302/480] no-class · scat-91 · seed 9: 6.9 s, peak 49 MB · elapsed 25.4 min
+2026-12-12T23:13:46 [303/480] decrement · south-african-heart-462 · seed 0: 3.0 s, peak 61 MB · elapsed 25.4 min
+2026-12-12T23:13:53 [304/480] decrement · contraceptive-method-1425 · seed 0: 16.5 s, peak 167 MB · elapsed 25.6 min
+2026-12-12T23:13:54 [305/480] decrement · contraceptive-method-1425 · seed 1: 16.7 s, peak 168 MB · elapsed 25.6 min
+2026-12-12T23:13:58 [306/480] decrement · contraceptive-method-1425 · seed 3: 17.4 s, peak 168 MB · elapsed 25.6 min
+2026-12-12T23:13:59 [307/480] decrement · german-1000 · seed 0: 13.4 s, peak 109 MB · elapsed 25.6 min
+2026-12-12T23:13:59 [308/480] decrement · contraceptive-method-1425 · seed 2: 17.3 s, peak 167 MB · elapsed 25.7 min
+2026-12-12T23:13:59 [309/480] decrement · contraceptive-method-1425 · seed 4: 17.6 s, peak 168 MB · elapsed 25.7 min
+2026-12-12T23:13:59 [310/480] decrement · contraceptive-method-1425 · seed 5: 17.3 s, peak 168 MB · elapsed 25.7 min
+2026-12-12T23:14:06 [311/480] decrement · hall-of-fame-1320 · seed 0: 22.7 s, peak 151 MB · elapsed 25.8 min
+2026-12-12T23:14:06 [312/480] decrement · german-1000 · seed 1: 13.3 s, peak 109 MB · elapsed 25.8 min
+2026-12-12T23:14:11 [313/480] decrement · college-private-777 · seed 0: 10.2 s, peak 85 MB · elapsed 25.8 min
+2026-12-12T23:14:11 [314/480] decrement · contraceptive-method-1425 · seed 6: 18.9 s, peak 167 MB · elapsed 25.9 min
+2026-12-12T23:14:16 [315/480] decrement · german-1000 · seed 3: 9.2 s, peak 109 MB · elapsed 25.9 min
+2026-12-12T23:14:18 [316/480] decrement · contraceptive-method-1425 · seed 8: 16.8 s, peak 168 MB · elapsed 26.0 min
+2026-12-12T23:14:18 [317/480] decrement · contraceptive-method-1425 · seed 7: 17.0 s, peak 168 MB · elapsed 26.0 min
+2026-12-12T23:14:18 [318/480] decrement · contraceptive-method-1425 · seed 9: 16.9 s, peak 167 MB · elapsed 26.0 min
+2026-12-12T23:14:24 [319/480] decrement · german-1000 · seed 2: 12.6 s, peak 109 MB · elapsed 26.1 min
+2026-12-12T23:14:29 [320/480] decrement · hall-of-fame-1320 · seed 1: 23.4 s, peak 151 MB · elapsed 26.1 min
+2026-12-12T23:14:30 [321/480] decrement · south-african-heart-462 · seed 1: 4.0 s, peak 61 MB · elapsed 26.2 min
+2026-12-12T23:14:30 [322/480] decrement · hall-of-fame-1320 · seed 3: 20.0 s, peak 151 MB · elapsed 26.2 min
+2026-12-12T23:14:32 [323/480] decrement · hall-of-fame-1320 · seed 2: 22.0 s, peak 151 MB · elapsed 26.2 min
+2026-12-12T23:14:35 [324/480] decrement · german-1000 · seed 4: 11.4 s, peak 109 MB · elapsed 26.2 min
+2026-12-12T23:14:41 [325/480] decrement · hall-of-fame-1320 · seed 5: 21.3 s, peak 152 MB · elapsed 26.3 min
+2026-12-12T23:14:44 [326/480] decrement · hall-of-fame-1320 · seed 4: 21.4 s, peak 151 MB · elapsed 26.4 min
+2026-12-12T23:14:48 [327/480] decrement · german-1000 · seed 6: 15.2 s, peak 110 MB · elapsed 26.5 min
+2026-12-12T23:14:49 [328/480] decrement · german-1000 · seed 5: 15.7 s, peak 109 MB · elapsed 26.5 min
+2026-12-12T23:14:54 [329/480] decrement · hall-of-fame-1320 · seed 7: 27.0 s, peak 152 MB · elapsed 26.6 min
+2026-12-12T23:14:54 [330/480] decrement · hall-of-fame-1320 · seed 6: 27.2 s, peak 151 MB · elapsed 26.6 min
+2026-12-12T23:14:57 [331/480] decrement · german-1000 · seed 7: 16.9 s, peak 109 MB · elapsed 26.6 min
+2026-12-12T23:14:59 [332/480] decrement · german-1000 · seed 8: 17.4 s, peak 110 MB · elapsed 26.6 min
+2026-12-12T23:15:13 [333/480] decrement · college-private-777 · seed 3: 14.6 s, peak 85 MB · elapsed 26.9 min
+2026-12-12T23:15:14 [334/480] decrement · college-private-777 · seed 6: 13.3 s, peak 85 MB · elapsed 26.9 min
+2026-12-12T23:15:14 [335/480] decrement · college-private-777 · seed 1: 14.6 s, peak 86 MB · elapsed 26.9 min
+2026-12-12T23:15:14 [336/480] decrement · hall-of-fame-1320 · seed 9: 32.7 s, peak 152 MB · elapsed 26.9 min
+2026-12-12T23:15:14 [337/480] decrement · college-private-777 · seed 5: 13.6 s, peak 86 MB · elapsed 26.9 min
+2026-12-12T23:15:14 [338/480] decrement · hall-of-fame-1320 · seed 8: 32.8 s, peak 151 MB · elapsed 26.9 min
+2026-12-12T23:15:14 [339/480] decrement · college-private-777 · seed 2: 14.8 s, peak 85 MB · elapsed 26.9 min
+2026-12-12T23:15:14 [340/480] decrement · college-private-777 · seed 4: 13.4 s, peak 86 MB · elapsed 26.9 min
+2026-12-12T23:15:17 [341/480] decrement · college-private-777 · seed 7: 14.1 s, peak 86 MB · elapsed 27.0 min
+2026-12-12T23:15:19 [342/480] decrement · german-1000 · seed 9: 19.8 s, peak 109 MB · elapsed 27.0 min
+2026-12-12T23:15:23 [343/480] decrement · south-african-heart-462 · seed 4: 4.7 s, peak 61 MB · elapsed 27.1 min
+2026-12-12T23:15:24 [344/480] decrement · south-african-heart-462 · seed 5: 4.6 s, peak 61 MB · elapsed 27.1 min
+2026-12-12T23:15:24 [345/480] decrement · south-african-heart-462 · seed 7: 4.7 s, peak 61 MB · elapsed 27.1 min
+2026-12-12T23:15:24 [346/480] decrement · south-african-heart-462 · seed 2: 4.7 s, peak 61 MB · elapsed 27.1 min
+2026-12-12T23:15:24 [347/480] decrement · south-african-heart-462 · seed 6: 4.7 s, peak 61 MB · elapsed 27.1 min
+2026-12-12T23:15:25 [348/480] decrement · south-african-heart-462 · seed 3: 4.7 s, peak 60 MB · elapsed 27.1 min
+2026-12-12T23:15:29 [349/480] decrement · irish-education-438 · seed 0: 3.3 s, peak 59 MB · elapsed 27.2 min
+2026-12-12T23:15:32 [350/480] decrement · irish-education-438 · seed 6: 0.7 s, peak 59 MB · elapsed 27.2 min
+2026-12-12T23:15:33 [351/480] decrement · south-african-heart-462 · seed 8: 5.3 s, peak 61 MB · elapsed 27.2 min
+2026-12-12T23:15:33 [352/480] decrement · college-private-777 · seed 8: 13.9 s, peak 85 MB · elapsed 27.2 min
+2026-12-12T23:15:33 [353/480] decrement · irish-education-438 · seed 2: 4.3 s, peak 59 MB · elapsed 27.2 min
+2026-12-12T23:15:33 [354/480] decrement · irish-education-438 · seed 4: 4.3 s, peak 59 MB · elapsed 27.2 min
+2026-12-12T23:15:33 [355/480] decrement · college-private-777 · seed 9: 13.9 s, peak 85 MB · elapsed 27.2 min
+2026-12-12T23:15:33 [356/480] decrement · irish-education-438 · seed 3: 4.4 s, peak 59 MB · elapsed 27.2 min
+2026-12-12T23:15:33 [357/480] decrement · irish-education-438 · seed 1: 4.2 s, peak 59 MB · elapsed 27.2 min
+2026-12-12T23:15:33 [358/480] decrement · irish-education-438 · seed 5: 4.3 s, peak 59 MB · elapsed 27.2 min
+2026-12-12T23:15:33 [359/480] decrement · south-african-heart-462 · seed 9: 5.2 s, peak 61 MB · elapsed 27.2 min
+2026-12-12T23:15:40 [360/480] decrement · irish-education-438 · seed 7: 4.5 s, peak 59 MB · elapsed 27.3 min
+2026-12-12T23:15:41 [361/480] decrement · irish-education-438 · seed 8: 4.5 s, peak 59 MB · elapsed 27.3 min
+2026-12-12T23:15:41 [362/480] decrement · irish-education-438 · seed 9: 4.6 s, peak 59 MB · elapsed 27.4 min
+2026-12-12T23:16:10 [363/480] decrement · arrhythmia-420 · seed 4: 34.0 s, peak 67 MB · elapsed 27.8 min
+2026-12-12T23:16:11 [364/480] decrement · arrhythmia-420 · seed 6: 34.3 s, peak 67 MB · elapsed 27.8 min
+2026-12-12T23:16:12 [365/480] decrement · arrhythmia-420 · seed 0: 34.2 s, peak 67 MB · elapsed 27.9 min
+2026-12-12T23:16:12 [366/480] decrement · arrhythmia-420 · seed 1: 34.3 s, peak 67 MB · elapsed 27.9 min
+2026-12-12T23:16:12 [367/480] decrement · arrhythmia-420 · seed 2: 34.6 s, peak 67 MB · elapsed 27.9 min
+2026-12-12T23:16:12 [368/480] decrement · arrhythmia-420 · seed 5: 34.4 s, peak 67 MB · elapsed 27.9 min
+2026-12-12T23:16:12 [369/480] decrement · arrhythmia-420 · seed 3: 34.4 s, peak 67 MB · elapsed 27.9 min
+2026-12-12T23:16:14 [370/480] decrement · arrhythmia-420 · seed 7: 31.2 s, peak 67 MB · elapsed 27.9 min
+2026-12-12T23:16:15 [371/480] decrement · arrhythmia-420 · seed 8: 31.1 s, peak 67 MB · elapsed 27.9 min
+2026-12-12T23:16:15 [372/480] decrement · arrhythmia-420 · seed 9: 31.4 s, peak 67 MB · elapsed 27.9 min
+2026-12-12T23:16:15 [373/480] decrement · auto-mpg-origin-392 · seed 0: 2.8 s, peak 57 MB · elapsed 27.9 min
+2026-12-12T23:16:17 [374/480] decrement · auto-mpg-origin-392 · seed 7: 1.3 s, peak 57 MB · elapsed 28.0 min
+2026-12-12T23:16:17 [375/480] decrement · auto-mpg-origin-392 · seed 8: 0.9 s, peak 57 MB · elapsed 28.0 min
+2026-12-12T23:16:18 [376/480] decrement · auto-mpg-origin-392 · seed 1: 3.9 s, peak 57 MB · elapsed 28.0 min
+2026-12-12T23:16:19 [377/480] decrement · auto-mpg-origin-392 · seed 2: 3.8 s, peak 57 MB · elapsed 28.0 min
+2026-12-12T23:16:19 [378/480] decrement · auto-mpg-origin-392 · seed 9: 1.6 s, peak 57 MB · elapsed 28.0 min
+2026-12-12T23:16:19 [379/480] decrement · penguins-333 · seed 0: 1.0 s, peak 54 MB · elapsed 28.0 min
+2026-12-12T23:16:19 [380/480] decrement · auto-mpg-origin-392 · seed 4: 3.9 s, peak 57 MB · elapsed 28.0 min
+2026-12-12T23:16:19 [381/480] decrement · auto-mpg-origin-392 · seed 6: 3.9 s, peak 57 MB · elapsed 28.0 min
+2026-12-12T23:16:19 [382/480] decrement · auto-mpg-origin-392 · seed 3: 3.8 s, peak 57 MB · elapsed 28.0 min
+2026-12-12T23:16:19 [383/480] decrement · auto-mpg-origin-392 · seed 5: 4.0 s, peak 57 MB · elapsed 28.0 min
+2026-12-12T23:16:23 [384/480] decrement · penguins-333 · seed 1: 2.6 s, peak 54 MB · elapsed 28.0 min
+2026-12-12T23:16:23 [385/480] decrement · penguins-333 · seed 2: 2.5 s, peak 54 MB · elapsed 28.0 min
+2026-12-12T23:16:23 [386/480] decrement · heart-disease-270 · seed 0: 1.6 s, peak 52 MB · elapsed 28.1 min
+2026-12-12T23:16:24 [387/480] decrement · penguins-333 · seed 9: 2.5 s, peak 54 MB · elapsed 28.1 min
+2026-12-12T23:16:25 [388/480] decrement · penguins-333 · seed 6: 3.0 s, peak 54 MB · elapsed 28.1 min
+2026-12-12T23:16:25 [389/480] decrement · penguins-333 · seed 5: 2.9 s, peak 54 MB · elapsed 28.1 min
+2026-12-12T23:16:25 [390/480] decrement · penguins-333 · seed 4: 3.1 s, peak 54 MB · elapsed 28.1 min
+2026-12-12T23:16:25 [391/480] decrement · penguins-333 · seed 3: 3.1 s, peak 54 MB · elapsed 28.1 min
+2026-12-12T23:16:25 [392/480] decrement · penguins-333 · seed 8: 3.0 s, peak 54 MB · elapsed 28.1 min
+2026-12-12T23:16:25 [393/480] decrement · penguins-333 · seed 7: 3.0 s, peak 54 MB · elapsed 28.1 min
+2026-12-12T23:16:26 [394/480] decrement · heart-disease-270 · seed 1: 0.9 s, peak 52 MB · elapsed 28.1 min
+2026-12-12T23:16:27 [395/480] decrement · heart-disease-270 · seed 2: 1.6 s, peak 52 MB · elapsed 28.1 min
+2026-12-12T23:16:28 [396/480] decrement · heart-disease-270 · seed 3: 1.7 s, peak 52 MB · elapsed 28.1 min
+2026-12-12T23:16:30 [397/480] decrement · heart-disease-hungarian-261 · seed 2: 0.4 s, peak 51 MB · elapsed 28.2 min
+2026-12-12T23:16:30 [398/480] decrement · heart-disease-hungarian-261 · seed 1: 1.0 s, peak 51 MB · elapsed 28.2 min
+2026-12-12T23:16:30 [399/480] decrement · heart-disease-hungarian-261 · seed 3: 0.5 s, peak 51 MB · elapsed 28.2 min
+2026-12-12T23:16:31 [400/480] decrement · heart-disease-270 · seed 4: 2.5 s, peak 52 MB · elapsed 28.2 min
+2026-12-12T23:16:31 [401/480] decrement · heart-disease-hungarian-261 · seed 0: 2.3 s, peak 51 MB · elapsed 28.2 min
+2026-12-12T23:16:31 [402/480] decrement · heart-disease-270 · seed 7: 2.5 s, peak 52 MB · elapsed 28.2 min
+2026-12-12T23:16:31 [403/480] decrement · heart-disease-270 · seed 8: 2.5 s, peak 52 MB · elapsed 28.2 min
+2026-12-12T23:16:31 [404/480] decrement · heart-disease-270 · seed 5: 2.5 s, peak 52 MB · elapsed 28.2 min
+2026-12-12T23:16:31 [405/480] decrement · heart-disease-270 · seed 9: 2.5 s, peak 52 MB · elapsed 28.2 min
+2026-12-12T23:16:31 [406/480] decrement · heart-disease-270 · seed 6: 2.5 s, peak 52 MB · elapsed 28.2 min
+2026-12-12T23:16:34 [407/480] decrement · heart-disease-hungarian-261 · seed 5: 1.2 s, peak 51 MB · elapsed 28.2 min
+2026-12-12T23:16:34 [408/480] decrement · heart-disease-hungarian-261 · seed 4: 1.4 s, peak 51 MB · elapsed 28.2 min
+2026-12-12T23:16:35 [409/480] decrement · heart-disease-hungarian-261 · seed 7: 1.2 s, peak 51 MB · elapsed 28.3 min
+2026-12-12T23:16:35 [410/480] decrement · heart-disease-hungarian-261 · seed 6: 1.2 s, peak 51 MB · elapsed 28.3 min
+2026-12-12T23:16:36 [411/480] decrement · heart-disease-hungarian-261 · seed 8: 1.3 s, peak 51 MB · elapsed 28.3 min
+2026-12-12T23:16:36 [412/480] decrement · glass-214 · seed 1: 1.1 s, peak 50 MB · elapsed 28.3 min
+2026-12-12T23:16:36 [413/480] decrement · glass-214 · seed 3: 1.2 s, peak 50 MB · elapsed 28.3 min
+2026-12-12T23:16:36 [414/480] decrement · glass-214 · seed 0: 1.2 s, peak 50 MB · elapsed 28.3 min
+2026-12-12T23:16:36 [415/480] decrement · glass-214 · seed 2: 1.3 s, peak 50 MB · elapsed 28.3 min
+2026-12-12T23:16:37 [416/480] decrement · heart-disease-hungarian-261 · seed 9: 1.6 s, peak 52 MB · elapsed 28.3 min
+2026-12-12T23:16:39 [417/480] decrement · glass-214 · seed 4: 1.0 s, peak 50 MB · elapsed 28.3 min
+2026-12-12T23:16:39 [418/480] decrement · glass-214 · seed 5: 1.0 s, peak 50 MB · elapsed 28.3 min
+2026-12-12T23:16:40 [419/480] decrement · glass-214 · seed 6: 1.0 s, peak 50 MB · elapsed 28.3 min
+2026-12-12T23:16:40 [420/480] decrement · glass-214 · seed 7: 1.1 s, peak 50 MB · elapsed 28.3 min
+2026-12-12T23:16:41 [421/480] decrement · automobile-159 · seed 0: 0.7 s, peak 49 MB · elapsed 28.3 min
+2026-12-12T23:16:41 [422/480] decrement · automobile-159 · seed 1: 0.7 s, peak 49 MB · elapsed 28.3 min
+2026-12-12T23:16:41 [423/480] decrement · glass-214 · seed 8: 0.9 s, peak 50 MB · elapsed 28.3 min
+2026-12-12T23:16:41 [424/480] decrement · automobile-159 · seed 3: 0.7 s, peak 49 MB · elapsed 28.4 min
+2026-12-12T23:16:41 [425/480] decrement · glass-214 · seed 9: 1.0 s, peak 50 MB · elapsed 28.4 min
+2026-12-12T23:16:41 [426/480] decrement · automobile-159 · seed 2: 0.8 s, peak 49 MB · elapsed 28.4 min
+2026-12-12T23:16:44 [427/480] decrement · automobile-159 · seed 4: 1.5 s, peak 49 MB · elapsed 28.4 min
+2026-12-12T23:16:44 [428/480] decrement · automobile-159 · seed 5: 1.3 s, peak 49 MB · elapsed 28.4 min
+2026-12-12T23:16:45 [429/480] decrement · automobile-159 · seed 6: 1.2 s, peak 50 MB · elapsed 28.4 min
+2026-12-12T23:16:45 [430/480] decrement · cats-144 · seed 2: 0.5 s, peak 49 MB · elapsed 28.4 min
+2026-12-12T23:16:46 [431/480] decrement · cats-144 · seed 3: 0.2 s, peak 49 MB · elapsed 28.4 min
+2026-12-12T23:16:46 [432/480] decrement · cats-144 · seed 1: 0.7 s, peak 49 MB · elapsed 28.4 min
+2026-12-12T23:16:46 [433/480] decrement · automobile-159 · seed 8: 1.2 s, peak 49 MB · elapsed 28.4 min
+2026-12-12T23:16:46 [434/480] decrement · cats-144 · seed 0: 1.0 s, peak 49 MB · elapsed 28.4 min
+2026-12-12T23:16:46 [435/480] decrement · automobile-159 · seed 7: 1.2 s, peak 49 MB · elapsed 28.4 min
+2026-12-12T23:16:46 [436/480] decrement · automobile-159 · seed 9: 1.1 s, peak 49 MB · elapsed 28.4 min
+2026-12-12T23:16:47 [437/480] decrement · cats-144 · seed 4: 0.3 s, peak 49 MB · elapsed 28.4 min
+2026-12-12T23:16:47 [438/480] decrement · cats-144 · seed 5: 0.4 s, peak 49 MB · elapsed 28.4 min
+2026-12-12T23:16:49 [439/480] decrement · scat-91 · seed 1: 0.5 s, peak 49 MB · elapsed 28.5 min
+2026-12-12T23:16:49 [440/480] decrement · scat-91 · seed 2: 0.5 s, peak 49 MB · elapsed 28.5 min
+2026-12-12T23:16:49 [441/480] decrement · scat-91 · seed 0: 0.7 s, peak 49 MB · elapsed 28.5 min
+2026-12-12T23:16:49 [442/480] decrement · scat-91 · seed 3: 0.5 s, peak 49 MB · elapsed 28.5 min
+2026-12-12T23:16:49 [443/480] decrement · cats-144 · seed 6: 1.0 s, peak 49 MB · elapsed 28.5 min
+2026-12-12T23:16:49 [444/480] decrement · cats-144 · seed 7: 1.0 s, peak 49 MB · elapsed 28.5 min
+2026-12-12T23:16:50 [445/480] decrement · scat-91 · seed 4: 0.2 s, peak 49 MB · elapsed 28.5 min
+2026-12-12T23:16:50 [446/480] decrement · cats-144 · seed 9: 1.0 s, peak 49 MB · elapsed 28.5 min
+2026-12-12T23:16:50 [447/480] decrement · cats-144 · seed 8: 1.1 s, peak 49 MB · elapsed 28.5 min
+2026-12-12T23:16:50 [448/480] decrement · scat-91 · seed 5: 0.4 s, peak 49 MB · elapsed 28.5 min
+2026-12-12T23:16:51 [449/480] decrement · scat-91 · seed 6: 0.2 s, peak 49 MB · elapsed 28.5 min
+2026-12-12T23:16:51 [450/480] decrement · scat-91 · seed 8: 0.2 s, peak 49 MB · elapsed 28.5 min
+2026-12-12T23:16:51 [451/480] decrement · scat-91 · seed 7: 0.2 s, peak 49 MB · elapsed 28.5 min
+2026-12-12T23:16:51 [452/480] decrement · scat-91 · seed 9: 0.2 s, peak 49 MB · elapsed 28.5 min
+2026-12-12T23:23:19 [453/480] main · credit-data-4037 · seed 2: 766.1 s, peak 1066 MB · elapsed 35.0 min
+2026-12-12T23:31:32 [454/480] main · credit-data-4037 · seed 4: 491.6 s, peak 1059 MB · elapsed 43.2 min
+2026-12-12T23:31:33 [455/480] main · credit-data-4037 · seed 3: 493.0 s, peak 998 MB · elapsed 43.2 min
+2026-12-12T23:39:02 [456/480] main · credit-data-4037 · seed 5: 448.0 s, peak 1066 MB · elapsed 50.7 min
+2026-12-12T23:39:04 [457/480] main · credit-data-4037 · seed 6: 449.0 s, peak 1066 MB · elapsed 50.7 min
+2026-12-12T23:46:41 [458/480] main · credit-data-4037 · seed 7: 457.9 s, peak 1061 MB · elapsed 58.4 min
+2026-12-12T23:46:45 [459/480] main · credit-data-4037 · seed 8: 459.6 s, peak 1058 MB · elapsed 58.4 min
+2026-12-12T23:51:38 [460/480] no-class · credit-data-4037 · seed 0: 291.6 s, peak 1030 MB · elapsed 63.3 min
+2026-12-12T23:54:51 [461/480] main · credit-data-4037 · seed 9: 487.7 s, peak 1064 MB · elapsed 66.5 min
+2026-12-12T23:58:55 [462/480] no-class · credit-data-4037 · seed 1: 241.5 s, peak 1030 MB · elapsed 70.6 min
+2026-12-13T00:03:01 [463/480] no-class · credit-data-4037 · seed 2: 244.5 s, peak 1031 MB · elapsed 74.7 min
+2026-12-13T00:07:21 [464/480] no-class · credit-data-4037 · seed 3: 259.1 s, peak 1007 MB · elapsed 79.0 min
+2026-12-13T00:07:22 [465/480] no-class · credit-data-4037 · seed 4: 260.6 s, peak 1023 MB · elapsed 79.0 min
+2026-12-13T00:45:34 start: eps-cis revision --parts grid --workers 1 · parts grid
+2026-12-13T00:45:35 grid: 15 cells to run, 465 saved · stages main, no-class, decrement · 16 datasets · seeds 0–9 · 1 workers · code 4da97b310169
+2026-12-13T00:49:37 [1/15] no-class · credit-data-4037 · seed 5: 241.2 s, peak 1016 MB · elapsed 4.0 min
+2026-12-13T00:53:01 [2/15] no-class · credit-data-4037 · seed 6: 202.6 s, peak 1033 MB · elapsed 7.4 min
+2026-12-13T00:56:01 [3/15] no-class · credit-data-4037 · seed 7: 179.5 s, peak 1037 MB · elapsed 10.4 min
+2026-12-13T00:59:58 [4/15] no-class · credit-data-4037 · seed 8: 235.4 s, peak 1035 MB · elapsed 14.4 min
+2026-12-13T01:03:34 [5/15] no-class · credit-data-4037 · seed 9: 214.6 s, peak 1032 MB · elapsed 18.0 min
+2026-12-13T01:04:27 [6/15] decrement · credit-data-4037 · seed 0: 51.8 s, peak 1074 MB · elapsed 18.9 min
+2026-12-13T01:05:18 [7/15] decrement · credit-data-4037 · seed 1: 48.8 s, peak 1070 MB · elapsed 19.7 min
+2026-12-13T01:06:05 [8/15] decrement · credit-data-4037 · seed 2: 46.4 s, peak 1059 MB · elapsed 20.5 min
+2026-12-13T01:06:48 [9/15] decrement · credit-data-4037 · seed 3: 41.2 s, peak 1064 MB · elapsed 21.2 min
+2026-12-13T01:07:29 [10/15] decrement · credit-data-4037 · seed 4: 40.5 s, peak 1065 MB · elapsed 21.9 min
+2026-12-13T01:08:19 [11/15] decrement · credit-data-4037 · seed 5: 47.9 s, peak 1074 MB · elapsed 22.7 min
+2026-12-13T01:09:01 [12/15] decrement · credit-data-4037 · seed 6: 40.6 s, peak 1060 MB · elapsed 23.4 min
+2026-12-13T01:09:43 [13/15] decrement · credit-data-4037 · seed 7: 41.3 s, peak 1061 MB · elapsed 24.1 min
+2026-12-13T01:10:27 [14/15] decrement · credit-data-4037 · seed 8: 43.0 s, peak 1059 MB · elapsed 24.9 min
+2026-12-13T01:11:11 [15/15] decrement · credit-data-4037 · seed 9: 42.6 s, peak 1068 MB · elapsed 25.6 min
+2026-12-13T01:11:12 grid: done in 25.6 min
+2026-12-13T01:11:45 start: eps-cis revision --parts timing · parts timing
+2026-12-13T01:12:24 timing: auto-mpg-origin-392 in 37 s
+2026-12-13T01:12:35 timing: cats-144 in 11 s
+2026-12-13T01:13:48 timing: college-private-777 in 73 s
+2026-12-13T01:14:03 timing: glass-214 in 15 s
+2026-12-13T01:14:50 timing: arrhythmia-420 in 47 s
+2026-12-13T01:15:02 timing: automobile-159 in 12 s
+2026-12-13T01:19:01 timing: contraceptive-method-1425 in 239 s
+2026-12-13T10:04:17 start: eps-cis revision --parts timing · parts timing
+2026-12-13T10:19:05 timing: credit-data-4037 in 888 s
+2026-12-13T10:20:42 timing: german-1000 in 97 s
+2026-12-13T10:23:05 timing: hall-of-fame-1320 in 143 s
+2026-12-13T10:23:25 timing: heart-disease-270 in 19 s
+2026-12-13T10:23:43 timing: heart-disease-hungarian-261 in 18 s
+2026-12-13T10:24:17 timing: irish-education-438 in 34 s
+2026-12-13T10:24:40 timing: penguins-333 in 24 s
+2026-12-13T10:24:47 timing: scat-91 in 7 s
+2026-12-13T10:25:23 timing: south-african-heart-462 in 36 s
+2026-12-13T10:35:14 timing: scalability in 591 s
+2026-12-13T11:08:22 start: eps-cis revision --parts outputs · parts outputs
+2026-12-13T11:08:33 outputs: whole-dataset analyses of auto-mpg-origin-392
+2026-12-13T11:08:33 outputs: whole-dataset analyses of cats-144
+2026-12-13T11:08:33 outputs: whole-dataset analyses of college-private-777
+2026-12-13T11:08:33 outputs: whole-dataset analyses of glass-214
+2026-12-13T11:08:34 outputs: whole-dataset analyses of arrhythmia-420
+2026-12-13T11:08:34 outputs: whole-dataset analyses of automobile-159
+2026-12-13T11:08:36 outputs: whole-dataset analyses of contraceptive-method-1425
+2026-12-13T11:08:49 outputs: whole-dataset analyses of credit-data-4037
+2026-12-13T11:08:49 outputs: whole-dataset analyses of german-1000
+2026-12-13T11:08:51 outputs: whole-dataset analyses of hall-of-fame-1320
+2026-12-13T11:08:51 outputs: whole-dataset analyses of heart-disease-270
+2026-12-13T11:08:51 outputs: whole-dataset analyses of heart-disease-hungarian-261
+2026-12-13T11:08:51 outputs: whole-dataset analyses of irish-education-438
+2026-12-13T11:08:51 outputs: whole-dataset analyses of penguins-333
+2026-12-13T11:08:51 outputs: whole-dataset analyses of scat-91
+2026-12-13T11:08:52 outputs: whole-dataset analyses of south-african-heart-462
+2026-12-13T11:08:59 outputs: 94 files, 3855 numbers → exports/revision
+2026-12-13T11:10:59 start: eps-cis revision --parts outputs · parts outputs
+2026-12-13T11:11:11 outputs: whole-dataset analyses of auto-mpg-origin-392
+2026-12-13T11:11:11 outputs: whole-dataset analyses of cats-144
+2026-12-13T11:11:12 outputs: whole-dataset analyses of college-private-777
+2026-12-13T11:11:12 outputs: whole-dataset analyses of glass-214
+2026-12-13T11:11:13 outputs: whole-dataset analyses of arrhythmia-420
+2026-12-13T11:11:13 outputs: whole-dataset analyses of automobile-159
+2026-12-13T11:11:15 outputs: whole-dataset analyses of contraceptive-method-1425
+2026-12-13T11:11:29 outputs: whole-dataset analyses of credit-data-4037
+2026-12-13T11:11:30 outputs: whole-dataset analyses of german-1000
+2026-12-13T11:11:31 outputs: whole-dataset analyses of hall-of-fame-1320
+2026-12-13T11:11:32 outputs: whole-dataset analyses of heart-disease-270
+2026-12-13T11:11:32 outputs: whole-dataset analyses of heart-disease-hungarian-261
+2026-12-13T11:11:32 outputs: whole-dataset analyses of irish-education-438
+2026-12-13T11:11:32 outputs: whole-dataset analyses of penguins-333
+2026-12-13T11:11:32 outputs: whole-dataset analyses of scat-91
+2026-12-13T11:11:32 outputs: whole-dataset analyses of south-african-heart-462
+2026-12-13T11:11:40 outputs: 94 files, 3855 numbers → exports/revision
+2026-12-13T13:30:40 start: eps-cis revision --parts outputs · parts outputs
+2026-12-13T13:30:52 outputs: whole-dataset analyses of auto-mpg-origin-392
+2026-12-13T13:30:52 outputs: whole-dataset analyses of cats-144
+2026-12-13T13:30:53 outputs: whole-dataset analyses of college-private-777
+2026-12-13T13:30:53 outputs: whole-dataset analyses of glass-214
+2026-12-13T13:30:55 outputs: whole-dataset analyses of arrhythmia-420
+2026-12-13T13:30:55 outputs: whole-dataset analyses of automobile-159
+2026-12-13T13:30:56 outputs: whole-dataset analyses of contraceptive-method-1425
+2026-12-13T13:31:11 outputs: whole-dataset analyses of credit-data-4037
+2026-12-13T13:31:12 outputs: whole-dataset analyses of german-1000
+2026-12-13T13:31:14 outputs: whole-dataset analyses of hall-of-fame-1320
+2026-12-13T13:31:14 outputs: whole-dataset analyses of heart-disease-270
+2026-12-13T13:31:14 outputs: whole-dataset analyses of heart-disease-hungarian-261
+2026-12-13T13:31:15 outputs: whole-dataset analyses of irish-education-438
+2026-12-13T13:31:15 outputs: whole-dataset analyses of penguins-333
+2026-12-13T13:31:15 outputs: whole-dataset analyses of scat-91
+2026-12-13T13:31:15 outputs: whole-dataset analyses of south-african-heart-462
+2026-12-13T13:31:23 outputs: 94 files, 3855 numbers → exports/revision

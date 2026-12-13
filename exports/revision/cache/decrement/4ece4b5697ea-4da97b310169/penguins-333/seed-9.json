@@ -1,0 +1,106 @@
+{
+ "dataset": "penguins-333",
+ "seed": 9,
+ "stage": "decrement",
+ "m": 333,
+ "rows": [
+  {
+   "dataset": "penguins-333",
+   "seed": 9,
+   "stage": "decrement",
+   "method": "R",
+   "variant": "1111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 726.2762762762762,
+   "rmse": 904.2961359540919,
+   "r2": -0.2650361080945347,
+   "train_size": 2.0,
+   "share_kept": 0.00667335562987737,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "penguins-333",
+   "seed": 9,
+   "stage": "decrement",
+   "method": "D",
+   "variant": "1111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 310.4354354354354,
+   "rmse": 391.1823726200462,
+   "r2": 0.763277180686954,
+   "train_size": 297.7,
+   "share_kept": 0.9933266443701226,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "penguins-333",
+   "seed": 9,
+   "stage": "decrement",
+   "method": "R",
+   "variant": "2111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 692.4924924924925,
+   "rmse": 821.7186084490672,
+   "r2": -0.04454659001389394,
+   "train_size": 2.0,
+   "share_kept": 0.00667335562987737,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "penguins-333",
+   "seed": 9,
+   "stage": "decrement",
+   "method": "D",
+   "variant": "2111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 310.4354354354354,
+   "rmse": 391.1823726200462,
+   "r2": 0.763277180686954,
+   "train_size": 297.7,
+   "share_kept": 0.9933266443701226,
+   "fallbacks": 0
+  }
+ ],
+ "random": [],
+ "events": [],
+ "seconds": {
+  "step0": 0.494016,
+  "eps-cis": 1.954194,
+  "baselines": 1.2e-05,
+  "predict": 0.020291,
+  "random": 1.9e-05,
+  "total": 2.468533
+ },
+ "arrays": {
+  "predictions": {
+   "D|1111|10|1|average": "p0",
+   "D|2111|10|1|average": "p1",
+   "R|1111|10|1|average": "p2",
+   "R|2111|10|1|average": "p3"
+  },
+  "baselines": {},
+  "folds": [
+   "f0",
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8",
+   "f9"
+  ]
+ },
+ "peak_memory_mb": 54.0,
+ "worker_seconds": 2.498,
+ "code": "4da97b3101691d7ca929df6d78191835148df91180c2650eb361fae3edddbf17"
+}

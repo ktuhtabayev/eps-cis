@@ -1,0 +1,106 @@
+{
+ "dataset": "cats-144",
+ "seed": 7,
+ "stage": "decrement",
+ "m": 144,
+ "rows": [
+  {
+   "dataset": "cats-144",
+   "seed": 7,
+   "stage": "decrement",
+   "method": "R",
+   "variant": "1111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 1.7305555555555556,
+   "rmse": 2.2311867793720106,
+   "r2": 0.15427278554602863,
+   "train_size": 2.0,
+   "share_kept": 0.01543231961836613,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "cats-144",
+   "seed": 7,
+   "stage": "decrement",
+   "method": "D",
+   "variant": "1111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 1.3749464135401637,
+   "rmse": 1.7393144991138991,
+   "r2": 0.48605732023064785,
+   "train_size": 127.6,
+   "share_kept": 0.9845676803816339,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "cats-144",
+   "seed": 7,
+   "stage": "decrement",
+   "method": "R",
+   "variant": "2111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 1.8097222222222225,
+   "rmse": 2.3112045921265096,
+   "r2": 0.09252382144631477,
+   "train_size": 2.0,
+   "share_kept": 0.01543231961836613,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "cats-144",
+   "seed": 7,
+   "stage": "decrement",
+   "method": "D",
+   "variant": "2111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 1.3792908249158249,
+   "rmse": 1.7444465141324037,
+   "r2": 0.48301997104242467,
+   "train_size": 127.6,
+   "share_kept": 0.9845676803816339,
+   "fallbacks": 0
+  }
+ ],
+ "random": [],
+ "events": [],
+ "seconds": {
+  "step0": 0.109447,
+  "eps-cis": 0.827703,
+  "baselines": 2.7e-05,
+  "predict": 0.01581,
+  "random": 2.6e-05,
+  "total": 0.953011
+ },
+ "arrays": {
+  "predictions": {
+   "D|1111|10|1|average": "p0",
+   "D|2111|10|1|average": "p1",
+   "R|1111|10|1|average": "p2",
+   "R|2111|10|1|average": "p3"
+  },
+  "baselines": {},
+  "folds": [
+   "f0",
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8",
+   "f9"
+  ]
+ },
+ "peak_memory_mb": 49.01953125,
+ "worker_seconds": 0.997,
+ "code": "4da97b3101691d7ca929df6d78191835148df91180c2650eb361fae3edddbf17"
+}

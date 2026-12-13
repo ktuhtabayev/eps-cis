@@ -1,0 +1,106 @@
+{
+ "dataset": "penguins-333",
+ "seed": 6,
+ "stage": "decrement",
+ "m": 333,
+ "rows": [
+  {
+   "dataset": "penguins-333",
+   "seed": 6,
+   "stage": "decrement",
+   "method": "R",
+   "variant": "1111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 717.4174174174174,
+   "rmse": 897.456365472956,
+   "r2": -0.24597192353149167,
+   "train_size": 2.0,
+   "share_kept": 0.00667335562987737,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "penguins-333",
+   "seed": 6,
+   "stage": "decrement",
+   "method": "D",
+   "variant": "1111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 302.17717717717716,
+   "rmse": 378.4029780720731,
+   "r2": 0.7784913639203298,
+   "train_size": 297.7,
+   "share_kept": 0.9933266443701226,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "penguins-333",
+   "seed": 6,
+   "stage": "decrement",
+   "method": "R",
+   "variant": "2111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 698.1231231231232,
+   "rmse": 825.0113749329573,
+   "r2": -0.05293471508282965,
+   "train_size": 2.0,
+   "share_kept": 0.00667335562987737,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "penguins-333",
+   "seed": 6,
+   "stage": "decrement",
+   "method": "D",
+   "variant": "2111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 303.9039039039039,
+   "rmse": 381.73875160176556,
+   "r2": 0.774568775838595,
+   "train_size": 297.7,
+   "share_kept": 0.9933266443701226,
+   "fallbacks": 0
+  }
+ ],
+ "random": [],
+ "events": [],
+ "seconds": {
+  "step0": 0.66647,
+  "eps-cis": 2.203496,
+  "baselines": 2.1e-05,
+  "predict": 0.030969,
+  "random": 3.5e-05,
+  "total": 2.900991
+ },
+ "arrays": {
+  "predictions": {
+   "D|1111|10|1|average": "p0",
+   "D|2111|10|1|average": "p1",
+   "R|1111|10|1|average": "p2",
+   "R|2111|10|1|average": "p3"
+  },
+  "baselines": {},
+  "folds": [
+   "f0",
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8",
+   "f9"
+  ]
+ },
+ "peak_memory_mb": 53.88671875,
+ "worker_seconds": 2.964,
+ "code": "4da97b3101691d7ca929df6d78191835148df91180c2650eb361fae3edddbf17"
+}

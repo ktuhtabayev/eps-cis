@@ -1,0 +1,106 @@
+{
+ "dataset": "arrhythmia-420",
+ "seed": 4,
+ "stage": "decrement",
+ "m": 420,
+ "rows": [
+  {
+   "dataset": "arrhythmia-420",
+   "seed": 4,
+   "stage": "decrement",
+   "method": "R",
+   "variant": "1111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 64.31666666666666,
+   "rmse": 72.43757575286725,
+   "r2": -3.7923041809842175,
+   "train_size": 2.0,
+   "share_kept": 0.005291005291005291,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "arrhythmia-420",
+   "seed": 4,
+   "stage": "decrement",
+   "method": "D",
+   "variant": "1111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 27.966666666666665,
+   "rmse": 37.34376979975566,
+   "r2": -0.27365814030650815,
+   "train_size": 376.0,
+   "share_kept": 0.9947089947089947,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "arrhythmia-420",
+   "seed": 4,
+   "stage": "decrement",
+   "method": "R",
+   "variant": "2111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 63.957142857142856,
+   "rmse": 71.65512642412365,
+   "r2": -3.689333219187276,
+   "train_size": 2.0,
+   "share_kept": 0.005291005291005291,
+   "fallbacks": 0
+  },
+  {
+   "dataset": "arrhythmia-420",
+   "seed": 4,
+   "stage": "decrement",
+   "method": "D",
+   "variant": "2111",
+   "p": 10,
+   "k": 1,
+   "tie_rule": "average",
+   "mae": 27.966666666666665,
+   "rmse": 37.34376979975566,
+   "r2": -0.27365814030650815,
+   "train_size": 376.0,
+   "share_kept": 0.9947089947089947,
+   "fallbacks": 0
+  }
+ ],
+ "random": [],
+ "events": [],
+ "seconds": {
+  "step0": 29.816411,
+  "eps-cis": 3.498477,
+  "baselines": 3.2e-05,
+  "predict": 0.039607,
+  "random": 2.6e-05,
+  "total": 33.354553
+ },
+ "arrays": {
+  "predictions": {
+   "D|1111|10|1|average": "p0",
+   "D|2111|10|1|average": "p1",
+   "R|1111|10|1|average": "p2",
+   "R|2111|10|1|average": "p3"
+  },
+  "baselines": {},
+  "folds": [
+   "f0",
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8",
+   "f9"
+  ]
+ },
+ "peak_memory_mb": 67.44140625,
+ "worker_seconds": 33.977,
+ "code": "4da97b3101691d7ca929df6d78191835148df91180c2650eb361fae3edddbf17"
+}

@@ -155,6 +155,28 @@ def fetched_files() -> set[str]:
     return out
 
 
+def unignored_fetched() -> list[str]:
+    """The fetched dataset files that the public ``.gitignore`` does not ignore.
+
+    A clone that fetches the datasets must not be able to commit them. Patterns ending in ``/``
+    ignore a folder; any other pattern is matched against the whole path.
+    """
+    patterns = [
+        line.strip()
+        for line in (PUBLIC / ".gitignore").read_text(encoding="utf-8").splitlines()
+        if line.strip() and not line.startswith(("#", "!"))
+    ]
+
+    def ignored(relative: str) -> bool:
+        return any(
+            relative.startswith(pattern) if pattern.endswith("/") else
+            fnmatch.fnmatchcase(relative, pattern)
+            for pattern in patterns
+        )  # fmt: skip
+
+    return sorted(relative for relative in fetched_files() if not ignored(relative))
+
+
 def current_fingerprint() -> str:
     """The code fingerprint of this source (the key of the revision's cache)."""
     sys.path.insert(0, str(ROOT / "src"))
@@ -217,6 +239,8 @@ def public_bytes(relative: str) -> bytes:
 
 def build(target: Path, *, prune: bool) -> list[str]:
     """Write the export into ``target``; return the stale files there (removed with ``prune``)."""
+    if missing := unignored_fetched():
+        raise SystemExit("the public .gitignore does not ignore: " + ", ".join(missing))
     fingerprint = current_fingerprint()
     files = selected(fingerprint)
     wanted = set(files) | set(PUBLIC_FILES)

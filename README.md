@@ -42,11 +42,11 @@ Step 6  repeat while D holds an object with r > 0      Step 7  R, D = E₀ \ R
 
 | Part | Content | State |
 |---|---|---|
-| Core | Step 0 (8 normalizers, 12 metrics), ε and Step 1 (g, r, 1/r), Steps 2–7 with a replayable trace, the readings A, B, C, T, the 18 cases, the hyperspheres, the 2-D map, k-NN regression, 7 baselines | ✓ |
+| Core | Step 0 (8 normalizers, 12 metrics), ε and Step 1 (g, r, 1/r), Steps 2–7 with a replayable trace, the readings A, B, C, T, the 18 cases, the hyperspheres, the 2-D map, k-NN regression, 8 baselines | ✓ |
 | Data | the author's lab layout (read and written byte for byte), the regression set-up (target, class as feature), CSV/Excel tables, the six-object example's *Dataset* sheet, Parquet; 16 datasets with declared targets, all built in | ✓ |
 | Configuration, services | typed configuration, runner, repeatable run folders, the 16 readings, the p sweep, R and D as training samples (in-sample and cross-validated, against random subsets and baselines), the article's material, validation against every computed sheet of the six-object example (11,474 checks on 20 sheets) | ✓ |
 | Exports | CSV, JSON, Markdown, LaTeX, Excel (laid out like the six-object example), figures (PNG, SVG, PDF, GIF), HTML report, R and D as datasets | ✓ |
-| Revision | `eps-cis revision`: 16 datasets × seeds 0–9 × 10-fold cross-validation, the variants 1111, 2111, 1211, 2211 × p ∈ {5, 10, 20, 40}, 7 baselines, k ∈ {1, 3, 5, 9}, random subsets, two ablations, run time and memory, the statistics; its tables, figures, `numbers.json` and report in `exports/revision/` | ✓ |
+| Revision | `eps-cis revision`: 16 datasets × seeds 0–9 × 10-fold cross-validation, the variants 1111, 2111, 1211, 2211 × p ∈ {5, 10, 20, 40}, 8 baselines, k ∈ {1, 3, 5, 9}, random subsets, two ablations, run time and memory, the statistics; its tables, figures, `numbers.json` and report in `exports/revision/` | ✓ |
 | Command line | `eps-cis run`, `spheres`, `readings`, `sweep`, `evaluate`, `validate`, `article`, `revision`, `runs`, `export`, `data`, `config`, `plugins`, `gui` | ✓ |
 | Desktop | desktop GUI (PySide6) and a portable Windows executable that tests itself | ✓ |
 | Documentation | MkDocs site: the algorithm, visualizations, every interface, validation, the evaluation, the article, extending, the decisions | ✓ |

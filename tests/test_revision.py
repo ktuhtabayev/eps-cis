@@ -91,8 +91,8 @@ def test_the_grid_reproduces_the_legacy_evaluation(cats: Dataset, cats_cell):
 
 
 def test_a_cell_has_every_row(cats_cell):
-    # 4 variants × 4 p × (R, D) + 7 baselines + T = 40 samples; 4 k + the index rule
-    assert len(cats_cell.rows) == 40 * 5
+    # 4 variants × 4 p × (R, D) + 8 baselines + T = 41 samples; 4 k + the index rule
+    assert len(cats_cell.rows) == 41 * 5
     assert len(cats_cell.random) == 2 * 2 * 2  # 1111 and 2111 × R, D × two rules
     assert {r["tie_rule"] for r in cats_cell.rows} == {"average", "index"}
     whole = [r for r in cats_cell.rows if r["method"] == "T"]

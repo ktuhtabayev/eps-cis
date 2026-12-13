@@ -17,7 +17,7 @@ from typing import TYPE_CHECKING, Any
 
 from eps_cis.services.revision.material import SEEN_AT_SEED_0, SHORT_NAMES, Material
 from eps_cis.services.revision.provenance import Provenance, markdown_header
-from eps_cis.services.revision.summaries import BASELINES, Built, fmt, name_of, scope
+from eps_cis.services.revision.summaries import BASELINES, COMPARED, Built, fmt, name_of, scope
 
 if TYPE_CHECKING:
     from eps_cis.services.revision.driver import RevisionSettings
@@ -318,7 +318,7 @@ CHANGES = [
      "objects whose target neighbourhood holds the candidate are decreased "
      "(`decrement: target-neighbours`); flagged ⚠ everywhere."), "ADR-034; Table R9"),
     ("M1–M7", ("`eps-cis revision`: the cross-validated grid (16 datasets × seeds 0–9 × 10 "
-     "folds; variants 1111, 2111, 1211, 2211 × p ∈ {5, 10, 20, 40}; seven baselines; k ∈ "
+     "folds; variants 1111, 2111, 1211, 2211 × p ∈ {5, 10, 20, 40}; eight baselines; k ∈ "
      "{1, 3, 5, 9}; 100 random subsets), resumable and parallel; timing; statistics; tables, "
      "figures, numbers and this report."), "services/revision/; ADR-035; every table"),
     ("M2", ("Statistics (scipy, optional extra `analysis`): per-dataset spread over seeds, "
@@ -378,10 +378,7 @@ def _key_results(n: Values, built: Built) -> list[str]:
         f"share {n.r(f'{k1}.D_2111.median_share_kept', 'share')}, mean rank "
         f"{n.r(f'{k1}.D_2111.mean_rank', 'rank')}."
     )
-    best = min(
-        ("DiscENN", "DROP2-RE", "DROP3-RE", "RegENN", "RegCNN", "DROP2-RT", "DROP3-RT"),
-        key=lambda m: n.get(f"{k1}.{name_of(m)}.mean_rank") or math.inf,
-    )
+    best = min(BASELINES, key=lambda m: n.get(f"{k1}.{name_of(m)}.mean_rank") or math.inf)
     lines.append(
         f"* Best mean rank among the baselines: {best}, "
         f"{n.r(f'{k1}.{name_of(best)}.mean_rank', 'rank')}, "
@@ -390,7 +387,7 @@ def _key_results(n: Values, built: Built) -> list[str]:
         f"{n.r(f'{k1}.T.mean_rank', 'rank')}."
     )
     lines.append(
-        f"* Friedman (10 methods): χ² = {n.r('friedman.k1.statistic', 'num')}, p = "
+        f"* Friedman ({len(COMPARED)} methods): χ² = {n.r('friedman.k1.statistic', 'num')}, p = "
         f"{n.r('friedman.k1.p_value', 'p')}; Nemenyi CD = "
         f"{n.r('friedman.k1.critical_difference', 'rank')} "
         "ranks."
@@ -654,8 +651,16 @@ def _deviations(material: Material, n: Values, legacy_ok: bool) -> list[str]:
             "article in every value; see Section 8.**"
         )
     lines.append(
-        "* Reviewer 3, request 20 (the baselines of [19] and [20]) is not covered: no "
-        "implementation of these methods is part of this project."
+        "* Reviewer 3, request 20 (the baselines of [19] and [20]). CRDISA [19] is the eighth "
+        "baseline (ADR-039), implemented from the equations of its paper: the code its authors "
+        "published differs in the sign of Eq. (4), and with that sign an expert's estimate "
+        "no longer depends on its own target and every object is kept. SBNNR [20] is not "
+        "implemented: it chooses the features, a weight per instance and k together with the "
+        "instances, and trains a GAN for synthetic objects and a DNN for derived features, so "
+        "its training sample is not a subset of T and cannot be measured by the same k-NN "
+        "regression; the paper gives neither the settings of its bat algorithm (population, "
+        "iterations, frequencies, loudness, pulse rate) nor code, and reports 1–3 hours per "
+        "dataset of at most 308 objects."
     )
     lines.append(
         "* The repetitions of the cross-validation share their data; the t-intervals of Table S1 "
@@ -921,7 +926,7 @@ def _guide(
             "Figure 2 → R2",
             "Per-dataset ratios",
             "1111 only, log scale",
-            "D (1111), D (2111) and the seven baselines; mean over seeds",
+            "D (1111), D (2111) and the eight baselines; mean over seeds",
             "figures/ratios.pdf",
         ],
         row(
@@ -1081,7 +1086,16 @@ def _reply(n: Values, material: Material) -> list[str]:
             "Reviewer 3, 19 (time, memory, scalability)",
             f"Table R5; slope {n.r('scalability.ε-CIS.slope', 'slope')} (Figure R3).",
         ),
-        ("Reviewer 3, 20 (baselines [19], [20])", "Not covered by this project."),
+        (
+            "Reviewer 3, 20 (baselines [19], [20])",
+            (
+                f"[19] CRDISA, the eighth baseline: median ratio "
+                f"{n.r('summary.k1.CRDISA.median_ratio')} at share "
+                f"{n.r('summary.k1.CRDISA.median_share_kept', 'share')} (Tables R2, R3, R5). "
+                "[20] SBNNR: not a subset selection (features, weights, k, GAN and DNN "
+                "together); no settings or code published (Section 7)."
+            ),
+        ),
         (
             "Reviewer 3, 22 (degenerate cases)",
             (

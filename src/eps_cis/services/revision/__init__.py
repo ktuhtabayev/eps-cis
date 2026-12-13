@@ -7,7 +7,7 @@ Modules:
     the settings and the seeds;
 :mod:`.grid`
     the cross-validated grid — every dataset × seed × fold, the ε-CIS variants × divisors p, the
-    seven baselines, the whole training part T and k-NN with k ∈ {1, 3, 5, 9} — and its stages
+    eight baselines, the whole training part T and k-NN with k ∈ {1, 3, 5, 9} — and its stages
     (the main grid and the ablations);
 :mod:`.runner`
     the resumable cache (one entry per dataset, seed and stage) and the parallel execution;

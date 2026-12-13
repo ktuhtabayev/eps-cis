@@ -6,7 +6,7 @@ subsets of the same size and the established methods of the literature (ADR-028,
 
 ```text
 eps-cis evaluate penguins-333                    # 1-NN, 10 folds, 100 draws, seed 0
-eps-cis evaluate penguins-333 --baselines all    # with the seven baselines
+eps-cis evaluate penguins-333 --baselines all    # with the eight baselines
 eps-cis evaluate --every-dataset -o exports/evaluation
 ```
 
@@ -64,8 +64,8 @@ The shares of the baselines are the mean training size over the folds relative t
 ![Cross-validated MAE relative to all objects on all 333 penguins](images/figures/evaluation.png)
 
 *All 333 penguins: R, D, the 5–95 % band of random subsets of their sizes and the seven
-baselines (`eps-cis evaluate penguins-333 --baselines all -o …`). Figure F08 of the article
-shows every dataset.*
+baselines of the article (`eps-cis evaluate penguins-333 --baselines all -o …` before CRDISA
+joined, ADR-039). Figure F08 of the article shows every dataset.*
 
 ## Reading the results
 

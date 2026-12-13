@@ -28,6 +28,17 @@ k = 9 neighbours ordered by (ρ, index), as in the publications' experiments.
     α_D·σ without x as with it, α_D = 0.5); RT and DROP3 visit the objects by the distance to
     their nearest "enemy" (|y − y'| > α_E·σ), furthest first; DROP3 filters with RegENN first.
     α_E = 5 (DROP3-RE), 4 (DROP2-RT, DROP3-RT): the values reported for a k-NN regressor.
+``crdisa`` — cognitive-reasoning instance selection (ADR-039)
+    L. Yin, W. Cai, Z. Li, X. Hou, "A distributed instance selection algorithm based on cognitive
+    reasoning for regression tasks", Applied Sciences 16 (2026) 913, doi:10.3390/app16020913
+    (Eq. 4–8, Alg. 1–5), on one machine: the sample in two random halves; each half in turn holds
+    the experts and the other the validation objects. Expert xᵢ predicts a validation object x
+    by Eq. (4), ŷ = yᵢ + mean(yᵢ − yₚ) over the k nearest objects xₚ of x among the experts
+    without xᵢ (the nearest difference vectors xᵢ − xₚ to xᵢ − x are the nearest xₚ to x); it is
+    right when |ŷ − y| ≤ λ·σ, σ (n) over the k nearest neighbours of x in its own half (Eq. 5–6).
+    The validation objects that more than half of the experts get right are reliable (Eq. 7);
+    the experts right on more than half of them are kept (Eq. 8); the two halves' kept sets are
+    joined. k = 9, λ = 2.5.
 """
 
 from __future__ import annotations
@@ -48,6 +59,10 @@ MODEL_NEIGHBOURS = 9
 """k of the k-NN model inside the methods (the publications' value)."""
 MAX_BINS = 10
 """DiscENN tries 1 … 10 equal-width bins."""
+SUBMITTED = ("regenn", "regcnn", "discenn", "drop2-re", "drop3-re", "drop2-rt", "drop3-rt")
+"""The seven baselines of the submitted article (release 0.1.0; ADR-029, ADR-039)."""
+SEEDED = frozenset({"crdisa"})
+"""The baselines that draw at random: they take a ``seed`` parameter (:func:`seeded_params`)."""
 
 
 class Baseline(Protocol):
@@ -397,6 +412,107 @@ def drop2_rt(rho: FloatArray, y: FloatArray, params: DropParams | None = None, /
 def drop3_rt(rho: FloatArray, y: FloatArray, params: DropParams | None = None, /) -> IntArray:
     """DROP3-RT: RegENN (α_E = 4) first, then DROP2-RT."""
     return _drop(rho, y, params or DropParams(), criterion="threshold", filtered=True, sort=True)
+
+
+# ---------------------------------------------------------------------- CRDISA
+
+
+@params_dataclass(frozen=True, config=PARAMS_CONFIG)
+class CrdisaParams:
+    """Parameters of CRDISA."""
+
+    k: int = Field(default=MODEL_NEIGHBOURS, ge=1)
+    """Neighbours of the experts' reasoning and of the soft boundary."""
+    alpha: float = Field(default=2.5, gt=0.0)
+    """λ of the soft boundary λ·σ (Eq. 5)."""
+    seed: int = Field(default=0, ge=0)
+    """Seed of the two random halves."""
+
+
+def _ranked(rho: FloatArray, rows: IntArray, among: IntArray, count: int) -> IntArray:
+    """For every object of ``rows``, the first ``count`` objects of ``among`` by (ρ, index).
+
+    ``among`` is ascending; an object of ``rows`` that is also in ``among`` is left out of its own
+    row. Rows with fewer candidates are padded with −1.
+    """
+    distances = rho[np.ix_(rows, among)].copy()
+    own = rows[:, None] == among[None, :]
+    distances[own] = np.inf
+    order = np.argsort(distances, axis=1, kind="stable")[:, :count]
+    ranked = np.full((rows.size, count), -1, dtype=np.int64)
+    ranked[:, : order.shape[1]] = among[order]
+    available = among.size - own.sum(axis=1)
+    ranked[np.arange(count)[None, :] >= available[:, None]] = -1
+    return ranked
+
+
+def _crdisa_pass(
+    rho: FloatArray, y: FloatArray, experts: IntArray, checks: IntArray, chosen: CrdisaParams
+) -> IntArray:
+    """One pass of CRDISA (Alg. 1, lines 9–17): the experts kept on the validation objects."""
+    k = chosen.k
+    if experts.size == 0 or checks.size == 0:
+        return np.empty(0, dtype=np.int64)
+    # Eq. (5): the soft boundary λ·σ over the k nearest neighbours of x in its own half
+    boundary_of = _ranked(rho, checks, checks, k)
+    boundary = np.full(checks.size, -np.inf)
+    for column, neighbours in enumerate(boundary_of):
+        found = neighbours[neighbours >= 0]
+        if found.size:
+            boundary[column] = chosen.alpha * float(np.std(y[found]))
+    # Eq. (4): expert xᵢ reasons from the k nearest experts of x without itself, so its estimate
+    # 2yᵢ − mean(yₚ) uses the k nearest experts of x, or the (k + 1)-th instead of xᵢ itself
+    nearest = _ranked(rho, checks, experts, k + 1)
+    position = np.full(rho.shape[0], -1, dtype=np.int64)
+    position[experts] = np.arange(experts.size)
+    estimates = np.full((experts.size, checks.size), np.nan)
+    for column in range(checks.size):
+        row = nearest[column]
+        first, spare = row[:k][row[:k] >= 0], row[k] if row.size > k else -1
+        if first.size:
+            estimates[:, column] = 2.0 * y[experts] - float(y[first].mean())
+        for member in first:
+            others = first[first != member]
+            if spare >= 0:
+                others = np.append(others, spare)
+            if others.size:
+                estimates[position[member], column] = 2.0 * y[member] - float(y[others].mean())
+            else:
+                estimates[position[member], column] = np.nan
+    with np.errstate(invalid="ignore"):
+        right = np.abs(estimates - y[checks][None, :]) <= boundary[None, :]
+    # Eq. (7) and (8): reliable validation objects, then the experts right on most of them
+    reliable = right.sum(axis=0) > experts.size / 2
+    if not reliable.any():
+        return np.empty(0, dtype=np.int64)
+    score = right[:, reliable].sum(axis=1)
+    return np.asarray(experts[score > reliable.sum() / 2], dtype=np.int64)
+
+
+@BASELINES.register(
+    "crdisa",
+    summary="CRDISA (Yin et al. 2026): experts on random halves, soft boundaries, two votes",
+    params_type=CrdisaParams,
+)
+def crdisa(rho: FloatArray, y: FloatArray, params: CrdisaParams | None = None, /) -> IntArray:
+    """CRDISA (Alg. 1): two passes over random halves; the union of the experts kept."""
+    chosen = params or CrdisaParams()
+    m = y.size
+    if m < 2:
+        return np.arange(m, dtype=np.int64)
+    order = np.random.default_rng(chosen.seed).permutation(m)
+    first, second = np.sort(order[: m // 2]), np.sort(order[m // 2 :])
+    kept = np.union1d(
+        _crdisa_pass(rho, y, first, second, chosen), _crdisa_pass(rho, y, second, first, chosen)
+    )
+    return np.asarray(kept, dtype=np.int64)
+
+
+def seeded_params(name: str, rng: np.random.Generator) -> dict[str, object] | None:
+    """The parameters of a baseline in one run: a seed from ``rng`` when it draws at random."""
+    if name not in SEEDED:
+        return None
+    return {"seed": int(rng.integers(2**62))}
 
 
 def select_baseline(

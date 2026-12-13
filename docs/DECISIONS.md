@@ -614,7 +614,8 @@ Choices where the sources leave room (recorded so the article can state them):
 
 Every baseline runs on the training sample of the evaluation — E₀ in-sample, T in every fold —
 and is measured by the same k-NN regression on the same folds and draws (ADR-028). `eps-cis
-evaluate --baselines all` and the article's material include them.
+evaluate --baselines all` and the article's material include them; CRDISA joined later (ADR-039)
+and is not part of the article's material, which keeps these seven.
 
 ## ADR-031 — Ties in the k-NN regression: the average rule
 
@@ -692,7 +693,7 @@ of `eps-cis article` (ADR-029), which stays as it was for the submitted version.
 - **The grid** (`services/revision/grid.py`). One cell = one dataset, one seed, one stage; the
   folds of seed s are those of the evaluation with seed s (stream 1). In each fold: Step 0 on T
   only; ε-CIS for the variants 1111, 2111, 1211, 2211 × p ∈ {5, 10, 20, 40}, R and D both kept;
-  the seven baselines, once per fold; k-NN with k ∈ {1, 3, 5, 9} (tie rule `average`) and k = 1
+  the eight baselines (ADR-039), once per fold; k-NN with k ∈ {1, 3, 5, 9} (tie rule `average`) and k = 1
   with the rule `index`, for every training sample and for T; 100 random subsets of the size of R
   and of D for 1111 and 2111 at p = 10 (k = 1, both rules). The draws of 1111 at p = 10 use the
   fold's stream (2, fold) of the evaluation, those of 2111 the stream (3, fold): with the rule
@@ -729,10 +730,10 @@ of `eps-cis article` (ADR-029), which stays as it was for the submitted version.
   under T1 and T2; the share kept per target decile and the distance of each removed object to
   its nearest kept one; D predicting R in-sample). Conventions: the per-dataset value of a method
   is its mean over the seeds; summaries over datasets take the median; "lowest" counts the
-  datasets where a method's ratio is the minimum of the ten compared methods (D of 1111 and
-  2111, the seven baselines, T), ties counted for each; the Friedman test, the Nemenyi critical
-  difference (α = 0.05) and two-sided Wilcoxon signed-rank tests of each D against the eight
-  others, Holm-adjusted over these 16 comparisons, use the per-dataset mean ratios. Tables are
+  datasets where a method's ratio is the minimum of the eleven compared methods (D of 1111 and
+  2111, the eight baselines, T), ties counted for each; the Friedman test, the Nemenyi critical
+  difference (α = 0.05) and two-sided Wilcoxon signed-rank tests of each D against the nine
+  others, Holm-adjusted over these 18 comparisons, use the per-dataset mean ratios. Tables are
   written three times: CSV with the exact values, Markdown and LaTeX rounded as in the article
   (ratios 3 decimals, shares 2), the caption above. Figures: serif (Times New Roman) 8 pt at a
   width of 7.5 or 15.5 cm, grayscale-safe markers and line styles, PNG at 600 dpi and PDF with
@@ -836,3 +837,73 @@ committed from the start. To publish the history without them, it was rewritten 
 messages and their trailers are kept, their IDs changed. Release 0.1.0 and its tag were removed,
 because the commit they named no longer exists. Nothing else on GitHub is rewritten, deleted or
 force-pushed without the author's consent.
+
+## ADR-039 — CRDISA, an eighth baseline; SBNNR not implemented
+
+*Accepted, 2026-12-13 (author: CRDISA from the equations of its paper; SBNNR's exclusion
+justified; release 1.1.0).*
+
+Reviewer 3 asked for the recent instance-selection methods for regression [19] and [20] of the
+manuscript, or a justification of their exclusion.
+
+**[19] CRDISA** — L. Yin, W. Cai, Z. Li, X. Hou, "A distributed instance selection algorithm based
+on cognitive reasoning for regression tasks", Applied Sciences 16 (2026) 913,
+doi:10.3390/app16020913 — is the eighth baseline, `crdisa`, implemented from the paper's
+Eq. (1)–(8) and Alg. 1–5: the training sample in two random halves; each half in turn holds the
+experts and the other the validation objects; expert xᵢ estimates a validation object x by
+ŷ = yᵢ + mean(yᵢ − yₚ) over the k difference vectors xᵢ − xₚ nearest to xᵢ − x (Eq. 4) and is
+right on x when |ŷ − y| ≤ λ·σ, σ over the k nearest neighbours of x (Eq. 5–6); the validation
+objects that more than half of the experts get right are reliable (Eq. 7), the experts right on
+more than half of them are kept (Eq. 8), and the two halves' kept experts are joined. k = 9 and
+λ = 2.5, the paper's values. Choices where the paper leaves room:
+
+- **One machine.** The Spark partitions only distribute the work; the selection does not depend
+  on them.
+- **The halves**: a random permutation cut into ⌊t/2⌋ and ⌈t/2⌉ objects (the paper:
+  `randomSplit([0.5, 0.5])`, "two subsets of approximately equal size"). The permutation's seed
+  comes from the run's stream (20, fold) (`seeded_params`), so every seed and fold has its own
+  halves and every run repeats them.
+- **The distances.** With the Euclidean norm, the k difference vectors xᵢ − xₚ nearest to xᵢ − x
+  belong to the k objects xₚ nearest to x. CRDISA therefore runs, like the other baselines, on
+  the run's own distances — Euclidean on the quantitative datasets, the paper's metric there;
+  Zhuravlev on the heterogeneous ones — with neighbours ordered by (ρ, index). The knowledge base
+  of xᵢ leaves xᵢ out (Eq. 2). Eq. (4) is computed as 2yᵢ − mean yₚ, which is equal to it.
+- **σ in Eq. (5)** is the population standard deviation (n) over the k nearest neighbours of x in
+  its own half, x left out (the authors' code); without a neighbour, no expert is right on x.
+- **Empty results.** A pass without a reliable validation object keeps nothing; an empty union is
+  replaced by the whole training part (ADR-032). In the grid this happens on Penguins only, in 14
+  of the 100 folds of the main stage (Table R10).
+- **The authors' code differs from the paper in one sign.** It computes ŷ = yᵢ − mean(yᵢ − yₚ)
+  = mean yₚ, so an expert's estimate does not depend on its own target. The estimates then
+  differ between experts only where the expert is among the k nearest of x, and practically every
+  expert is kept: on Cats, Glass, Heart-Disease-Hungarian, Penguins and Auto-MPG-Origin (seed 0,
+  10 folds) that version kept 100 % of T, where the paper's equations keep 39–72 % (the paper
+  reports 68.3 % over its 22 datasets). The author chose the paper's equations.
+  `tests/test_baselines.py` checks the implementation against a word-for-word version of them in
+  the difference space.
+
+**[20] SBNNR** — R. Seyghaly, J. Garcia, X. Masip-Bruin, J. Kuljanin, "SBNNR: Small-size
+bat-optimized KNN regression", Future Internet 16 (2024) 422, doi:10.3390/fi16110422 — is not
+implemented (the author's decision), for three reasons:
+
+- **It does not select a training subset.** A bat-algorithm search chooses the instances
+  together with the features, a weight per instance, k, and the settings of a GAN that generates
+  synthetic objects and of a DNN that derives new features; the final model is a weighted k-NN on
+  the augmented, transformed data. Its training sample is not a subset of T, so the same k-NN
+  regression cannot measure it.
+- **It cannot be reproduced.** The paper gives no population size, number of iterations,
+  frequency range, loudness or pulse rate of its bat algorithm, leaves out the velocity update,
+  gives the length of a bat's position both as m + 2d + 9 and as m + 2d + 2, and publishes no
+  code. Its instance part alone, with settings of our choosing, would be our method under its
+  name.
+- **Its cost.** 1.2–2.9 hours per dataset of 20–308 objects (its Table 7), against the grid's
+  1600 folds per stage.
+
+The revision's grid and timing include CRDISA: eight baselines, eleven compared methods in the
+Friedman test, and Holm over 18 Wilcoxon comparisons. The code fingerprint changes, so every cell
+is computed again; the other methods' code is unchanged, and every cell of release 1.0.0 was
+compared with the new one: the folds, the selections, the predictions and the rows of every other
+method are identical. The timing part measures every method again. The submitted article's
+material keeps its seven baselines (`SUBMITTED`, ADR-029): `exports/article/`, the legacy test and
+the legacy setting rebuilt from the grid (Table S7, `legacy.seed0.*`) do not change. `eps-cis
+evaluate --baselines all` includes CRDISA.

@@ -62,6 +62,7 @@ BASELINE_MARKERS: Mapping[str, str] = {
     "DROP3-RE": ">",
     "DROP2-RT": "P",
     "DROP3-RT": "X",
+    "CRDISA": "h",
 }
 """The marker of every baseline."""
 CAPTIONS: Mapping[str, str] = {
@@ -74,7 +75,7 @@ CAPTIONS: Mapping[str, str] = {
     ),
     "ratios": (
         "Figure R2. MAE ratio to T per dataset (1-NN, ties averaged; mean over {seeds} seeds of "
-        "10-fold cross-validation): D of ε-CIS (1111 and 2111, p = 10) and the seven baselines. "
+        "10-fold cross-validation): D of ε-CIS (1111 and 2111, p = 10) and the eight baselines. "
         "Left of the line: better than T."
     ),
     "scalability": (

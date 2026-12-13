@@ -42,7 +42,7 @@ import numpy as np
 from eps_cis.config.models import ExperimentConfig
 from eps_cis.core.algorithm import EpsCISResult, run_steps
 from eps_cis.core.arrays import FloatArray, IntArray
-from eps_cis.core.baselines import BASELINES, select_baseline
+from eps_cis.core.baselines import BASELINES, seeded_params, select_baseline
 from eps_cis.core.characteristics import compute_characteristics
 from eps_cis.core.distances import Distances, cross_distances
 from eps_cis.core.readings import Readings
@@ -114,8 +114,17 @@ class EvaluationSettings:
             BASELINES.info(name)
 
 
+BASELINE_STREAM = 20
+"""The stream of a baseline that draws at random (CRDISA's halves): ``rng(20)`` in-sample,
+``rng(20, fold)`` in a fold (ADR-039)."""
+
+
 def streams(seed: int) -> Callable[..., np.random.Generator]:
-    """``rng(0)`` (in-sample draws), ``rng(1)`` (folds), ``rng(2, fold)`` (a fold's draws)."""
+    """Independent generators of one seed.
+
+    ``rng(0)`` (in-sample draws), ``rng(1)`` (folds), ``rng(2, fold)`` (a fold's draws),
+    ``rng(BASELINE_STREAM, …)`` (a baseline's draws).
+    """
 
     def rng(*stream: int) -> np.random.Generator:
         return np.random.default_rng(np.random.SeedSequence([seed, *stream]))
@@ -303,7 +312,8 @@ def _in_sample(
     rng = streams(settings.seed)(0)
     subsets: dict[str, IntArray] = {"R": run.result.selected, "D": run.result.reduced}
     for name in settings.baselines:
-        subsets[name] = select_baseline(name, rho, y)
+        own = seeded_params(name, streams(settings.seed)(BASELINE_STREAM))
+        subsets[name] = select_baseline(name, rho, y, own)
     samples: dict[str, Scores] = {}
     sizes: dict[str, float] = {}
     fallbacks: dict[str, int] = {}
@@ -360,7 +370,8 @@ def _cross(
             "D": None if result is None else result.reduced,
         }
         for name in settings.baselines:
-            subsets[name] = select_baseline(name, fit.step.matrix, y_t)
+            own = seeded_params(name, rng(BASELINE_STREAM, number))
+            subsets[name] = select_baseline(name, fit.step.matrix, y_t, own)
         for name, subset in subsets.items():
             size_sum[name] += 0 if subset is None else subset.size
             pooled[name][held_out], fell_back = predict_with_fallback(

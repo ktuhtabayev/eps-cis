@@ -179,10 +179,11 @@ If you use ε-CIS, please cite it with the metadata in [CITATION.cff](CITATION.c
 it as "Cite this repository"):
 
 > Tuhtabayev, K., Nuritdinov, N., Nabijonov, R., Mirsaidov, I. (2026). *ε-Compactness Instance
-> Selection (ε-CIS)*, version 1.0.0. Zenodo. https://doi.org/10.5281/zenodo.25150155
+> Selection (ε-CIS)*, version 1.1.0. Zenodo. https://doi.org/10.5281/zenodo.25158047
 
-Version 1.0.0, the release of the article's revision, is archived on Zenodo as
-[10.5281/zenodo.25150155](https://doi.org/10.5281/zenodo.25150155);
+Version 1.1.0, which adds CRDISA as an eighth baseline, is archived on Zenodo as
+[10.5281/zenodo.25158047](https://doi.org/10.5281/zenodo.25158047); version 1.0.0, the release of
+the article's revision, as [10.5281/zenodo.25150155](https://doi.org/10.5281/zenodo.25150155);
 [10.5281/zenodo.25150154](https://doi.org/10.5281/zenodo.25150154) always resolves to the latest
 version.
 

@@ -52,8 +52,9 @@ and [Semantic Versioning](https://semver.org/).
 - The repository on GitHub is public and the same as the local project. `resources/`, the six
   fetched datasets, their built-in copies and their grid cells stay out of Git, and were removed
   from the history before it was published; release 0.1.0 is withdrawn (ADR-038).
-- CI runs `eps-cis validate` only where the six-object example is present, and every release
-  carries a zip of `exports/revision/` besides the Windows executable.
+- CI runs `eps-cis validate` only where the six-object example is present, downloads the six
+  datasets with `scripts/fetch_datasets.py` before the tests (never for the executable), and
+  every release carries a zip of `exports/revision/` besides the Windows executable.
 
 ### Fixed
 

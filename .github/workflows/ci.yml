@@ -49,6 +49,9 @@ jobs:
           cache: pip
       - run: python -m pip install --upgrade pip
       - run: python -m pip install -e ".[dev]"
+      # the six datasets the repository does not hold, downloaded from pinned sources and checked
+      # by SHA-256 (ADR-036); never committed, and never fetched by the job of the executable
+      - run: python scripts/fetch_datasets.py
       - run: python -m pytest --cov --cov-report=term-missing --cov-report=xml
       # every computed sheet of the six-object example (ADR-001), where the local file is present:
       # resources/ is not part of the repository (ADR-015, ADR-038)

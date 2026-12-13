@@ -12,7 +12,7 @@ from eps_cis.cli.app import app, paint
 from eps_cis.config import save_config
 from eps_cis.config.presets import project_configs
 
-from .conftest import EXAMPLE, ROOT
+from .conftest import BUILTIN_COUNT, EXAMPLE, ROOT
 
 runner = CliRunner()
 
@@ -165,7 +165,7 @@ def test_data_and_plugins():
     assert "penguins-333" in output
     code, output = call("data", "check")
     assert code == 0
-    assert "17 of 17 datasets pass" in output
+    assert f"{BUILTIN_COUNT} of {BUILTIN_COUNT} datasets pass" in output
     code, output = call("data", "info", "cats-144", "--drop-class")
     assert "quantitative" in output
     assert "metric (auto): euclidean" in output

@@ -40,7 +40,7 @@ from eps_cis.services.runs import (
     verify_files,
 )
 
-from .conftest import CONFIGS, ROOT
+from .conftest import BUILTIN_COUNT, CONFIGS, ROOT
 
 
 def test_the_project_configurations_are_written_by_the_package():
@@ -135,7 +135,7 @@ def test_dataset_summaries(default_dataset: Dataset, tmp_path: Path):
     assert summary.y_range == "3250 – 6000"
     assert summary.metric == "zhuravlev"
     rows = folder_summaries(ROOT)
-    assert len(rows) == 17
+    assert len(rows) == BUILTIN_COUNT
     assert {row.kind for row in rows} == {"heterogeneous"}
     cats = folder_summaries(ROOT, ids=["cats-144"])[0]
     assert cats.folder == "Quantitative/Cats"

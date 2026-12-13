@@ -7,12 +7,12 @@ the selected features, rounded to ``decimals`` so that mathematically equal dist
 Registry :data:`METRICS`:
 
 ``zhuravlev``
-    ρ = Σ_{j∈I} |x′ⱼ − y′ⱼ| + Σ_{j∈J} [xⱼ ≠ yⱼ] — the statement's metric for heterogeneous data;
+    ρ = Σ_{j∈I} |x′ⱼ − y′ⱼ| + Σ_{j∈J} [xⱼ ≠ yⱼ] — the definition's metric for heterogeneous data;
 ``weighted-zhuravlev``, ``heom``, ``gower``
     further heterogeneous metrics;
 ``manhattan``, ``euclidean``, ``chebyshev``, ``minkowski``, ``canberra``, ``cosine``,
 ``mahalanobis``
-    on quantitative features (set I) — ``euclidean`` is the statement's metric for them;
+    on quantitative features (set I) — ``euclidean`` is the definition's metric for them;
 ``hamming``
     on nominal features (set J).
 
@@ -136,7 +136,7 @@ def _differences(A: FloatArray, B: FloatArray, j: int) -> FloatArray:
 def zhuravlev(
     A: FloatArray, B: FloatArray, quantitative: BoolArray, decimals: int, params: Any = None, /
 ) -> FloatArray:
-    """Step 0 — the Zhuravlev metric the problem statement names for heterogeneous data.
+    """Step 0 — the Zhuravlev metric the definition names for heterogeneous data.
 
     ρ(x, y) = ρ_I + ρ_J = Σ_{j∈I} |x′ⱼ − y′ⱼ| + Σ_{j∈J} [xⱼ ≠ yⱼ], x′ the unified values. As on
     *Zhuravlev Distances*, the quantitative part is rounded first and then the sum; the terms are
@@ -304,7 +304,7 @@ def manhattan(
 def euclidean(
     A: FloatArray, B: FloatArray, quantitative: BoolArray, decimals: int, params: Any = None, /
 ) -> FloatArray:
-    """Step 0 — Euclidean distance, the statement's metric for quantitative data (ADR-013)."""
+    """Step 0 — Euclidean distance, the definition's metric for quantitative data (ADR-013)."""
     del quantitative, params
     total = _zeros(A, B)
     for j in range(A.shape[1]):

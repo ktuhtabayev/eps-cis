@@ -74,7 +74,7 @@ def test_window_title_pages_and_navigation(window: MainWindow):
     menus = [action.text() for action in window.menuBar().actions()]
     assert menus == ["&File", "&Run", "&View", "&Help"]
     assert window.status_dataset.text() == "no dataset"
-    assert "k = 10 · reading 1111" in window.status_reading.text()
+    assert "p = 10 · reading 1111" in window.status_reading.text()
 
 
 def test_menu_actions_run_the_pages(loaded: MainWindow, qtbot: QtBot, tmp_path: Path):
@@ -82,7 +82,7 @@ def test_menu_actions_run_the_pages(loaded: MainWindow, qtbot: QtBot, tmp_path: 
         loaded.run_action.trigger()
     assert loaded.current_page() is loaded.run_page
     assert loaded.state.result is not None
-    loaded.readings_page.ks.setText("2-3")
+    loaded.readings_page.ps.setText("2-3")
     with qtbot.waitSignal(loaded.readings_page.finished, timeout=TIMEOUT):
         loaded._sweep()
     with qtbot.waitSignal(loaded.readings_page.finished, timeout=TIMEOUT):
@@ -198,7 +198,7 @@ def test_create_window_and_main(qtbot: QtBot, tmp_path: Path, monkeypatch: pytes
     config.write_text("eps_cis: {k: 5}\n", encoding="utf-8")
     third = create_window(dataset="penguins-333", config=config, settings=settings)
     qtbot.addWidget(third)
-    assert third.state.config.k == 5
+    assert third.state.config.p == 5
     assert third.state.dataset is not None
     assert third.state.dataset.m == 333
     assert create_application() is QApplication.instance()

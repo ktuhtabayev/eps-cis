@@ -4,8 +4,8 @@ B = −½·J·ρ²·J with J = I − 11ᵀ/m; the two leading eigenvectors scale
 An eigenvector's sign is arbitrary, so it is fixed by the target (ADR-023): every axis is oriented
 so that y increases along it (positive covariance of the coordinate with y); an axis without
 covariance falls back to "its component of largest magnitude is negative". With this rule the map
-reproduces the workbook's coordinates (stored with 6 decimals) exactly. The map only shows the
-arrangement: every computation of ε-CIS uses ρ itself.
+reproduces the coordinates of the six-object example (stored with 6 decimals) exactly. The map
+only shows the arrangement: every computation of ε-CIS uses ρ itself.
 """
 
 from __future__ import annotations
@@ -18,7 +18,7 @@ import numpy.typing as npt
 from eps_cis.core.arrays import FloatArray, as_float_vector, readonly
 
 COORDINATE_DECIMALS = 6
-"""The workbook stores the coordinates with 6 decimals."""
+"""The six-object example stores the coordinates with 6 decimals."""
 
 
 @dataclass(frozen=True, eq=False)
@@ -41,7 +41,7 @@ class Map2D:
 
     @property
     def note(self) -> str:
-        """``correlation with ρ = 0.963, stress-1 = 0.12`` — the workbook's note."""
+        """``correlation with ρ = 0.963, stress-1 = 0.12`` — the six-object example's note."""
         return f"correlation with ρ = {self.correlation:.3f}, stress-1 = {self.stress:.2f}"
 
 

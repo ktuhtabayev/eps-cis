@@ -1,10 +1,10 @@
 """Typed experiment configuration (pydantic v2, ADR-018).
 
 One :class:`ExperimentConfig` describes an ε-CIS run completely. Unknown keys are errors and
-instances are immutable. The defaults are the literal reading of the problem statement on the
-workbook's settings — the default dataset (the workbook's six objects), k = 10, min–max scaling,
-A = B = C = T = 1 — which reproduce the workbook (ADR-002); :mod:`.presets` names them. The metric
-is ``auto``: the metric of the dataset type (ADR-013).
+instances are immutable. The defaults are the literal reading of the definition with the settings of
+the six-object example — the default dataset, k = 10, min–max scaling, A = B = C = T = 1 — which
+reproduce the six-object example (ADR-002); :mod:`.presets` names them. The metric is ``auto``:
+the metric of the dataset type (ADR-013).
 
 Pluggable components are :class:`PluginSpec` values (registry name + parameters), validated by the
 component's own parameter type when they are resolved.
@@ -16,7 +16,8 @@ from typing import Any, Literal
 
 from pydantic import BaseModel, ConfigDict, Field, JsonValue, field_validator, model_validator
 
-from eps_cis.core.characteristics import DEFAULT_K, MIN_K
+from eps_cis.core.algorithm import Decrement
+from eps_cis.core.characteristics import DEFAULT_P, MIN_P
 from eps_cis.core.readings import BlockedCover, Boundary, EpsilonFormula, Readings, Tie
 
 
@@ -59,14 +60,14 @@ class DatasetConfig(ConfigModel):
     path: str | None = None
     """A dataset file (relative paths: against the configuration file's folder), a dataset of the
     ``datasets`` folder by id or name (``penguins-333``), ``builtin:<id>``, or ``None`` for the
-    default dataset — the workbook's six objects (``datasets/default.dat``)."""
-    format: Literal["auto", "eps-cis-workbook", "extended", "csv", "xlsx", "parquet"] = "auto"
+    default dataset — the six-object example (``datasets/default.dat``)."""
+    format: Literal["auto", "eps-cis-example", "extended", "csv", "xlsx", "parquet"] = "auto"
     """``auto`` picks the loader from the file extension and content."""
     target: int | str | None = None
     """The target: the 1-based number of a quantitative feature of a lab file, or a table's column
     (name or number); ``None`` takes the target declared for the dataset."""
     class_as_feature: bool = True
-    """Keep the file's class column as a nominal feature (the workbook's choice) or drop it."""
+    """Keep the file's class column as a nominal feature (the example's choice) or drop it."""
     sheet: str | None = None
     """Sheet name for Excel files."""
     class_column: str | None = None
@@ -90,7 +91,7 @@ class PreprocessingConfig(ConfigModel):
     """Step 0 · scale unification, fitted on the objects run."""
 
     normalizer: PluginSpec = Field(default_factory=lambda: plugin("minmax"))
-    """Min–max over the objects run by default (the workbook's)."""
+    """Min–max over the objects run by default (the six-object example's)."""
 
 
 AUTO_METRIC = "auto"
@@ -101,11 +102,11 @@ class TypeMetricsConfig(ConfigModel):
     """The metric ``distance.metric: auto`` chooses for each dataset type (ADR-013)."""
 
     quantitative: PluginSpec = Field(default_factory=lambda: plugin("euclidean"))
-    """Datasets with quantitative features only: Euclidean, as the problem statement says."""
+    """Datasets with quantitative features only: Euclidean, as the definition says."""
     nominal: PluginSpec = Field(default_factory=lambda: plugin("hamming"))
     """Datasets with nominal features only: Hamming, the nominal part of the Zhuravlev metric."""
     heterogeneous: PluginSpec = Field(default_factory=lambda: plugin("zhuravlev"))
-    """Datasets with both feature types: Zhuravlev, as the problem statement says."""
+    """Datasets with both feature types: Zhuravlev, as the definition says."""
 
     def for_type(self, dataset_type: str) -> PluginSpec:
         """The metric for ``quantitative``, ``nominal`` or ``heterogeneous`` datasets."""
@@ -140,7 +141,7 @@ class ReadingsConfig(ConfigModel):
     """The readings of the four open points (ADR-003); the defaults are the literal text."""
 
     epsilon: EpsilonFormula = EpsilonFormula.SUM
-    """A · ``sum`` (A = 1, literal): ε = (min y + max y)/k; ``range`` (A = 2): (max y − min y)/k."""
+    """A · ``sum`` (A = 1, literal): ε = (min y + max y)/p; ``range`` (A = 2): (max y − min y)/p."""
     blocked_cover: BlockedCover = BlockedCover.DROPPED
     """B · ``dropped`` (B = 1, literal): a blocked object never covers again; ``kept`` (B = 2):
     Step 4 compares with |r(Sⱼ)|."""
@@ -165,18 +166,36 @@ class ReadingsConfig(ConfigModel):
 
 
 class EpsCISConfig(ConfigModel):
-    """ε and Steps 1–7 · the one parameter k and the readings of the open points."""
+    """ε and Steps 1–7 · the one parameter p and the readings of the open points.
 
-    k: int = Field(DEFAULT_K, ge=MIN_K)
-    """The divisor of ε, an integer ≥ 2 (default 10, the workbook's; ADR-007)."""
+    The divisor of ε is ``p`` (ADR-033); the key ``k`` of earlier configurations is still read as
+    ``p`` (both at once is an error).
+    """
+
+    p: int = Field(DEFAULT_P, ge=MIN_P)
+    """The divisor p of ε, an integer ≥ 2 (default 10; ADR-007). ``k`` is accepted as an alias."""
     readings: ReadingsConfig = Field(default_factory=ReadingsConfig)
     """The readings A, B, C and T."""
+    decrement: Decrement = Decrement.ALL
+    """Step 5b: ``all`` lowers every member of L \\ {Sᵢ} (the definition); ``target-neighbours`` is
+    an experimental option outside the 16 variants that lowers only those whose target
+    neighbourhood holds Sᵢ (ADR-034). Flagged ⚠ when not ``all``."""
 
-    @field_validator("k", mode="before")
+    @model_validator(mode="before")
+    @classmethod
+    def _accept_k(cls, value: Any) -> Any:
+        """Read the key ``k`` of earlier configurations as ``p``."""
+        if isinstance(value, dict) and "k" in value:
+            if "p" in value:
+                raise ValueError("give the divisor of ε once: p (or its old name k), not both")
+            value = {("p" if key == "k" else key): item for key, item in value.items()}
+        return value
+
+    @field_validator("p", mode="before")
     @classmethod
     def _integer(cls, value: Any) -> Any:
         if isinstance(value, bool) or (isinstance(value, float) and not value.is_integer()):
-            raise ValueError("k must be an integer ≥ 2")
+            raise ValueError("the divisor p must be an integer ≥ 2")
         return value
 
 
@@ -210,6 +229,6 @@ class ExperimentConfig(ConfigModel):
         return self.eps_cis.readings.to_readings()
 
     @property
-    def k(self) -> int:
-        """The divisor of ε."""
-        return self.eps_cis.k
+    def p(self) -> int:
+        """The divisor p of ε."""
+        return self.eps_cis.p

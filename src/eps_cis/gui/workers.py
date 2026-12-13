@@ -1,6 +1,6 @@
 """Background work: a run, an analysis, an evaluation or an export in a worker thread.
 
-The interface never blocks — the k sweep or the evaluation of a large dataset takes seconds to
+The interface never blocks — the sweep over p or the evaluation of a large dataset takes seconds to
 minutes. A :class:`Task` runs one plain function of the services in a
 :class:`~PySide6.QtCore.QThread` and reports its result or its error back to the GUI thread
 through signals.

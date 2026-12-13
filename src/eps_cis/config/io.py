@@ -61,14 +61,17 @@ def config_hash(config: ExperimentConfig) -> str:
 
 
 def header_lines(config: ExperimentConfig) -> list[str]:
-    """The header of a configuration: what it is, its preset and k, every non-literal reading."""
+    """The header of a configuration: what it is, its preset and p, every non-literal reading."""
     name = matching_preset(config)
     lines = [
         "eps-cis experiment configuration (ε-Compactness Instance Selection, ε-CIS)",
-        f"preset: {name.value if name else 'custom'}  ·  k = {config.k}",
+        f"preset: {name.value if name else 'custom'}  ·  p = {config.p}",
     ]
     for note in reading_notes(config):
-        lines.append(f"⚠ reading {note.switch} (not the literal text): {note.statement}")
+        if note.switch == "experimental":
+            lines.append(f"⚠ experimental option (not one of the 16 variants): {note.statement}")
+        else:
+            lines.append(f"⚠ reading {note.switch} (not the literal text): {note.statement}")
     return lines
 
 

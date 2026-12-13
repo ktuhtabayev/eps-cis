@@ -1,10 +1,10 @@
-"""Analyses: the 16 readings and the k sweep (ADR-019).
+"""Analyses: the 16 readings and the sweep over the divisor p (ADR-019).
 
 ``compare_readings`` is the sheet *Readings (Switches)* and the lower table of *Full Dataset Run
 (333)*: ε-CIS under every reading on one sample — Step 0 once, ε and Step 1 once per reading A and
-T (the switches that change them), Steps 2–7 for every B and C. ``k_sweep`` is the upper table of
-*Full Dataset Run (333)*: |R| and |D| for every k under both ε formulas. Every run uses min–max
-over the objects run (Step 0 of the configuration), as the workbook does.
+T (the switches that change them), Steps 2–7 for every B and C. ``p_sweep`` is the upper table of
+*Full Dataset Run (333)*: |R| and |D| for every divisor p under both ε formulas. Every run uses
+min–max over the objects run (Step 0 of the configuration), as the six-object example does.
 """
 
 from __future__ import annotations
@@ -24,8 +24,8 @@ from eps_cis.data.schema import Dataset
 from eps_cis.errors import AlgorithmUndefinedError
 from eps_cis.services.experiment import step0
 
-DEFAULT_KS = tuple(range(2, 41))
-"""The k of the workbook's sweep: 2 … 40."""
+DEFAULT_PS = tuple(range(2, 41))
+"""The divisors p of the six-object example's sweep: 2 … 40."""
 
 
 def class_codes(dataset: Dataset) -> tuple[np.ndarray, tuple[str, ...]]:
@@ -99,7 +99,7 @@ def compare_readings(
 
     Args:
         dataset: The sample.
-        config: Step 0 and k (its readings are replaced); the defaults when ``None``.
+        config: Step 0 and p (its readings are replaced); the defaults when ``None``.
         readings: The readings to run; all 16 by default.
         distances: Step 0 when already computed.
 
@@ -118,11 +118,11 @@ def compare_readings(
             cache[key] = compute_characteristics(
                 step.matrix,
                 dataset.y,
-                k=chosen.k,
+                p=chosen.p,
                 readings=reading,
                 decimals=chosen.distance.decimals,
             )
-        result = run_steps(cache[key], step.matrix, reading)
+        result = run_steps(cache[key], step.matrix, reading, decrement=chosen.eps_cis.decrement)
         runs.append(
             ReadingRun(
                 reading,
@@ -137,9 +137,9 @@ def compare_readings(
 
 @dataclass(frozen=True)
 class SweepRow:
-    """ε-CIS at one k under one ε formula."""
+    """ε-CIS at one divisor p under one ε formula."""
 
-    k: int
+    p: int
     formula: EpsilonFormula
     epsilon: float
     """ε; NaN when it is not positive."""
@@ -151,7 +151,7 @@ class SweepRow:
     """Objects with g = 1 (never in the queue)."""
     iterations: int = 0
     undefined: str = ""
-    """Why ε-CIS is undefined at this k (ε ≤ 0), else empty."""
+    """Why ε-CIS is undefined at this p (ε ≤ 0), else empty."""
 
     @property
     def share(self) -> float:
@@ -162,7 +162,7 @@ class SweepRow:
 
 @dataclass(frozen=True)
 class Sweep:
-    """The k sweep of one dataset."""
+    """The sweep over p of one dataset."""
 
     dataset: str
     m: int
@@ -170,20 +170,20 @@ class Sweep:
     readings: Readings = field(default_factory=Readings)
 
     def of(self, formula: EpsilonFormula | str) -> tuple[SweepRow, ...]:
-        """The rows of one ε formula, by k."""
+        """The rows of one ε formula, by p."""
         wanted = EpsilonFormula(formula)
         return tuple(row for row in self.rows if row.formula is wanted)
 
 
-def k_sweep(
+def p_sweep(
     dataset: Dataset,
     config: ExperimentConfig | None = None,
     *,
-    ks: Iterable[int] = DEFAULT_KS,
+    ps: Iterable[int] = DEFAULT_PS,
     formulas: Iterable[EpsilonFormula | str] = (EpsilonFormula.SUM, EpsilonFormula.RANGE),
     distances: Distances | None = None,
 ) -> Sweep:
-    """|R| and |D| for every k under the ε formulas — *Full Dataset Run (333)*.
+    """|R| and |D| for every divisor p under the ε formulas — *Full Dataset Run (333)*.
 
     The other readings (B, C, T) are the configuration's (the literal ones by default).
     """
@@ -193,18 +193,18 @@ def k_sweep(
     base = chosen.readings
     for formula in (EpsilonFormula(f) for f in formulas):
         reading = Readings(formula, base.blocked_cover, base.boundary, base.tie)
-        for k in ks:
+        for p in ps:
             try:
                 c1 = compute_characteristics(
-                    step.matrix, dataset.y, k=k, readings=reading, decimals=chosen.distance.decimals
+                    step.matrix, dataset.y, p=p, readings=reading, decimals=chosen.distance.decimals
                 )
             except AlgorithmUndefinedError as error:
-                rows.append(SweepRow(k, formula, math.nan, undefined=str(error)))
+                rows.append(SweepRow(p, formula, math.nan, undefined=str(error)))
                 continue
-            result = run_steps(c1, step.matrix, reading)
+            result = run_steps(c1, step.matrix, reading, decrement=chosen.eps_cis.decrement)
             rows.append(
                 SweepRow(
-                    k,
+                    p,
                     formula,
                     c1.epsilon,
                     int(result.selected.size),
@@ -217,10 +217,12 @@ def k_sweep(
 
 
 def with_readings(
-    config: ExperimentConfig, readings: Readings, k: int | None = None
+    config: ExperimentConfig, readings: Readings, p: int | None = None
 ) -> ExperimentConfig:
-    """A copy of ``config`` with other readings (and k)."""
+    """A copy of ``config`` with other readings (and divisor p)."""
     section = EpsCISConfig(
-        k=k if k is not None else config.k, readings=ReadingsConfig.from_readings(readings)
+        p=p if p is not None else config.p,
+        readings=ReadingsConfig.from_readings(readings),
+        decrement=config.eps_cis.decrement,
     )
     return config.model_copy(update={"eps_cis": section})

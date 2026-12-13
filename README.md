@@ -4,12 +4,18 @@ Python implementation of **ε-Compactness Instance Selection (ε-CIS)** — *«�
 обучающей выборки для задачи регрессии»*, training-sample selection for regression — as a
 library, the `eps-cis` command line, a desktop GUI and a portable Windows executable. From a
 sample E₀ with a quantitative target y, ε-CIS moves objects to **R — selected (removed)** — and
-leaves **D = E₀ \ R — the reduced sample**. The Excel workbook
-`ε-CIS algorithm Penguins (6, 6) - Opus 5.5.xlsx` is the executable specification. The planned
-article: *Compactness-Radius Training Set Reduction for Regression*.
+leaves **D = E₀ \ R — the reduced sample**. The Excel file
+`ε-CIS algorithm Penguins (6, 6) - Opus 5.5.xlsx`, the six-object example (kept locally in
+`resources/`, not in the repository), is the executable specification. The article:
+*Compactness-Radius Training Set Reduction for Nearest-Neighbour Regression on Heterogeneous
+Data*; `exports/revision/` holds every table, figure and number of its revision.
+
+> **Windows app, no Python needed:** download `eps-cis-gui-<version>-windows.zip` from the
+> [latest release](https://github.com/ktuhtabayev/eps-cis/releases/latest), unpack it and start
+> `eps-cis-gui.exe`.
 
 ```text
-ε       = (min y + max y)/k,  k an integer ≥ 2 (default 10)
+ε       = (min y + max y)/p,  p an integer ≥ 2 (default 10)
 Step 0  x′ = (x − min)/(max − min);  ρ by dataset type: Zhuravlev (heterogeneous), Euclidean
         (quantitative), Hamming (nominal);  rounded to 10 decimals
 Step 1  g(Sᵢ) = |{Sⱼ : |yᵢ − yⱼ| < ε}| · r(Sᵢ) = distance to the farthest of them · priority 1/r
@@ -20,9 +26,9 @@ Step 6  repeat while D holds an object with r > 0      Step 7  R, D = E₀ \ R
 ```
 
 > [!WARNING]
-> **The statement leaves four points open; they are switches, and the default is the literal
+> **The definition leaves four points open; they are switches, and the default is the literal
 > text.**
-> - **A** — ε = (min y + max y)/k as printed, or (max y − min y)/k
+> - **A** — ε = (min y + max y)/p as printed, or (max y − min y)/p
 > - **B** — does a blocked object (r < 0) still cover? (literal: no — the signed r is compared)
 > - **C** — the sphere's boundary in L: ρ < r (literal) or ρ ≤ r
 > - **T** — the order of equal r in Step 2 (default: the smaller index first)
@@ -35,13 +41,14 @@ Step 6  repeat while D holds an object with r > 0      Step 7  R, D = E₀ \ R
 | Part | Content | State |
 |---|---|---|
 | Core | Step 0 (8 normalizers, 12 metrics), ε and Step 1 (g, r, 1/r), Steps 2–7 with a replayable trace, the readings A, B, C, T, the 18 cases, the hyperspheres, the 2-D map, k-NN regression, 7 baselines | ✓ |
-| Data | the author's lab layout (read and written byte for byte), the regression set-up (target, class as feature), CSV/Excel tables, the workbook's *Dataset* sheet, Parquet; 16 datasets with declared targets, all built in | ✓ |
-| Configuration, services | typed configuration, runner, repeatable run folders, the 16 readings, the k sweep, R and D as training samples (in-sample and cross-validated, against random subsets and baselines), the article's material, validation against every computed sheet of the workbook (11,474 checks on 20 sheets) | ✓ |
-| Exports | CSV, JSON, Markdown, LaTeX, Excel (laid out like the workbook), figures (PNG, SVG, PDF, GIF), HTML report, R and D as datasets | ✓ |
-| Command line | `eps-cis run`, `spheres`, `readings`, `sweep`, `evaluate`, `validate`, `article`, `runs`, `export`, `data`, `config`, `plugins`, `gui` | ✓ |
+| Data | the author's lab layout (read and written byte for byte), the regression set-up (target, class as feature), CSV/Excel tables, the six-object example's *Dataset* sheet, Parquet; 16 datasets with declared targets, all built in | ✓ |
+| Configuration, services | typed configuration, runner, repeatable run folders, the 16 readings, the p sweep, R and D as training samples (in-sample and cross-validated, against random subsets and baselines), the article's material, validation against every computed sheet of the six-object example (11,474 checks on 20 sheets) | ✓ |
+| Exports | CSV, JSON, Markdown, LaTeX, Excel (laid out like the six-object example), figures (PNG, SVG, PDF, GIF), HTML report, R and D as datasets | ✓ |
+| Revision | `eps-cis revision`: 16 datasets × seeds 0–9 × 10-fold cross-validation, the variants 1111, 2111, 1211, 2211 × p ∈ {5, 10, 20, 40}, 7 baselines, k ∈ {1, 3, 5, 9}, random subsets, two ablations, run time and memory, the statistics; its tables, figures, `numbers.json` and report in `exports/revision/` | ✓ |
+| Command line | `eps-cis run`, `spheres`, `readings`, `sweep`, `evaluate`, `validate`, `article`, `revision`, `runs`, `export`, `data`, `config`, `plugins`, `gui` | ✓ |
 | Desktop | desktop GUI (PySide6) and a portable Windows executable that tests itself | ✓ |
 | Documentation | MkDocs site: the algorithm, visualizations, every interface, validation, the evaluation, the article, extending, the decisions | ✓ |
-| Quality | golden, unit, property-based and GUI tests, mypy strict, ruff, Windows CI with `eps-cis validate`, the independence check | ✓ |
+| Quality | golden, unit, property-based and GUI tests, mypy strict, ruff, Windows CI (`eps-cis validate` where the six-object example is present), the independence check | ✓ |
 
 ## Quick start (Windows PowerShell)
 
@@ -54,12 +61,13 @@ py -3.12 -m venv .venv
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
-eps-cis run                            # the workbook's six objects: R = {S₁, S₃, S₄}, D = {S₂, S₅, S₆}
+eps-cis run                            # the six-object example: R = {S₁, S₃, S₄}, D = {S₂, S₅, S₆}
 eps-cis run penguins-333 --brief       # all 333 penguins: |R| = 95, |D| = 238
 eps-cis readings                       # the 16 readings A, B, C, T
 eps-cis evaluate penguins-333 --baselines all
-eps-cis validate                       # every computed sheet of the workbook: 11,474 checks
-eps-cis article                        # every table, figure and number of the article
+eps-cis validate                       # every computed sheet of the six-object example: 11,474 checks
+eps-cis article                        # every table, figure and number of the submitted article
+eps-cis revision                       # the revision's experiments (see below)
 eps-cis gui                            # the desktop application
 ```
 
@@ -94,26 +102,60 @@ X = np.array(
 )
 y = np.array([4250, 3400, 4750, 4875, 6000, 3250])
 quantitative = np.array([False, True, True, True, False, False])
-result = run_eps_cis(compute_distances(X, quantitative).matrix, y, k=10)
+result = run_eps_cis(compute_distances(X, quantitative).matrix, y, p=10)
 result.selected  # array([0, 2, 3])
 ```
+
+## Reproduce the results of the article
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -e ".[analysis]"
+.\.venv\Scripts\python.exe scripts\reproduce.py
+```
+
+The command downloads the six datasets that the repository does not hold (their licences do not
+clearly allow redistribution; `scripts/fetch_datasets.py` rebuilds them from pinned sources and
+checks every file by SHA-256, see [DATASETS.md](DATASETS.md)), then runs `eps-cis revision`: the
+cross-validated grid (16 datasets × 10 seeds × 10 folds, three stages), the timing and the outputs
+into `exports/revision/`.
+
+The run is resumable and skips what is saved. `exports/revision/cache/` holds the grid cells of the
+ten datasets in the repository and `exports/revision/timing/` the measured times, so a fresh clone
+computes only the cells of the six downloaded datasets (about 4 CPU-hours, roughly an hour with 11
+workers) and rebuilds the tables, figures and numbers in under a minute. From nothing (an empty
+`exports/revision/`), the run took about 2.5 hours on the laptop that produced the results (Intel
+Core i7-1255U, 10 cores / 12 threads, 8 GB RAM, Windows 11):
+
+| Part | Wall-clock time |
+|---|---|
+| the grid, 11 worker processes (6.3 CPU-hours in all) | 1 h 45 min |
+| the timing, one thread, nothing else running | 38 min |
+| the tables, figures, numbers and report | under 1 min |
+
+A worker needs up to 1.1 GB of memory on Credit-Data. With less free memory, use fewer workers
+(`scripts\reproduce.py --workers 2`): the run takes longer and gives the same numbers; only the
+measured times depend on the machine. Every output records the command, the git commit, the
+source fingerprint, the package versions, the settings and the seeds
+(`exports/revision/provenance.json`); `exports/revision/REVISION_REPORT.md` summarises the run.
 
 ## Layout
 
 ```text
 datasets/           default.csv/.dat = Penguins (6, 6, 3); Quantitative/, Heterogeneous/ — the
-                    16 datasets with their ReadMe files; Datasets-Tree.txt
-configs/            default (the workbook), penguins-333 (the full version)
+                    16 datasets (DATASETS.md; six of them come from scripts/fetch_datasets.py)
+configs/            default (the six-object example), penguins-333 (the full version)
 docs/               documentation, DECISIONS.md
-resources/          the ε-CIS workbook and the title note (read-only)
+exports/revision/   the revision's tables, figures, numbers.json, report, timing and grid cells
+resources/          local only, not in Git: the six-object example, the guide (read-only)
 src/eps_cis/
   core/             numerical core: normalizers, metrics, Step 0, ε, Steps 1–7, readings, cases,
                     hyperspheres, the 2-D map, k-NN regression, baselines
   config/ data/     typed configuration; datasets, loaders, writers, the folder, built-ins
-  services/         runner, run folders, readings and the k sweep, the evaluation, the article,
-                    workbook validation
+  services/         runner, run folders, readings and the p sweep, the evaluation, the article,
+                    validation against the six-object example
   export/ cli/ gui/ exports and figures; the eps-cis command; the desktop application
-scripts/            the executable, the article's material, the documentation's images
+scripts/            the executable, the article's material, the documentation's images, the
+                    download and preparation of the datasets not redistributed, the reproduction
 tests/              golden, unit, property-based, GUI tests; the independence check
 ```
 
@@ -127,9 +169,18 @@ The documentation is a MkDocs site built from [docs/](docs/index.md) (`mkdocs se
 [exporting](docs/exporting.md) · [the article](docs/article.md) · [extending](docs/extending.md) ·
 [decisions](docs/DECISIONS.md) · [development](docs/development.md) · [changelog](CHANGELOG.md).
 
-The problem statement is not part of the repository.
+The procedure is defined step by step in [the algorithm](docs/algorithm.md).
+
+## Cite
+
+If you use ε-CIS, please cite it with the metadata in [CITATION.cff](CITATION.cff) (GitHub shows
+it as "Cite this repository"):
+
+> Tuhtabayev, K., Nuritdinov, N., Nabijonov, R., Mirsaidov, I. (2026). *ε-Compactness Instance
+> Selection (ε-CIS)*, version 1.0.0. Zenodo (the DOI is added with the archived release).
 
 ## License
 
-MIT — see [LICENSE](LICENSE). The source and the licence of every dataset are in its
-`ReadMe.txt` (Penguins: the R package palmerpenguins, CC0).
+MIT — see [LICENSE](LICENSE); it covers the code. The data files keep the licences of their
+sources: [DATASETS.md](DATASETS.md) gives the source, the licence, the preparation and the
+citation of every dataset.

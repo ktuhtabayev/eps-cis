@@ -12,7 +12,7 @@ from collections.abc import Sequence
 from pathlib import Path
 
 from eps_cis.core.regression import MEASURES
-from eps_cis.export.excel import write_workbook
+from eps_cis.export.excel import write_xlsx
 from eps_cis.export.figures import FigureSpec, draw_evaluation, figure, save
 from eps_cis.export.tables import Cell, Table
 from eps_cis.export.text import table_csv, table_latex, table_markdown
@@ -117,7 +117,7 @@ def write_evaluation(evaluations: Sequence[Evaluation], folder: Path) -> list[Pa
             path.write_text(text, encoding="utf-8", newline="\n")
             written.append(path)
     written.append(
-        write_workbook(tables, folder / "evaluation.xlsx", title="R and D as training samples")
+        write_xlsx(tables, folder / "evaluation.xlsx", title="R and D as training samples")
     )
     part = "cross-validated" if evaluations and evaluations[0].cross is not None else "in-sample"
     spec = evaluation_figure_spec(evaluations, part)

@@ -1,9 +1,9 @@
-"""Readings page: the 16 readings A, B, C, T on the dataset, and the k sweep.
+"""Readings page: the 16 readings A, B, C, T on the dataset, and the sweep over p.
 
-The statement leaves four points open (ADR-003); every combination is run on the current dataset
-with the current Step 0 and k, the literal one marked green and the others orange — the
-workbook's sheet *Readings (Switches)*. The k sweep runs ε-CIS for k = 2 … 40 (or the given ks)
-under both ε formulas and shows how |R| depends on k (ADR-017).
+The definition leaves four points open (ADR-003); every combination is run on the current dataset
+with the current Step 0 and p, the literal one marked green and the others orange — the
+sheet *Readings (Switches)* of the six-object example. The sweep runs ε-CIS for the divisors
+p = 2 … 40 (or the given ones) under both ε formulas and shows how |R| depends on p (ADR-017).
 """
 
 from __future__ import annotations
@@ -25,23 +25,23 @@ from PySide6.QtWidgets import (
     QWidget,
 )
 
-from eps_cis.core.characteristics import MIN_K
+from eps_cis.core.characteristics import MIN_P
 from eps_cis.export.figures import FigureSpec, draw_readings, draw_sweep, figure
 from eps_cis.export.tables import readings_table, sweep_table
 from eps_cis.gui.state import AppState
 from eps_cis.gui.widgets import FigureView, Legend, Page, TableView, section_title
 from eps_cis.gui.workers import TaskRunner
-from eps_cis.services.analysis import DEFAULT_KS, ReadingRun, Sweep, compare_readings, k_sweep
+from eps_cis.services.analysis import DEFAULT_PS, ReadingRun, Sweep, compare_readings, p_sweep
 
-DEFAULT_KS_TEXT = f"{DEFAULT_KS[0]}-{DEFAULT_KS[-1]}"
-"""The ks of the sweep by default: 2-40."""
+DEFAULT_PS_TEXT = f"{DEFAULT_PS[0]}-{DEFAULT_PS[-1]}"
+"""The divisors p of the sweep by default: 2-40."""
 
 
-def parse_ks(text: str) -> tuple[int, ...]:
-    """``2-40``, ``2-40:2`` or ``2, 5, 10`` → the ks, sorted and unique; empty → 2 … 40.
+def parse_ps(text: str) -> tuple[int, ...]:
+    """``2-40``, ``2-40:2`` or ``2, 5, 10`` → the divisors p, sorted and unique; empty → 2 … 40.
 
     Raises:
-        ValueError: A part is not a whole number or a range, or a k is below 2.
+        ValueError: A part is not a whole number or a range, or a p is below 2.
     """
     ks: set[int] = set()
     for part in (piece.strip() for piece in text.split(",")):
@@ -53,20 +53,20 @@ def parse_ks(text: str) -> tuple[int, ...]:
             ks.update(range(low, high + 1, int(step) if step else 1))
         else:
             ks.add(int(span))
-    if ks and min(ks) < MIN_K:
-        raise ValueError(f"k must be an integer ≥ {MIN_K}")
-    return tuple(sorted(ks)) or DEFAULT_KS
+    if ks and min(ks) < MIN_P:
+        raise ValueError(f"p must be an integer ≥ {MIN_P}")
+    return tuple(sorted(ks)) or DEFAULT_PS
 
 
 class ReadingsPage(Page):
-    """Compare the 16 readings and sweep k — the sheets *Readings* and the k sweep."""
+    """Compare the 16 readings and sweep p — the sheets *Readings* and the sweep over p."""
 
     title = "Readings"
     explanation = (
-        "The statement leaves four points open: the formula of ε (A), whether blocked objects "
+        "The definition leaves four points open: the formula of ε (A), whether blocked objects "
         "still cover (B), whether the boundary of a sphere counts (C) and the order of equal r "
         "(T). Compare all 16 combinations on the current dataset — R, D and the iterations of "
-        "each — and see how |R| changes with k under both ε formulas."
+        "each — and see how |R| changes with the divisor p under both ε formulas."
     )
     finished = Signal(bool)
     """An analysis ended (``True`` if it succeeded)."""
@@ -74,7 +74,7 @@ class ReadingsPage(Page):
     def __init__(
         self, state: AppState, report: Callable[[str, str], None], parent: QWidget | None = None
     ) -> None:
-        """The two analyses: the readings and the k sweep."""
+        """The two analyses: the readings and the sweep over p."""
         super().__init__(parent)
         self.state = state
         self.report = report
@@ -87,17 +87,17 @@ class ReadingsPage(Page):
         self.readings_button.setObjectName("primary")
         readings_row.addWidget(self.readings_button)
         controls.addWidget(readings_box)
-        sweep_box = QGroupBox("The k sweep, both ε formulas")
+        sweep_box = QGroupBox("The sweep over p, both ε formulas")
         sweep_row = QHBoxLayout(sweep_box)
-        self.ks = QLineEdit()
-        self.ks.setPlaceholderText(f"k, e.g. 2,5,10 or 2-40:2 (empty: {DEFAULT_KS_TEXT})")
+        self.ps = QLineEdit()
+        self.ps.setPlaceholderText(f"p, e.g. 2,5,10 or 2-40:2 (empty: {DEFAULT_PS_TEXT})")
         self.share = QCheckBox("|R| / m")
         self.share.setChecked(True)
         self.share.setToolTip("Draw the share of the selected objects instead of |R|")
-        self.sweep_button = QPushButton("Sweep k")
+        self.sweep_button = QPushButton("Sweep p")
         self.sweep_button.setObjectName("primary")
-        sweep_row.addWidget(QLabel("k:"))
-        sweep_row.addWidget(self.ks, 1)
+        sweep_row.addWidget(QLabel("p:"))
+        sweep_row.addWidget(self.ps, 1)
         sweep_row.addWidget(self.share)
         sweep_row.addWidget(self.sweep_button)
         controls.addWidget(sweep_box, 1)
@@ -121,7 +121,7 @@ class ReadingsPage(Page):
         left_layout.addWidget(section_title("The 16 readings"))
         left_layout.addWidget(self.readings_view, 1)
         left_layout.addWidget(self.readings_legend)
-        left_layout.addWidget(section_title("The k sweep"))
+        left_layout.addWidget(section_title("The sweep over p"))
         left_layout.addWidget(self.sweep_view, 1)
         left_layout.addWidget(self.sweep_legend)
         splitter.addWidget(left)
@@ -129,7 +129,7 @@ class ReadingsPage(Page):
         self.readings_figure = FigureView()
         self.sweep_figure = FigureView()
         self.figures.addTab(self.readings_figure, "Readings")
-        self.figures.addTab(self.sweep_figure, "k sweep")
+        self.figures.addTab(self.sweep_figure, "p sweep")
         splitter.addWidget(self.figures)
         splitter.setSizes([640, 520])
         self.content.addWidget(splitter, 1)
@@ -178,23 +178,23 @@ class ReadingsPage(Page):
         self.finished.emit(True)
 
     def sweep(self) -> None:
-        """Run the k sweep in the background."""
+        """Run the sweep over p in the background."""
         dataset, config = self.state.dataset, self.state.config
         if dataset is None or self.tasks.busy():
             return
         try:
-            ks = parse_ks(self.ks.text())
+            ks = parse_ps(self.ps.text())
         except ValueError:
             self.report(
-                "Invalid k", f"Give k as 2,5,10 or as a range 2-40 (or 2-40:2), every k ≥ {MIN_K}."
+                "Invalid p", f"Give p as 2,5,10 or as a range 2-40 (or 2-40:2), every p ≥ {MIN_P}."
             )
             return
-        self._busy(f"Sweeping k = {ks[0]} … {ks[-1]} on {dataset.name} …")
-        self.tasks.start(lambda: k_sweep(dataset, config, ks=ks), self._swept, self._failed)
+        self._busy(f"Sweeping p = {ks[0]} … {ks[-1]} on {dataset.name} …")
+        self.tasks.start(lambda: p_sweep(dataset, config, ps=ks), self._swept, self._failed)
 
     def _swept(self, sweep: object) -> None:
         if isinstance(sweep, Sweep):
-            self._done(f"k sweep: {len(sweep.rows) // 2} values of k, both ε formulas")
+            self._done(f"p sweep: {len(sweep.rows) // 2} values of p, both ε formulas")
             self.state.set_sweep(sweep)
             self.figures.setCurrentWidget(self.sweep_figure)
         self.finished.emit(True)

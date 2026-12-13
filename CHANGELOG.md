@@ -5,9 +5,64 @@ and [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-13
+
+### Added
+
+- **Tie rule** of the k-NN regression: `average` (default) predicts the mean target of every
+  training object at the minimum distance (k = 1) or at distance ≤ d_k (k > 1); `index` is the
+  rule of release 0.1.0. `eps-cis evaluate --tie-rule` (ADR-031).
+- **Fallback**: an empty training sample, or a fold where ε is not positive, predicts from the
+  whole training part; every event is counted and listed (ADR-032). The result of ε-CIS flags an
+  empty D and names A, B, C and I₀.
+- **Experimental option** `eps_cis.decrement: target-neighbours` for one ablation, flagged ⚠
+  everywhere (ADR-034).
+- **`eps-cis revision`**: the cross-validated grid of the revision (16 datasets, seeds 0–9, four
+  variants × p ∈ {5, 10, 20, 40}, the seven baselines, k ∈ {1, 3, 5, 9}, random subsets, two
+  ablations), resumable and parallel, with run time, memory and scalability measurements; the
+  extra `analysis` (scipy, psutil) (ADR-035).
+- Its outputs: the tables R1–R10 and S1–S9 (CSV, Markdown, LaTeX), the figures R1–R5 (PNG
+  600 dpi, PDF), `numbers.json`, `provenance.json`, the tidy data and `REVISION_REPORT.md` with
+  the manuscript update guide; the statistics across datasets (Friedman, Nemenyi, Wilcoxon with
+  Holm) and per dataset over the seeds.
+- A regression test that rebuilds the article's material with the legacy setting and compares
+  every number with release 0.1.0.
+- `DATASETS.md`: source, version, licence, target, class, preparation, m, |I| and |J| of every
+  dataset, and the data statement; `scripts/fetch_datasets.py` downloads the six datasets whose
+  licences do not clearly allow redistribution from pinned sources and rebuilds their files,
+  checked by SHA-256 (ADR-036).
+- `scripts/reproduce.py`: one command downloads the six datasets and runs `eps-cis revision`.
+- `exports/revision/` is part of the repository: the revision's tables, figures, `numbers.json`,
+  report and timing, and the grid cells of the ten datasets the repository holds (ADR-038).
+- `CITATION.cff` and `.zenodo.json`: the four authors with their ORCIDs and affiliations.
+- Tests of every `eps-cis validate` checker on the built-in six objects, without the example's
+  file.
+
+### Changed
+
+- The divisor of ε is called **p** everywhere (configuration, CLI, GUI, tables, figures); the
+  configuration key `k` and the CLI option `-k` remain aliases (ADR-033).
+- The error for ε ≤ 0 names the failed condition: min y + max y > 0 under A = 1, a target that is
+  not constant under A = 2.
+- Neutral wording: the texts call ε-CIS "the procedure" or "the definition", and its Excel
+  specification "the six-object example". The names follow: `eps_cis.services.example`, the
+  format `eps-cis-example`, `Readings.example_code`, `eps-cis validate --example` (`-e`), the
+  Excel export `tables.xlsx`. The tests that need the local `resources/` files are marked
+  `resources` and skipped without them (ADR-037).
+- The repository on GitHub is public and the same as the local project. `resources/`, the six
+  fetched datasets, their built-in copies and their grid cells stay out of Git, and were removed
+  from the history before it was published; release 0.1.0 is withdrawn (ADR-038).
+- CI runs `eps-cis validate` only where the six-object example is present, and every release
+  carries a zip of `exports/revision/` besides the Windows executable.
+
+### Fixed
+
+- `REVISION_REPORT.md` counts the grid's wall-clock time over the runs on the cells' code only,
+  including a run stopped before its end.
+
 ## [0.1.0] - 2026-11-28
 
-The first release: ε-Compactness Instance Selection (ε-CIS) validated against its workbook, with
+The first release: ε-Compactness Instance Selection (ε-CIS) validated against its six-object example, with
 the evaluation, the article's material, the command line, the desktop application and the
 portable executable.
 
@@ -20,16 +75,16 @@ portable executable.
 - **Baselines**: RegENN, RegCNN, DiscENN, DROP2-RE, DROP3-RE, DROP2-RT, DROP3-RT (ADR-030).
 - **Data**: the regression set-up (a declared target, the class as a feature), the author's lab
   layout read and written byte for byte (both `.dat` dialects), CSV/Excel tables, Parquet, the
-  workbook's *Dataset* sheet; the default Penguins (6, 6, 3) and 16 datasets with declared targets,
+  six-object example's *Dataset* sheet; the default Penguins (6, 6, 3) and 16 datasets with declared targets,
   all built into the package (ADR-002, ADR-008, ADR-009).
 - **Configuration and services**: typed configuration with a canonical hash, repeatable run
   folders, the 16 readings, the k sweep, R and D as training samples (in-sample and
   cross-validated, against random subsets and the baselines), dataset summaries (ADR-018, ADR-019,
   ADR-028).
-- **Validation**: `eps-cis validate` rebuilds every computed sheet of the workbook — 11,474 checks
+- **Validation**: `eps-cis validate` rebuilds every computed sheet of the six-object example — 11,474 checks
   on 20 sheets, all passing, complete coverage of the formula cells — and the worked example of
   the step-by-step guide is a golden test, reproduced exactly (ADR-001).
-- **Exports**: CSV, JSON, Markdown, LaTeX, Excel laid out like the workbook, figures (PNG, SVG,
+- **Exports**: CSV, JSON, Markdown, LaTeX, Excel laid out like the six-object example, figures (PNG, SVG,
   PDF, GIF), an HTML report, R and D as datasets (ADR-020, ADR-021).
 - **The article's material**: `eps-cis article` writes 12 tables, 8 figures and `numbers.json`
   into `exports/article/`, byte-identical from run to run (ADR-029).

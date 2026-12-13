@@ -2,7 +2,7 @@
 
 ``resources/Interpretation/ε-CIS Algorithm – Step-by-Step Guide with a Worked Example - Opus
 5.5.docx`` works ε-CIS through by hand on seven penguins with four features (bill and flipper
-length, quantitative; island and sex, nominal) and the body mass as y, k = 10. Its Tables 3–14
+length, quantitative; island and sex, nominal) and the body mass as y, p = 10. Its Tables 3–14
 give every intermediate number of the literal reading, Table 16 the reading T = 2 and Table 17 the
 eight readings A B C; the values below are transcribed from those tables.
 """
@@ -16,16 +16,9 @@ from eps_cis.core.algorithm import Decision, EpsCISResult, run_eps_cis
 from eps_cis.core.distances import compute_distances
 from eps_cis.core.readings import Readings
 
-from ..conftest import ROOT
+from ..conftest import GUIDE
 
 pytestmark = pytest.mark.golden
-
-GUIDE = (
-    ROOT
-    / "resources"
-    / "Interpretation"
-    / "ε-CIS Algorithm – Step-by-Step Guide with a Worked Example - Opus 5.5.docx"
-)
 
 # Table 3: bill length x1, flipper length x2 (mm), island x3 (Torgersen 1, Dream 2),
 # sex x4 (female 1, male 2); body mass y (g).
@@ -99,10 +92,12 @@ READINGS = {
 def run(code: str = "1111") -> EpsCISResult:
     """ε-CIS on the guide's seven objects."""
     distances = compute_distances(X, QUANTITATIVE)
-    return run_eps_cis(distances.matrix, Y, k=K, readings=Readings.from_code(code))
+    return run_eps_cis(distances.matrix, Y, p=K, readings=Readings.from_code(code))
 
 
+@pytest.mark.resources
 def test_the_guide_is_in_the_resources():
+    assert GUIDE is not None
     assert GUIDE.is_file()
 
 

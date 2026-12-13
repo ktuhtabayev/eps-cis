@@ -1,10 +1,10 @@
 # eps-cis experiment configuration (ε-Compactness Instance Selection, ε-CIS)
-# preset: literal  ·  k = 10
+# preset: literal  ·  p = 10
 
 schema_version: 1
 name: eps-cis-default
-description: 'The ε-CIS workbook: Penguins (6, 6, 3), y = body mass, k = 10, the literal
-  reading (reproduces every sheet).'
+description: 'The six-object example: Penguins (6, 6, 3), y = body mass, p = 10, the
+  literal reading (reproduces every sheet).'
 dataset:
   path: null
   format: auto
@@ -36,12 +36,13 @@ distance:
   features: auto
   decimals: 10
 eps_cis:
-  k: 10
+  p: 10
   readings:
     epsilon: sum
     blocked_cover: dropped
     boundary: strict
     tie: lower-index
+  decrement: all
 output:
   runs_dir: runs
   dataset_formats:

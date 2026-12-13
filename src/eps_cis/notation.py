@@ -1,9 +1,9 @@
-r"""The problem statement's notation for display (ADR-006).
+r"""The definition's notation for display (ADR-006).
 
 Code is 0-based; everything a user sees — tables, messages, exports, the GUI — names objects and
 features 1-based with subscript digits (S₁, x₆), prints sets as {S₁, S₃}, orders as
 S₂ → S₆ → S₃, removals as ``S₃ (5b), S₄ (5b)`` and counter changes as ``S₁: 4 → 3``, exactly as
-the workbook does, so the tests can compare text.
+the six-object example does, so the tests can compare text.
 """
 
 from __future__ import annotations
@@ -14,7 +14,7 @@ from decimal import ROUND_HALF_UP, Decimal
 _SUBSCRIPTS = str.maketrans("0123456789", "₀₁₂₃₄₅₆₇₈₉")
 
 DASH = "—"
-"""Shown for an undefined or empty value, as in the workbook."""
+"""Shown for an undefined or empty value, as in the six-object example."""
 EMPTY_SET = "∅"
 """The empty set (R = ∅)."""
 ARROW = " → "
@@ -85,7 +85,7 @@ def changes_text(
 def fixed(value: float, decimals: int = 2) -> str:
     """A spreadsheet's ``TEXT(value, "0.00")``: halves rounded up (away from zero).
 
-    Python's ``f"{x:.2f}"`` rounds the binary value, so 2.675 would print as 2.67; the workbook
+    Python's ``f"{x:.2f}"`` rounds the binary value, so 2.675 would print as 2.67; the example
     prints 2.68. The decimal string of the float (its shortest repr) is rounded instead.
     """
     quantum = Decimal(1).scaleb(-decimals)

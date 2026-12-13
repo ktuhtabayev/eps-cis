@@ -78,7 +78,7 @@ The defaults follow the text; the findings are reported, not "fixed" (ADR-017):
   e.g. from 95 to 252 of 333 penguins.
 - **R is not a training sample**: cross-validated, R predicts worse than all objects on every
   dataset and worse than random subsets of its size in at least 99 of 100 draws ([R and D as
-  training samples](evaluation.md)). D is the reduced sample of the problem statement's
+  training samples](evaluation.md)). D is the reduced sample of
   Step 7 — «результирующая сокращенная выборка».
 - **D keeps up on unseen objects, but the removed objects are the hard ones.** Cross-validated, D
   is within a median 1 % of all objects with 70 % of them; in-sample, D predicts the objects of R

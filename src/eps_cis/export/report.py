@@ -52,7 +52,7 @@ def table_html(table: Table) -> str:
     """One table with its colours."""
     parts = [f"<h2 id='{html.escape(table.key)}'>{html.escape(table.title)}</h2>"]
     if table.sheet:
-        parts.append(f"<div class='sheet'>Workbook sheet: {html.escape(table.sheet)}</div>")
+        parts.append(f"<div class='sheet'>Example sheet: {html.escape(table.sheet)}</div>")
     parts.append("<table><thead><tr>")
     for column, header in enumerate(table.columns):
         mark = swatch(table.header_mark(column))

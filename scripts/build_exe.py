@@ -11,8 +11,9 @@ Documentation), a folder to copy as a whole (nothing is installed) — and
 ``dist\eps-cis-gui-<version>-windows.zip``, the same folder packed. The executable's Windows
 version resource (Properties → Details) carries the package's version. The script then runs
 ``eps-cis-gui.exe --self-test`` in an empty folder: the frozen application opens its built-in
-default dataset, runs ε-CIS (it must give the workbook's R = {S₁, S₃, S₄}), shows a table, a figure
-and the hypersphere explorer, compares the readings, runs a short evaluation, exports every format
+default dataset, runs ε-CIS (it must give the R = {S₁, S₃, S₄} of the six-object example), shows
+a table, a figure and the hypersphere explorer, compares the readings, runs a short evaluation,
+exports every format
 and finds its documentation; the report is ``dist\self-test.txt`` (``--no-test`` skips it;
 ADR-026, ADR-027).
 """

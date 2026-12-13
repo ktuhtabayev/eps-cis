@@ -27,7 +27,7 @@ from PySide6.QtWidgets import (
     QWidget,
 )
 
-from eps_cis import DISPLAY_NAME, PROBLEM_TITLE, TITLE, __version__
+from eps_cis import DISPLAY_NAME, TITLE, TITLE_RU, __version__
 from eps_cis.errors import EpsCISError
 from eps_cis.gui import DOCUMENTATION_FOLDER
 from eps_cis.gui.pages.configure import ConfigurePage
@@ -175,7 +175,7 @@ class MainWindow(QMainWindow):
         self.run_action = self._action("Run ε-CIS", self._run, "F5")
         run_menu.addAction(self.run_action)
         run_menu.addAction(self._action("Compare the 16 readings", self._compare))
-        run_menu.addAction(self._action("Sweep k", self._sweep))
+        run_menu.addAction(self._action("Sweep p", self._sweep))
         run_menu.addAction(self._action("Evaluate R and D", self._evaluate))
         run_menu.addAction(self._action("Export", self._export, "Ctrl+E"))
 
@@ -320,7 +320,7 @@ class MainWindow(QMainWindow):
         )
         readings = config.readings
         flag = "" if readings.literal else " ⚠"
-        self.status_reading.setText(f"k = {config.k} · reading {readings.code}{flag}")
+        self.status_reading.setText(f"p = {config.p} · reading {readings.code}{flag}")
         result = self.state.result
         self.status_result.setText(
             f"|R| = {result.result.selected.size} · |D| = {result.result.reduced.size}"
@@ -341,7 +341,7 @@ class MainWindow(QMainWindow):
         """The text of Help → About."""
         return (
             f"<b>{html.escape(APP_TITLE)}</b><br>version {html.escape(__version__)}<br><br>"
-            f"{html.escape(TITLE)} — «{html.escape(PROBLEM_TITLE)}». Every object Sᵢ gets the "
+            f"{html.escape(TITLE)} — «{html.escape(TITLE_RU)}». Every object Sᵢ gets the "
             "number g(Sᵢ) of objects ε-close to it in the target and the radius r(Sᵢ) of the "
             "farthest of them; the objects are visited by the priority 1/r(Sᵢ). The result is "
             "R — the selected (removed) objects — and D = E₀ \\ R — the reduced sample."

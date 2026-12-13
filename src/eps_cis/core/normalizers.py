@@ -1,7 +1,7 @@
 """Step 0 — scale unification: normalizers fitted on the objects run.
 
-The problem statement names the metric but not how the quantitative features are prepared; the
-workbook rescales them to [0, 1] over the objects of the experiment (*Normalized Dataset*). A
+The definition names the metric but not how the quantitative features are prepared; the six-object
+example rescales them to [0, 1] over the objects of the experiment (*Normalized Dataset*). A
 normalizer maps the quantitative features (set I) with constants estimated on the objects run;
 nominal codes (set J) never change, and the target is not a feature, so it is never rescaled
 (ADR-008). Applied to other objects (a held-out fold), the fitted constants are kept, so values may
@@ -10,7 +10,7 @@ fall outside [0, 1].
 Registry :data:`NORMALIZERS`:
 
 ``minmax`` (default)
-    x′ = (x − min) / (max − min), the workbook's transform;
+    x′ = (x − min) / (max − min), the six-object example's transform;
 ``z-score``, ``robust``, ``max-abs``, ``decimal-scaling``
     other maps x′ = (x − offset) / scale;
 ``rank``
@@ -21,7 +21,7 @@ Registry :data:`NORMALIZERS`:
     values unchanged.
 
 A quantitative feature without spread carries no information and maps to 0 under every fitted
-normalizer, as the workbook's ``IF(MAX = MIN, 0, …)`` does (ADR-010).
+normalizer, as the six-object example's ``IF(MAX = MIN, 0, …)`` does (ADR-010).
 """
 
 from __future__ import annotations
@@ -187,7 +187,7 @@ def _affine(
 def minmax(X: FloatArray, quantitative: BoolArray, params: Any = None, /) -> Scaling:
     """Step 0 — min–max: x′ⱼ = (xⱼ − minⱼ) / (maxⱼ − minⱼ) for j ∈ I, as on *Normalized Dataset*.
 
-    The workbook's choice; a feature without spread maps to 0.
+    The six-object example's choice; a feature without spread maps to 0.
     """
     del params
     _, mask, part = _sample(X, quantitative)

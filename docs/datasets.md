@@ -5,7 +5,7 @@
 A dataset is a lab file plus a declared target (ADR-008): a quantitative feature of the file,
 numbered 1-based as in the family's `ReadMe.txt`. The target is taken out of X — it is never a
 feature and never rescaled; the file's class column becomes the last nominal feature
-(`class_as_feature: true`, the workbook's x₆ = species) or is dropped. The dataset type
+(`class_as_feature: true`, the six-object example's x₆ = species) or is dropped. The dataset type
 (quantitative, nominal, heterogeneous) is decided after this, and `distance.metric: auto` takes
 the metric from it.
 
@@ -14,7 +14,7 @@ the metric from it.
 ```text
 datasets/
   default.dat, default.csv     Penguins (6, 6, 3): objects 134, 135, 223, 242, 260, 322 of
-                               Penguins (333, 6, 3), line for line — the workbook's six objects
+                               Penguins (333, 6, 3), line for line — the six-object example
   Quantitative/<Family>/       files whose features are all quantitative
   Heterogeneous/<Family>/      quantitative and nominal
   Datasets-Tree.txt            the author's description of the folder
@@ -61,7 +61,7 @@ removed column (which excluded e.g. Birth-Weight). The decision and the list are
 | Format | Reads |
 |---|---|
 | `extended` | the author's lab layout: `m n c`, m rows of n features and the class, n type flags |
-| `eps-cis-workbook` | the *Dataset* sheet of the workbook (S₁ … S₆, x₁ … x₆, y) |
+| `eps-cis-example` | the *Dataset* sheet of the six-object example (S₁ … S₆, x₁ … x₆, y) |
 | `csv`, `xlsx`, `parquet` | a table with a header row; `--target` names the column |
 
 The writer reproduces the author's conventions byte for byte: `.csv` with CRLF, a padded first

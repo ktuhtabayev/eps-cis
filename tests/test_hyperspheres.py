@@ -1,4 +1,4 @@
-"""Steps 1–5 as hyperspheres — the geometry of the workbook's sphere sheets (ADR-022)."""
+"""Steps 1–5 as hyperspheres — the geometry of the six-object example's sphere sheets (ADR-022)."""
 
 from __future__ import annotations
 
@@ -32,7 +32,7 @@ def test_unit_circle_has_25_points():
     assert cos[-1] == pytest.approx(1.0)
 
 
-def test_sphere_profiles_of_the_workbook(default_run: EpsCISResult):
+def test_sphere_profiles_of_the_example(default_run: EpsCISResult):
     profiles = sphere_profiles(default_run)
     first = profiles[0]
     assert (first.close_inside, first.close_on, first.far_inside, first.far_on) == (2, 1, 2, 0)
@@ -51,7 +51,7 @@ def test_sphere_profiles_of_the_workbook(default_run: EpsCISResult):
     assert all(profile.consistent for profile in profiles)
 
 
-def test_containments_of_the_workbook(default_run: EpsCISResult):
+def test_containments_of_the_example(default_run: EpsCISResult):
     found = containments(default_run)
     first = found[0]
     assert containers_text(first.containers) == "{S₂}"
@@ -101,7 +101,7 @@ def test_epsilon_windows(default_run: EpsCISResult):
     assert windows[5].row == 1.0
 
 
-def test_iteration_views_of_the_workbook(default_run: EpsCISResult):
+def test_iteration_views_of_the_example(default_run: EpsCISResult):
     first = iteration_view(default_run, 1)
     assert first.selected == 1
     assert object_set(first.members) == "{S₁, S₂, S₃, S₄}"
@@ -133,7 +133,7 @@ def test_iteration_views_of_the_workbook(default_run: EpsCISResult):
         iteration_view(default_run, 0)
 
 
-def test_iteration_diagrams_of_the_workbook(default_run: EpsCISResult):
+def test_iteration_diagrams_of_the_example(default_run: EpsCISResult):
     first = iteration_diagram(default_run, 1)
     assert first.scale == pytest.approx(9.8130744158)
     assert first.status_line == "Sᵢ = S₂   ·   L = {S₁, S₂, S₃, S₄}   ·   Step 5b"
@@ -166,7 +166,7 @@ def test_iteration_diagrams_of_the_workbook(default_run: EpsCISResult):
 
 
 def test_a_sample_without_spread_draws_on_the_unit_scale():
-    result = run_eps_cis(np.zeros((2, 2)), [1.0, 2.0], k=2)
+    result = run_eps_cis(np.zeros((2, 2)), [1.0, 2.0], p=2)
     assert rho_max(result) == 0.0
     diagram = radial_diagram(result, 0)
     np.testing.assert_array_equal(diagram.x, [0.0, 0.0])

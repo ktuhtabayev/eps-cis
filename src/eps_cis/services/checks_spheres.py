@@ -1,9 +1,11 @@
-"""The hypersphere sheets of the workbook, rebuilt from a run (``eps-cis validate``, ADR-022).
+"""The hypersphere sheets of the six-object example, rebuilt from a run (ADR-022).
+
+Used by ``eps-cis validate``.
 
 *Hyperspheres (Step 1)* (the contents of every sphere and the column view), *Hyperspheres
 (Iterations)* (every iteration's spheres around Sᵢ, one block per iteration up to m) and
 *Hypersphere Data* (the coordinates of every diagram: the radial diagrams, the strips, the
-ε-windows, the iteration circles) at the workbook's own coordinates, from
+ε-windows, the iteration circles) at the six-object example's own coordinates, from
 :mod:`eps_cis.core.hyperspheres`.
 """
 
@@ -27,8 +29,8 @@ from eps_cis.core.hyperspheres import (
     unit_circle,
 )
 from eps_cis.notation import DASH, object_name
+from eps_cis.services.example import cell_name
 from eps_cis.services.validation import NA, Checker, Context, Expected
-from eps_cis.services.workbook import cell_name
 
 STEP1_TOP = 5
 """First row of the sphere table of *Hyperspheres (Step 1)*."""
@@ -114,7 +116,7 @@ def step1(context: Context) -> Expected:
 def iterations(context: Context) -> Expected:
     """*Hyperspheres (Iterations)*: one block per iteration (up to m), the spheres around Sᵢ."""
     result = context.run.result
-    code = context.run.config.readings.workbook_code
+    code = context.run.config.readings.example_code
     out: dict[str, Any] = {
         "A3": (
             "Diagram: Sᵢ at the centre, every Sⱼ at its true distance ρ(Sⱼ, Sᵢ), the circle of "

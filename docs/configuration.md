@@ -5,7 +5,7 @@ keys are errors; a YAML or TOML file starts with a header that names the preset 
 every non-literal reading (⚠). The SHA-256 of the canonical JSON form identifies a configuration
 in run folders and in the article's `numbers.json`.
 
-`configs/default.yaml` (the workbook's experiment) and `configs/penguins-333.yaml` (the full
+`configs/default.yaml` (the six-object example's experiment) and `configs/penguins-333.yaml` (the full
 version) are written by the package (`eps-cis config init`):
 
 ```yaml

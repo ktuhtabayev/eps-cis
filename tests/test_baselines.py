@@ -84,7 +84,7 @@ def test_drop_variants_thin_out_a_smooth_line(name: str):
     np.testing.assert_array_equal(kept, again)
 
 
-def test_drop_on_the_workbook_objects(default_distances, default_dataset: Dataset):
+def test_drop_on_the_objects_of_the_example(default_distances, default_dataset: Dataset):
     rho, y = default_distances.matrix, default_dataset.y
     assert select_baseline("drop2-re", rho, y).tolist() == [0, 2, 3]
     assert select_baseline("drop2-rt", rho, y).tolist() == [4, 5]

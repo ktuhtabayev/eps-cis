@@ -15,7 +15,7 @@ datasets/** -text
 src/eps_cis/data/datasets/** -text
 tests/data/** -text
 
-# Workbooks, documents and images are binary (no Git LFS)
+# Excel files, documents and images are binary (no Git LFS)
 *.xlsx binary
 *.xls  binary
 *.docx binary

@@ -1,0 +1,13 @@
+{
+ "system": "Windows 11 (10.0.26300)",
+ "machine": "AMD64",
+ "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+ "logical_cores": 12,
+ "python": "3.12.10",
+ "numpy": "2.5.5",
+ "blas": "scipy-openblas 0.3.34.237.2",
+ "physical_cores": 10,
+ "memory_gb": 7.7,
+ "max_frequency_mhz": 1700,
+ "blas_threads": "1"
+}

@@ -1,7 +1,7 @@
 """The application state shared by the pages: dataset, configuration, run and analyses.
 
-The analyses are the comparison of the 16 readings, the k sweep and the evaluation of R and D as
-training samples. Pages change the state and listen to its signals; nothing else connects them.
+The analyses are the comparison of the 16 readings, the sweep over p and the evaluation of R and D
+as training samples. Pages change the state and listen to its signals; nothing else connects them.
 """
 
 from __future__ import annotations
@@ -25,7 +25,7 @@ class AppState(QObject):
     resultChanged = Signal(object)
     """The new :class:`~eps_cis.services.experiment.ExperimentResult` (or ``None``)."""
     analysisChanged = Signal()
-    """The readings comparison or the k sweep changed."""
+    """The readings comparison or the sweep over p changed."""
     evaluationChanged = Signal()
     """The evaluation of R and D as training samples changed."""
 
@@ -65,7 +65,7 @@ class AppState(QObject):
         self.analysisChanged.emit()
 
     def set_sweep(self, sweep: Sweep | None) -> None:
-        """Replace the k sweep."""
+        """Replace the sweep over p."""
         self.sweep = sweep
         self.analysisChanged.emit()
 

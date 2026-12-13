@@ -6,36 +6,36 @@ own reasons; anything that changes numerical results is asked of the author befo
 
 Status values: *accepted*, *proposed* (waiting for the author), *superseded by ADR-n*.
 
-!!! warning "Four points of the problem statement are open"
+!!! warning "Four points of the definition are open"
     The formula of ε (A), whether a blocked object keeps covering (B), the boundary of the sphere in
     L (C) and the order of equal r (T) are switches. The default is the literal text, which
-    reproduces the workbook (ADR-003).
+    reproduces the six-object example (ADR-003).
 
 ---
 
-## ADR-001 — The ε-CIS workbook is the specification
+## ADR-001 — The six-object example is the specification
 
 *Accepted, 2026-11-28.*
 
 - `resources/Experiments/ε-CIS algorithm Penguins (6, 6) - Opus 5.5.xlsx` (22 sheets, 10,792
   formulas, cached values present) specifies every computation. Its cached cell values are
-  acceptance tests (tolerance 1e-9): `eps-cis validate` reads the workbook's inputs (the source rows
+  acceptance tests (tolerance 1e-9): `eps-cis validate` reads the six-object example's inputs (the source rows
   of *Dataset*, k and the readings on *Parameters*) and reproduces every computed sheet —
   *Parameters*, *Dataset*, *Normalized Dataset*, *Zhuravlev Distances*, *Sorted Neighbors*,
   *ε-CIS Characteristics*, *Hyperspheres (Step 1)*, *Priority Queue*, *ε-CIS Iterations*,
   *Hyperspheres (Iterations)*, *ε-CIS Trace*, *Case Checklist*, *Output (R and D)*, *Charts*,
   *Readings (Switches)*, *Full Dataset Run (333)*, *Validation* and *Hypersphere Data*. Every
-  sheet is rebuilt cell by cell at the workbook's own coordinates, with its own text and rounding,
+  sheet is rebuilt cell by cell at the six-object example's own coordinates, with its own text and rounding,
   and the comparison is complete: a formula cell the package does not rebuild is itself a failed
   check. **11,474 checks on 20 sheets, all passing** (2026-11-28); with the reading 1211 instead
-  of the workbook's, hundreds of them fail, so the comparison is not lenient.
+  of the six-object example's, hundreds of them fail, so the comparison is not lenient.
 - Two sheets are compared only in part. *Object Selection* records a random search over the 333
   objects; the search cannot be recomputed, so only its live table of the chosen objects is
   checked. *Hypersphere Data* and columns J–M of *Charts* hold `#N/A` on purpose (it hides a chart
   point); such a cell is compared as "point absent".
-- The workbook's *Overview* names provisional functions (`data.load_csv`, `core.run`, …); the
+- The six-object example's *Overview* names provisional functions (`data.load_csv`, `core.run`, …); the
   package keeps its own layout and `docs/architecture.md` maps every provisional name to the
-  function that does the work. The workbook itself is never edited.
+  function that does the work. The six-object example itself is never edited.
 - The step-by-step guide `resources/Interpretation/ε-CIS Algorithm – Step-by-Step Guide with a
   Worked Example - Opus 5.5.docx` (added by the author during the build) is the second oracle. Its
   worked example — seven penguins, bill and flipper length (quantitative), island and sex
@@ -46,35 +46,33 @@ Status values: *accepted*, *proposed* (waiting for the author), *superseded by A
   the guide exactly. Property-based tests of the invariants (Sᵢ ∈ L; every iteration removes or
   blocks Sᵢ; at most m iterations; every object of D with r > 0 has g ≥ 2; R ∩ D = ∅ and
   R ∪ D = E₀) cover random samples.
-- `resources/` is never modified. The author copied the files from the manuscript folder
-  `02_Drafts/ε-CIS (SCOPUS-Journal, 2026)/zzz_Resources`; every one equals its source byte for byte
-  (SHA-256, checked 2026-11-28; the problem statement was renamed by the author, same content):
+- `resources/` is never modified. Every file equals the author's copy byte for byte (SHA-256,
+  checked 2026-11-28):
 
   | File | SHA-256 |
   |---|---|
   | `Experiments/ε-CIS algorithm Penguins (6, 6) - Opus 5.5.xlsx` | `b407882cd54b4701e11b9f49d536f295f90706cd7ed7da39d2cfb5ee0593f52a` |
-  | `Problem Statement/Problem Statement (ε-CIS).pdf` | `b0e28ebae1f9bf76c1f5ddd613ef376374f75a563c016c984b09e2d98557e435` |
   | `ε-CIS - Article Title and Code Name.txt` | `91f6901d3cbff0174782d1bc0d69088038eacab6b96547aa29686b04c6a0e333` |
   | `Interpretation/ε-CIS Algorithm – Step-by-Step Guide with a Worked Example - Opus 5.5.docx` | `ff1a4afa454e1b3aa810f2c858eac728f99e957a8c26718e4ab3ff2409522016` |
   | `AI Agent/Claude Code CLI build prompt (ε-CIS).md` | `72225c67daca583cd7401c2b00ed0c1051e6f9e688124900bf104dcc778f71e4` |
 
   A test keeps the committed files at these hashes.
 
-## ADR-002 — Defaults are the workbook's settings
+## ADR-002 — Defaults are the six-object example's settings
 
 *Accepted, 2026-11-28.*
 
-The default dataset is the workbook's sub-dataset Penguins (6, 6) — the six objects of the
-*Dataset* sheet (author: «use the workbook's small sub-datasets as the default, and run the full
-version as well»); the full version, all 333 objects of Penguins (333, 6, 3), is run beside it
+The default dataset is the sub-dataset Penguins (6, 6) of the six-object example — the six objects
+of its *Dataset* sheet (the author asked for the example's small sub-dataset as the default and for
+the full version as well); the full version, all 333 objects of Penguins (333, 6, 3), is run beside it
 (`configs/penguins-333.yaml`, the *Full Dataset Run (333)* checks, the article material).
 k = 10, the literal reading A = B = C = T = 1 (ε = (min y + max y)/k), min–max scaling of the
 quantitative features over the objects run, the metric chosen by the dataset type (Zhuravlev on the
-workbook's heterogeneous data), distances rounded to 10 decimals. With these settings the package
-reproduces the workbook: ε = 925 g, R = {S₁, S₃, S₄}, D = {S₂, S₅, S₆}, 3 iterations, 18 of 18
+six-object example's heterogeneous data), distances rounded to 10 decimals. With these settings the package
+reproduces the six-object example: ε = 925 g, R = {S₁, S₃, S₄}, D = {S₂, S₅, S₆}, 3 iterations, 18 of 18
 cases.
 
-## ADR-003 — The open points of the problem statement are typed switches
+## ADR-003 — The open points of the definition are typed switches
 
 *Accepted, 2026-11-28.*
 
@@ -90,9 +88,9 @@ default:
   farthest ε-neighbour, which lies on the sphere, counts.
 - **T** `tie: lower-index | higher-index` — the order of equal r in Step 2; the text has no rule.
   Equal radii are not rare: two objects that are each other's farthest ε-neighbour have the same r
-  (S₂/S₆ and S₁/S₄ in the workbook).
+  (S₂/S₆ and S₁/S₄ in the six-object example).
 
-A reading is written as the code of A, B, C, T (`1211`), 16 readings in all. The workbook's
+A reading is written as the code of A, B, C, T (`1211`), 16 readings in all. The six-object example's
 *Readings (Switches)* sheet holds the 8 readings of A, B, C with T = 1. Every non-literal reading is
 flagged (⚠) in the configuration header, the CLI, the GUI and every export.
 
@@ -100,7 +98,7 @@ flagged (⚠) in the configuration header, the CLI, the GUI and every export.
 
 *Accepted, 2026-11-28.*
 
-The problem statement gives no reference result that another reading would have to match, so the
+The definition gives no reference result that another reading would have to match, so the
 package ships one preset, `literal` (A = B = C = T = 1, k = 10). Any other reading is a
 configuration of the four switches and is flagged as such.
 
@@ -111,7 +109,7 @@ configuration of the four switches and is flagged as such.
 The text names the sets three ways: Step 1 calls R «множество удаляемых объектов» (removed), the
 goal and Step 7 call R the selected subset («сокращенное (селектированное) подмножество R»,
 «множество R — селектированных объектов»), and Step 7 calls D = E₀ \ R «результирующая сокращенная
-выборка» (the reduced sample). The project follows the workbook and keeps both:
+выборка» (the reduced sample). The project follows the six-object example and keeps both:
 
 - in code `result.selected` — R, shown as "R · selected (removed)";
 - in code `result.reduced` — D = E₀ \ R, shown as "D = E₀ \ R · reduced sample".
@@ -125,18 +123,18 @@ both.
 *Accepted, 2026-11-28.*
 
 Objects and features are shown 1-based with subscript digits (S₁, x₆); code is 0-based. The
-workbook's own text is the format: sets print as {S₁, S₃} (∅ when empty), orders as
+six-object example's own text is the format: sets print as {S₁, S₃} (∅ when empty), orders as
 S₂ → S₆ → S₃, removals as `S₃ (5b), S₄ (5b)`, counter changes as `S₁: 4 → 3`; numbers in labels
-use the workbook's rounding (`TEXT(…, "0.00")`, halves up). The tests compare this text.
+use the six-object example's rounding (`TEXT(…, "0.00")`, halves up). The tests compare this text.
 
 ## ADR-007 — The parameter k
 
 *Accepted, 2026-11-28.*
 
-ε-CIS has one parameter, k, the divisor of ε: an integer ≥ 2 (the problem statement), default 10
-(the workbook's: it gives ε = 925 g on the six objects, so that they split into ε-close and ε-far
+ε-CIS has one parameter, k, the divisor of ε: an integer ≥ 2 (the definition), default 10
+(the six-object example's: it gives ε = 925 g on the six objects, so that they split into ε-close and ε-far
 pairs). k lives in the configuration (`eps_cis.k`) and is passed down; no other module holds a
-value of it. ε is computed from y of the objects run (the six objects in the workbook; the training
+value of it. ε is computed from y of the objects run (the six objects in the six-object example; the training
 folds in cross-validation). ε must be > 0 — a non-positive ε (e.g. min y + max y ≤ 0 under A = 1,
 or a constant y under A = 2) is a usage error with a message that names the formula and the values.
 
@@ -149,10 +147,10 @@ or a constant y under A = 2) is a usage error with a message that names the form
   of X: it is never a feature, never rescaled, never part of ρ; it enters ε-CIS only through ε, g
   and r. A nominal or missing target is a usage error.
 - **The class column.** The file's class becomes an ordinary nominal feature, appended after the
-  remaining features (`class_as_feature: true`, the default: the workbook's x₆ = species);
+  remaining features (`class_as_feature: true`, the default: the six-object example's x₆ = species);
   `class_as_feature: false` drops it.
 - **Feature numbering.** After the set-up the features are renumbered x₁ … xₙ in file order (the
-  target removed, the class last), as the workbook's *Dataset* sheet does.
+  target removed, the class last), as the six-object example's *Dataset* sheet does.
 - **Dataset type.** Quantitative, nominal or heterogeneous is decided from the features after the
   target is taken out and the class added, so the metric (ADR-013) sees the features it measures. A
   file of the `Quantitative/` folder with its class kept is therefore heterogeneous.
@@ -164,7 +162,7 @@ files, copy only the recommended pair»).*
 
 - **The default dataset.** `datasets/default.csv` and `default.dat` = objects 134, 135, 223, 242,
   260, 322 of Penguins (333, 6, 3), copied line for line from the author's files; only the first
-  line becomes `6,6,3,,,,` / `6 6 3`. They equal the workbook's *Dataset* sheet; the target is
+  line becomes `6,6,3,,,,` / `6 6 3`. They equal the six-object example's *Dataset* sheet; the target is
   feature 5 (body_mass_g), the class (species) becomes x₆.
 - **The folder.** `datasets/<Type>/<Family>/` holds the datasets the author confirmed, the
   recommended `.csv`/`.dat` pair of each family copied byte for byte (SHA-256 checked) with its
@@ -206,7 +204,7 @@ files, copy only the recommended pair»).*
   feature), files with undocumented columns, and weaker or very large candidates (Wine Quality,
   Vertebral-Column, Lending-Club with m = 9,857, …).
 - **Formats.** Extended `.csv`/`.dat` (the author's lab format), CSV and Excel tables, the
-  workbook's *Dataset* sheet and Parquet. The writer reproduces the author's `.csv` (CRLF, padded
+  six-object example's *Dataset* sheet and Parquet. The writer reproduces the author's `.csv` (CRLF, padded
   header, integral values without a point, trailing empty cell in the type row) and `.dat`
   conventions byte for byte; a test rewrites every file of the folder. The author's `.dat` files
   come in two dialects: the current one (LF, every value as a decimal, `193.0`) and an earlier one
@@ -224,23 +222,23 @@ files, copy only the recommended pair»).*
   *Zhuravlev Distances*; mathematically equal distances and radii then tie exactly.
 - r(Sᵢ) is the largest ρ over the ε-neighbours of Sᵢ (Sᵢ itself included, so r = 0 when g = 1);
   the farthest ε-neighbour shown is the ε-neighbour at distance r with the smallest index, as
-  the workbook's *Sorted Neighbors* marks it.
+  the six-object example's *Sorted Neighbors* marks it.
 - The queue of Step 2 holds the objects of D with r > 0 by r ↑, equal r by reading T. An object
   with r = 0 never enters it (its 1/r does not exist); a blocked object (r < 0) is ignored, as the
   text says.
 - Step 5b lowers the members of L \ {Sᵢ} in ascending index; the order cannot change the result,
   because every member is lowered once and a removal does not touch another counter.
-- A quantitative feature without spread maps to 0 (every normalizer), as the workbook's
+- A quantitative feature without spread maps to 0 (every normalizer), as the six-object example's
   `IF(MAX = MIN, 0, …)`.
 - The ε-closeness test |yᵢ − yⱼ| < ε compares both sides rounded to 10 decimals (author), so that
   a difference mathematically equal to ε is never ε-close by a rounding error; ε itself is reported
-  unrounded. The workbook's integer body masses are not affected.
+  unrounded. The six-object example's integer body masses are not affected.
 
 ## ADR-011 — Spelling of the metric: *Zhuravlev*
 
 *Accepted, 2026-11-28.*
 
-The workbook writes *Zhuravlev*; the registry name is `zhuravlev`, with `zhuravlyov` and `juravlev`
+The six-object example writes *Zhuravlev*; the registry name is `zhuravlev`, with `zhuravlyov` and `juravlev`
 as aliases.
 
 ## ADR-012 — Metrics and normalizers as plug-ins
@@ -257,12 +255,12 @@ No plug-in sees the target. External packages register plug-ins through the entr
 
 *Accepted, 2026-11-28.*
 
-The problem statement: «используется метрика Журавлёва (для разнотипных данных) или евклидова
+The definition: «используется метрика Журавлёва (для разнотипных данных) или евклидова
 метрика (для количественных признаков)». `distance.metric: auto` (the default) takes the metric
 from the dataset type (ADR-008): heterogeneous → `zhuravlev`, quantitative → `euclidean` on the
-rescaled features, nominal → `hamming` (the statement is silent; Hamming is the nominal part of the
+rescaled features, nominal → `hamming` (the definition is silent; Hamming is the nominal part of the
 Zhuravlev metric). The choice is shown wherever the metric is (`euclidean (auto · quantitative
-dataset)`). The workbook's data are heterogeneous, so validation is not affected.
+dataset)`). The six-object example's data are heterogeneous, so validation is not affected.
 
 ## ADR-014 — Engineering conventions
 
@@ -274,37 +272,39 @@ editable install with extras (`gui`, `release`, `docs`, `dev`). ruff (lint and f
 on Windows, MkDocs Material, Conventional Commits, Keep a Changelog, Semantic Versioning, MIT.
 Names: distribution and repository `eps-cis`, package `eps_cis`, command `eps-cis`, GUI script
 `eps-cis-gui`, environment variable `EPS_CIS_DATASETS`, display name "ε-CIS". The repository is
-local until the author decides (planned: a private `ktuhtabayev/eps-cis`).
+github.com/ktuhtabayev/eps-cis, public and the same as the local project (ADR-038).
 
 ## ADR-015 — The unpublished material stays local
 
 *Accepted, 2026-11-28.*
 
-The workbook, the title note and the datasets are committed. `resources/Problem Statement/` (the
-problem statement), `resources/Articles/` (for the article in preparation) and
-`resources/AI Agent/` (the build instructions) are listed in `.gitignore` and stay on disk
-unchanged. `resources/` and the datasets are stored byte for byte (`-text`); other text files use
-LF.
+`resources/` holds the author's material: the six-object example, the step-by-step guide, the
+title note, the first written definition, the article in preparation and `resources/AI Agent/`
+(the build instructions). It is listed in `.gitignore`, stays on disk unchanged and is not part of
+the repository; the example, the guide and the title note were committed until release 1.0.0 and
+were then removed from the history (ADR-038). The datasets are committed, except the six of
+ADR-036. The datasets are stored byte for byte (`-text`); other text files use LF.
 
 ## ADR-016 — Independence
 
 *Accepted, 2026-11-28.*
 
-ε-CIS is a project of its own about one problem. Nothing in it — code, comments, docstrings, tests,
-configurations, documentation, decisions, README, CLAUDE.md, CHANGELOG, generated exports, GUI and
-CLI texts, figure labels — nor any commit message names another project, its paths, the number of
-the problem or the source the problem comes from, or says that something was taken from elsewhere.
-The problem is "the problem statement" or «Алгоритм селекции обучающей выборки для задачи
-регрессии». Every decision here gives its own reasons.
+ε-CIS is our own procedure, and the project stands on its own. Nothing in it — code, comments,
+docstrings, tests, configurations, documentation, decisions, README, CLAUDE.md, CHANGELOG,
+generated exports, GUI and CLI texts, figure labels — nor any commit message names another
+project or its paths, or says that something was taken from elsewhere. The texts call the
+procedure "the procedure", "the definition" or «Алгоритм селекции обучающей выборки для задачи
+регрессии» (ADR-037). Every decision here gives its own reasons.
 
 `tests/test_independence.py` enforces it: it keeps the forbidden terms encoded (so that the test
 file does not contain them), and searches, case-insensitively, the project's files (tracked and
 untracked, not ignored), the generated outputs (`exports/`, `runs/`, `site/`) and
-`git log --all --format=%B`. Numbers are matched as whole tokens (`327.2727` is not a problem
-number). Only the git-ignored problem statement and `resources/AI Agent/` — the author's material,
-never modified — are exempt. Generated files store paths relative to the project, never absolute
-ones. The check runs before every release; a hit in a commit message is fixed by rewriting the local
-history before the tag.
+`git log --all --format=%B`. Numbers are matched as whole tokens (`327.2727` is not a match). Only
+`resources/` — the author's material: the six-object example, the guide, the first written
+definition and `resources/AI Agent/`, git-ignored and never modified — is exempt. Generated
+files store paths relative to the project, never absolute ones. The check runs before every
+release; a hit in a commit message is reported to the author, and the local history is rewritten
+only with the author's consent.
 
 ## ADR-017 — Findings for the article
 
@@ -357,7 +357,7 @@ Reported, not "fixed" — the defaults follow the text:
   form identifies a configuration. Relative dataset paths are taken against the configuration
   file. The `eps_cis` section holds the one parameter k and the readings A, B, C, T. A YAML or TOML
   file starts with a header that names the preset and k and flags every non-literal reading (⚠).
-- `configs/default.yaml` (the workbook's experiment: the six objects, k = 10, literal) and
+- `configs/default.yaml` (the six-object example's experiment: the six objects, k = 10, literal) and
   `configs/penguins-333.yaml` (the full version) are written by the package
   (`eps-cis config init`); a test keeps them equal to what the package writes.
 - A run folder holds the configuration, the dataset as JSON (independent of the file it came
@@ -378,7 +378,7 @@ Reported, not "fixed" — the defaults follow the text:
 - `k_sweep` is the upper table of *Full Dataset Run (333)*: |R|, |D|, the objects with g = 1 and
   the iterations for k = 2 … 40 under both ε formulas, the other readings fixed. A k at which
   ε ≤ 0 is reported as undefined, not skipped.
-- Every run of an analysis uses min–max over the objects run, as the workbook does.
+- Every run of an analysis uses min–max over the objects run, as the six-object example does.
 
 ## ADR-020 — Exports: one table model, many formats
 
@@ -386,9 +386,9 @@ Reported, not "fixed" — the defaults follow the text:
 
 - Every export reads the same plain tables (`eps_cis.export.tables`) and figures
   (`eps_cis.export.figures`), so CSV, JSON, Markdown, LaTeX, Excel, HTML and the GUI cannot
-  disagree. Every table mirrors a section of a sheet of the workbook and names that sheet; the
-  Excel export stacks the tables of one sheet on one sheet, in workbook order, with the
-  workbook's tab colours, header colours and cell tints.
+  disagree. Every table mirrors a section of a sheet of the six-object example and names that sheet; the
+  Excel export stacks the tables of one sheet on one sheet, in the order of the six-object example, with the
+  six-object example's tab colours, header colours and cell tints.
 - CSV and JSON keep every value exactly (floats in their shortest round-trip form) and are
   deterministic — the same run gives byte-identical files (a test checks it); Markdown, LaTeX and
   HTML show up to 10 decimals. Text files are UTF-8 with LF; CSV files start with a byte-order
@@ -398,7 +398,7 @@ Reported, not "fixed" — the defaults follow the text:
   60; the per-iteration blocks of *ε-CIS Iterations* are built up to 60 objects. Larger samples
   keep every per-object and per-iteration summary.
 - Formats are plug-ins (`eps_cis.exporters`); `export_result` writes `csv/`, `run.json`,
-  `report.md`, `latex/`, `workbook.xlsx`, `figures/` (PNG, SVG, the iterations as a GIF),
+  `report.md`, `latex/`, `tables.xlsx`, `figures/` (PNG, SVG, the iterations as a GIF),
   `report.html` and `datasets/` (R as `selected.dat|csv`, D as `reduced.dat|csv`, the author's
   lab layout). A non-literal reading is flagged (⚠) in every report.
 
@@ -407,9 +407,9 @@ Reported, not "fixed" — the defaults follow the text:
 *Accepted, 2026-11-28.*
 
 - A table cell or column header carries a *mark* — what it means — and `eps_cis.export.theme`
-  gives it its colours: the workbook's own legend (*Overview*) for the kinds of columns and the
+  gives it its colours: the six-object example's own legend (*Overview*) for the kinds of columns and the
   steps of the algorithm, so the Excel export, the HTML report, the GUI and the console look like
-  the workbook. Every export explains the marks it uses.
+  the six-object example. Every export explains the marks it uses.
 - The figures use the Okabe–Ito colours in a fixed order, checked with the six-check palette
   procedure (OKLab, Machado protan/deutan/tritan simulation): R blue `#0072B2` and D vermilion
   `#D55E00` (ΔE 21.9 under colour-vision deficiency, 31.2 in normal vision), ε-close green
@@ -432,7 +432,7 @@ Reported, not "fixed" — the defaults follow the text:
   centre carries meaning. The iteration diagrams put Sᵢ at the origin and every Sⱼ at distance
   ρ(Sⱼ, Sᵢ) at the angle of its index (2π/m), with a circle of radius |r(Sⱼ)|, scaled by the
   largest ρ + |r| over D; a circle is drawn for r > 0 or a blocked r < 0, a point for every object.
-- The workbook's own rules are kept: the Step 1 column view and the count of ε-far objects use the
+- The six-object example's own rules are kept: the Step 1 column view and the count of ε-far objects use the
   strict "<" whatever reading C is (they describe the spheres, not L); an ε-close object at ρ = r
   carries the label "= r".
 - Everything is validated cell by cell: 120 + 331 + 7,525 checks, `#N/A` cells compared as
@@ -445,7 +445,7 @@ Reported, not "fixed" — the defaults follow the text:
 The map of *Charts* is classical multidimensional scaling of ρ: B = −½·J·ρ²·J with
 J = I − 11ᵀ/m, the two leading eigenvectors scaled by √λ, the coordinates stored with 6 decimals.
 An eigenvector's sign is arbitrary and must be fixed by a rule. "The component of largest magnitude
-is negative" fixes the first axis of the workbook but mirrors the second, so it is not used. The
+is negative" fixes the first axis of the six-object example but mirrors the second, so it is not used. The
 rule is taken from the problem itself: **every axis is oriented so that the target y increases
 along it** (positive covariance of the coordinate with y); an axis without covariance falls back to
 "its component of largest magnitude is negative". On the six objects this reproduces the stored
@@ -461,7 +461,7 @@ every computation uses ρ.
 - `eps-cis` (typer; also `python -m eps_cis`) is a thin layer over the services: it parses
   options, calls the same runner, analyses, validation and exporters as the desktop application
   and prints the same tables (ADR-020), so the console, the exports and the GUI cannot disagree.
-- Commands follow the workbook and the article: `run` (ε, Step 1, the iterations, R and D, the
+- Commands follow the six-object example and the article: `run` (ε, Step 1, the iterations, R and D, the
   cases; `--save`, `--export`), `spheres` (Steps 1–5 as spheres), `readings` (the 16 readings),
   `sweep` (the k sweep), `evaluate` (R and D as training samples, one dataset, several or
   `--every-dataset`), `validate` (every computed sheet), `article` (ADR-029); `runs` and `export`
@@ -485,7 +485,7 @@ every computation uses ρ.
   as its target, the reading in the status bar — is passed to the services explicitly, never
   guessed there.
 - **Seven pages** in the order of the work: Dataset, Configure, Run, Results (every table of the
-  workbook and the hypersphere explorer), Readings, Training samples, Export. A non-literal
+  six-object example and the hypersphere explorer), Readings, Training samples, Export. A non-literal
   reading is flagged ⚠ on every page that shows a run.
 - **Long work runs in the background** (a worker thread per task, results delivered on the GUI
   thread, the thread waited for before it is released); figures are made outside pyplot, so
@@ -493,7 +493,7 @@ every computation uses ρ.
 - **Light, dark or the system's theme** and a zoom of 85–175 % change the palette and the fonts,
   never the meaning of a colour (ADR-021); both are remembered with the window's geometry.
 - **Self-test.** `eps-cis-gui --self-test [REPORT]` drives every page without a user and checks
-  the workbook's R = {S₁, S₃, S₄}; the tests (`-m gui`, offscreen, their own settings file) and
+  the six-object example's R = {S₁, S₃, S₄}; the tests (`-m gui`, offscreen, their own settings file) and
   the executable's build (ADR-026) run it.
 
 ## ADR-026 — The portable executable
@@ -508,7 +508,7 @@ than English are removed. The built-in datasets travel inside the package, so th
 on a machine without the project. The Windows version resource (Properties → Details: file and
 product version, description, copyright) is written from the package's version, the
 application's title and `LICENSE`. The script then runs the frozen application's self-test in an
-empty folder — it must give the workbook's R = {S₁, S₃, S₄} and exercise every page and export — and
+empty folder — it must give the six-object example's R = {S₁, S₃, S₄} and exercise every page and export — and
 fails the build if any check fails; the continuous integration builds it on every push and keeps
 it with the self-test report.
 
@@ -537,7 +537,7 @@ it with the self-test report.
 
 *Accepted, 2026-11-28.*
 
-The problem statement does not say which of R and D is the training sample nor how it is judged;
+The definition does not say which of R and D is the training sample nor how it is judged;
 the article needs evidence. The evaluation is an option of the analysis, not of the configuration:
 
 - **The rule.** k-NN regression under the metric of the run: the mean target of the
@@ -562,7 +562,7 @@ the article needs evidence. The evaluation is an option of the analysis, not of 
 
 *Accepted, 2026-11-28.*
 
-The results feed the Scopus article "Compactness-Radius Training Set Reduction for Regression";
+The results feed the journal article "Compactness-Radius Training Set Reduction for Regression";
 every number in it must be traceable to a command.
 
 - `eps-cis article` (and `scripts/article_assets.py`) regenerates `exports/article/` from fixed
@@ -615,3 +615,222 @@ Choices where the sources leave room (recorded so the article can state them):
 Every baseline runs on the training sample of the evaluation — E₀ in-sample, T in every fold —
 and is measured by the same k-NN regression on the same folds and draws (ADR-028). `eps-cis
 evaluate --baselines all` and the article's material include them.
+
+## ADR-031 — Ties in the k-NN regression: the average rule
+
+*Accepted, 2026-12-12 (revision; the legacy rule stays available).*
+
+Several training objects can lie at exactly the same distance from a held-out object — on Cats,
+one quantitative feature with one decimal and the class make many objects coincide (ρ = 0). The
+rule of release 0.1.0 took the first k objects by (ρ, index); since many files are ordered by the
+target, the smaller index is not a neutral choice. The k-NN regression now has the option
+`tie_rule`:
+
+- `average` (default): k = 1 predicts the mean target of all training objects at the minimum
+  distance; k > 1 the mean target of all objects at distance ≤ d_k, the k-th smallest distance.
+  Distances are compared exactly (they are rounded to 10 decimals in Step 0, ADR-012), so ties are
+  ties of the rounded values. The rule does not depend on the order of the training objects.
+- `index`: the first k objects by (ρ, index) — the rule of release 0.1.0.
+
+The rule applies to every k-NN prediction of the evaluation: the cross-validated predictions, the
+in-sample leave-one-out predictions and the random subsets. The baselines keep their internal
+rule as published — neighbours by (ρ, index), DiscENN's tied vote keeps the object — because their
+selection is defined that way; the revision's report lists every baseline's internal rule.
+`eps-cis evaluate --tie-rule` chooses the rule; `eps-cis article` keeps `index`, and its numbers
+are those of release 0.1.0 except the two configuration hashes (`tests/golden/test_legacy.py`
+compares all 1,709 numbers with the submitted `numbers.json`).
+
+## ADR-032 — Empty training samples and undefined folds: the fallback
+
+*Accepted, 2026-12-12 (revision).*
+
+ε-CIS can return an empty D: three objects with one nominal feature of three values (every ρ = 1)
+and targets 10, 10.5 and 11 give, with p = 2 and the literal reading, ε = 10.5, r = 1 for all and
+|A| = 3, so D = ∅. The definition is not changed: the result exposes `empty`, logs a warning, and
+names its parts (`removed_as_candidates` = A, `blocked_candidates` = B, `removed_by_counters` = C,
+`idle` = I₀). A held-out fold may also leave ε undefined on T (ε ≤ 0).
+
+When a training sample is empty, or ε-CIS is undefined on a fold, the held-out objects are
+predicted from the whole training part T instead (in-sample: leave-one-out from E₀). Every such
+event is counted per dataset, seed and method (`Part.fallbacks`, the column `fallbacks` of the
+revision's grid) and listed in the notes, so a reader sees how often the fallback decided a number.
+
+The error raised for ε ≤ 0 names the failed condition: under A = 1, min y + max y > 0 (with the
+values of min y + max y and ε); under A = 2, a target that is not constant.
+
+## ADR-033 — The divisor of ε is called p
+
+*Accepted, 2026-12-12 (revision).*
+
+The divisor of ε (ε = (min y + max y)/p, ADR-010) was called k, the same letter as the k of the
+k-NN regression — a confusion the revision removes. Every user-facing name is now p: the
+configuration key `eps_cis.p`, the CLI option `--divisor/-p` (and `--divisors` of `sweep`), the
+GUI's labels, the tables and figures, the run manifests (`p`). The old names keep working: the
+configuration key `k` is read as p (both at once is an error), `-k` stays an alias of the CLI
+options, and a manifest that records `k` is read. The legacy keys of the article's
+`numbers.json` (`worked.k`, `penguins_333.k2.*`) are kept unchanged, so that the submitted numbers
+stay addressable.
+
+## ADR-034 — An experimental decrement of the counters
+
+*Accepted, 2026-12-12 (revision; an option, not a reading).*
+
+When a candidate Sᵢ is blocked (L ≠ {Sᵢ}), Step 5b lowers the counter g of every other member Sⱼ
+of L. The option `eps_cis.decrement: target-neighbours` lowers only the counters of the Sⱼ whose
+ε-neighbourhood N(j) contains Sᵢ. It is not one of the 16 readings and not a correction of the
+definition; it exists for one ablation of the revision. The default `all` is the definition. A
+configuration that uses the option is flagged (⚠ "experimental option") in its header, the CLI,
+the GUI and every export, and never matches a preset.
+
+## ADR-035 — The revision's experiments: `eps-cis revision`
+
+*Accepted, 2026-12-12 (revision).*
+
+One command writes the material of the revised article into `exports/revision/`, the counterpart
+of `eps-cis article` (ADR-029), which stays as it was for the submitted version.
+
+- **The grid** (`services/revision/grid.py`). One cell = one dataset, one seed, one stage; the
+  folds of seed s are those of the evaluation with seed s (stream 1). In each fold: Step 0 on T
+  only; ε-CIS for the variants 1111, 2111, 1211, 2211 × p ∈ {5, 10, 20, 40}, R and D both kept;
+  the seven baselines, once per fold; k-NN with k ∈ {1, 3, 5, 9} (tie rule `average`) and k = 1
+  with the rule `index`, for every training sample and for T; 100 random subsets of the size of R
+  and of D for 1111 and 2111 at p = 10 (k = 1, both rules). The draws of 1111 at p = 10 use the
+  fold's stream (2, fold) of the evaluation, those of 2111 the stream (3, fold): with the rule
+  `index`, seed 0 reproduces the cross-validated numbers of release 0.1.0 exactly (tested on Cats;
+  the report repeats the check on every dataset). Stages: `main`; `no-class` (the class-label
+  feature left out, Zhuravlev's metric on every dataset so that only that feature changes, 1111
+  and 2111 at p = 10, baselines rerun); `decrement` (ADR-034, 1111 and 2111 at p = 10, k = 1,
+  T and the baselines taken from `main`).
+- **Pooled scores.** The predictions of the folds are pooled; MAE, RMSE and R² are computed over
+  all objects. The MAE ratio of a method is its MAE over the MAE of T (same dataset, seed, k and
+  rule). The share kept is the mean of |subset|/|T| over the folds.
+- **Cache and resumption** (`runner.py`). A cell is saved as JSON + NPZ when it finishes, under a
+  key made of the stage's settings and a fingerprint of the computing modules (core, data,
+  configuration, evaluation, grid) taken from their syntax tree without docstrings, comments and
+  the texts of errors and log messages: rewording never invalidates the cache, a change of the
+  computation always does. A run skips the saved cells.
+- **Parallelism.** Worker processes (logical cores − 1 by default), one BLAS thread each, a fresh
+  process per cell; the largest datasets first; a cell starts only while the estimated memory of
+  the running cells stays within 70 % of the memory available now plus the estimates of the
+  running cells (checked before every start).
+- **Timing** (`timing.py`). After the grid, sequentially, one fresh single-threaded process per
+  dataset: per fold of seed 0, Step 0, ε-CIS's Step 1 and Steps 2–7, each baseline and the
+  predictions (k = 1, 9); medians of 3 repetitions of `perf_counter` and `process_time`; the peak
+  memory by `tracemalloc` in an extra repetition, RSS by psutil. Scalability: Credit-Data
+  subsamples m ∈ {500, 1000, 2000, 4037}, 5 each, the fit time (Step 0 + selection) of ε-CIS and
+  every baseline and the slope of log time against log m.
+- **Provenance** (`provenance.py`). Every output records the command, the git commit (flagged when
+  the source differed from it), a SHA-256 fingerprint of the package's source files (so a copy
+  without history can be matched to the outputs), the versions and the settings and seeds.
+- **Outputs** (`material.py`, `summaries.py`, `plots.py`, `outputs.py`, `report.py`). Built only
+  from the saved cells and measurements, plus analyses of ε-CIS on all objects of every dataset
+  (the decomposition |R|, |A|, |B|, |C|, |I₀|, |D|; the removed share over p; q = max y / min y
+  and |A|, |C|, |R| at p = 2; the Gower check; the visiting order π of the six-object example
+  under T1 and T2; the share kept per target decile and the distance of each removed object to
+  its nearest kept one; D predicting R in-sample). Conventions: the per-dataset value of a method
+  is its mean over the seeds; summaries over datasets take the median; "lowest" counts the
+  datasets where a method's ratio is the minimum of the ten compared methods (D of 1111 and
+  2111, the seven baselines, T), ties counted for each; the Friedman test, the Nemenyi critical
+  difference (α = 0.05) and two-sided Wilcoxon signed-rank tests of each D against the eight
+  others, Holm-adjusted over these 16 comparisons, use the per-dataset mean ratios. Tables are
+  written three times: CSV with the exact values, Markdown and LaTeX rounded as in the article
+  (ratios 3 decimals, shares 2), the caption above. Figures: serif (Times New Roman) 8 pt at a
+  width of 7.5 or 15.5 cm, grayscale-safe markers and line styles, PNG at 600 dpi and PDF with
+  embedded TrueType fonts, the caption (to go below) in the metadata. `numbers.json` names every
+  number the article may quote; `REVISION_REPORT.md` quotes them with their names. The values
+  printed in the submitted article are kept in `report.py` as the "old" side of the manuscript
+  guide and are checked against the legacy setting rebuilt from the grid (seed 0, rule `index`)
+  and against ε-CIS on the whole datasets; a mismatch is reported, not hidden.
+- scipy and psutil are optional (`pip install eps-cis[analysis]`); only the statistics and the
+  memory measurements use them.
+
+## ADR-036 — Which datasets the repository holds, and the download-and-prepare script
+
+*Accepted, 2026-12-12 (revision).*
+
+The data files keep the licences of their sources, and the repository's MIT licence covers only
+the code. The licence of each dataset was read at its source (DATASETS.md):
+
+- Ten datasets clearly allow redistribution, and the repository holds them: eight from UCI under
+  CC BY 4.0, Penguins under CC0, and Cats under GPL-2 | GPL-3, whose GPL-3.0 text is in
+  `datasets/LICENSES/`.
+- Six do not clearly allow it:
+  - College, Hall-of-Fame and Irish: their owners restrict copying or use.
+  - Credit, Scat and SA-Heart: they carry only the licence of the R package that ships them, and
+    the original source states nothing.
+
+The package's built-in copies (ADR-009) follow the folder: the repository holds the built-in
+copies of the ten datasets and of the default dataset only. The code fingerprint of the
+revision's cache (ADR-035) covers the built-in copies, so a clone shows the recorded fingerprint
+once the script below has run.
+
+`scripts/fetch_datasets.py` provides those six, and their built-in copies. It downloads each from a
+pinned source: a version tag of the CRAN package's GitHub copy, or a fixed commit of an ARFF
+collection. It checks the source's SHA-256 and prepares the files with the documented preparation.
+Then it writes them through the package's own writer and checks the SHA-256 of every file written.
+`--check` checks all files present against the recorded hashes.
+
+The prepared files are the ones the published results were computed from, byte for byte; the
+script was verified against them. It needs only the standard library, numpy and this package. R
+data files are read by a small reader of R's documented serialization format (XDR, with gzip,
+bzip2 or xz), so no package for R data is needed.
+
+The per-dataset ReadMe files and `datasets/Datasets-Tree.txt` were the working notes for the
+preparation. DATASETS.md now gives that content in English, so the notes stay out of the public
+repository.
+
+## ADR-037 — Neutral wording: the procedure, the definition, the six-object example
+
+*Accepted, 2026-12-12 (revision).*
+
+ε-CIS is our own procedure, and the texts say so. The code, the documentation and the outputs
+call it "the procedure" or "the definition", never a statement handed over from elsewhere. The
+Excel file that specifies the procedure on six penguins is "the six-object example".
+
+The rename reaches the identifiers too, because a public reader sees them:
+
+- `eps_cis.services.example` (was the module named after the old term), with `find_example`,
+  `validate_example`, `ExampleCells`, `example_config`, `example_p` and `example_readings`;
+- the format `eps-cis-example` of the example's *Dataset* sheet, `load_example_dataset`;
+- `Readings.example_code`, the three-digit code of the example's *Readings (Switches)* sheet;
+- `eps-cis validate --example PATH` (short `-e`);
+- the Excel export `tables.xlsx`, written by `write_xlsx`;
+- `TITLE_RU`, the Russian title of the procedure.
+
+The Excel files are opened with `openpyxl.open`. The only remaining use of the old term is the
+name of openpyxl's own class, imported once in `eps_cis.export.excel` as `Book`.
+
+The code finds the example and the step-by-step guide in `resources/` by their file names. The
+repository does not hold `resources/` (ADR-015), so the tests that need those files carry the
+marker `resources` and are skipped without them (as the tests marked `fetched` are skipped without
+the six fetched datasets, ADR-036), and CI runs `eps-cis validate` only where the example is
+present. The tests of `tests/test_validation_checkers.py` run every checker of `eps-cis validate`
+on the built-in six objects without the file.
+
+No number changes: the rename changes names, texts and messages only. It changes the code
+fingerprint of the revision's cache (ADR-035), so the grid of `eps-cis revision` is run again on
+the renamed code, and its cells are compared with those of the run before the rename.
+
+## ADR-038 — The GitHub repository is the local project
+
+*Accepted, 2026-12-13 (release 1.0.0).*
+
+The repository github.com/ktuhtabayev/eps-cis is public and is this project as it is, like the
+author's other repositories: its real history with every commit message and trailer, CLAUDE.md,
+the AI-related files and their wording. There is no separate clean copy and no squashed history;
+the allow-list export planned for the revision (`publish/`) is withdrawn.
+
+Git keeps out only what may not be published: `resources/`, the author's material (ADR-015), and,
+for their licences, the six fetched datasets, their built-in copies and their cells in
+`exports/revision/cache/` (ADR-036). The cells hold per-object predictions; with 1-NN a prediction
+is the target value of a training object, so the cells of those six datasets would publish most
+of their target column. Every other output of `exports/revision/` is committed: the revision's
+tables, figures, `numbers.json`, report, timing and the grid cells of the ten datasets the
+repository holds. `scripts/reproduce.py` downloads the six datasets and computes their cells.
+
+Before the repository was made public, the six datasets and the files of `resources/` had been
+committed from the start. To publish the history without them, it was rewritten once with
+`git filter-repo`, which removed exactly those files from every commit: the commits, their
+messages and their trailers are kept, their IDs changed. Release 0.1.0 and its tag were removed,
+because the commit they named no longer exists. Nothing else on GitHub is rewritten, deleted or
+force-pushed without the author's consent.

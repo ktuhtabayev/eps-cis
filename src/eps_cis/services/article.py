@@ -6,7 +6,7 @@ configurations and seeds:
 ``tables/``
     every table as LaTeX (booktabs, caption, label), CSV and Markdown: the worked example of the
     six objects (Step 1, the queue, the iterations, R and D), the datasets, the results per dataset,
-    the readings (six objects and every dataset), the k sweep, the evaluation;
+    the readings (six objects and every dataset), the sweep over p, the evaluation;
 ``figures/one-column/``, ``figures/two-column/``
     every figure as vector PDF and SVG and as 300 dpi PNG in the publication style (no titles);
 ``numbers.json``
@@ -39,7 +39,7 @@ from eps_cis.config.models import DatasetConfig
 from eps_cis.config.presets import project_configs
 from eps_cis.core.baselines import BASELINES
 from eps_cis.core.readings import LITERAL
-from eps_cis.core.regression import MEASURES
+from eps_cis.core.regression import LEGACY_TIE_RULE, MEASURES
 from eps_cis.data.catalog import CatalogEntry, project_catalog
 from eps_cis.data.loaders import LoadOptions
 from eps_cis.data.schema import Dataset
@@ -73,7 +73,7 @@ from eps_cis.export.tables import (
 )
 from eps_cis.export.text import dumps_json, table_csv, table_latex, table_markdown
 from eps_cis.notation import object_order, object_set
-from eps_cis.services.analysis import ReadingRun, Sweep, compare_readings, k_sweep
+from eps_cis.services.analysis import ReadingRun, Sweep, compare_readings, p_sweep
 from eps_cis.services.datasets import summarize
 from eps_cis.services.evaluation import Evaluation, EvaluationSettings, evaluate
 from eps_cis.services.experiment import ExperimentResult, run_experiment
@@ -190,7 +190,7 @@ def _iteration_drawing(run: ExperimentResult, t: int) -> Callable[[Any, Any], No
 
 def worked_example(material: Material, run: ExperimentResult) -> None:
     """The six objects step by step: Step 1, the queue, the iterations, R and D, figures."""
-    source = "configs/default.yaml (the workbook's six objects, k = 10, literal reading)"
+    source = "configs/default.yaml (the six-object example, p = 10, literal reading)"
     c = run.result.characteristics
     _write_table(
         material,
@@ -221,7 +221,7 @@ def worked_example(material: Material, run: ExperimentResult) -> None:
         source,
     )
     material.add("worked.m", run.dataset.m)
-    material.add("worked.k", c.k)
+    material.add("worked.k", c.p)  # the key of release 0.1.0
     material.add("worked.epsilon", c.epsilon)
     material.add("worked.epsilon_range", c.epsilon_range)
     material.add("worked.g", [int(v) for v in c.g])
@@ -327,7 +327,7 @@ def datasets_table(entries: Sequence[CatalogEntry]) -> tuple[Table, list[Dataset
 
 
 def results_table(runs: Sequence[ExperimentResult]) -> Table:
-    """ε-CIS on every dataset: the literal reading, k = 10."""
+    """ε-CIS on every dataset: the literal reading, p = 10."""
     rows = []
     for run in runs:
         result = run.result
@@ -335,7 +335,7 @@ def results_table(runs: Sequence[ExperimentResult]) -> Table:
             (
                 run.dataset.name,
                 run.dataset.m,
-                result.k,
+                result.p,
                 result.epsilon,
                 len(result.iterations),
                 int(result.selected.size),
@@ -347,8 +347,8 @@ def results_table(runs: Sequence[ExperimentResult]) -> Table:
         )
     return Table(
         "results",
-        "ε-CIS on every dataset (literal reading, k = 10)",
-        ("Dataset", "m", "k", "ε", "Iterations", "|R|", "|D|", "|R| / m", "g = 1", "Blocked in D"),
+        "ε-CIS on every dataset (literal reading, p = 10)",
+        ("Dataset", "m", "p", "ε", "Iterations", "|R|", "|D|", "|R| / m", "g = 1", "Blocked in D"),
         tuple(rows),
         note=(
             "R: selected (removed); D = E₀ \\ R: reduced sample; blocked objects stay in D "
@@ -366,7 +366,7 @@ def readings_matrix(names: Sequence[str], runs: Sequence[Sequence[ReadingRun]]) 
     )
     return Table(
         "readings_datasets",
-        "|R| under the 16 readings A B C T on every dataset (k = 10)",
+        "|R| under the 16 readings A B C T on every dataset (p = 10)",
         ("Dataset", *codes),
         rows,
         note=(
@@ -376,20 +376,20 @@ def readings_matrix(names: Sequence[str], runs: Sequence[Sequence[ReadingRun]]) 
     )
 
 
-def sweep_summary(sweeps: Sequence[Sweep], ks: Sequence[int] = (2, 3, 5, 10, 20, 40)) -> Table:
-    """|R|/m at a few k under both formulas, every dataset."""
+def sweep_summary(sweeps: Sequence[Sweep], ps: Sequence[int] = (2, 3, 5, 10, 20, 40)) -> Table:
+    """|R|/m at a few divisors p under both formulas, every dataset."""
     rows = []
     for sweep in sweeps:
         line: list[Cell] = [sweep.dataset]
         for formula in ("sum", "range"):
-            by_k = {row.k: row for row in sweep.of(formula)}
+            by_p = {row.p: row for row in sweep.of(formula)}
             line += [
-                by_k[k].share if k in by_k and not by_k[k].undefined else float("nan") for k in ks
+                by_p[p].share if p in by_p and not by_p[p].undefined else float("nan") for p in ps
             ]
         rows.append(tuple(line))
-    columns = ["Dataset"] + [f"sum k={k}" for k in ks] + [f"range k={k}" for k in ks]
+    columns = ["Dataset"] + [f"sum p={p}" for p in ps] + [f"range p={p}" for p in ps]
     return Table(
-        "sweep_datasets", "|R| / m against k under both ε formulas", tuple(columns), tuple(rows)
+        "sweep_datasets", "|R| / m against p under both ε formulas", tuple(columns), tuple(rows)
     )
 
 
@@ -401,9 +401,13 @@ class ArticleSettings:
     """The fixed settings of the article's material."""
 
     evaluation: EvaluationSettings = field(
-        default_factory=lambda: EvaluationSettings(baselines=tuple(BASELINES.names()))
+        default_factory=lambda: EvaluationSettings(
+            baselines=tuple(BASELINES.names()), tie_rule=LEGACY_TIE_RULE
+        )
     )
-    """k-NN with one neighbour, 10 folds, 100 draws, seed 0, every baseline."""
+    """k-NN with one neighbour, 10 folds, 100 draws, seed 0, every baseline and the tie rule of
+    release 0.1.0 (equal distances to the smaller index): the settings of the submitted article,
+    whose ``numbers.json`` this command reproduces (the revision: ``eps-cis revision``)."""
     datasets: tuple[str, ...] = ()
     """Only these dataset ids (all of the folder when empty)."""
 
@@ -473,7 +477,7 @@ def build_article(
         runs.append(run)
         found = compare_readings(data, config, distances=run.distances)
         reading_runs.append(found)
-        sweep = k_sweep(data, config, distances=run.distances)
+        sweep = p_sweep(data, config, distances=run.distances)
         sweeps.append(sweep)
         evaluations.append(evaluate(settings=chosen.evaluation, run=run))
         prefix = f"datasets.{entry.id}"
@@ -522,7 +526,7 @@ def build_article(
         material,
         results_table(runs),
         "T06-results",
-        "ε-CIS on every dataset (literal reading, k = 10)",
+        "ε-CIS on every dataset (literal reading, p = 10)",
         "the dataset folder; configs/default.yaml with dataset.path = the dataset id",
     )
     if reading_runs:
@@ -539,10 +543,10 @@ def build_article(
             material,
             sweep_table(full),
             "T09-sweep-penguins",
-            "The k sweep on all 333 penguins under both ε formulas",
-            "configs/penguins-333.yaml; k_sweep k = 2 … 40",
+            "The sweep over p on all 333 penguins under both ε formulas",
+            "configs/penguins-333.yaml; p_sweep p = 2 … 40",
         )
-        rows4500 = next(r for r in full.of("sum") if r.k == 2)
+        rows4500 = next(r for r in full.of("sum") if r.p == 2)
         material.add("penguins_333.k2.epsilon", rows4500.epsilon)
         material.add(
             "penguins_333.y_range",
@@ -557,8 +561,8 @@ def build_article(
         _write_figure(
             material,
             "F06-sweep-penguins",
-            "|R| / m against k on all 333 penguins",
-            "configs/penguins-333.yaml; k_sweep",
+            "|R| / m against p on all 333 penguins",
+            "configs/penguins-333.yaml; p_sweep",
             _spec_figure(lambda ax, k: draw_sweep(ax, full, k), 0.7),
         )
     if sweeps:
@@ -566,14 +570,14 @@ def build_article(
             material,
             sweep_summary(sweeps),
             "T10-sweep-datasets",
-            "|R| / m against k on every dataset",
-            "k_sweep on every dataset",
+            "|R| / m against p on every dataset",
+            "p_sweep on every dataset",
         )
         _write_figure(
             material,
             "F07-sweep-datasets",
-            "|R| / m against k on every dataset (both ε formulas)",
-            "k_sweep on every dataset",
+            "|R| / m against p on every dataset (both ε formulas)",
+            "p_sweep on every dataset",
             lambda width: sweep_grid(sweeps, width=width),
             layouts=("two-column",),  # sixteen panels need the full width (figure*)
         )

@@ -4,7 +4,7 @@
 (ADR-024). It prints the same tables as the exports and the desktop application.
 
 ```text
-eps-cis run                               # the workbook's six objects: R = {S₁, S₃, S₄}
+eps-cis run                               # the six-object example: R = {S₁, S₃, S₄}
 eps-cis run penguins-333 --brief          # all 333 penguins: |R| = 95, |D| = 238
 eps-cis run -r 1211 --save --export all   # another reading (⚠), saved and exported
 eps-cis spheres --object S1 -f s1.png     # Step 1 as the sphere of S₁
@@ -13,7 +13,7 @@ eps-cis readings                          # all 16 readings A B C T
 eps-cis sweep penguins-333 -k 2-40        # |R| and |D| against k, both ε formulas
 eps-cis evaluate penguins-333 --baselines all
 eps-cis evaluate --every-dataset -o exports/evaluation
-eps-cis validate                          # every computed sheet of the workbook
+eps-cis validate                          # every computed sheet of the six-object example
 eps-cis article                           # the article's material into exports/article/
 eps-cis gui                               # the desktop application
 ```
@@ -39,7 +39,7 @@ eps-cis gui                               # the desktop application
 | `readings` | the 16 readings on one dataset |
 | `sweep` | the k sweep (`-k 2-40` or `-k 2,5,10`), `-f` writes the figure |
 | `evaluate` | R and D as training samples (ADR-028): `--neighbours`, `--folds`, `--draws`, `--seed`, `--baselines none|all|names`, several datasets or `--every-dataset`, `-o` writes the tables and the figure |
-| `validate` | the workbook check (exit 1 on a failure) |
+| `validate` | the six-object example check (exit 1 on a failure) |
 | `article` | the article's tables, figures and numbers (ADR-029); `--datasets`, `--draws` |
 | `runs`, `export RUN` | list saved run folders; repeat one (refused when its files changed) and export it |
 | `data list`, `data check`, `data info` | the dataset folder, its checks (exit 1 on a failure), one dataset |

@@ -2,15 +2,15 @@
 
 A table cell or column header may carry a *mark* (:mod:`eps_cis.export.tables`): what it means,
 not how it looks. This module gives every mark its colours, so a category looks the same on
-screen, in the Excel workbook, in the HTML report, in the figures and in the console (ADR-021).
-The tints are the ε-CIS workbook's own legend (*Overview*, "Colour legend"):
+screen, in the Excel file, in the HTML report, in the figures and in the console (ADR-021).
+The tints are the six-object example's own legend (*Overview*, "Colour legend"):
 
 Columns (what kind of quantity a column holds)
     ``quantitative`` feature blue · ``nominal`` feature yellow · ``target`` y red ·
     ``characteristic`` g, r green · ``priority`` 1/r bright green · ``parameter`` lavender ·
     ``type`` flags and ``statistic`` grey
 Sets
-    ``R`` — selected (removed), the workbook's blue · ``D`` — the reduced sample, violet ·
+    ``R`` — selected (removed), the six-object example's blue · ``D`` — the reduced sample, violet ·
     ``removed`` to R in this iteration takes R's colours
 Steps of the algorithm
     ``selected`` Sᵢ and ``close`` (ε-close) green · ``L``, ``decreased``, ``inside`` yellow ·
@@ -48,7 +48,7 @@ TEXT = "#1f2430"
 """Ink on the light tints (the application's text colour)."""
 
 R_ACCENT = "#0072B2"
-"""R · selected (removed) — blue, the workbook's colour of "removed to R"."""
+"""R · selected (removed) — blue, the six-object example's colour of "removed to R"."""
 D_ACCENT = "#D55E00"
 """D = E₀ \\ R · reduced sample — vermilion."""
 CLOSE_ACCENT = "#009E73"
@@ -56,7 +56,7 @@ CLOSE_ACCENT = "#009E73"
 FAR_ACCENT = "#CC79A7"
 """ε-far objects — reddish purple (always with a marker of its own)."""
 L_ACCENT = "#E69F00"
-"""Members of L — gold, the colour the workbook gives the spheres that hold Sᵢ."""
+"""Members of L — gold, the colour the six-object example gives the spheres that hold Sᵢ."""
 BLOCKED_ACCENT = "#8c8c8c"
 """Blocked objects (r < 0) — grey."""
 
@@ -69,7 +69,7 @@ class Swatch:
     """The colours of one mark."""
 
     fill: str
-    """Background of a cell or a header (a light tint, the workbook's)."""
+    """Background of a cell or a header (a light tint, the six-object example's)."""
     ink: str
     """Text on :attr:`fill`."""
     accent: str
@@ -88,7 +88,7 @@ CATEGORIES: dict[str, Swatch] = {
     "parameter": Swatch("#E4DFEC", "#3f3151", "#7b68b5", "parameter / setting"),
     "statistic": Swatch("#EDEDED", "#404040", MUTED, "scaling statistic"),
 }
-"""What kind of quantity a column holds — the workbook's legend."""
+"""What kind of quantity a column holds — the six-object example's legend."""
 
 SETS: dict[str, Swatch] = {
     "R": Swatch("#BDD7EE", "#0b3a66", R_ACCENT, "R · selected (removed)"),
@@ -108,7 +108,7 @@ STATES: dict[str, Swatch] = {
     "blocked": Swatch("#FCE4D6", "#833c0b", BLOCKED_ACCENT, "blocked: r < 0 (Step 5b)"),
     "tie-index": Swatch("#BDD7EE", "#0b3a66", R_ACCENT, "Step 2 order decided by the index"),
 }
-"""The steps of the algorithm — the workbook's legend."""
+"""The steps of the algorithm — the six-object example's legend."""
 
 CHECKS: dict[str, Swatch] = {
     "literal": Swatch("#C6EFCE", "#006100", "#009E73", "the literal reading of the text"),
@@ -151,7 +151,7 @@ def legend(marks: Iterable[str | None]) -> list[tuple[str, list[str]]]:
 
 @dataclass(frozen=True)
 class Stage:
-    """A stage of the experiment: the workbook colours its sheet tabs by stage."""
+    """A stage of the experiment: the six-object example colours its sheet tabs by stage."""
 
     name: str
     colour: str
@@ -163,9 +163,9 @@ STAGES: dict[str, Stage] = {
     "step0": Stage("Step 0 · scaling and distances", "#7030A0"),
     "steps": Stage("Steps 1–6 · ε-CIS", "#C55A11"),
     "result": Stage("Step 7 · R and D, cases, charts", "#548235"),
-    "analysis": Stage("Readings, the k sweep, the evaluation", "#BF8F00"),
+    "analysis": Stage("Readings, the sweep over p, the evaluation", "#BF8F00"),
 }
-"""The stages and their tab colours (the ε-CIS workbook's)."""
+"""The stages and their tab colours (the six-object example's)."""
 
 SHEET_STAGES: dict[str, str] = {
     "Parameters": "info",
@@ -186,23 +186,23 @@ SHEET_STAGES: dict[str, str] = {
     "Full Dataset Run (333)": "analysis",
     "Training Samples": "analysis",
 }
-"""Workbook sheet → stage."""
+"""Example sheet → stage."""
 
 
 def stage_of(sheet: str) -> Stage | None:
-    """The stage of a workbook sheet, if it is one of the workbook's."""
+    """The stage of a sheet of the six-object example, if it is one of the six-object example's."""
     key = SHEET_STAGES.get(sheet)
     return STAGES[key] if key else None
 
 
 HEADER_FILL = "#D6DCE4"
-"""The workbook's column-header fill."""
+"""The six-object example's column-header fill."""
 LABEL_FILL = "#EDEDED"
-"""The workbook's object-label fill."""
+"""The six-object example's object-label fill."""
 TITLE_FILL = "#1F3864"
-"""The workbook's sheet-title bar."""
+"""The six-object example's sheet-title bar."""
 BLOCK_FILL = "#2F5597"
-"""The workbook's table-title bar."""
+"""The six-object example's table-title bar."""
 
 
 def hex_rgb(colour: str) -> tuple[int, int, int]:

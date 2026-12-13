@@ -6,8 +6,8 @@ import json
 from pathlib import Path
 
 import matplotlib.pyplot as plt
+import openpyxl
 import pytest
-from openpyxl import load_workbook
 
 from eps_cis.config import EpsCISConfig, ExperimentConfig, ReadingsConfig
 from eps_cis.core.readings import Readings
@@ -39,7 +39,7 @@ from eps_cis.export.text import (
     table_markdown,
 )
 from eps_cis.export.theme import SWATCHES, hex_rgb, legend, stage_of, swatch
-from eps_cis.services.analysis import compare_readings, k_sweep
+from eps_cis.services.analysis import compare_readings, p_sweep
 from eps_cis.services.article import ArticleSettings, build_article
 from eps_cis.services.evaluation import EvaluationSettings, evaluate
 from eps_cis.services.experiment import ExperimentResult, run_experiment
@@ -56,12 +56,12 @@ def run(default_dataset: Dataset) -> ExperimentResult:
 def options(default_dataset: Dataset) -> ExportOptions:
     return ExportOptions(
         readings=compare_readings(default_dataset),
-        sweep=k_sweep(default_dataset, ks=range(2, 8)),
+        sweep=p_sweep(default_dataset, ps=range(2, 8)),
         evaluations=[evaluate(default_dataset, settings=EvaluationSettings(folds=3, draws=5))],
     )
 
 
-def test_every_table_names_its_workbook_sheet(run: ExperimentResult, options: ExportOptions):
+def test_every_table_names_its_sheet_of_the_example(run: ExperimentResult, options: ExportOptions):
     tables = bundle_of(run, options).tables
     keys = [table.key for table in tables]
     assert keys[:3] == ["parameters", "dataset", "normalized"]
@@ -101,7 +101,7 @@ def test_text_formats_of_a_table():
     )
     assert table_csv(table).startswith(BOM + "a,b\n1,2.5\n")
     markdown = table_markdown(table)
-    assert "*Workbook sheet: S*" in markdown
+    assert "*Example sheet: S*" in markdown
     assert "### Title | x" in markdown
     assert "**k:** v" in markdown
     latex = table_latex(table, caption="Cap", label="tab:t")
@@ -114,7 +114,7 @@ def test_text_formats_of_a_table():
 def test_every_format_is_written(tmp_path: Path, run: ExperimentResult, options: ExportOptions):
     files = export_result(run, tmp_path, options=options)
     names = {path.relative_to(tmp_path).as_posix() for path in files}
-    assert {"run.json", "report.md", "report.html", "workbook.xlsx"} <= names
+    assert {"run.json", "report.md", "report.html", "tables.xlsx"} <= names
     assert "csv/characteristics.csv" in names
     assert "latex/queue.tex" in names
     assert "figures/map.svg" in names
@@ -124,7 +124,7 @@ def test_every_format_is_written(tmp_path: Path, run: ExperimentResult, options:
     data = json.loads((tmp_path / "run.json").read_text(encoding="utf-8"))
     assert data["selected"] == [0, 2, 3]
     assert data["warnings"] == []
-    book = load_workbook(tmp_path / "workbook.xlsx")
+    book = openpyxl.open(tmp_path / "tables.xlsx")
     assert "Parameters" in book.sheetnames
     assert "Colour legend" in book.sheetnames
     assert book["Parameters"].sheet_properties.tabColor.rgb.endswith("404040")

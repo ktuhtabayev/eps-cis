@@ -10,7 +10,8 @@ places are searched, case-insensitively:
 Names, paths and phrases are searched everywhere. The bare problem numbers are searched in the
 hand-written files and the commit messages only: the author's dataset files and the generated
 tables hold measured and computed numbers, and a value in a data column is not a reference.
-The git-ignored problem statement and ``resources/AI Agent/`` — the author's material — are exempt.
+The author's material in ``resources/`` — the six-object example, the guide, the first written
+definition and ``resources/AI Agent/`` — is git-ignored, never modified and exempt.
 """
 
 from __future__ import annotations
@@ -66,7 +67,7 @@ def _git(*args: str) -> str | None:
 
 
 def _text(path: Path) -> str | None:
-    """The file's text, or None for a binary file (a workbook, an image, an archive)."""
+    """The file's text, or None for a binary file (an Excel file, an image, an archive)."""
     try:
         return path.read_bytes().decode("utf-8")
     except UnicodeDecodeError:

@@ -1,11 +1,11 @@
 r"""The hypersphere explorer of the Results page: Steps 1–6 as spheres, step by step.
 
-The workbook's sheets *Hyperspheres (Step 1)* and *Hyperspheres (Iterations)*, object by object
-and iteration by iteration. The *object* view draws the sphere of influence (Sᵢ, r(Sᵢ)) with
-every other object at its true distance; the *iteration* view draws the selected Sᵢ with the
-spheres of D around it — the members of L solid, the blocked dotted — up to Step 6, R and D.
-Step through them with ◀ ▶ or *Play*. The figures and tables are the exporters' own (ADR-022):
-the explorer computes nothing.
+The sheets *Hyperspheres (Step 1)* and *Hyperspheres (Iterations)* of the six-object example, object
+by object and iteration by iteration. The *object* view draws the sphere of influence (Sᵢ, r(Sᵢ))
+with every other object at its true distance; the *iteration* view draws the selected Sᵢ with the
+spheres of D around it — the members of L solid, the blocked dotted — up to Step 6, R and D. Step
+through them with ◀ ▶ or *Play*. The figures and tables are the exporters' own (ADR-022): the
+explorer computes nothing.
 """
 
 from __future__ import annotations

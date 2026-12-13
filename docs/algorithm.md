@@ -22,7 +22,7 @@ follows the dataset type (`distance.metric: auto`, ADR-013):
 | quantitative | Euclidean: ρ = √Σ_{j∈I} (x′ⱼ − y′ⱼ)² |
 | nominal | Hamming: ρ = Σ_{j∈J} [xⱼ ≠ yⱼ] |
 
-The statement names Zhuravlev for heterogeneous and Euclidean for quantitative data. Distances
+The definition names Zhuravlev for heterogeneous and Euclidean for quantitative data. Distances
 are rounded to 10 decimals, so mathematically equal distances and radii tie exactly.
 
 ## ε and Step 1
@@ -58,7 +58,7 @@ shown everywhere and written as datasets in the author's layout (ADR-005).
 
 ## The worked example
 
-The six objects of the workbook (k = 10, ε = 925 g, literal reading):
+The six objects of the six-object example (k = 10, ε = 925 g, literal reading):
 
 | | S₁ | S₂ | S₃ | S₄ | S₅ | S₆ |
 |---|---|---|---|---|---|---|
@@ -84,11 +84,11 @@ Iteration 3 selects S₁, L = {S₁}: Step 5a, S₁ moves to R. No object of D w
 
 A reading is the code of A, B, C, T (`-r 1211`); there are 16. On the six objects they give 7
 different sets R; on all 333 penguins |R| ranges from 95 (literal) to 273 — A and B decide most of
-it (`eps-cis readings`). The workbook's *Readings (Switches)* holds the 8 readings with T = 1.
+it (`eps-cis readings`). The six-object example's *Readings (Switches)* holds the 8 readings with T = 1.
 
 ## The 18 cases
 
-The workbook's *Case Checklist* lists 18 cases — Step 1 and 2 (an object with g = 1, objects in the
+The six-object example's *Case Checklist* lists 18 cases — Step 1 and 2 (an object with g = 1, objects in the
 queue, an ε-far object inside a sphere, equal r), the iterations (a blocked object skipped, Step 5a,
 Step 5b, an ε-far member of L, the farthest ε-neighbour left out by "<", a blocked sphere hidden by
 r < 0, counters lowered with and without removal, two removals in one Step 5b, an unprocessed object
@@ -98,7 +98,7 @@ first occurs.
 
 ## Invariants
 
-Beyond the two worked examples (the workbook's six objects and the guide's seven,
+Beyond the two worked examples (the six-object example and the guide's seven,
 [Validation](validation.md)), property-based tests check, for random samples and every reading: Sᵢ ∈ L (|L| = 0 never happens); every iteration removes or blocks Sᵢ; at most m
 iterations; every object of D with r > 0 has g ≥ 2 before each iteration (so the condition
 g(Sⱼ) > 1 never decides anything); R ∩ D = ∅ and R ∪ D = E₀.

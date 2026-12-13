@@ -20,8 +20,8 @@ TITLE = "ε-Compactness Instance Selection (ε-CIS)"
 """The full title of the algorithm."""
 DISPLAY_NAME = "ε-CIS"
 """The short name shown in interfaces."""
-PROBLEM_TITLE = "Алгоритм селекции обучающей выборки для задачи регрессии"
-"""The title of the problem statement."""
+TITLE_RU = "Алгоритм селекции обучающей выборки для задачи регрессии"
+"""The Russian title of the procedure."""
 
 try:
     __version__ = version("eps-cis")
@@ -31,4 +31,4 @@ except PackageNotFoundError:  # pragma: no cover - source tree without installat
 # A library never configures logging on import; applications call log.configure_logging().
 logging.getLogger(__name__).addHandler(logging.NullHandler())
 
-__all__ = ["DISPLAY_NAME", "PROBLEM_TITLE", "TITLE", "__version__"]
+__all__ = ["DISPLAY_NAME", "TITLE", "TITLE_RU", "__version__"]

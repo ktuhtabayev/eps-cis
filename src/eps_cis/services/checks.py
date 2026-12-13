@@ -1,6 +1,6 @@
-"""The computed cells of the workbook's sheets, rebuilt from a run (``eps-cis validate``).
+"""The computed cells of the six-object example's sheets, rebuilt from a run (``eps-cis validate``).
 
-Every function returns cell → value for one sheet, at the workbook's own coordinates and with its
+Every function returns cell → value for one sheet, at the example's own coordinates and with its
 own text and rounding (``TEXT(…, "0.00")``, halves up). The hypersphere sheets are in
 :mod:`.checks_spheres`.
 """
@@ -25,10 +25,10 @@ from eps_cis.notation import (
     object_set,
     removals_text,
 )
-from eps_cis.services.analysis import ReadingRun, compare_readings, k_sweep, with_readings
+from eps_cis.services.analysis import ReadingRun, compare_readings, p_sweep, with_readings
+from eps_cis.services.example import cell_name
 from eps_cis.services.experiment import step0
 from eps_cis.services.validation import NA, Checker, Context, Expected
-from eps_cis.services.workbook import cell_name
 
 ITERATION_BLOCK = 26
 """Rows per block of *ε-CIS Iterations*; block t starts at row 5 + 26·(t − 1)."""
@@ -58,15 +58,18 @@ def unit(context: Context) -> str:
 
 # ---------------------------------------------------------------------- Parameters
 
+LITERAL_STATUS = "✓ literal reading of the problem statement (default)"
+"""Cell B22 of *Parameters*, quoted verbatim: the example's own wording, compared as text."""
+
 
 def parameters(context: Context) -> Expected:
     """*Parameters*: N, min y, max y, the k check, both ε, the ε in use, the reading status."""
     c1 = context.run.result.characteristics
     y = context.run.dataset.y
-    k = context.run.config.k
-    code = context.run.config.readings.workbook_code
+    k = context.run.config.p  # the sheet calls the divisor k
+    code = context.run.config.readings.example_code
     status = (
-        "✓ literal reading of the problem statement (default)"
+        LITERAL_STATUS
         if code == "111"
         else f"⚠ alternative reading {code} — compare with Readings (Switches)"
     )
@@ -391,7 +394,7 @@ def iterations(context: Context) -> Expected:
     code = context.run.config.readings.code
     out: dict[str, Any] = {
         "A3": (
-            f"Settings: k = {context.run.config.k}  ·  ε = {fixed(c1.epsilon, 2)} {unit(context)}"
+            f"Settings: k = {context.run.config.p}  ·  ε = {fixed(c1.epsilon, 2)} {unit(context)}"
             f"  ·  readings A = {code[0]}, B = {code[1]}, C = {code[2]}"
             "  ·  every cell below is a formula"
         )
@@ -651,11 +654,11 @@ def _readings_table(context: Context) -> list[ReadingRun]:
 
 def readings_sheet(context: Context) -> Expected:
     """*Readings (Switches)*: the current switches and the eight readings on the six objects."""
-    current = context.run.config.readings.workbook_code
+    current = context.run.config.readings.example_code
     out: dict[str, Any] = {"K5": int(current[0]), "K6": int(current[1]), "K7": int(current[2])}
     for position, run in enumerate(_readings_table(context)):
         row = 11 + position
-        code = run.readings.workbook_code
+        code = run.readings.example_code
         for column, digit in enumerate(code):
             out[c(row, 1 + column)] = int(digit)
         out[c(row, 4)] = run.epsilon
@@ -669,7 +672,7 @@ def readings_sheet(context: Context) -> Expected:
         out[c(row, 11)] = "◀ current setting" if is_current else ""
         matches = (
             object_set(run.result.selected) == object_set(context.run.result.selected)
-            and context.run.config.k == 10
+            and context.run.config.p == 10
         )
         out[c(row, 12)] = ("✓ matches" if matches else "⚠ differs") if is_current else ""
         out[c(row, 13)] = code
@@ -679,14 +682,14 @@ def readings_sheet(context: Context) -> Expected:
 def full_run(context: Context) -> Expected:
     """*Full Dataset Run (333)*: the k sweep under both ε formulas, the 8 readings at k = 10."""
     full = context.full
-    config = with_readings(context.run.config, LITERAL, k=10)
+    config = with_readings(context.run.config, LITERAL, p=10)
     step = step0(config, full)
-    sweep = k_sweep(full, config, distances=step)
+    sweep = p_sweep(full, config, distances=step)
     out: dict[str, Any] = {}
     for formula, first in ((EpsilonFormula.SUM, 2), (EpsilonFormula.RANGE, 7)):
         for position, row in enumerate(sweep.of(formula)):
             r = 6 + position
-            out[c(r, 1)] = row.k
+            out[c(r, 1)] = row.p
             out[c(r, first)] = row.epsilon
             out[c(r, first + 1)] = row.selected
             out[c(r, first + 2)] = row.reduced
@@ -697,7 +700,7 @@ def full_run(context: Context) -> Expected:
     )
     for position, run in enumerate(runs):
         r = 48 + position
-        code = run.readings.workbook_code
+        code = run.readings.example_code
         for column, digit in enumerate(code):
             out[c(r, 1 + column)] = int(digit)
         out[c(r, 4)] = run.epsilon
@@ -713,19 +716,19 @@ def full_run(context: Context) -> Expected:
 
 
 DEFAULT_EXPERIMENT = ((134, 135, 223, 242, 260, 322), 10, "111")
-"""The workbook's default selection, k and readings — the engine column of *Validation*."""
+"""The example's default selection, k and readings — the engine column of *Validation*."""
 
 
 def validation_sheet(context: Context) -> Expected:
-    """*Validation*: the workbook's own 41 checks — engine values, workbook values, passes."""
+    """*Validation*: the example's own 41 checks — engine values, the example's values, passes."""
     result = context.run.result
     c1 = result.characteristics
     labels = names(context)
     found = blocks(context)
     default = (
         tuple(context.run.dataset.source_rows),
-        context.run.config.k,
-        context.run.config.readings.workbook_code,
+        context.run.config.p,
+        context.run.config.readings.example_code,
     ) == DEFAULT_EXPERIMENT
     out: dict[str, Any] = {
         "A3": "✓ default selection and settings — the engine values apply"

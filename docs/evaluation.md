@@ -1,6 +1,6 @@
 # R and D as training samples
 
-The problem statement does not say which of R and D is the training sample, nor how a selection is
+The definition does not say which of R and D is the training sample, nor how a selection is
 judged. `eps-cis evaluate` measures both as training samples of k-NN regression, next to random
 subsets of the same size and the established methods of the literature (ADR-028, ADR-030):
 

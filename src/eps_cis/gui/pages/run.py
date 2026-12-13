@@ -52,7 +52,7 @@ def brief_lines(result: ExperimentResult) -> list[tuple[str, str]]:
     return [
         ("R · selected (removed)", selected),
         ("D = E₀ \\ R · reduced sample", reduced),
-        ("ε", f"{fixed(c.epsilon, 4)}  (k = {c.k}, {c.formula.value} formula)"),
+        ("ε", f"{fixed(c.epsilon, 4)}  (p = {c.p}, {c.formula.value} formula)"),
         ("Iterations", str(len(run.iterations))),
         ("Cases", f"{occurring} of {len(result.cases)} occur"),
         ("Reading", f"{result.config.readings.code} · {result.preset}"),

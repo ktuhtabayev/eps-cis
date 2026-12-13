@@ -50,8 +50,10 @@ jobs:
       - run: python -m pip install --upgrade pip
       - run: python -m pip install -e ".[dev]"
       - run: python -m pytest --cov --cov-report=term-missing --cov-report=xml
-      # every computed sheet of the workbook (ADR-001)
+      # every computed sheet of the six-object example (ADR-001), where the local file is present:
+      # resources/ is not part of the repository (ADR-015, ADR-038)
       - run: eps-cis validate
+        if: hashFiles('resources/Experiments/*.xlsx') != ''
       - uses: actions/upload-artifact@v7
         if: matrix.python == '3.12'
         with:
@@ -128,7 +130,8 @@ jobs:
         with:
           name: eps-cis-gui-windows
           path: dist
-      # the executable of exactly the tagged commit, with the CHANGELOG entry as the notes
+      # the executable of exactly the tagged commit and its exports/revision/ (ADR-038), with the
+      # CHANGELOG entry as the notes
       - name: Create the release
         shell: pwsh
         env:
@@ -136,9 +139,10 @@ jobs:
         run: |
           $tag = "${{ github.ref_name }}"
           $version = $tag.TrimStart("v")
+          Compress-Archive -Path exports/revision -DestinationPath "dist/eps-cis-exports-revision-$version.zip"
           $notes = (Get-Content CHANGELOG.md -Raw) -split "(?m)^## " |
             Where-Object { $_.StartsWith("[$version]") } | Select-Object -First 1
           if (-not $notes) { $notes = "Release $tag" } else { $notes = "## " + $notes }
           Set-Content -Path release-notes.md -Value $notes -Encoding utf8
-          gh release create $tag (Get-ChildItem dist/eps-cis-gui-*-windows.zip) `
+          gh release create $tag (Get-ChildItem dist/eps-cis-gui-*-windows.zip, dist/eps-cis-exports-revision-*.zip) `
             --title "ε-CIS $version" --notes-file release-notes.md

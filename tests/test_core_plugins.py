@@ -198,7 +198,7 @@ def test_neighbours_order_ties_by_index(default_distances):
     assert tie[0].tolist() == [1, 2]
 
 
-def test_the_map_reproduces_the_workbook(default_distances, default_dataset: Dataset):
+def test_the_map_reproduces_the_example(default_distances, default_dataset: Dataset):
     mapped = classical_mds(default_distances.matrix, default_dataset.y)
     np.testing.assert_array_equal(
         mapped.coordinates,

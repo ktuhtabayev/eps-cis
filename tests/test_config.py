@@ -24,14 +24,14 @@ from eps_cis.config import (
     reading_notes,
     save_config,
 )
-from eps_cis.config.io import from_data
+from eps_cis.config.io import from_data, to_data
 from eps_cis.core.readings import LITERAL, Readings
 from eps_cis.errors import ConfigError
 
 
-def test_the_defaults_are_the_workbook_settings():
+def test_the_defaults_are_the_settings_of_the_example():
     config = ExperimentConfig()
-    assert config.k == 10
+    assert config.p == 10
     assert config.readings == LITERAL
     assert config.dataset.path is None
     assert config.dataset.class_as_feature
@@ -44,10 +44,30 @@ def test_the_defaults_are_the_workbook_settings():
     assert reading_notes(config) == ()
 
 
-@pytest.mark.parametrize("k", [1, 0, 2.5, True, "x"])
-def test_k_must_be_an_integer_of_at_least_two(k: object):
-    with pytest.raises(ValueError, match="k"):
-        EpsCISConfig(k=k)  # type: ignore[arg-type]
+@pytest.mark.parametrize("p", [1, 0, 2.5, True, "x"])
+def test_p_must_be_an_integer_of_at_least_two(p: object):
+    with pytest.raises(ValueError, match="p"):
+        EpsCISConfig(p=p)  # type: ignore[arg-type]
+
+
+def test_the_old_key_k_is_read_as_p():
+    assert from_data({"eps_cis": {"k": 7}}).p == 7
+    assert from_data({"eps_cis": {"p": 7}}).p == 7
+    assert loads("eps_cis:\n  k: 5\n", "yaml").p == 5
+    assert "k" not in to_data(ExperimentConfig())["eps_cis"]
+    assert to_data(ExperimentConfig())["eps_cis"]["p"] == 10
+    with pytest.raises(ConfigError, match="not both"):
+        from_data({"eps_cis": {"k": 7, "p": 7}})
+    with pytest.raises(ConfigError, match="eps_cis"):
+        from_data({"eps_cis": {"k": 1}})
+
+
+def test_the_experimental_decrement_is_flagged():
+    config = ExperimentConfig(eps_cis=EpsCISConfig(decrement="target-neighbours"))
+    assert matching_preset(config) is None
+    assert [note.switch for note in reading_notes(config)] == ["experimental"]
+    assert any("experimental option" in line for line in header_lines(config))
+    assert ExperimentConfig().eps_cis.decrement == "all"
 
 
 def test_unknown_keys_and_bad_values_are_errors():
@@ -67,12 +87,12 @@ def test_unknown_keys_and_bad_values_are_errors():
 
 def test_non_literal_readings_are_flagged_in_the_header():
     config = ExperimentConfig(
-        eps_cis=EpsCISConfig(k=5, readings=ReadingsConfig.from_readings(Readings.from_code("2211")))
+        eps_cis=EpsCISConfig(p=5, readings=ReadingsConfig.from_readings(Readings.from_code("2211")))
     )
     notes = reading_notes(config)
     assert [note.switch for note in notes] == ["A", "B"]
     lines = header_lines(config)
-    assert lines[1] == "preset: custom  ·  k = 5"
+    assert lines[1] == "preset: custom  ·  p = 5"
     assert lines[2].startswith("⚠ reading A")
     assert matching_preset(config) is None
     text = dumps(config)
@@ -86,7 +106,7 @@ def test_every_format_round_trips(tmp_path: Path, fmt: ConfigFormat):
         name="trip",
         dataset=DatasetConfig(path="penguins-333", target=5),
         distance={"metric": plugin("minkowski", p=3), "features": ("x1", "x2")},
-        eps_cis=EpsCISConfig(k=7, readings=ReadingsConfig(boundary="closed")),
+        eps_cis=EpsCISConfig(p=7, readings=ReadingsConfig(boundary="closed")),
     )
     path = save_config(config, tmp_path / f"c.{fmt.value}")
     assert load_config(path) == config
@@ -100,7 +120,7 @@ def test_every_format_round_trips(tmp_path: Path, fmt: ConfigFormat):
 def test_the_hash_depends_on_content_only():
     assert config_hash(ExperimentConfig()) == config_hash(ExperimentConfig())
     assert config_hash(ExperimentConfig()) != config_hash(
-        ExperimentConfig(eps_cis=EpsCISConfig(k=9))
+        ExperimentConfig(eps_cis=EpsCISConfig(p=9))
     )
 
 
@@ -115,5 +135,5 @@ def test_files_are_checked(tmp_path: Path):
         load_config(bad)
     wrong = tmp_path / "wrong.json"
     wrong.write_text('{"eps_cis": {"k": 1}}', encoding="utf-8")
-    with pytest.raises(ConfigError, match=r"eps_cis\.k"):
+    with pytest.raises(ConfigError, match=r"eps_cis\.p"):
         load_config(wrong)

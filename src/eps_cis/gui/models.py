@@ -1,7 +1,7 @@
 """The Qt model of an exporter's plain table, its marks turned into colours.
 
 What a cell or a column means is the table's *mark* (:mod:`eps_cis.export.tables`);
-:mod:`eps_cis.export.theme` gives every mark the colours the Excel workbook, the HTML report and
+:mod:`eps_cis.export.theme` gives every mark the colours the Excel file, the HTML report and
 the figures use, so a table looks the same on screen and in every export (ADR-021).
 """
 

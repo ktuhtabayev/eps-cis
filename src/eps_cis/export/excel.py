@@ -1,9 +1,9 @@
-"""The Excel export: the tables of a run on sheets named and coloured like the workbook (ADR-020).
+"""The Excel export: the tables of a run on sheets named and coloured like the six-object example.
 
-The tables of one workbook sheet are stacked on one sheet, in workbook order, each under a title
-bar; the sheet tab takes the colour of its stage, a header the colour of its column kind and a
-cell the colour of its mark (:mod:`eps_cis.export.theme`), so the export reads like the ε-CIS
-workbook. A last sheet explains the colours. Values are written exactly.
+See ADR-020. The tables of one sheet of the six-object example are stacked on one sheet, in its
+order, each under a title bar; the sheet tab takes the colour of its stage, a header the colour of
+its column kind and a cell the colour of its mark (:mod:`eps_cis.export.theme`), so the export
+reads like the six-object example. A last sheet explains the colours. Values are written exactly.
 """
 
 from __future__ import annotations
@@ -12,7 +12,7 @@ import math
 from collections.abc import Sequence
 from pathlib import Path
 
-from openpyxl import Workbook
+from openpyxl import Workbook as Book  # the openpyxl class of an Excel file
 from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.utils import get_column_letter
 
@@ -44,9 +44,14 @@ def _value(cell: object) -> object:
     return cell
 
 
-def write_workbook(tables: Sequence[Table], path: Path, *, title: str = "ε-CIS") -> Path:
-    """Write the tables to an Excel workbook laid out like the ε-CIS workbook."""
-    book = Workbook()
+def new_book() -> Book:
+    """A new, empty Excel file (with openpyxl's default sheet)."""
+    return Book()
+
+
+def write_xlsx(tables: Sequence[Table], path: Path, *, title: str = "ε-CIS") -> Path:
+    """Write the tables to an Excel file laid out like the six-object example."""
+    book = new_book()
     book.remove(book.active)  # type: ignore[arg-type]
     sheets: dict[str, list[Table]] = {}
     for table in tables:
@@ -105,7 +110,7 @@ def write_workbook(tables: Sequence[Table], path: Path, *, title: str = "ε-CIS"
     return path
 
 
-def _legend_sheet(book: Workbook, used: set[str]) -> None:
+def _legend_sheet(book: Book, used: set[str]) -> None:
     sheet = book.create_sheet("Colour legend")
     sheet.cell(1, 1, "Colour legend · what every colour means").font = Font(bold=True, size=12)
     row = 3

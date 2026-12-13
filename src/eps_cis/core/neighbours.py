@@ -1,7 +1,8 @@
 """Step 0 — sorted neighbours: every object's neighbour list by ascending ρ.
 
-Equal distances are ordered by the smaller index first, as the workbook's *Sorted Neighbors*
-ranks them (``1 + #{closer} + #{equally close with a smaller index}``, the object itself left out).
+Equal distances are ordered by the smaller index first, as the sheet *Sorted Neighbors* of the
+six-object example ranks them (``1 + #{closer} + #{equally close with a smaller index}``, the object
+itself left out).
 """
 
 from __future__ import annotations

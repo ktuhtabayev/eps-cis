@@ -1,0 +1,44 @@
+{
+  "title": "ε-Compactness Instance Selection (ε-CIS)",
+  "upload_type": "software",
+  "description": "<p>ε-CIS selects a training sample for regression. Each object receives a compactness radius in the target, and objects whose radius sphere is redundant are moved to the selected set R, leaving the reduced sample D. The package is a library, a command-line tool and a desktop application. It also holds the experiments, tables and figures of the accompanying article: cross-validated nearest-neighbour regression on sixteen public datasets, seven established instance-selection methods, random subsets of equal size, run times and statistical tests.</p>",
+  "creators": [
+    {
+      "name": "Tuhtabayev, Kudratillo",
+      "orcid": "0009-0005-6227-0449",
+      "affiliation": "National University of Uzbekistan named after Mirzo Ulugbek"
+    },
+    {
+      "name": "Nuritdinov, Nurbek",
+      "orcid": "0009-0007-5559-3033",
+      "affiliation": "Tashkent University of Information Technologies named after Muhammad al-Khwarizmi"
+    },
+    {
+      "name": "Nabijonov, Ravshanbek",
+      "orcid": "0009-0008-7035-5620",
+      "affiliation": "University of Business and Science"
+    },
+    {
+      "name": "Mirsaidov, Ibroximbek",
+      "orcid": "0009-0007-9593-1180",
+      "affiliation": "University of Business and Science"
+    }
+  ],
+  "license": "MIT",
+  "version": "1.0.0",
+  "keywords": [
+    "instance selection",
+    "training set reduction",
+    "regression",
+    "nearest neighbour",
+    "compactness radius",
+    "heterogeneous data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/ktuhtabayev/eps-cis",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

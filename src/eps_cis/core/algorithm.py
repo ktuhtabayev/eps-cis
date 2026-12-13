@@ -1,6 +1,6 @@
 r"""Steps 2–7 of ε-CIS: the queue, the set L, Step 5a / 5b and the output R, D.
 
-One iteration (the problem statement, readings in :mod:`.readings`):
+One iteration (the definition, readings in :mod:`.readings`):
 
 Step 2
     queue = the objects of D with r > 0 by r ascending (1/r descending), equal r by reading T;
@@ -21,9 +21,17 @@ Step 7
     R — «селектированных объектов» (``selected``); D = E₀ \ R — «результирующая сокращенная
     выборка» (``reduced``), ADR-005.
 
-Every iteration removes or blocks Sᵢ, so the loop ends after at most m iterations. The trace
+Every iteration removes or blocks Sᵢ, so the loop ends after at most m iterations. The output
+can be empty: when every candidate meets |L| = 1, every waiting object is removed and D holds only
+the idle objects — none at all when every object has an ε-neighbour (:attr:`EpsCISResult.empty`).
+
+An experimental option outside the 16 variants (``decrement``, ADR-034) lowers in Step 5b only the
+members Sⱼ of L \\ {Sᵢ} whose target neighbourhood N(j) holds Sᵢ (|yⱼ − yᵢ| < ε); the definition
+lowers every member.
+
+The trace
 (:class:`Iteration`) records only what changes; :meth:`EpsCISResult.state_after` replays it into
-the full state of any iteration, as the workbook's *ε-CIS Iterations* blocks show it.
+the full state of any iteration, as the six-object example's *ε-CIS Iterations* blocks show it.
 """
 
 from __future__ import annotations
@@ -37,7 +45,7 @@ import numpy as np
 import numpy.typing as npt
 
 from eps_cis.core.arrays import BoolArray, FloatArray, IntArray, as_float_vector, readonly
-from eps_cis.core.characteristics import DEFAULT_K, Characteristics, compute_characteristics
+from eps_cis.core.characteristics import DEFAULT_P, Characteristics, compute_characteristics
 from eps_cis.core.readings import LITERAL, BlockedCover, Boundary, Readings
 from eps_cis.errors import AlgorithmUndefinedError
 
@@ -45,7 +53,7 @@ logger = logging.getLogger(__name__)
 
 
 class Decision(StrEnum):
-    """What Step 5 did with the selected object (the workbook's text)."""
+    """What Step 5 did with the selected object (the six-object example's text)."""
 
     REMOVE = "5a"
     """|L| = 1 → Step 5a: Sᵢ removed to R."""
@@ -54,7 +62,7 @@ class Decision(StrEnum):
 
     @property
     def text(self) -> str:
-        """``|L| = 1 → Step 5a: Sᵢ removed to R`` — the workbook's decision line."""
+        """``|L| = 1 → Step 5a: Sᵢ removed to R`` — the six-object example's decision line."""
         if self is Decision.REMOVE:
             return "|L| = 1 → Step 5a: Sᵢ removed to R"
         return "|L| > 1 → Step 5b: Sᵢ blocked, counters corrected"
@@ -62,6 +70,15 @@ class Decision(StrEnum):
 
 STOP_TEXT = "Step 6 · stop — D has no object with r > 0"
 """The decision line of a block with an empty queue."""
+
+
+class Decrement(StrEnum):
+    r"""Which members of L \ {Sᵢ} lose one unit of their counter in Step 5b (ADR-034)."""
+
+    ALL = "all"
+    """Every member — the definition (all 16 variants)."""
+    TARGET_NEIGHBOURS = "target-neighbours"
+    """Experimental, outside the 16 variants: only the Sⱼ whose N(j) holds Sᵢ (|yⱼ − yᵢ| < ε)."""
 
 
 @dataclass(frozen=True, eq=False)
@@ -184,6 +201,8 @@ class EpsCISResult:
     """Step 7: D = E₀ \\ R — the reduced sample, ascending."""
     final: State
     """The state after the last iteration."""
+    decrement: Decrement = Decrement.ALL
+    """Step 5b's counters: ``all`` (the definition) or the experimental ``target-neighbours``."""
 
     def __post_init__(self) -> None:
         """Freeze the arrays."""
@@ -201,9 +220,39 @@ class EpsCISResult:
         return self.characteristics.epsilon
 
     @property
-    def k(self) -> int:
-        """The divisor of ε."""
-        return self.characteristics.k
+    def p(self) -> int:
+        """The divisor p of ε."""
+        return self.characteristics.p
+
+    @property
+    def empty(self) -> bool:
+        r"""Whether the reduced sample D = E₀ \ R is empty (every object was removed)."""
+        return self.reduced.size == 0
+
+    @property
+    def removed_as_candidates(self) -> IntArray:
+        """A: the candidates removed with |L| = 1 (Step 5a), ascending."""
+        found = [r.selected for r in self.iterations if r.decision is Decision.REMOVE]
+        return np.array(sorted(found), dtype=np.int64)
+
+    @property
+    def blocked_candidates(self) -> IntArray:
+        """B: the candidates blocked with |L| > 1 (Step 5b), ascending."""
+        found = [r.selected for r in self.iterations if r.decision is Decision.CORRECT]
+        return np.array(sorted(found), dtype=np.int64)
+
+    @property
+    def removed_by_counters(self) -> IntArray:
+        """C: the objects removed because their counter fell to 1 (Step 5b), ascending."""
+        found = [
+            int(j) for r in self.iterations if r.decision is Decision.CORRECT for j in r.removed
+        ]
+        return np.array(sorted(found), dtype=np.int64)
+
+    @property
+    def idle(self) -> IntArray:
+        """I₀: the objects with r = 0 (g = 1) — never in the queue; they stay in D."""
+        return self.never_queued
 
     @property
     def blocked(self) -> IntArray:
@@ -296,6 +345,8 @@ def run_steps(
     characteristics: Characteristics,
     rho: npt.ArrayLike,
     readings: Readings = LITERAL,
+    *,
+    decrement: Decrement | str = Decrement.ALL,
 ) -> EpsCISResult:
     """Steps 2–7 of ε-CIS on the characteristics of Step 1.
 
@@ -304,11 +355,13 @@ def run_steps(
             must be those of ``readings``.
         rho: ρ of the objects run (Step 0).
         readings: The readings; B and C act here.
+        decrement: ``all`` (the definition) or the experimental ``target-neighbours`` (ADR-034).
 
     Raises:
         AlgorithmUndefinedError: ``rho`` does not match the characteristics.
     """
     matrix = np.asarray(rho, dtype=np.float64)
+    only_close = Decrement(decrement) is Decrement.TARGET_NEIGHBOURS
     c = characteristics
     m = c.m
     if matrix.shape != (m, m):
@@ -342,6 +395,8 @@ def run_steps(
             decision = Decision.CORRECT
             r[i] = -r[i]
             lowered = L[i != L]
+            if only_close:
+                lowered = lowered[c.close[lowered, i]]
             before = g[lowered].copy()
             g[lowered] -= 1
             removed = lowered[g[lowered] == 1]
@@ -364,6 +419,8 @@ def run_steps(
         "ε-CIS run",
         extra={"m": m, "iterations": len(records), "selected": int(selected.size)},
     )
+    if m and reduced.size == 0:
+        logger.warning("the reduced sample D is empty: every object was removed", extra={"m": m})
     return EpsCISResult(
         characteristics=c,
         readings=readings,
@@ -372,6 +429,7 @@ def run_steps(
         selected=selected,
         reduced=reduced,
         final=State(in_d, g, r),
+        decrement=Decrement(decrement),
     )
 
 
@@ -379,27 +437,30 @@ def run_eps_cis(
     rho: npt.ArrayLike,
     y: npt.ArrayLike,
     *,
-    k: int = DEFAULT_K,
+    p: int = DEFAULT_P,
     readings: Readings = LITERAL,
     decimals: int = 10,
+    decrement: Decrement | str = Decrement.ALL,
 ) -> EpsCISResult:
     """ε-CIS on a distance matrix and a target: ε, Step 1, Steps 2–7.
 
     Args:
         rho: ρ of the objects run (Step 0), shape (m, m).
         y: Their targets.
-        k: The divisor of ε (an integer ≥ 2).
+        p: The divisor of ε (an integer ≥ 2).
         readings: The readings of the open points (literal by default).
         decimals: Rounding of the distances (and of the closeness test).
+        decrement: Step 5b's counters — ``all`` (the definition) or the experimental
+            ``target-neighbours`` (ADR-034).
 
     Raises:
-        ConfigError: k is not an integer ≥ 2.
+        ConfigError: p is not an integer ≥ 2.
         AlgorithmUndefinedError: ε ≤ 0 or the sizes disagree.
     """
     values = as_float_vector(y)
     if values.size < 2:
         raise AlgorithmUndefinedError("ε-CIS needs at least two objects")
     characteristics = compute_characteristics(
-        rho, values, k=k, readings=readings, decimals=decimals
+        rho, values, p=p, readings=readings, decimals=decimals
     )
-    return run_steps(characteristics, rho, readings)
+    return run_steps(characteristics, rho, readings, decrement=decrement)

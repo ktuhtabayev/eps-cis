@@ -1,6 +1,6 @@
-"""Configure page: Step 0 (normalizer, metric), the divisor k and the readings A, B, C, T.
+"""Configure page: Step 0 (normalizer, metric), the divisor p and the readings A, B, C, T.
 
-The statement fixes Steps 1–7 except for four points it leaves open; the readings switch between
+The definition fixes Steps 1–7 except for four points it leaves open; the readings switch between
 them. A switch set to anything but the literal text is shown in the warning colours, and so is
 the preset badge whenever the reading is not the literal one (ADR-003, ADR-004). The metric
 ``auto`` takes the metric of the dataset type (ADR-013); a metric that is not defined on the
@@ -39,7 +39,7 @@ from eps_cis.config.models import (
     TypeMetricsConfig,
 )
 from eps_cis.config.presets import PresetName, matching_preset, preset, reading_notes
-from eps_cis.core.characteristics import DEFAULT_K, MIN_K
+from eps_cis.core.characteristics import DEFAULT_P, MIN_P
 from eps_cis.core.metrics import METRICS, traits_of
 from eps_cis.core.normalizers import NORMALIZERS
 from eps_cis.core.readings import BlockedCover, Boundary, EpsilonFormula, Tie
@@ -51,12 +51,12 @@ from eps_cis.gui.widgets import Page, WarningBox, badge, hint, restyle
 from eps_cis.services.experiment import metric_for
 
 CONFIG_FILTER = "Configurations (*.yaml *.yml *.toml *.json);;All files (*)"
-MAX_K = 100_000
-"""The largest k the spin box offers."""
+MAX_P = 100_000
+"""The largest divisor p the spin box offers."""
 READING_CHOICES: dict[str, tuple[tuple[str, StrEnum], ...]] = {
     "epsilon": (
-        ("A = 1 · ε = (min y + max y)/k, as printed (literal)", EpsilonFormula.SUM),
-        ("A = 2 · ε = (max y − min y)/k, the spread of y", EpsilonFormula.RANGE),
+        ("A = 1 · ε = (min y + max y)/p, as printed (literal)", EpsilonFormula.SUM),
+        ("A = 2 · ε = (max y − min y)/p, the spread of y", EpsilonFormula.RANGE),
     ),
     "blocked_cover": (
         (
@@ -112,10 +112,10 @@ class ConfigurePage(Page):
 
     title = "Configure"
     explanation = (
-        "The defaults reproduce the ε-CIS workbook: min–max scaling over E₀, the metric of the "
+        "The defaults reproduce the six-object example: min–max scaling over E₀, the metric of the "
         "dataset type (Zhuravlev on heterogeneous data, Euclidean on quantitative, Hamming on "
-        "nominal), distances rounded to 10 decimals, k = 10 and the literal reading "
-        "A = B = C = T = 1. The statement leaves four points open; the readings switch between "
+        "nominal), distances rounded to 10 decimals, p = 10 and the literal reading "
+        "A = B = C = T = 1. The definition leaves four points open; the readings switch between "
         "them, and a reading other than the literal one is flagged ⚠ everywhere."
     )
 
@@ -130,9 +130,11 @@ class ConfigurePage(Page):
 
         self.preset_badge = badge()
         self.literal_button = QPushButton("Literal reading")
-        self.literal_button.setToolTip("A = B = C = T = 1 — the statement's text")
+        self.literal_button.setToolTip("A = B = C = T = 1 — the definition's text")
         self.reset_button = QPushButton("Reset")
-        self.reset_button.setToolTip("Every setting back to the workbook's (the dataset stays)")
+        self.reset_button.setToolTip(
+            "Every setting back to the six-object example's (the dataset stays)"
+        )
         self.header.addWidget(QLabel("Preset:"))
         self.header.addWidget(self.preset_badge)
         self.header.addWidget(self.literal_button)
@@ -174,7 +176,9 @@ class ConfigurePage(Page):
             self.features.addItem(text, value)
         self.decimals = QSpinBox()
         self.decimals.setRange(0, 15)
-        self.decimals.setToolTip("ρ is rounded to this many decimals (10: the workbook's)")
+        self.decimals.setToolTip(
+            "ρ is rounded to this many decimals (10: the six-object example's)"
+        )
         form0.addRow("Normalizer", self.normalizer_box)
         form0.addRow("", self.normalizer_note)
         form0.addRow(self.normalizer_params)
@@ -188,13 +192,13 @@ class ConfigurePage(Page):
         self.form0 = form0
         columns.addWidget(step0, 1)
 
-        steps = QGroupBox("Steps 1–6 · k and the readings of the open points")
+        steps = QGroupBox("Steps 1–6 · p and the readings of the open points")
         form1 = QFormLayout(steps)
-        self.k_box = QSpinBox()
-        self.k_box.setRange(MIN_K, MAX_K)
-        self.k_box.setValue(DEFAULT_K)
-        self.k_box.setToolTip("The divisor of ε, an integer k ≥ 2 (10: the workbook's)")
-        form1.addRow("k (divisor of ε)", self.k_box)
+        self.p_box = QSpinBox()
+        self.p_box.setRange(MIN_P, MAX_P)
+        self.p_box.setValue(DEFAULT_P)
+        self.p_box.setToolTip("The divisor p of ε, an integer ≥ 2 (10: the six-object example's)")
+        form1.addRow("p (divisor of ε)", self.p_box)
         self.readings: dict[str, QComboBox] = {}
         for field, choices in READING_CHOICES.items():
             box = QComboBox()
@@ -226,7 +230,7 @@ class ConfigurePage(Page):
         ):
             box.currentIndexChanged.connect(self._edited)
         self.decimals.valueChanged.connect(self._edited)
-        self.k_box.valueChanged.connect(self._edited)
+        self.p_box.valueChanged.connect(self._edited)
         self.normalizer_params.changed.connect(self._edited)
         self.metric_params.changed.connect(self._edited)
         self.literal_button.clicked.connect(lambda: self.apply_preset(PresetName.LITERAL))
@@ -258,7 +262,7 @@ class ConfigurePage(Page):
             features = config.distance.features
             self._select(self.features, features if isinstance(features, str) else "auto")
             self.decimals.setValue(config.distance.decimals)
-            self.k_box.setValue(config.k)
+            self.p_box.setValue(config.p)
             readings = config.eps_cis.readings
             for field, box in self.readings.items():
                 self._select(box, getattr(readings, field))
@@ -314,7 +318,11 @@ class ConfigurePage(Page):
                     features=features,
                     decimals=self.decimals.value(),
                 ),
-                "eps_cis": EpsCISConfig(k=self.k_box.value(), readings=readings),
+                "eps_cis": EpsCISConfig(
+                    p=self.p_box.value(),
+                    readings=readings,
+                    decrement=base.eps_cis.decrement,
+                ),
             }
         )
 
@@ -439,7 +447,7 @@ class ConfigurePage(Page):
     # ------------------------------------------------------------------ presets and files
 
     def apply_preset(self, name: PresetName | str) -> None:
-        """Apply the k and the readings of a preset (Step 0 and the dataset stay)."""
+        """Apply the p and the readings of a preset (Step 0 and the dataset stay)."""
         found = preset(name).eps_cis
         self.show_config(self.current().model_copy(update={"eps_cis": found}))
 

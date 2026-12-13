@@ -1,9 +1,9 @@
 # Validation
 
-The workbook `resources/Experiments/ε-CIS algorithm Penguins (6, 6) - Opus 5.5.xlsx` is the
+The six-object example `resources/Experiments/ε-CIS algorithm Penguins (6, 6) - Opus 5.5.xlsx` is the
 specification (ADR-001). `eps-cis validate` reads its inputs — the source rows of the six objects
 on *Dataset*, k and the readings on *Parameters*, the 333 objects of *Source Dataset (333)* — runs
-ε-CIS and rebuilds every computed sheet **cell by cell at the workbook's own coordinates**, with
+ε-CIS and rebuilds every computed sheet **cell by cell at the six-object example's own coordinates**, with
 its own text and rounding (`TEXT(…, "0.00")`, halves up), and compares each cell with the cached
 value (tolerance 1e-9; `#N/A` chart gaps as "point absent").
 
@@ -13,7 +13,7 @@ checks fail.
 
 ```text
 > eps-cis validate
-Workbook: ε-CIS algorithm Penguins (6, 6) - Opus 5.5.xlsx
+Example: ε-CIS algorithm Penguins (6, 6) - Opus 5.5.xlsx
   ✓ Parameters                      9 checks     0 failed
   ✓ Object Selection               36 checks     0 failed
   ✓ Source Dataset (333)          333 checks     0 failed
@@ -49,9 +49,9 @@ Workbook: ε-CIS algorithm Penguins (6, 6) - Opus 5.5.xlsx
 | *Case Checklist*, *Output (R and D)* | the 18 cases with their first iteration and per-iteration flags; R, D and their composition |
 | *Charts* | the chart data and the 2-D map coordinates (classical MDS oriented by y, ADR-023) |
 | *Readings (Switches)*, *Full Dataset Run (333)* | the 8 readings on the six objects; the k sweep under both formulas and the 8 readings on all 333 objects |
-| *Validation* | the workbook's own 41 checks |
+| *Validation* | the six-object example's own 41 checks |
 
-The golden tests (`tests/golden/test_workbook.py`) assert every sheet; `test_full_dataset.py`
+The golden tests (`tests/golden/test_example.py`) assert every sheet; `test_full_dataset.py`
 repeats *Full Dataset Run (333)* from the dataset folder's own Penguins (333, 6, 3).
 
 ## The step-by-step guide

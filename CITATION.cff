@@ -34,6 +34,9 @@ identifiers:
     value: 10.5281/zenodo.25150154
     description: "All versions: resolves to the latest archived release."
   - type: doi
+    value: 10.5281/zenodo.25158047
+    description: "Version 1.1.0: CRDISA, an eighth baseline, in the revision."
+  - type: doi
     value: 10.5281/zenodo.25150155
     description: "Version 1.0.0, the release of the article's revision."
 license: MIT

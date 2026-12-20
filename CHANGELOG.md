@@ -5,6 +5,43 @@ and [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-20
+
+ε-CIS is a selection procedure with a proven structure and a fast selection. Its accuracy is
+competitive, not superior. This release adds analyses. It changes no number of releases 1.0.0 and
+1.1.0.
+
+### Added
+
+- **`eps-cis revision2`**: the analyses of the second review round, in `exports/revision2/`. It reads
+  the saved results of the first round and never writes them. It is resumable (ADR-040).
+- **Confidence intervals**: corrected resampled t intervals per dataset, which allow for the
+  dependence of repeated cross-validation; a bootstrap interval of the median ratio; the interval
+  that belongs to every signed-rank test.
+- **`SUPPLEMENT.md` and `SUPPLEMENT.tex`**: 32 numbered tables. They give MAE, RMSE, the share kept
+  and the comparison with random subsets for every dataset, and the full cost: distances, selection
+  and prediction, in time and memory.
+- **The source of every class label** (`DATASETS.md`, ADR-042). Eight datasets are flagged, because
+  their class may depend on the target. The comparison is repeated without the class.
+- **Details of the tests**: Friedman with and without the tie correction, two-sided signed-rank tests
+  with unadjusted and adjusted p, and three treatments of an empty training sample.
+- **The failure mode**: ε-CIS can thin a part of the target range. On Auto-MPG, Automobile,
+  Hall-of-Fame and Penguins random subsets of the same size are as good. An exploratory quota per
+  target decile reduces the loss on three of them and does not remove it (ADR-041).
+- **Checks of the theory** in all 16 variants: the candidate is always in L, no counter falls below
+  1, and an idle object can be removed only under C = 2.
+- Figure 1 at print size, `numbers.json`, `REVISION2_REPORT.md`, and the SHA-256 of every file of the
+  first round with a test that compares them.
+
+### Changed
+
+- The article has a new title: "Compactness-Based Instance Selection for Nearest-Neighbour
+  Regression: Graph-Theoretic Analysis and Benchmark Evaluation". The software keeps its name.
+- The documentation no longer says that no class is derived from its target. The risk symbol of
+  Automobile starts from the price (ADR-042).
+- The build artifacts of the continuous integration are kept for 3 days. The release also holds
+  `exports/revision2/` as a zip file.
+
 ## [1.1.0] - 2026-12-13
 
 ### Added

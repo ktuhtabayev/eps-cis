@@ -14,8 +14,8 @@ INTRODUCTION = """\
 This report covers the second review round. It says what was added, what the results show and what
 the manuscript should change.
 
-Every number comes from `numbers.json`. The names in this font are its entries; `*` stands for any
-part of a name. No number was typed by hand.
+Every result comes from `numbers.json`. The names in this font are its entries; `*` stands for any
+part of a name. The old values in Section 6 are quoted from the first revised manuscript.
 
 * T is the whole training part of a fold. D is the reduced sample.
 * D 1111 is D of the basic variant. D 2111 is D of the variant with the range threshold. Both use
@@ -556,12 +556,12 @@ old: the basic variant differs significantly from none of them, and its selectio
 fastest on \
 the five largest datasets
 new: With one neighbour no significant difference to any of them was found (two-sided tests, \
-Holm's \
-correction). With five and nine neighbours RegENN, DROP2-RE and DROP3-RE are significantly \
-better. On \
-four datasets random subsets of the same size are as good. The selection is the fastest on the \
-five \
-largest datasets. Keep 71 %, 1.012, 52 %, 1.041, 0.980 and 61 %.
+Holm's correction). With five and nine neighbours RegENN, DROP2-RE and DROP3-RE are significantly \
+better. On four datasets random subsets of the same size are as good. The selection is the \
+fastest on the five largest datasets. These values stay: {s table2.D_1111.median_share} and \
+{r table2.D_1111.median_ratio} for 1111, {s table2.D_2111.median_share} and \
+{r table2.D_2111.median_ratio} for 2111, {s table2.DiscENN.median_share} and \
+{r table2.DiscENN.median_ratio} for DiscENN.
 names: `table2.*`, `pair.k5.*`, `pair.k9.*`, `dataset.k1.*.random_median`
 
 @ Sect. 1, last paragraph
@@ -676,7 +676,8 @@ names: `across.k1.D_1111.*`, `pair.k1.*`
 old: 0–15% of target deciles 7–10 on Hall-of-Fame and 6–19% of deciles 8–10 on Automobile
 new: {x range_hall} and {x range_auto}, over the training parts of the folds. The old values \
 are for the \
-whole datasets. The factor 2.45 stays.
+whole datasets. The factor \
+{f2 failure.Hall-of-Fame.1111.highest_mae_ratio} stays.
 names: `failure.Hall-of-Fame.1111.share_by_decile`, `failure.Automobile.1111.share_by_decile`, \
 `failure.Hall-of-Fame.1111.highest_mae_ratio`
 

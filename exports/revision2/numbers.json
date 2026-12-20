@@ -1,8 +1,8 @@
 {
  "generated_by": {
   "command": "eps-cis revision2 --parts outputs",
-  "git_commit": "9702dc32197ad86dfd7d731debb1fd45ec5e5223",
-  "source_sha256": "397de84a4eaa3503b0e49bf6682c60a83f5b4f40d7bfd989edfac049b4eafc4c",
+  "git_commit": "668d2f4815984e59303cbc38a1b990d0bcb6d46d",
+  "source_sha256": "b595e610e28cfe93e83a4179a84f6430270912ed51476bc8d353b92924117c75",
   "versions": {
    "python": "3.12.10",
    "eps_cis": "1.2.0",

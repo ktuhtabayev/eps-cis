@@ -15,6 +15,8 @@ eps-cis evaluate penguins-333 --baselines all
 eps-cis evaluate --every-dataset -o exports/evaluation
 eps-cis validate                          # every computed sheet of the six-object example
 eps-cis article                           # the article's material into exports/article/
+eps-cis revision                          # the revision's experiments into exports/revision/
+eps-cis revision2 -j 4                    # the second round's analyses into exports/revision2/
 eps-cis gui                               # the desktop application
 ```
 
@@ -41,6 +43,8 @@ eps-cis gui                               # the desktop application
 | `evaluate` | R and D as training samples (ADR-028): `--neighbours`, `--folds`, `--draws`, `--seed`, `--baselines none|all|names`, several datasets or `--every-dataset`, `-o` writes the tables and the figure |
 | `validate` | the six-object example check (exit 1 on a failure) |
 | `article` | the article's tables, figures and numbers (ADR-029); `--datasets`, `--draws` |
+| `revision` | the revision's grid, timing and outputs (ADR-035); `--parts`, `--stages`, `--datasets`, `--seeds`, `--workers` |
+| `revision2` | the second round (ADR-040): replays the saved cells of `revision` without changing them, checks the theory, measures memory, writes the supplement, the figure, `numbers.json` and the report; `--parts replay,theory,memory,outputs`, `--datasets`, `--seeds`, `--workers` |
 | `runs`, `export RUN` | list saved run folders; repeat one (refused when its files changed) and export it |
 | `data list`, `data check`, `data info` | the dataset folder, its checks (exit 1 on a failure), one dataset |
 | `config show`, `config init`, `config check` | the defaults, the project's configurations, a file |

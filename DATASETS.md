@@ -91,6 +91,39 @@ The sources were first read on 14.11.2026 (German on 05.03.2026, Heart on 16.10.
 
 The licences were read at their sources on 12.12.2026.
 
+## The class columns and the target
+
+The class of a dataset is one of its features. A class that comes from the target, or that is
+recorded after the target and because of it, would carry the target into the features. The table
+shows what each source says about its class column. The sources were read on 20.12.2026. Our
+preparation never computes a class; it only recodes it. "Not documented" means that the source says
+nothing about the point. "Our reading" marks a conclusion that the source does not state.
+
+A dataset is **flagged** when its class may depend on the target. A flag is a caution, not a proof.
+Only for Automobile does the source itself say that the class starts from the target.
+`exports/revision2/` measures how much each class explains of the target (η²), what removing it
+changes, and the comparison of the methods without it (Tables `s_class_effect`, `s_class_ranks` and
+`s_class_tests`).
+
+| Dataset | Class column | What it records | Relation to the target | Computed from the target by the source? | Flag | Source |
+|---|---|---|---|---|---|---|
+| Auto-MPG | origin | the origin of the car; the file gives only the codes 1, 2, 3 | A property of the model, fixed before its fuel consumption is measured (our reading). | no | — | [source](https://archive.ics.uci.edu/ml/machine-learning-databases/auto-mpg/auto-mpg.names) |
+| Cats | Sex | the sex of the cat (F, M) | Fixed at birth, before the heart is weighed. | no | — | [source](https://raw.githubusercontent.com/cran/MASS/7.3-66/man/cats.Rd) |
+| College | Private | whether the university is private or public | The legal status of the university; it exists before a year's tuition is set (our reading). | no | — | [source](https://raw.githubusercontent.com/cran/ISLR/1.4/man/College.Rd) |
+| Glass | Type of glass | the kind of glass (building windows, containers, tableware, headlamps, …) | The product the sample comes from. How it was established is not documented. | no sign of it | — | [source](https://archive.ics.uci.edu/ml/machine-learning-databases/glass/glass.names) |
+| Arrhythmia | class | the type of arrhythmia or “normal”; the cardiologist's decision is the “gold standard” | Read from the ECG recording that also gives the Q-T interval. | not documented | read from the same ECG as the target | [source](https://archive.ics.uci.edu/ml/machine-learning-databases/arrhythmia/arrhythmia.names) |
+| Automobile | symboling | the insurance risk rating of the car | A car first gets a risk symbol “associated with its price”, the target; the symbol is then moved up or down when the car is more or less risky than its price indicates. | in part: it starts from the price | starts from the target (price) by the source's own rule | [source](https://archive.ics.uci.edu/ml/machine-learning-databases/autos/imports-85.names) |
+| Contraceptive | Contraceptive method used | the method in use at the interview (none, long-term, short-term) | Recorded in the same interview as the number of children ever born. The children are already born when the current method is chosen (our reading). | no | a present choice that may depend on the number of children | [source](https://archive.ics.uci.edu/ml/machine-learning-databases/cmc/cmc.names) |
+| Credit | Status | the credit status (good, bad) | The target is the amount requested, known before the status. How the status is decided is not documented. | not documented | recorded after the amount and may depend on it | [source](https://github.com/gastonstat/CreditScoring) |
+| German | class | whether the customer is a good or a bad credit risk | The target is the amount of the credit, known before its outcome. How the risk was judged is not documented. | not documented | recorded after the amount and may depend on it | [source](https://archive.ics.uci.edu/ml/machine-learning-databases/statlog/german/german.doc) |
+| Hall-of-Fame | Hall_of_Fame | membership in the baseball Hall of Fame (0, 1, 2); the file does not explain the codes | Decided after the career, whose record includes the runs (our reading; the file says nothing about it). | not documented | decided after the career, in part on records such as the runs | [source](https://raw.githubusercontent.com/renatopp/arff-datasets/c59f172882592bb58982cc54d2d3c8a2b57e9b73/statlib/nominal/analcatdata_halloffame.arff) |
+| Heart | (variable to be predicted) | absence or presence of heart disease | How the diagnosis was made is not documented in this file. In the UCI Heart Disease data with the same features it is the angiographic status, not a reading of the heart rate. | no sign of it | — | [source](https://archive.ics.uci.edu/ml/machine-learning-databases/statlog/heart/heart.doc) |
+| Hungarian | num | the diagnosis, “angiographic disease status”: vessel narrowing below or above 50 % | Read from the angiogram; the target is the maximum heart rate of the exercise test. The order of the two examinations is not documented. | no | — | [source](https://archive.ics.uci.edu/ml/machine-learning-databases/heart-disease/heart-disease.names) |
+| Irish | Type of school | the school after primary school (secondary, vocational, or none) | The children were 11 years old when the sample was drawn; the type of school records where they went later (our reading). Whether the score decided it is not documented. | not documented | recorded after the test and may depend on its score | [source](https://raw.githubusercontent.com/renatopp/arff-datasets/c59f172882592bb58982cc54d2d3c8a2b57e9b73/statlib/nominal/irish.arff) |
+| Penguins | species | the penguin's species | Fixed at birth, before the bird is weighed. | no | — | [source](https://raw.githubusercontent.com/cran/palmerpenguins/0.1.1/man/penguins.Rd) |
+| Scat | Species | the species that left the scat, “DNA verified” | Established from DNA, not from the scat's mass. | no | — | [source](https://raw.githubusercontent.com/cran/caret/7.0-1/man/scat.Rd) |
+| SA-Heart | chd | coronary heart disease (the response) | Not computed from the blood pressure, but tied to it both ways: high pressure is a risk factor, and many men with the disease had their pressure treated; some measurements “were made after these treatments”. | no | cause and effect in both directions between blood pressure and the disease | [source](https://raw.githubusercontent.com/cran/ElemStatLearn/2015.6.26.2/man/SAheart.Rd) |
+
 ## Getting the six other datasets
 
 ```

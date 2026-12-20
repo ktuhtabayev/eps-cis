@@ -1,7 +1,21 @@
 # The article
 
-The results feed the article *Compactness-Radius Training Set Reduction for Regression*. Every
-number it quotes comes from one command (ADR-029):
+The results feed the article *Compactness-Based Instance Selection for Nearest-Neighbour
+Regression: Graph-Theoretic Analysis and Benchmark Evaluation*. Its material has three layers, and
+none changes an earlier one:
+
+| Folder | Command | What it holds |
+|---|---|---|
+| `exports/article/` | `eps-cis article` | the submitted version (this page, ADR-029) |
+| `exports/revision/` | `eps-cis revision` | the first revision: the cross-validated grid (ADR-035) |
+| `exports/revision2/` | `eps-cis revision2` | the second round: intervals, the supplement, the class labels, the cost, the failure mode (ADR-040) |
+
+The article presents ε-CIS as a selection procedure with a proven structure and a fast selection,
+whose accuracy is competitive and not superior. Its known failure mode is part of the results:
+ε-CIS can thin a part of the target range, and on four of the sixteen datasets random subsets of the
+same size are as good.
+
+Every number of the submitted version comes from one command:
 
 ```text
 eps-cis article                     # or: python scripts\article_assets.py

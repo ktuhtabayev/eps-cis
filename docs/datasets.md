@@ -54,7 +54,10 @@ quantitative and are measured with the Euclidean metric.
 candidate target checked in its file: a measured outcome with many values; no feature computed
 from it nor it from them (e.g. in Hall-of-Fame batting average and slugging come from hits and
 at-bats, so only Runs qualifies); the class — kept as a feature — not derived from it or from a
-removed column (which excluded e.g. Birth-Weight). The decision and the list are ADR-009.
+removed column (which excluded e.g. Birth-Weight). The decision and the list are ADR-009. The
+sources of the class columns were read again for the second round: Automobile's class does start
+from its target, the price, and seven more datasets are flagged as a caution (ADR-042;
+`DATASETS.md`, *The class columns and the target*).
 
 ## Formats and conventions
 

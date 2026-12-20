@@ -50,6 +50,18 @@ over E₀:
 
 Every iteration removes or blocks Sᵢ, so the loop ends after at most m iterations.
 
+**The candidate and the counters.** g counts the object itself, and L requires g > 1. An object with
+g = 1 is therefore never in L, and no counter falls below 1. The candidate Sᵢ comes from the queue,
+so r(Sᵢ) > 0, and another object is ε-close to it: g(Sᵢ) ≥ 2 as long as Sᵢ is in D. Its distance to
+itself is 0, so it is in L in all 16 readings.
+
+**Idle objects.** An object with r = 0 is never a candidate. With the open sphere (C = 1) no distance
+is below 0, so an idle object is never in L and stays in D. With the closed sphere (C = 2) it enters
+L when it lies at distance 0 from the candidate and g > 1. It can then lose its counter and move to
+R. Example: x = (3, 3, 0), y = (5, 2, 8), k = 2: S₂ is idle, and the reading 1121 removes it, while
+1111 keeps it. `eps-cis revision2` checks these statements in all 16 readings on 6,000 random
+samples and on the sixteen datasets (ADR-040).
+
 ## Step 7 — the output
 
 **R** — «селектированных объектов», `result.selected`, shown as "R · selected (removed)"; **D =
@@ -101,4 +113,4 @@ first occurs.
 Beyond the two worked examples (the six-object example and the guide's seven,
 [Validation](validation.md)), property-based tests check, for random samples and every reading: Sᵢ ∈ L (|L| = 0 never happens); every iteration removes or blocks Sᵢ; at most m
 iterations; every object of D with r > 0 has g ≥ 2 before each iteration (so the condition
-g(Sⱼ) > 1 never decides anything); R ∩ D = ∅ and R ∪ D = E₀.
+g(Sⱼ) > 1 decides only about idle objects, and only under C = 2); R ∩ D = ∅ and R ∪ D = E₀.

@@ -203,6 +203,9 @@ files, copy only the recommended pair»).*
   (Hypertension, Telco-Customer-Churn, Page-Blocks, …), the Nominal folder (no quantitative
   feature), files with undocumented columns, and weaker or very large candidates (Wine Quality,
   Vertebral-Column, Lending-Club with m = 9,857, …).
+  *Note, 2026-12-20:* "the class was not derived from the target" is too strong for Automobile,
+  whose risk symbol starts from the price, and not documented for some others. ADR-042 records the
+  source of every class. The datasets and their targets stay.
 - **Formats.** Extended `.csv`/`.dat` (the author's lab format), CSV and Excel tables, the
   six-object example's *Dataset* sheet and Parquet. The writer reproduces the author's `.csv` (CRLF, padded
   header, integral values without a point, trailing empty cell in the type row) and `.dat`
@@ -838,6 +841,10 @@ messages and their trailers are kept, their IDs changed. Release 0.1.0 and its t
 because the commit they named no longer exists. Nothing else on GitHub is rewritten, deleted or
 force-pushed without the author's consent.
 
+*Confirmed by the author, 2026-12-20.* The local project and the GitHub repository are the same: no
+clean copy, no squashed history, no rewriting. Git keeps out only `resources/` and the six fetched
+datasets with their cells in `exports/revision/cache/`.
+
 ## ADR-039 — CRDISA, an eighth baseline; SBNNR not implemented
 
 *Accepted, 2026-12-13 (author: CRDISA from the equations of its paper; SBNNR's exclusion
@@ -907,3 +914,85 @@ method are identical. The timing part measures every method again. The submitted
 material keeps its seven baselines (`SUBMITTED`, ADR-029): `exports/article/`, the legacy test and
 the legacy setting rebuilt from the grid (Table S7, `legacy.seed0.*`) do not change. `eps-cis
 evaluate --baselines all` includes CRDISA.
+
+## ADR-040 — The second round: `eps-cis revision2` adds analyses and changes nothing
+
+*Accepted, 2026-12-20 (release 1.2.0).*
+
+The second review asked for intervals, per-dataset results, the source of the class labels, the
+full cost, more statistical detail and a measured failure mode. `eps-cis revision2` adds them in
+`exports/revision2/`. The procedure, its 16 variants, the baselines, the grid, `exports/revision/`
+and `exports/article/` stay as they are. `exports/revision2/round1_files.sha256` holds the SHA-256
+of every file of the two folders from before this round; `tests/test_revision2.py` compares them.
+
+- **Replay instead of a new grid.** The saved cells of round 1 hold the pooled scores, the folds,
+  the baselines' subsets and the per-object predictions for k = 1. They do not hold the errors of a
+  fold for k = 3, 5 and 9, the selections of ε-CIS, or the number of neighbours. The replay
+  computes only these, for the stages `main` and `no-class`, 1111 and 2111 at p = 10, on the same
+  folds and with the baselines' saved subsets. It compares every value that round 1 saved with its
+  own (relative difference at most 1e-9) and stops at the first difference. A replayed cell holds
+  means over folds and deciles only, no value of a single object, so the cells of all sixteen
+  datasets are committed (ADR-036 keeps out per-object values).
+- **Intervals per dataset.** The folds of repeated cross-validation share training objects, so a t
+  interval that takes them as independent is too short. The corrected resampled t interval (Nadeau
+  and Bengio 2003; Bouckaert and Frank 2004) multiplies the variance by 1/(r·K) + n_test/n_train,
+  with r = 10 seeds, K = 10 folds, the mean n_test/n_train of the folds and r·K − 1 degrees of
+  freedom. It is an approximation. The naive interval is given beside it. The unit is a fold: the
+  ratio MAE(sample)/MAE(T) on the same held-out fold, and the difference. The mean of the fold
+  ratios is not the ratio of the pooled errors, which the main table keeps.
+- **Interval of a median over the datasets.** A percentile bootstrap over the datasets: 10 000
+  resamples, seed 20261220, the same resamples for every method and k.
+- **Interval of a paired difference.** The Hodges–Lehmann estimate (the median of the Walsh means
+  of the per-dataset differences D − other) and the interval that inverts the exact two-sided
+  signed-rank test. The test is the one of round 1: differences of 0 are dropped, equal absolute
+  differences get mean ranks, and with zeros or ties p comes from the normal approximation. The
+  Walsh means keep the zeros.
+- **Friedman.** χ² with the tie correction stays the reported value. Beside it: χ² without the
+  correction, χ² from the printed ranks, and the Iman–Davenport F.
+- **Empty training samples.** Two alternatives to ADR-032 measure the influence of the fallback:
+  the folds with an empty sample are left out (for CRDISA and T alike), and the mean target of the
+  training part predicts in them. The rule of ADR-032 stays.
+- **The class removed from some datasets.** The comparison is repeated with the cells of the stage
+  `no-class` in place of those datasets: the four that the author named, the flagged ones
+  (ADR-042), and all sixteen.
+- **Memory of the selections.** Round 1 measured the peak of a whole fit, which is the peak of
+  Step 0 for every method. The part `memory` measures every selection alone, ε-CIS (Steps 1–7) and
+  the eight baselines, on the same subsamples, one thread, nothing else running.
+- **The report** is written from `numbers.json` alone. Its words are in
+  `services/revision2/report_texts.py`; a test writes it again from the committed numbers, and
+  another checks what it says in words.
+- **The title of the article** is now "Compactness-Based Instance Selection for Nearest-Neighbour
+  Regression: Graph-Theoretic Analysis and Benchmark Evaluation". The software keeps its name.
+- **Two figures** at the width of a column, 7.5 cm, saved without cropping, so that 8 pt is 8 pt in
+  print.
+
+## ADR-041 — The decile quota: an exploratory option outside the variants
+
+*Accepted, 2026-12-20 (release 1.2.0).*
+
+ε-CIS can keep few objects of a sparse part of the target range. The decile quota q measures a
+possible remedy. It is applied to the output of ε-CIS on a training part: the part is split into ten
+deciles of its own targets; where D keeps fewer than ⌈q · objects⌉ of a decile, removed objects of
+this decile return to D until it keeps that many.
+
+- **The order of return** is π, the visiting order of Step 2: the smallest radius first. The order
+  of removal would also be reasonable. π was chosen because it is fixed before the first removal
+  and orders the objects of Step 5a and of Step 5b alike.
+- **Equal targets** stay in one decile, so a decile can be empty or larger than a tenth.
+- **It is not a variant.** It lives in `eps_cis.services.revision2.quota`, outside the core, and has
+  no configuration key, no CLI option and no place in the GUI. No number of ε-CIS includes it.
+- **q = 0.10 and 0.20**, for 1111 and 2111 at p = 10. Random subsets have the size of the filled-up
+  D and use the random stream of plain D, so a fold where nothing returns gives the same count.
+
+## ADR-042 — Where the class labels come from
+
+*Accepted, 2026-12-20 (release 1.2.0).*
+
+The class stays a nominal feature by default (ADR-008). `eps_cis.services.revision2.classes` records
+for every dataset the class column, what the source says about it (with its URL) and its relation to
+the target. DATASETS.md shows the same. A dataset is **flagged** when its class may be derived from
+the target, or recorded after the target and because of it. Eight are flagged: Arrhythmia,
+Automobile, Contraceptive, Credit, German, Hall-of-Fame, Irish and SA-Heart. Only for Automobile does
+the source itself say that the class starts from the target: the risk symbol starts from the price.
+For the others the source gives a reason to ask, or says nothing; the flag is then our caution, not
+a finding.

@@ -54,6 +54,8 @@ DATA_SUFFIXES = (".csv", ".dat")
 """The author's dataset files (copied byte for byte) and their built-in copies hold measurements."""
 GENERATED = ("exports", "runs", "site")
 """Folders of generated outputs."""
+TABLES = ("exports/revision2/tables/", "exports/revision2/SUPPLEMENT.")
+"""Generated tables: an interval bound can have the same digits as a problem number."""
 VENDORED = ("site/assets/",)
 """The documentation theme's scripts, styles and fonts, copied verbatim by MkDocs: not written by
 the project (its pages and search index, written from docs/, are searched)."""
@@ -116,7 +118,8 @@ def test_the_encoded_terms_are_sound():
 def test_project_files_name_no_other_project():
     found = {}
     for name in project_files():
-        patterns = NAMES if name.endswith(DATA_SUFFIXES) else NAMES + NUMBERS
+        measured = name.endswith(DATA_SUFFIXES) or name.startswith(TABLES)
+        patterns = NAMES if measured else NAMES + NUMBERS
         problems = hits(name, NAMES + NUMBERS)
         text = _text(ROOT / name)
         if text is not None:

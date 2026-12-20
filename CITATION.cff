@@ -7,7 +7,7 @@ abstract: >-
   the target, and objects whose radius sphere is redundant are moved to the selected set R,
   leaving the reduced sample D. The package is a library, a command-line tool and a desktop
   application. It also holds the experiments, tables and figures of the accompanying article:
-  cross-validated nearest-neighbour regression on sixteen public datasets, seven established
+  cross-validated nearest-neighbour regression on sixteen public datasets, eight established
   instance-selection methods, random subsets of equal size, run times and statistical tests.
 authors:
   - family-names: Tuhtabayev
@@ -26,8 +26,8 @@ authors:
     given-names: Ibroximbek
     orcid: "https://orcid.org/0009-0007-9593-1180"
     affiliation: "University of Business and Science"
-version: 1.1.0
-date-released: 2026-12-13
+version: 1.2.0
+date-released: 2026-12-20
 doi: 10.5281/zenodo.25150154
 identifiers:
   - type: doi

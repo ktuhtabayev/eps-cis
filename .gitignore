@@ -71,9 +71,11 @@ env/
 runs/
 exports/*
 !exports/revision/
+!exports/revision2/
 site/
 *.log
 !exports/revision/logs/revision.log
+!exports/revision2/logs/revision2.log
 
 # =========================
 # IDE / editor / OS

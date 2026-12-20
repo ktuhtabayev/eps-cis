@@ -9,8 +9,18 @@ sample E₀ with a quantitative target y, ε-CIS moves objects to **R — select
 leaves **D = E₀ \ R — the reduced sample**. The Excel file
 `ε-CIS algorithm Penguins (6, 6) - Opus 5.5.xlsx`, the six-object example (kept locally in
 `resources/`, not in the repository), is the executable specification. The article:
-*Compactness-Radius Training Set Reduction for Nearest-Neighbour Regression on Heterogeneous
-Data*; `exports/revision/` holds every table, figure and number of its revision.
+*Compactness-Based Instance Selection for Nearest-Neighbour Regression: Graph-Theoretic Analysis
+and Benchmark Evaluation*; `exports/revision/` and `exports/revision2/` hold every table, figure
+and number of its two revision rounds.
+
+**What to expect.** ε-CIS is a selection procedure with a proven structure and a fast selection. Its
+accuracy is competitive, not superior. On 16 public datasets with one neighbour, D keeps a median of
+71 % of the training objects at a median error of 1.012 times that of all of them (95 % interval
+0.984 to 1.124). No significant difference to any of eight established methods was found there; with
+five neighbours three of them are significantly better. The procedure has a known weak point: it can
+thin a part of the target range. On four of the datasets (Auto-MPG, Automobile, Hall-of-Fame,
+Penguins) random subsets of the same size predict as well as D
+([the results](exports/revision2/REVISION2_REPORT.md)).
 
 > **Windows app, no Python needed:** download `eps-cis-gui-<version>-windows.zip` from the
 > [latest release](https://github.com/ktuhtabayev/eps-cis/releases/latest), unpack it and start
@@ -47,7 +57,8 @@ Step 6  repeat while D holds an object with r > 0      Step 7  R, D = E₀ \ R
 | Configuration, services | typed configuration, runner, repeatable run folders, the 16 readings, the p sweep, R and D as training samples (in-sample and cross-validated, against random subsets and baselines), the article's material, validation against every computed sheet of the six-object example (11,474 checks on 20 sheets) | ✓ |
 | Exports | CSV, JSON, Markdown, LaTeX, Excel (laid out like the six-object example), figures (PNG, SVG, PDF, GIF), HTML report, R and D as datasets | ✓ |
 | Revision | `eps-cis revision`: 16 datasets × seeds 0–9 × 10-fold cross-validation, the variants 1111, 2111, 1211, 2211 × p ∈ {5, 10, 20, 40}, 8 baselines, k ∈ {1, 3, 5, 9}, random subsets, two ablations, run time and memory, the statistics; its tables, figures, `numbers.json` and report in `exports/revision/` | ✓ |
-| Command line | `eps-cis run`, `spheres`, `readings`, `sweep`, `evaluate`, `validate`, `article`, `revision`, `runs`, `export`, `data`, `config`, `plugins`, `gui` | ✓ |
+| Second round | `eps-cis revision2`: confidence intervals that allow for dependent folds, absolute errors per dataset, the source of every class label, the full cost, the tests in detail, ties, the failure mode and an exploratory remedy; `SUPPLEMENT.md`, tables, Figure 1, `numbers.json` and report in `exports/revision2/` | ✓ |
+| Command line | `eps-cis run`, `spheres`, `readings`, `sweep`, `evaluate`, `validate`, `article`, `revision`, `revision2`, `runs`, `export`, `data`, `config`, `plugins`, `gui` | ✓ |
 | Desktop | desktop GUI (PySide6) and a portable Windows executable that tests itself | ✓ |
 | Documentation | MkDocs site: the algorithm, visualizations, every interface, validation, the evaluation, the article, extending, the decisions | ✓ |
 | Quality | golden, unit, property-based and GUI tests, mypy strict, ruff, Windows CI (`eps-cis validate` where the six-object example is present), the independence check | ✓ |
@@ -70,6 +81,7 @@ eps-cis evaluate penguins-333 --baselines all
 eps-cis validate                       # every computed sheet of the six-object example: 11,474 checks
 eps-cis article                        # every table, figure and number of the submitted article
 eps-cis revision                       # the revision's experiments (see below)
+eps-cis revision2                      # the second round, from the saved results of the first
 eps-cis gui                            # the desktop application
 ```
 
@@ -140,6 +152,20 @@ measured times depend on the machine. Every output records the command, the git 
 source fingerprint, the package versions, the settings and the seeds
 (`exports/revision/provenance.json`); `exports/revision/REVISION_REPORT.md` summarises the run.
 
+The second round reads these results and adds its own in `exports/revision2/`:
+
+```powershell
+eps-cis revision2 -j 4                 # everything; resumable, skips what is saved
+eps-cis revision2 --parts outputs      # only the tables, figures, numbers and the report
+```
+
+A clone holds everything that the command saved, so it only writes the outputs. From nothing it
+repeats the folds of the first round and compares every value with it (15 minutes with 4 workers),
+then measures the memory of each selection alone (7 minutes, one thread). The outputs need the
+cells of all 16 datasets in `exports/revision/cache/`, so run `scripts\reproduce.py` first.
+[REVISION2_REPORT.md](exports/revision2/REVISION2_REPORT.md) gives the results and
+[SUPPLEMENT.md](exports/revision2/SUPPLEMENT.md) the numbered tables.
+
 ## Layout
 
 ```text
@@ -148,6 +174,7 @@ datasets/           default.csv/.dat = Penguins (6, 6, 3); Quantitative/, Hetero
 configs/            default (the six-object example), penguins-333 (the full version)
 docs/               documentation, DECISIONS.md
 exports/revision/   the revision's tables, figures, numbers.json, report, timing and grid cells
+exports/revision2/  the second round: supplement, tables, figures, numbers.json, report
 resources/          local only, not in Git: the six-object example, the guide (read-only)
 src/eps_cis/
   core/             numerical core: normalizers, metrics, Step 0, ε, Steps 1–7, readings, cases,
@@ -179,7 +206,12 @@ If you use ε-CIS, please cite it with the metadata in [CITATION.cff](CITATION.c
 it as "Cite this repository"):
 
 > Tuhtabayev, K., Nuritdinov, N., Nabijonov, R., Mirsaidov, I. (2026). *ε-Compactness Instance
-> Selection (ε-CIS)*, version 1.1.0. Zenodo. https://doi.org/10.5281/zenodo.25158047
+> Selection (ε-CIS)*, version 1.2.0. Zenodo. https://doi.org/10.5281/zenodo.25150154
+
+The article it accompanies:
+
+> Tuhtabayev, K., Nuritdinov, N., Nabijonov, R., Mirsaidov, I. *Compactness-Based Instance Selection
+> for Nearest-Neighbour Regression: Graph-Theoretic Analysis and Benchmark Evaluation*. Manuscript, 2026.
 
 Version 1.1.0, which adds CRDISA as an eighth baseline, is archived on Zenodo as
 [10.5281/zenodo.25158047](https://doi.org/10.5281/zenodo.25158047); version 1.0.0, the release of

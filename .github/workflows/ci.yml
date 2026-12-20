@@ -62,6 +62,7 @@ jobs:
         with:
           name: coverage-xml
           path: coverage.xml
+          retention-days: 3
 
   docs:
     name: Docs build
@@ -81,6 +82,7 @@ jobs:
         if: github.event_name == 'push' && github.ref == 'refs/heads/main' && !github.event.repository.private
         with:
           path: site
+          retention-days: 3
 
   pages:
     name: Publish the documentation
@@ -119,6 +121,7 @@ jobs:
             dist/eps-cis-gui-*-windows.zip
             dist/self-test.txt
           if-no-files-found: error
+          retention-days: 3
 
   release:
     name: GitHub Release
@@ -133,8 +136,8 @@ jobs:
         with:
           name: eps-cis-gui-windows
           path: dist
-      # the executable of exactly the tagged commit and its exports/revision/ (ADR-038), with the
-      # CHANGELOG entry as the notes
+      # the executable of exactly the tagged commit and its exports/revision/ and
+      # exports/revision2/ (ADR-038, ADR-040), with the CHANGELOG entry as the notes
       - name: Create the release
         shell: pwsh
         env:
@@ -143,9 +146,10 @@ jobs:
           $tag = "${{ github.ref_name }}"
           $version = $tag.TrimStart("v")
           Compress-Archive -Path exports/revision -DestinationPath "dist/eps-cis-exports-revision-$version.zip"
+          Compress-Archive -Path exports/revision2 -DestinationPath "dist/eps-cis-exports-revision2-$version.zip"
           $notes = (Get-Content CHANGELOG.md -Raw) -split "(?m)^## " |
             Where-Object { $_.StartsWith("[$version]") } | Select-Object -First 1
           if (-not $notes) { $notes = "Release $tag" } else { $notes = "## " + $notes }
           Set-Content -Path release-notes.md -Value $notes -Encoding utf8
-          gh release create $tag (Get-ChildItem dist/eps-cis-gui-*-windows.zip, dist/eps-cis-exports-revision-*.zip) `
+          gh release create $tag (Get-ChildItem dist/eps-cis-gui-*-windows.zip, dist/eps-cis-exports-revision*.zip) `
             --title "ε-CIS $version" --notes-file release-notes.md

@@ -6,8 +6,8 @@ Python implementation (library + CLI + desktop GUI + portable Windows executable
 target y it moves the objects whose compactness sphere in the target is redundant to the set R
 («селектированных объектов», `result.selected`) and leaves the reduced sample D = E₀ \ R
 («результирующая сокращенная выборка», `result.reduced`). Use "ε-Compactness Instance Selection
-(ε-CIS)" as its full title in the documentation and code; the planned article is "Compactness-Radius
-Training Set Reduction for Regression".
+(ε-CIS)" as its full title in the documentation and code; the article is "Compactness-Based Instance
+Selection for Nearest-Neighbour Regression: Graph-Theoretic Analysis and Benchmark Evaluation".
 
 Start here: `README.md`, `docs/algorithm.md`, `docs/DECISIONS.md` (authoritative decisions).
 
@@ -24,6 +24,10 @@ Non-negotiables (details in docs/DECISIONS.md):
   that would change those numbers is asked of the author first. The submitted article's material,
   `exports/article/` from `eps-cis article`, stays as it was (ADR-029; the legacy setting
   reproduces it, `tests/golden/test_legacy.py`). Generated files are never edited by hand.
+- **The second round relies on `exports/revision2/` (ADR-040).** `eps-cis revision2` reads
+  `exports/revision/` and never writes it; `round1_files.sha256` holds the hashes of the first
+  round's files and a test compares them. The decile quota (ADR-041) is exploratory and is not a
+  variant.
 - **The GitHub repository** (github.com/ktuhtabayev/eps-cis, public) is this project, pushed as it
   is with its real history (ADR-038): CLAUDE.md, the AI-related files and wording and the commits'
   trailers included; no separate clean copy, no squash. Git keeps out only what may not be

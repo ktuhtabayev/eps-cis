@@ -251,7 +251,7 @@ class EpsCISResult:
 
     @property
     def idle(self) -> IntArray:
-        """I₀: the objects with r = 0 (g = 1) — never in the queue; they stay in D."""
+        """I₀: the objects with r = 0 — never in the queue; with C = 1 they stay in D."""
         return self.never_queued
 
     @property
@@ -261,7 +261,7 @@ class EpsCISResult:
 
     @property
     def never_queued(self) -> IntArray:
-        """Objects with r = 0 (g = 1): never in the queue, they stay in D."""
+        """Objects with r = 0: never in the queue; with C = 1 they stay in D."""
         return np.flatnonzero(self.characteristics.r == 0).astype(np.int64)
 
     def initial_state(self) -> State:

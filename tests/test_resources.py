@@ -11,7 +11,7 @@ RESOURCES = Path(__file__).resolve().parents[1] / "resources"
 
 HASHES = {
     "Experiments/ε-CIS algorithm Penguins (6, 6) - Opus 5.5.xlsx": (
-        "b407882cd54b4701e11b9f49d536f295f90706cd7ed7da39d2cfb5ee0593f52a"
+        "8347857d93bc1d6648598f38f3361c8589bce23fa2c0669182ee3eef9ae9d067"
     ),
     "ε-CIS - Article Title and Code Name.txt": (
         "91f6901d3cbff0174782d1bc0d69088038eacab6b96547aa29686b04c6a0e333"

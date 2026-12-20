@@ -123,7 +123,7 @@ def check_run(result: EpsCISResult) -> dict[str, int]:
 
 
 def worked_example() -> dict[str, Any]:
-    """x = (3, 3, 0), y = (5, 2, 8), p = 2 under 1111 and 1121: an idle object that is removed."""
+    """The example x = (3, 3, 0), y = (5, 2, 8), p = 2: 1121 removes an idle object, 1111 not."""
     x, y = np.array([[3.0], [3.0], [0.0]]), np.array([5.0, 2.0, 8.0])
     rho = compute_distances(x, np.array([True])).matrix
     found: dict[str, Any] = {"x": [3, 3, 0], "y": [5, 2, 8], "p": 2}
